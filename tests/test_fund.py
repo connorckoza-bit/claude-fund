@@ -245,3 +245,17 @@ def test_sheet_sync_failure_is_ignored(monkeypatch):
     monkeypatch.setenv("SHEETS_WEBHOOK_URL", "https://example.invalid/x")
     monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: (_ for _ in ()).throw(OSError("down")))
     signals.post_trades_to_sheet({"t": "2026-12-18T14:35:00+00:00", "equity": 1, "orders": [{"side": "buy", "symbol": "X", "usd": 1}]}, "live")
+
+
+def test_loser_cut_drops_falling_stock():
+    d = aggr_closes()
+    d["NVDA"] = d["NVDA"][:-5] + [d["NVDA"][-6] * 0.85] * 5   # fell 15% from its high
+    w, r = strategy.target_weights(d, name="aggressive")
+    assert "NVDA" not in w and "cut" in r["NVDA"]
+
+
+def test_vol_brake_halves_exposure():
+    d = aggr_closes()
+    d["SPY"] = [100 * (1.03 if i % 2 else 0.98) ** (1 if i % 2 else 1) * (1 + 0.001 * i) for i in range(300)]
+    w, r = strategy.target_weights(d, name="aggressive")
+    assert abs(w.get(C.SAFE_ASSET, 0) - 0.5) < 1e-9 and "volatility brake" in r[C.SAFE_ASSET]

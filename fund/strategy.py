@@ -45,6 +45,9 @@ def aggressive(closes, held=(), signals=None):
         mom = px[-1 - C.AGGR_SKIP] / px[-need] - 1
         if px[-1] <= _sma(px, C.AGGR_SMA) or mom <= 0:
             continue
+        if C.TRAIL_STOP_PCT and px[-1] < (1 - C.TRAIL_STOP_PCT) * max(px[-C.TRAIL_LOOKBACK:]):
+            reasons[sym] = f"cut: more than {C.TRAIL_STOP_PCT:.0%} below its 20-day high"
+            continue
         score = mom + (C.INSIDER_BONUS if sym in insiders else 0)
         why = f"3m momentum {mom:+.1%}, above 50d avg"
         if sym in insiders:
@@ -56,7 +59,21 @@ def aggressive(closes, held=(), signals=None):
         reasons[s] = f"#{ranked.index(s) + 1}: {why}"
     keep = [s for s in held if s in ranked[: C.AGGR_KEEP_RANK]]
     picks = (keep + [s for s in ranked if s not in keep])[: C.AGGR_TOP_N]
-    return _fill(picks, C.AGGR_TOP_N, reasons)
+    weights, reasons = _fill(picks, C.AGGR_TOP_N, reasons)
+    vol = _vol(spy, C.VOL_LOOKBACK)
+    if C.VOL_BRAKE and vol and vol > C.VOL_BRAKE:
+        weights = {s: w / 2 for s, w in weights.items()}
+        weights[C.SAFE_ASSET] = weights.get(C.SAFE_ASSET, 0) + 0.5
+        reasons[C.SAFE_ASSET] = f"volatility brake: SPY 20-day volatility {vol:.0%} > {C.VOL_BRAKE:.0%}, half in T-bills"
+    return weights, reasons
+
+
+def _vol(px, n):
+    if len(px) < n + 1:
+        return None
+    r = [px[i] / px[i - 1] - 1 for i in range(len(px) - n, len(px))]
+    m = sum(r) / n
+    return (sum((x - m) ** 2 for x in r) / (n - 1)) ** 0.5 * 252 ** 0.5
 
 
 def _fill(picks, n, reasons):

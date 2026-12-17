@@ -37,3 +37,9 @@ INSIDER_BONUS = 0.10          # +10 pts of momentum score for a recent insider c
 
 LEV_SYMBOLS = ["TQQQ", "QQQ"]   # leveraged trend: 50/50 when QQQ is above its 200-day
 ALLOWLIST = ALLOWLIST | set(AGGR_UNIVERSE) | {REGIME_SYMBOL} | set(LEV_SYMBOLS)
+
+# Playbook rules (see PLAYBOOK.md). Each was backtested before being turned on.
+TRAIL_STOP_PCT = float(os.environ.get("TRAIL_STOP_PCT", "0.12"))   # drop a pick >12% below its 20-day high (0 = off)
+TRAIL_LOOKBACK = 20
+VOL_BRAKE = float(os.environ.get("VOL_BRAKE", "0.30"))             # SPY 20d annualized vol above this -> half exposure (0 = off)
+VOL_LOOKBACK = 20

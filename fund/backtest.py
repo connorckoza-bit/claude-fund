@@ -66,6 +66,21 @@ def main():
     out.mkdir(exist_ok=True)
     runs = {"SPY buy & hold": (lambda c, h, s: ({"SPY": 1.0}, {}))}
     runs.update({k: v for k, v in strategy.STRATEGIES.items()})
+
+    def variant(**cfg):
+        def fn(c, h, sig):
+            old = {k: getattr(C, k) for k in cfg}
+            for k, v in cfg.items():
+                setattr(C, k, v)
+            try:
+                return strategy.aggressive(c, h, sig)
+            finally:
+                for k, v in old.items():
+                    setattr(C, k, v)
+        return fn
+    runs["aggressive, no playbook rules"] = variant(TRAIL_STOP_PCT=0, VOL_BRAKE=0)
+    runs["aggressive + loser cut only"] = variant(VOL_BRAKE=0)
+    runs["aggressive + volatility brake only"] = variant(TRAIL_STOP_PCT=0)
     lines = ["# Backtest results", "",
              f"Generated {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC from Alpaca daily data since {START} "
              f"(first {WINDOW} days used as warm-up). 5 bps cost per trade side. $70 stop applied from a $100 start.",
@@ -75,12 +90,12 @@ def main():
     for period, start in [("Full period", None), ("Last 3 years", px.index[-1] - pd.Timedelta(days=3 * 365 + WINDOW * 1.5)),
                           ("Last 12 months", px.index[-1] - pd.Timedelta(days=365 + WINDOW * 1.5))]:
         sub = px if start is None else px[px.index >= start]
-        lines += [f"## {period}", "", "| Strategy | Yearly return | Worst drop | $100 became | Lowest point | Hit $70 stop? | Switches |",
-                  "|---|---|---|---|---|---|---|"]
+        lines += [f"## {period}", "", "| Strategy | Yearly return | Worst drop | Return per unit of drop | $100 became | Lowest point | Hit $70 stop? | Switches |",
+                  "|---|---|---|---|---|---|---|---|"]
         for name, fn in runs.items():
             curve, trades, stopped = simulate(sub, fn)
             cagr, dd, final, low = stats(curve)
-            lines.append(f"| {name} | {cagr:+.1%} | {dd:.1%} | ${final:,.0f} | ${low:,.0f} | {'YES' if stopped else 'no'} | {trades} |")
+            lines.append(f"| {name} | {cagr:+.1%} | {dd:.1%} | {cagr / abs(dd) if dd else 0:.2f} | ${final:,.0f} | ${low:,.0f} | {'YES' if stopped else 'no'} | {trades} |")
             if start is None:
                 curves[name] = curve
         lines.append("")

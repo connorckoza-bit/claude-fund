@@ -47,6 +47,8 @@ class AlpacaBroker:
 
 
 class FakeBroker:
+    offline = True
+
     def __init__(self, equity=100.0, positions=None, closes=None, is_open=True):
         self._eq, self._pos, self._closes, self._open = equity, dict(positions or {}), closes or {}, is_open
         self.submitted, self.liquidated = [], False

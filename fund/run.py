@@ -76,8 +76,12 @@ def run(broker, now=None) -> int:
     journal.append(entry)
     _save("journal.json", journal[-1000:])
     _save("equity.json", equity_log[-5000:])
-    from .signals import post_trades_to_sheet
+    from .signals import post_trades_to_sheet, headlines
     post_trades_to_sheet(entry, ACCOUNT)
+    if ACCOUNT == "live" and not getattr(broker, "offline", False):
+        news = headlines()
+        if news:
+            (STATE / "news.json").write_text(json.dumps({"t": stamp, "items": news}, indent=2))
     print(json.dumps(entry, indent=2))
     return code
 

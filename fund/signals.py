@@ -42,3 +42,26 @@ def post_trades_to_sheet(entry, account) -> None:
         urllib.request.urlopen(req, timeout=20).read()
     except Exception as e:
         print(f"sheet sync failed (ignored): {e}")
+
+
+FEEDS = ["https://feeds.a.dj.com/rss/RSSMarketsMain.xml", "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"]
+
+
+def headlines(limit=8) -> list[dict]:
+    """Free WSJ RSS headlines, for context on the dashboard only. They don't drive trades."""
+    out = []
+    for url in FEEDS:
+        try:
+            xml = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15).read().decode("utf-8", "ignore")
+        except Exception:
+            continue
+        for item in re.findall(r"<item>(.*?)</item>", xml, re.S):
+            t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", item, re.S)
+            l = re.search(r"<link>(.*?)</link>", item, re.S)
+            if t and l:
+                out.append({"title": t.group(1).strip(), "link": l.group(1).strip()})
+    seen, uniq = set(), []
+    for h in out:
+        if h["title"] not in seen:
+            seen.add(h["title"]); uniq.append(h)
+    return uniq[:limit]

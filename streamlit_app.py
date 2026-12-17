@@ -110,6 +110,13 @@ if acts:
 else:
     st.caption("No trades yet.")
 
+news = load("live", "news.json", {})
+if news.get("items"):
+    st.markdown("#### Market headlines")
+    st.caption("From the Wall Street Journal's free feeds. For context only: the bot's trades follow its rules, not headlines.")
+    for h in news["items"][:6]:
+        st.markdown(f"- [{h['title']}]({h['link']})")
+
 DESCRIPTIONS = {
     "trend_etf": "Trend-following ETF rotation: the 2 strongest of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ above their 200-day average, otherwise T-bills.",
     "aggressive": "Aggressive momentum: the 3 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by recent insider cluster buying. Moves to T-bills when SPY falls below its 200-day average.",
