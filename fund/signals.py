@@ -46,11 +46,12 @@ def post_trades_to_sheet(entry, account) -> None:
         print(f"sheet sync failed (ignored): {e}")
 
 
-FEEDS = ["https://feeds.a.dj.com/rss/RSSMarketsMain.xml", "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"]
+FEEDS = ["https://feeds.a.dj.com/rss/RSSMarketsMain.xml", "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml",
+         "https://news.google.com/rss/search?q=stock+market+when:1d&hl=en-US&gl=US&ceid=US:en"]
 
 
 def headlines(limit=8, max_age_days=3) -> list[dict]:
-    """Free WSJ RSS headlines, for context on the dashboard only. They don't drive trades."""
+    """Free WSJ and Google News RSS headlines, for context on the dashboard only. They don't drive trades."""
     out = []
     for url in FEEDS:
         try:

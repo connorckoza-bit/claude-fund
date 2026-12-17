@@ -113,7 +113,7 @@ else:
 news = load("live", "news.json", {})
 if news.get("items"):
     st.markdown("#### Market headlines")
-    st.caption("From the Wall Street Journal's free feeds. For context only: the bot's trades follow its rules, not headlines.")
+    st.caption("From free WSJ and Google News feeds, last 3 days. For context only: the bot's trades follow its rules, not headlines.")
     for h in news["items"][:6]:
         st.markdown(f"- [{h['title']}]({h['link']})")
 
