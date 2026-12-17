@@ -79,9 +79,7 @@ def run(broker, now=None) -> int:
     from .signals import post_trades_to_sheet, headlines
     post_trades_to_sheet(entry, ACCOUNT)
     if ACCOUNT == "live" and not getattr(broker, "offline", False):
-        news = headlines()
-        if news:
-            (STATE / "news.json").write_text(json.dumps({"t": stamp, "items": news}, indent=2))
+        (STATE / "news.json").write_text(json.dumps({"t": stamp, "items": headlines()}, indent=2))
     print(json.dumps(entry, indent=2))
     return code
 

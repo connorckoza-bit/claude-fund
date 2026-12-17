@@ -2,6 +2,8 @@
 and the strategy simply runs without the boost."""
 import re
 import urllib.request
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 UA = {"User-Agent": "Mozilla/5.0 (claude-fund research bot)"}
 
@@ -47,7 +49,7 @@ def post_trades_to_sheet(entry, account) -> None:
 FEEDS = ["https://feeds.a.dj.com/rss/RSSMarketsMain.xml", "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"]
 
 
-def headlines(limit=8) -> list[dict]:
+def headlines(limit=8, max_age_days=3) -> list[dict]:
     """Free WSJ RSS headlines, for context on the dashboard only. They don't drive trades."""
     out = []
     for url in FEEDS:
@@ -58,8 +60,15 @@ def headlines(limit=8) -> list[dict]:
         for item in re.findall(r"<item>(.*?)</item>", xml, re.S):
             t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", item, re.S)
             l = re.search(r"<link>(.*?)</link>", item, re.S)
-            if t and l:
-                out.append({"title": t.group(1).strip(), "link": l.group(1).strip()})
+            d = re.search(r"<pubDate>(.*?)</pubDate>", item, re.S)
+            if not (t and l and d):
+                continue
+            try:
+                when = parsedate_to_datetime(d.group(1).strip())
+            except (TypeError, ValueError):
+                continue
+            if when.tzinfo and datetime.now(timezone.utc) - when < timedelta(days=max_age_days):
+                out.append({"title": t.group(1).strip(), "link": l.group(1).strip(), "published": when.isoformat()})
     seen, uniq = set(), []
     for h in out:
         if h["title"] not in seen:

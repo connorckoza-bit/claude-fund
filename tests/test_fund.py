@@ -260,3 +260,17 @@ def test_vol_brake_halves_exposure():
     d["SPY"] = [100 * (1.03 if i % 2 else 0.98) ** (1 if i % 2 else 1) * (1 + 0.001 * i) for i in range(300)]
     w, r = strategy.target_weights(d, name="aggressive")
     assert abs(w.get(C.SAFE_ASSET, 0) - 0.5) < 1e-9 and "volatility brake" in r[C.SAFE_ASSET]
+
+
+def test_headlines_drop_stale(monkeypatch):
+    from fund import signals
+    from email.utils import format_datetime
+    from datetime import datetime, timedelta, timezone
+    import urllib.request
+    now = datetime.now(timezone.utc)
+    xml = (f"<item><title><![CDATA[Fresh]]></title><link>https://x/1</link><pubDate>{format_datetime(now)}</pubDate></item>"
+           f"<item><title>Old</title><link>https://x/2</link><pubDate>{format_datetime(now - timedelta(days=300))}</pubDate></item>")
+    class R:
+        def read(self): return xml.encode()
+    monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: R())
+    assert [h["title"] for h in signals.headlines()] == ["Fresh"]
