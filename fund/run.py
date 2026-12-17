@@ -76,6 +76,8 @@ def run(broker, now=None) -> int:
     journal.append(entry)
     _save("journal.json", journal[-1000:])
     _save("equity.json", equity_log[-5000:])
+    from .signals import post_trades_to_sheet
+    post_trades_to_sheet(entry, ACCOUNT)
     print(json.dumps(entry, indent=2))
     return code
 

@@ -217,3 +217,31 @@ def test_lev_trend():
     assert strategy.target_weights(d, name="lev_trend")[0] == {"TQQQ": 0.5, "QQQ": 0.5}
     d["QQQ"] = series(100, -0.001)
     assert strategy.target_weights(d, name="lev_trend")[0] == {C.SAFE_ASSET: 1.0}
+
+
+def test_sheet_sync_posts_rows(monkeypatch):
+    from fund import signals
+    import urllib.request
+    sent = {}
+    class R:
+        def read(self): return b"ok"
+    def fake(req, timeout=0):
+        sent["body"] = json.loads(req.data); return R()
+    monkeypatch.setenv("SHEETS_WEBHOOK_URL", "https://example.invalid/x")
+    monkeypatch.setattr(urllib.request, "urlopen", fake)
+    entry = {"t": "2026-12-18T14:35:00+00:00", "equity": 100.0, "strategy": "aggressive",
+             "targets": {"NVDA": 0.33}, "reasons": {"NVDA": "#1 momentum"},
+             "orders": [{"side": "buy", "symbol": "NVDA", "usd": 32.0, "order_id": "abc"},
+                        {"side": "sell", "symbol": "TLT", "usd": 10.0, "order_id": "def"}]}
+    signals.post_trades_to_sheet(entry, "paper")
+    rows = sent["body"]["rows"]
+    assert rows[0][:5] == ["2026-12-18 09:35", "Paper", "Buy", "NVDA", 32.0] and rows[0][7] == "#1 momentum"
+    assert rows[1][7] == "sold: no longer a pick"
+
+
+def test_sheet_sync_failure_is_ignored(monkeypatch):
+    from fund import signals
+    import urllib.request
+    monkeypatch.setenv("SHEETS_WEBHOOK_URL", "https://example.invalid/x")
+    monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: (_ for _ in ()).throw(OSError("down")))
+    signals.post_trades_to_sheet({"t": "2026-12-18T14:35:00+00:00", "equity": 1, "orders": [{"side": "buy", "symbol": "X", "usd": 1}]}, "live")

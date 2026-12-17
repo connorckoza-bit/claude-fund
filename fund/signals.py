@@ -21,3 +21,24 @@ def insider_cluster_buys(universe) -> dict[str, str]:
             value = next((c for c in cells if c.startswith("+$")), "")
             out[tick] = f"insiders bought {value}".strip()
     return out
+
+
+def post_trades_to_sheet(entry, account) -> None:
+    """Append this run's orders to the Google Sheet via its Apps Script webhook. Best-effort."""
+    import json, os
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    url = os.environ.get("SHEETS_WEBHOOK_URL")
+    if not url or not entry.get("orders"):
+        return
+    t = datetime.fromisoformat(entry["t"]).astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d %H:%M")
+    rows = [[t, "Real money" if account == "live" else "Paper", o["side"].title(), o["symbol"], o["usd"],
+             entry["equity"], entry.get("strategy", ""), entry.get("reasons", {}).get(o["symbol"], "sold: no longer a pick")
+             if o["side"] == "sell" and o["symbol"] not in entry.get("targets", {}) else entry.get("reasons", {}).get(o["symbol"], ""),
+             o.get("order_id", "")] for o in entry["orders"]]
+    try:
+        req = urllib.request.Request(url, data=json.dumps({"rows": rows}).encode(),
+                                     headers={"Content-Type": "application/json"}, method="POST")
+        urllib.request.urlopen(req, timeout=20).read()
+    except Exception as e:
+        print(f"sheet sync failed (ignored): {e}")
