@@ -1,0 +1,13 @@
+# Claude Fund status (paper)
+
+Running. Kill switch at $70.00.
+
+| Account value | Profit / loss | Distance to stop | Mode |
+|---|---|---|---|
+| $100.00 | +$0.00 (+0.0%) | $30.00 | paper |
+
+## Recent runs
+
+| When (UTC) | Value | What happened | Orders |
+|---|---|---|---|
+| 2026-12-17 21:23 | $100.00 | market closed, no trades | - |
