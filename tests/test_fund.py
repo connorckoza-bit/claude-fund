@@ -71,6 +71,7 @@ def test_run_places_orders(tmp_state):
 
 
 def test_floor_liquidates_and_halts(tmp_state):
+    R.run(FakeBroker(100, {}, closes(), is_open=False))
     b = FakeBroker(69.99, {"SPY": 69.99}, closes())
     assert R.run(b) == 2
     assert b.liquidated and not b.submitted
@@ -78,10 +79,12 @@ def test_floor_liquidates_and_halts(tmp_state):
 
 
 def test_exactly_at_floor_halts(tmp_state):
+    R.run(FakeBroker(100, {}, closes(), is_open=False))
     assert R.run(FakeBroker(70.0, {}, closes())) == 2
 
 
 def test_halt_is_sticky_even_if_equity_recovers(tmp_state):
+    R.run(FakeBroker(100, {}, closes(), is_open=False))
     R.run(FakeBroker(60, {}, closes()))
     b = FakeBroker(150, {}, closes())
     assert R.run(b) == 2 and not b.submitted
@@ -113,3 +116,16 @@ def test_status_md_builds(tmp_state, monkeypatch):
     dashboard.build()
     md = (tmp_state / "STATUS.md").read_text()
     assert "Running" in md and "buy" in md
+
+
+def test_unfunded_account_does_not_halt_or_trade(tmp_state):
+    b = FakeBroker(0.0, {}, closes())
+    assert R.run(b) == 0 and not b.submitted and not b.liquidated
+    assert not (tmp_state / "halt.json").exists()
+
+
+def test_switch_arms_after_funding_then_halts(tmp_state):
+    R.run(FakeBroker(0.0, {}, closes()))
+    assert R.run(FakeBroker(100, {}, closes())) == 0
+    b = FakeBroker(65, {"SPY": 65}, closes())
+    assert R.run(b) == 2 and b.liquidated

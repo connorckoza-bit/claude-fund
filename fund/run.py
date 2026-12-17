@@ -18,6 +18,10 @@ def _save(name, data):
     (STATE / name).write_text(json.dumps(data, indent=2))
 
 
+class _Skip(Exception):
+    pass
+
+
 def run(broker, now=None) -> int:
     now = now or datetime.now(timezone.utc)
     stamp = now.isoformat(timespec="seconds")
@@ -29,7 +33,16 @@ def run(broker, now=None) -> int:
     equity_log.append({"t": stamp, "equity": round(equity, 2)})
     entry = {"t": stamp, "mode": "paper" if C.PAPER else "LIVE", "equity": round(equity, 2), "orders": [], "reasons": {}}
     code = 0
+    # The kill switch arms only once the account has been seen funded above the floor,
+    # so an empty, not-yet-funded account doesn't latch a halt.
+    armed = _load("armed.json", {"armed": False})
+    if not armed["armed"] and equity > C.EQUITY_FLOOR:
+        armed = {"armed": True, "since": stamp, "equity": round(equity, 2)}
+        _save("armed.json", armed)
     try:
+        if not armed["armed"] and not halt.get("halted"):
+            entry["note"] = f"account not funded yet (${equity:.2f}); kill switch not armed, no trades"
+            raise _Skip()
         risk.check_floor(equity, halt.get("halted", False))
         if not broker.market_open():
             entry["note"] = "market closed, no trades"
@@ -40,6 +53,8 @@ def run(broker, now=None) -> int:
                 o["order_id"] = broker.submit(o)
                 entry["orders"].append(o)
             entry["note"] = f"{len(entry['orders'])} orders placed" if entry["orders"] else "on target, no trades"
+    except _Skip:
+        pass
     except risk.Halted as e:
         if not halt.get("halted"):
             broker.liquidate()
