@@ -110,5 +110,10 @@ if acts:
 else:
     st.caption("No trades yet.")
 
-st.caption("Strategy: trend-following ETF rotation. Holds the 2 strongest of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ "
-           "that are above their 200-day average, otherwise T-bills (SGOV). Not investment advice; losses are possible.")
+DESCRIPTIONS = {
+    "trend_etf": "Trend-following ETF rotation: the 2 strongest of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ above their 200-day average, otherwise T-bills.",
+    "aggressive": "Aggressive momentum: the 3 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by recent insider cluster buying. Moves to T-bills when SPY falls below its 200-day average.",
+    "lev_trend": "Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200-day average, otherwise T-bills.",
+}
+strat = next((e["strategy"] for e in reversed(journal) if e.get("strategy")), "aggressive" if acct == "paper" else "trend_etf")
+st.caption(f"Strategy: {DESCRIPTIONS.get(strat, strat)} Not investment advice; losses are possible.")

@@ -21,6 +21,7 @@ jobs:
         continue-on-error: true
         env:
           FUND_ACCOUNT: live
+          STRATEGY: ${{ vars.LIVE_STRATEGY || 'trend_etf' }}
           ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
           ALPACA_PAPER: ${{ vars.ALPACA_PAPER || 'true' }}
@@ -30,6 +31,7 @@ jobs:
         continue-on-error: true
         env:
           FUND_ACCOUNT: paper
+          STRATEGY: ${{ vars.PAPER_STRATEGY || 'aggressive' }}
           ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
           ALPACA_PAPER: "true"
