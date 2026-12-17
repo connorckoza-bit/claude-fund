@@ -30,7 +30,6 @@ def run(broker, now=None) -> int:
     equity_log = _load("equity.json", [])
     equity = broker.equity()
     positions = broker.positions()
-    equity_log.append({"t": stamp, "equity": round(equity, 2)})
     entry = {"t": stamp, "mode": "paper" if C.PAPER else "LIVE", "equity": round(equity, 2), "orders": [], "reasons": {}}
     code = 0
     # The kill switch arms only once the account has been seen funded above the floor,
@@ -65,6 +64,8 @@ def run(broker, now=None) -> int:
     except Exception as e:  # any surprise: trade nothing, alert
         entry["note"] = f"ERROR (no trades): {type(e).__name__}: {e}"
         code = 1
+    if armed["armed"]:
+        equity_log.append({"t": stamp, "equity": round(equity, 2)})
     journal.append(entry)
     _save("journal.json", journal[-1000:])
     _save("equity.json", equity_log[-5000:])
