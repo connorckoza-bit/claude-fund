@@ -5,7 +5,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from . import config as C, risk, strategy
 
-STATE = Path(__file__).resolve().parent.parent / "state"
+ACCOUNT = __import__("os").environ.get("FUND_ACCOUNT", "live")  # "live" or "paper" (mirror)
+STATE = Path(__file__).resolve().parent.parent / "state" / ("" if ACCOUNT == "live" else ACCOUNT)
 
 
 def _load(name, default):
@@ -14,7 +15,7 @@ def _load(name, default):
 
 
 def _save(name, data):
-    STATE.mkdir(exist_ok=True)
+    STATE.mkdir(parents=True, exist_ok=True)
     (STATE / name).write_text(json.dumps(data, indent=2))
 
 
@@ -60,7 +61,7 @@ def run(broker, now=None) -> int:
             halt = {"halted": True, "since": stamp, "reason": str(e)}
             _save("halt.json", halt)
         entry["note"] = f"HALTED: {halt['reason']}"
-        code = 2
+        code = 2 if halt["since"] == stamp else 0  # alert once, not every hour
     except Exception as e:  # any surprise: trade nothing, alert
         entry["note"] = f"ERROR (no trades): {type(e).__name__}: {e}"
         code = 1

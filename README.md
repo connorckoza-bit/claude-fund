@@ -1,6 +1,6 @@
 # Claude Fund
 
-Automated, paper-first trading bot. **See [STATUS.md](STATUS.md) for the latest account value, holdings and runs.**
+Automated, paper-first trading bot. **Real money: [STATUS.md](STATUS.md). Paper mirror: [STATUS-paper.md](STATUS-paper.md).**
 
 - Strategy: trend-following ETF rotation (top 2 of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ above their 200-day average; T-bills otherwise).
 - Runs hourly in market hours via GitHub Actions (`.github/workflows/trade.yml`). Tests must pass before every run.
@@ -11,4 +11,4 @@ Automated, paper-first trading bot. **See [STATUS.md](STATUS.md) for the latest 
 Delete `state/halt.json` (only after reviewing what happened).
 
 ## Setup
-Repo secrets: `ALPACA_KEY_ID`, `ALPACA_SECRET_KEY` (Settings → Secrets and variables → Actions).
+Repo secrets: `ALPACA_KEY_ID`, `ALPACA_SECRET_KEY` (live) and `PAPER_ALPACA_KEY_ID`, `PAPER_ALPACA_SECRET_KEY` (paper mirror), under Settings → Secrets and variables → Actions.

@@ -8,15 +8,18 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def build() -> Path:
     def load(n, d):
-        p = ROOT / "state" / n
+        from .run import STATE
+        p = STATE / n
         return json.loads(p.read_text()) if p.exists() else d
     data = {"equity": load("equity.json", []), "journal": load("journal.json", [])[-60:],
             "halt": load("halt.json", {"halted": False}), "floor": C.EQUITY_FLOOR,
             "start": float(__import__("os").environ.get("START_EQUITY", "100"))}
-    out = ROOT / "dashboard" / "index.html"
+    from .run import ACCOUNT
+    live = ACCOUNT == "live"
+    out = ROOT / "dashboard" / ("index.html" if live else f"{ACCOUNT}.html")
     out.parent.mkdir(exist_ok=True)
     out.write_text(TEMPLATE.replace("__DATA__", json.dumps(data)))
-    (ROOT / "STATUS.md").write_text(status_md(data))
+    (ROOT / ("STATUS.md" if live else f"STATUS-{ACCOUNT}.md")).write_text(status_md(data))
     return out
 
 
@@ -24,7 +27,8 @@ def status_md(d) -> str:
     j, eq, h = d["journal"], d["equity"], d["halt"]
     last = eq[-1]["equity"] if eq else d["start"]
     pnl = last - d["start"]
-    lines = ["# Claude Fund status", ""]
+    mode = j[-1]["mode"] if j else "paper"
+    lines = ["# Claude Fund status" + (" (real money)" if mode == "LIVE" else " (paper)"), ""]
     lines.append(f"**HALTED** since {h['since']}: {h['reason']}" if h.get("halted")
                  else f"Running. Kill switch at ${d['floor']:.2f}.")
     lines += ["", f"| Account value | Profit / loss | Distance to stop | Mode |", "|---|---|---|---|",

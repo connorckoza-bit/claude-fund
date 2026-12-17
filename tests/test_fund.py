@@ -87,7 +87,8 @@ def test_halt_is_sticky_even_if_equity_recovers(tmp_state):
     R.run(FakeBroker(100, {}, closes(), is_open=False))
     R.run(FakeBroker(60, {}, closes()))
     b = FakeBroker(150, {}, closes())
-    assert R.run(b) == 2 and not b.submitted
+    assert R.run(b) == 0 and not b.submitted  # still halted, alert already sent
+    assert "HALTED" in json.loads((tmp_state / "journal.json").read_text())[-1]["note"]
 
 
 def test_market_closed_no_trades(tmp_state):
@@ -129,3 +130,15 @@ def test_switch_arms_after_funding_then_halts(tmp_state):
     assert R.run(FakeBroker(100, {}, closes())) == 0
     b = FakeBroker(65, {"SPY": 65}, closes())
     assert R.run(b) == 2 and b.liquidated
+
+
+def test_paper_mirror_writes_separate_files(tmp_state, monkeypatch):
+    from fund import dashboard
+    monkeypatch.setattr(dashboard, "ROOT", tmp_state)
+    monkeypatch.setattr(R, "ACCOUNT", "paper")
+    monkeypatch.setattr(R, "STATE", tmp_state / "state" / "paper")
+    R.run(FakeBroker(100, {}, closes()))
+    dashboard.build()
+    assert (tmp_state / "state" / "paper" / "journal.json").exists()
+    assert (tmp_state / "STATUS-paper.md").exists() and (tmp_state / "dashboard" / "paper.html").exists()
+    assert not (tmp_state / "STATUS.md").exists()
