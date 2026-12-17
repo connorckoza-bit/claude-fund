@@ -1,0 +1,114 @@
+"""Claude Fund dashboard. Reads the bot's state files from this repo; redeploys on every bot commit."""
+import json
+from pathlib import Path
+
+import altair as alt
+import pandas as pd
+import streamlit as st
+
+ROOT = Path(__file__).parent
+FLOOR, START = 70.0, 100.0
+BLUE, RED, MUTED = "#257de0", "#d03b3b", "#666666"
+
+st.set_page_config(page_title="Claude Fund", page_icon="📈", layout="centered")
+st.markdown("""<style>
+#MainMenu, footer, header {visibility: hidden;}
+.block-container {padding-top: 2rem; max-width: 880px;}
+[data-testid="stMetricValue"] {font-size: 1.7rem;}
+[data-testid="stMetric"] {background: #f6f6f4; border-radius: 10px; padding: 12px 16px;}
+.pill {display:inline-block;padding:4px 12px;border-radius:999px;font-size:0.85rem;font-weight:600;}
+</style>""", unsafe_allow_html=True)
+
+
+def load(account: str, name: str, default):
+    p = ROOT / "state" / ("" if account == "live" else account) / name
+    try:
+        return json.loads(p.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+st.markdown("## Claude Fund")
+account = st.segmented_control("Account", ["Real money", "Paper mirror"], default="Real money",
+                               label_visibility="collapsed") or "Real money"
+acct = "live" if account == "Real money" else "paper"
+
+journal = load(acct, "journal.json", [])
+equity = load(acct, "equity.json", [])
+halt = load(acct, "halt.json", {"halted": False})
+armed = load(acct, "armed.json", {"armed": False})
+last_run = journal[-1] if journal else None
+
+if halt.get("halted"):
+    st.markdown(f'<span class="pill" style="background:#fde8e8;color:{RED}">⛔ Stopped</span> '
+                f'&nbsp;{halt["reason"]}. Everything was sold. Trading stays off until restarted.', unsafe_allow_html=True)
+elif not journal:
+    st.markdown('<span class="pill" style="background:#eee;color:#444">○ Not started</span> &nbsp;Waiting for the first run.',
+                unsafe_allow_html=True)
+elif not armed.get("armed"):
+    st.markdown('<span class="pill" style="background:#fff4d6;color:#7a5600">● Waiting for deposit</span> '
+                f'&nbsp;Account balance is ${last_run["equity"]:.2f}. Trading starts once it is funded.', unsafe_allow_html=True)
+else:
+    st.markdown(f'<span class="pill" style="background:#e3f4e6;color:#08661a">● Trading</span> '
+                f'&nbsp;Auto-stop armed at ${FLOOR:.0f}.', unsafe_allow_html=True)
+if last_run:
+    st.caption(f"Last check: {pd.Timestamp(last_run['t']).tz_convert('America/New_York'):%b %d, %I:%M %p} ET · checks hourly in market hours")
+
+value = equity[-1]["equity"] if equity else (last_run["equity"] if last_run else 0.0)
+base = equity[0]["equity"] if equity else START
+pnl = value - base if equity else 0.0
+trades = sum(len(e.get("orders", [])) for e in journal)
+
+c1, c2, c3, c4 = st.columns(4)
+c1.metric("Account value", f"${value:,.2f}")
+c2.metric("Profit / loss", f"{'+' if pnl >= 0 else '−'}${abs(pnl):,.2f}",
+          f"{pnl / base:+.1%}" if equity and base else None)
+c3.metric("Room above stop", f"${max(value - FLOOR, 0):,.2f}" if armed.get("armed") else "—")
+c4.metric("Trades", trades)
+
+st.markdown("#### Account value")
+if len(equity) >= 2:
+    df = pd.DataFrame(equity)
+    df["t"] = pd.to_datetime(df["t"]).dt.tz_convert("America/New_York")
+    lo = min(df["equity"].min(), FLOOR) * 0.97
+    hi = df["equity"].max() * 1.02
+    line = alt.Chart(df).mark_line(color=BLUE, strokeWidth=2).encode(
+        x=alt.X("t:T", title=None, axis=alt.Axis(format="%b %d", grid=False)),
+        y=alt.Y("equity:Q", title=None, scale=alt.Scale(domain=[lo, hi]), axis=alt.Axis(format="$,.0f", gridColor="#ececec")),
+    )
+    hover = alt.selection_point(fields=["t"], nearest=True, on="pointerover", empty=False)
+    points = alt.Chart(df).mark_point(size=60, filled=True, color=BLUE, stroke="white", strokeWidth=2).encode(
+        x="t:T", y="equity:Q", opacity=alt.condition(hover, alt.value(1), alt.value(0)),
+        tooltip=[alt.Tooltip("t:T", title="Time", format="%b %d %I:%M %p"), alt.Tooltip("equity:Q", title="Value", format="$,.2f")],
+    ).add_params(hover)
+    floor = alt.Chart(pd.DataFrame({"y": [FLOOR]})).mark_rule(color=RED, strokeDash=[4, 4]).encode(y="y:Q")
+    label = alt.Chart(pd.DataFrame({"y": [FLOOR], "txt": [f"Auto-stop ${FLOOR:.0f}"]})).mark_text(
+        align="left", dx=4, dy=-6, color=MUTED, fontSize=11).encode(y="y:Q", text="txt:N", x=alt.value(0))
+    st.altair_chart((line + points + floor + label).properties(height=260), use_container_width=True)
+else:
+    st.info("The chart appears after the account is funded and has been checked twice.")
+
+target_run = next((e for e in reversed(journal) if e.get("targets")), None)
+st.markdown("#### What it holds and why")
+if target_run:
+    rows = [{"Asset": s, "Target": f"{target_run['targets'][s]:.0%}", "Reason": target_run["reasons"].get(s, "")}
+            for s in target_run["targets"]]
+    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+    with st.expander("Everything it considered"):
+        st.dataframe(pd.DataFrame([{"Asset": s, "Signal": r} for s, r in target_run["reasons"].items()]),
+                     hide_index=True, use_container_width=True)
+else:
+    st.caption("No positions yet.")
+
+st.markdown("#### Recent activity")
+acts = [{"When (ET)": pd.Timestamp(e["t"]).tz_convert("America/New_York").strftime("%b %d %I:%M %p"),
+         "Value": f"${e['equity']:,.2f}", "What happened": e.get("note", ""),
+         "Orders": ", ".join(f"{o['side'].title()} {o['symbol']} ${o['usd']:.2f}" for o in e.get("orders", [])) or "—"}
+        for e in reversed(journal[-50:]) if e.get("orders") or "HALT" in e.get("note", "") or "ERROR" in e.get("note", "")]
+if acts:
+    st.dataframe(pd.DataFrame(acts), hide_index=True, use_container_width=True)
+else:
+    st.caption("No trades yet.")
+
+st.caption("Strategy: trend-following ETF rotation. Holds the 2 strongest of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ "
+           "that are above their 200-day average, otherwise T-bills (SGOV). Not investment advice; losses are possible.")
