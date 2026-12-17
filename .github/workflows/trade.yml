@@ -1,0 +1,36 @@
+name: trade
+on:
+  schedule:
+    - cron: "35 14-20 * * 1-5"   # hourly during US market hours (UTC)
+  workflow_dispatch: {}
+concurrency: { group: trade, cancel-in-progress: false }
+permissions: { contents: write, issues: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q          # never trade on broken code
+      - id: trade
+        run: python -m fund.run
+        continue-on-error: true
+        env:
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          ALPACA_PAPER: ${{ vars.ALPACA_PAPER || 'true' }}
+      - name: Save journal and dashboard
+        run: |
+          git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
+          git add state dashboard && git commit -m "run $(date -u +%FT%TZ)" && git push || true
+      - name: Alert on halt or error
+        if: steps.trade.outcome == 'failure'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh issue create --title "⛔ Claude Fund needs attention $(date -u +%F)" \
+            --body "The trading run stopped or errored. See state/journal.json and the run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --assignee "${{ github.repository_owner }}"
+          exit 1

@@ -1,0 +1,104 @@
+import json
+import pytest
+from fund import config as C, risk, strategy, run as R
+from fund.broker import FakeBroker
+
+
+def series(start, daily, n=300):
+    out, v = [], start
+    for _ in range(n):
+        v *= 1 + daily; out.append(v)
+    return out
+
+
+def closes(up=("SPY", "QQQ"), down=()):
+    d = {s: series(100, 0.0) for s in C.ALLOWLIST}
+    for i, s in enumerate(up): d[s] = series(100, 0.001 * (i + 1))
+    for s in down: d[s] = series(100, -0.001)
+    return d
+
+
+@pytest.fixture(autouse=True)
+def tmp_state(tmp_path, monkeypatch):
+    monkeypatch.setattr(R, "STATE", tmp_path)
+    return tmp_path
+
+
+def test_strategy_picks_strongest_uptrends():
+    w, _ = strategy.target_weights(closes(up=("SPY", "QQQ", "GLD")))
+    assert w == {"GLD": 0.5, "QQQ": 0.5}
+
+
+def test_strategy_goes_to_tbills_when_nothing_trends():
+    w, _ = strategy.target_weights(closes(up=(), down=C.RISK_ASSETS))
+    assert w == {C.SAFE_ASSET: 1.0}
+
+
+def test_strategy_partial_tbills():
+    w, _ = strategy.target_weights(closes(up=("SPY",)))
+    assert w == {"SPY": 0.5, C.SAFE_ASSET: 0.5}
+
+
+def test_missing_history_is_skipped():
+    d = closes(up=("SPY", "QQQ")); d["QQQ"] = d["QQQ"][-50:]
+    w, r = strategy.target_weights(d)
+    assert "QQQ" not in w and r["QQQ"] == "not enough history"
+
+
+def test_plan_sells_first_and_respects_buffer():
+    o = risk.plan_orders(100, {"TLT": 40}, {"SPY": 0.5, "QQQ": 0.5})
+    assert o[0] == {"symbol": "TLT", "side": "sell", "close": True, "usd": 40}
+    assert sum(x["usd"] for x in o if x["side"] == "buy") <= 98.01
+
+
+def test_plan_rejects_non_allowlisted():
+    with pytest.raises(ValueError):
+        risk.plan_orders(100, {}, {"GME": 1.0})
+
+
+def test_position_cap():
+    o = risk.plan_orders(100, {}, {"SPY": 1.0})
+    assert o[0]["usd"] <= 100 * C.MAX_POSITION_PCT
+
+
+def test_tiny_drift_does_not_trade():
+    assert risk.plan_orders(100, {"SPY": 49.0, "QQQ": 49.2}, {"SPY": 0.5, "QQQ": 0.5}) == []
+
+
+def test_run_places_orders(tmp_state):
+    b = FakeBroker(100, {}, closes())
+    assert R.run(b) == 0 and len(b.submitted) == 2
+
+
+def test_floor_liquidates_and_halts(tmp_state):
+    b = FakeBroker(69.99, {"SPY": 69.99}, closes())
+    assert R.run(b) == 2
+    assert b.liquidated and not b.submitted
+    assert json.loads((tmp_state / "halt.json").read_text())["halted"]
+
+
+def test_exactly_at_floor_halts(tmp_state):
+    assert R.run(FakeBroker(70.0, {}, closes())) == 2
+
+
+def test_halt_is_sticky_even_if_equity_recovers(tmp_state):
+    R.run(FakeBroker(60, {}, closes()))
+    b = FakeBroker(150, {}, closes())
+    assert R.run(b) == 2 and not b.submitted
+
+
+def test_market_closed_no_trades(tmp_state):
+    b = FakeBroker(100, {}, closes(), is_open=False)
+    assert R.run(b) == 0 and not b.submitted
+
+
+def test_unexpected_error_trades_nothing(tmp_state):
+    b = FakeBroker(100, {}, closes())
+    b.closes = lambda *a, **k: (_ for _ in ()).throw(RuntimeError("feed down"))
+    assert R.run(b) == 1 and not b.submitted
+
+
+def test_paper_is_default(monkeypatch):
+    import importlib
+    monkeypatch.delenv("ALPACA_PAPER", raising=False)
+    assert importlib.reload(C).PAPER is True

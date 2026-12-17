@@ -1,0 +1,65 @@
+"""One trading run. Designed to be called once per trading day by a scheduler.
+Exit code 2 = halted (the scheduler turns that into an alert)."""
+import json, sys
+from datetime import datetime, timezone
+from pathlib import Path
+from . import config as C, risk, strategy
+
+STATE = Path(__file__).resolve().parent.parent / "state"
+
+
+def _load(name, default):
+    p = STATE / name
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def _save(name, data):
+    STATE.mkdir(exist_ok=True)
+    (STATE / name).write_text(json.dumps(data, indent=2))
+
+
+def run(broker, now=None) -> int:
+    now = now or datetime.now(timezone.utc)
+    stamp = now.isoformat(timespec="seconds")
+    halt = _load("halt.json", {"halted": False})
+    journal = _load("journal.json", [])
+    equity_log = _load("equity.json", [])
+    equity = broker.equity()
+    positions = broker.positions()
+    equity_log.append({"t": stamp, "equity": round(equity, 2)})
+    entry = {"t": stamp, "mode": "paper" if C.PAPER else "LIVE", "equity": round(equity, 2), "orders": [], "reasons": {}}
+    code = 0
+    try:
+        risk.check_floor(equity, halt.get("halted", False))
+        if not broker.market_open():
+            entry["note"] = "market closed, no trades"
+        else:
+            weights, reasons = strategy.target_weights(broker.closes(C.ALLOWLIST))
+            entry["targets"], entry["reasons"] = weights, reasons
+            for o in risk.plan_orders(equity, positions, weights):
+                o["order_id"] = broker.submit(o)
+                entry["orders"].append(o)
+            entry["note"] = f"{len(entry['orders'])} orders placed" if entry["orders"] else "on target, no trades"
+    except risk.Halted as e:
+        if not halt.get("halted"):
+            broker.liquidate()
+            halt = {"halted": True, "since": stamp, "reason": str(e)}
+            _save("halt.json", halt)
+        entry["note"] = f"HALTED: {halt['reason']}"
+        code = 2
+    except Exception as e:  # any surprise: trade nothing, alert
+        entry["note"] = f"ERROR (no trades): {type(e).__name__}: {e}"
+        code = 1
+    journal.append(entry)
+    _save("journal.json", journal[-1000:])
+    _save("equity.json", equity_log[-5000:])
+    print(json.dumps(entry, indent=2))
+    return code
+
+
+if __name__ == "__main__":
+    from .broker import AlpacaBroker
+    from . import dashboard
+    rc = run(AlpacaBroker())
+    dashboard.build()
+    sys.exit(rc)
