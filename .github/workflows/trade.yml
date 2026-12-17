@@ -25,7 +25,7 @@ jobs:
       - name: Save journal and dashboard
         run: |
           git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
-          git add state dashboard && git commit -m "run $(date -u +%FT%TZ)" && git push || true
+          git add state dashboard STATUS.md && git commit -m "run $(date -u +%FT%TZ)" && git push || true
       - name: Alert on halt or error
         if: steps.trade.outcome == 'failure'
         env: { GH_TOKEN: "${{ github.token }}" }

@@ -16,7 +16,29 @@ def build() -> Path:
     out = ROOT / "dashboard" / "index.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(TEMPLATE.replace("__DATA__", json.dumps(data)))
+    (ROOT / "STATUS.md").write_text(status_md(data))
     return out
+
+
+def status_md(d) -> str:
+    j, eq, h = d["journal"], d["equity"], d["halt"]
+    last = eq[-1]["equity"] if eq else d["start"]
+    pnl = last - d["start"]
+    lines = ["# Claude Fund status", ""]
+    lines.append(f"**HALTED** since {h['since']}: {h['reason']}" if h.get("halted")
+                 else f"Running. Kill switch at ${d['floor']:.2f}.")
+    lines += ["", f"| Account value | Profit / loss | Distance to stop | Mode |", "|---|---|---|---|",
+              f"| ${last:.2f} | {'+' if pnl >= 0 else '-'}${abs(pnl):.2f} ({pnl / d['start']:+.1%}) | ${last - d['floor']:.2f} | {(j[-1]['mode'] if j else 'paper')} |", ""]
+    lt = next((e for e in reversed(j) if e.get("targets")), None)
+    if lt:
+        lines += ["## Holdings target", "", "| Asset | Target | Why |", "|---|---|---|"]
+        lines += [f"| {s} | {lt['targets'].get(s, 0):.0%} | {r} |" for s, r in lt["reasons"].items()]
+        lines.append("")
+    lines += ["## Recent runs", "", "| When (UTC) | Value | What happened | Orders |", "|---|---|---|---|"]
+    for e in reversed(j[-20:]):
+        orders = "<br>".join(f"{o['side']} {o['symbol']} ${o['usd']:.2f}" for o in e.get("orders", [])) or "-"
+        lines.append(f"| {e['t'][:16].replace('T', ' ')} | ${e['equity']:.2f} | {e.get('note', '')} | {orders} |")
+    return "\n".join(lines) + "\n"
 
 
 TEMPLATE = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">

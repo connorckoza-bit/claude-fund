@@ -102,3 +102,14 @@ def test_paper_is_default(monkeypatch):
     import importlib
     monkeypatch.delenv("ALPACA_PAPER", raising=False)
     assert importlib.reload(C).PAPER is True
+
+
+def test_status_md_builds(tmp_state, monkeypatch):
+    from fund import dashboard
+    monkeypatch.setattr(dashboard, "ROOT", tmp_state)
+    (tmp_state / "state").mkdir()
+    R.STATE = tmp_state / "state"
+    R.run(FakeBroker(100, {}, closes()))
+    dashboard.build()
+    md = (tmp_state / "STATUS.md").read_text()
+    assert "Running" in md and "buy" in md

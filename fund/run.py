@@ -58,6 +58,10 @@ def run(broker, now=None) -> int:
 
 
 if __name__ == "__main__":
+    import os
+    if not (os.environ.get("ALPACA_KEY_ID") and os.environ.get("ALPACA_SECRET_KEY")):
+        print("No Alpaca keys configured yet; skipping run.")
+        sys.exit(0)
     from .broker import AlpacaBroker
     from . import dashboard
     rc = run(AlpacaBroker())
