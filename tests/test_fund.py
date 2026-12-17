@@ -247,7 +247,8 @@ def test_sheet_sync_failure_is_ignored(monkeypatch):
     signals.post_trades_to_sheet({"t": "2026-12-18T14:35:00+00:00", "equity": 1, "orders": [{"side": "buy", "symbol": "X", "usd": 1}]}, "live")
 
 
-def test_loser_cut_drops_falling_stock():
+def test_loser_cut_drops_falling_stock(monkeypatch):
+    monkeypatch.setattr(C, "TRAIL_STOP_PCT", 0.12)
     d = aggr_closes()
     d["NVDA"] = d["NVDA"][:-5] + [d["NVDA"][-6] * 0.85] * 5   # fell 15% from its high
     w, r = strategy.target_weights(d, name="aggressive")

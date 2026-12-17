@@ -5,11 +5,11 @@ in my own words, and what each one means for this fund. "Rule" marks the ones th
 
 ## Survive first
 - **Cut losses short, let winners run.** (Lefèvre's *Reminiscences of a Stock Operator*, O'Neil's *How to Make Money in Stocks*, Schwager's *Market Wizards*.) Nearly every successful trader in these books has a hard exit for losers.
-  **Rule:** a stock is dropped once it closes more than 12% below its 20-day high (tested below).
+  **Tested, turned off:** dropping a stock once it closed 12% below its 20-day high cut the worst drop from −41% to −33%, but it also cut returns from +27% to +22% a year, and from +28% to +16% over the last 3 years. Momentum leaders often dip and then recover. It's available as a setting (`TRAIL_STOP_PCT`) if you want a smoother ride.
 - **Ruin is permanent.** (Taleb's *Fooled by Randomness* and *The Black Swan*, Housel's *The Psychology of Money*.) A 50% loss needs a 100% gain to recover.
   **Rule:** the $70 kill switch, and a cap of 60% of the account in any one position.
 - **Cut exposure when the market turns volatile.** (Dalio's *Principles*, Thorp's *A Man for All Markets*: size bets to the odds.)
-  **Rule:** when the S&P 500's 20-day volatility runs above 30% a year, half the money moves to T-bills (tested below).
+  **Rule:** when the S&P 500's 20-day volatility runs above 30% a year, half the money moves to T-bills. In the backtest it made no difference to returns and trimmed the worst drop slightly, so it stays on as cheap insurance.
 
 ## Go with the trend
 - **Trade with the trend, not against it.** (Covel's *Trend Following*, Darvas's *How I Made $2,000,000 in the Stock Market*, Livermore.) Leaders keep leading for months.

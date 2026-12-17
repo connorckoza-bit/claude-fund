@@ -39,7 +39,7 @@ LEV_SYMBOLS = ["TQQQ", "QQQ"]   # leveraged trend: 50/50 when QQQ is above its 2
 ALLOWLIST = ALLOWLIST | set(AGGR_UNIVERSE) | {REGIME_SYMBOL} | set(LEV_SYMBOLS)
 
 # Playbook rules (see PLAYBOOK.md). Each was backtested before being turned on.
-TRAIL_STOP_PCT = float(os.environ.get("TRAIL_STOP_PCT", "0.12"))   # drop a pick >12% below its 20-day high (0 = off)
+TRAIL_STOP_PCT = float(os.environ.get("TRAIL_STOP_PCT", "0"))      # off: backtest showed it cut returns (0.12 = drop picks >12% below 20d high)
 TRAIL_LOOKBACK = 20
 VOL_BRAKE = float(os.environ.get("VOL_BRAKE", "0.30"))             # SPY 20d annualized vol above this -> half exposure (0 = off)
 VOL_LOOKBACK = 20
