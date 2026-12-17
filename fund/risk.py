@@ -20,7 +20,7 @@ def plan_orders(equity: float, positions: dict[str, float], weights: dict[str, f
     investable = equity * (1 - C.CASH_BUFFER_PCT)
     orders = []
     for sym in set(positions) | set(weights):
-        w = min(weights.get(sym, 0.0), C.MAX_POSITION_PCT)
+        w = weights.get(sym, 0.0) if sym == C.SAFE_ASSET else min(weights.get(sym, 0.0), C.MAX_POSITION_PCT)
         if w > 0 and sym not in C.ALLOWLIST:
             raise ValueError(f"{sym} not on allowlist")
         diff = investable * w - positions.get(sym, 0.0)

@@ -1,17 +1,23 @@
-"""Dual-momentum trend rotation: hold the TOP_N strongest assets that are above their
-200-day average; any unfilled slot goes to the T-bill ETF. Pure function, easy to test."""
+"""Strategies. Each is a pure function:
+    (closes, held, signals) -> (weights summing to 1, reasons)
+closes: symbol -> daily closes oldest first; held: symbols currently owned;
+signals: optional extra data, e.g. {"insider_buys": {"NVDA": "3 insiders bought $4.1M"}}."""
 from . import config as C
 
 
-def target_weights(closes: dict[str, list[float]]) -> tuple[dict[str, float], dict[str, str]]:
-    """closes: symbol -> daily closes, oldest first. Returns (weights summing to 1, reasons)."""
+def _sma(px, n):
+    return sum(px[-n:]) / n
+
+
+def trend_etf(closes, held=(), signals=None):
+    """Dual-momentum ETF rotation: top 2 of 8 ETFs above their 200d avg, else T-bills."""
     scored, reasons = [], {}
     for sym in C.RISK_ASSETS:
         px = closes.get(sym) or []
         if len(px) < max(C.TREND_SMA_DAYS, C.MOMENTUM_DAYS + 1):
             reasons[sym] = "not enough history"
             continue
-        sma = sum(px[-C.TREND_SMA_DAYS:]) / C.TREND_SMA_DAYS
+        sma = _sma(px, C.TREND_SMA_DAYS)
         mom = px[-1] / px[-C.MOMENTUM_DAYS - 1] - 1
         if px[-1] > sma and mom > 0:
             scored.append((mom, sym))
@@ -19,9 +25,61 @@ def target_weights(closes: dict[str, list[float]]) -> tuple[dict[str, float], di
         else:
             reasons[sym] = f"no trend: 6m {mom:+.1%}, {'above' if px[-1] > sma else 'below'} 200d avg"
     picks = [s for _, s in sorted(scored, reverse=True)[: C.TOP_N]]
-    slot = 1.0 / C.TOP_N
+    return _fill(picks, C.TOP_N, reasons)
+
+
+def aggressive(closes, held=(), signals=None):
+    """Concentrated stock momentum with a market-regime switch and an insider-buying boost."""
+    reasons = {}
+    spy = closes.get(C.REGIME_SYMBOL) or []
+    if len(spy) >= C.REGIME_SMA and spy[-1] < _sma(spy, C.REGIME_SMA):
+        reasons[C.SAFE_ASSET] = "risk-off: SPY below its 200-day average, sitting in T-bills"
+        return {C.SAFE_ASSET: 1.0}, reasons
+    insiders = (signals or {}).get("insider_buys", {})
+    need = C.AGGR_LOOKBACK + C.AGGR_SKIP + 1
+    scored = []
+    for sym in C.AGGR_UNIVERSE:
+        px = closes.get(sym) or []
+        if len(px) < max(need, C.AGGR_SMA):
+            continue
+        mom = px[-1 - C.AGGR_SKIP] / px[-need] - 1
+        if px[-1] <= _sma(px, C.AGGR_SMA) or mom <= 0:
+            continue
+        score = mom + (C.INSIDER_BONUS if sym in insiders else 0)
+        why = f"3m momentum {mom:+.1%}, above 50d avg"
+        if sym in insiders:
+            why += f"; insider cluster buy: {insiders[sym]}"
+        scored.append((score, sym, why))
+    scored.sort(reverse=True)
+    ranked = [s for _, s, _ in scored]
+    for _, s, why in scored[: C.AGGR_KEEP_RANK]:
+        reasons[s] = f"#{ranked.index(s) + 1}: {why}"
+    keep = [s for s in held if s in ranked[: C.AGGR_KEEP_RANK]]
+    picks = (keep + [s for s in ranked if s not in keep])[: C.AGGR_TOP_N]
+    return _fill(picks, C.AGGR_TOP_N, reasons)
+
+
+def _fill(picks, n, reasons):
+    slot = 1.0 / n
     weights = {s: slot for s in picks}
-    if len(picks) < C.TOP_N:
-        weights[C.SAFE_ASSET] = slot * (C.TOP_N - len(picks))
+    if len(picks) < n:
+        weights[C.SAFE_ASSET] = round(slot * (n - len(picks)), 10)
         reasons[C.SAFE_ASSET] = "parking unused slots in T-bills"
-    return weights, reasons
+    total = sum(weights.values())
+    return {s: w / total for s, w in weights.items()}, reasons
+
+
+def lev_trend(closes, held=(), signals=None):
+    """Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200d avg, else T-bills."""
+    q = closes.get("QQQ") or []
+    if len(q) >= C.REGIME_SMA and q[-1] > _sma(q, C.REGIME_SMA):
+        r = f"QQQ {q[-1] / _sma(q, C.REGIME_SMA) - 1:+.1%} above its 200d avg"
+        return {"TQQQ": 0.5, "QQQ": 0.5}, {"TQQQ": r, "QQQ": r}
+    return {C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "risk-off: QQQ below its 200d avg"}
+
+
+STRATEGIES = {"trend_etf": trend_etf, "aggressive": aggressive, "lev_trend": lev_trend}
+
+
+def target_weights(closes, held=(), signals=None, name=None):
+    return STRATEGIES[name or C.STRATEGY](closes, held, signals)

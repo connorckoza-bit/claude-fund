@@ -47,7 +47,13 @@ def run(broker, now=None) -> int:
         if not broker.market_open():
             entry["note"] = "market closed, no trades"
         else:
-            weights, reasons = strategy.target_weights(broker.closes(C.ALLOWLIST))
+            signals = {}
+            if C.STRATEGY == "aggressive":
+                from .signals import insider_cluster_buys
+                signals["insider_buys"] = insider_cluster_buys(set(C.AGGR_UNIVERSE))
+                entry["insider_buys"] = signals["insider_buys"]
+            weights, reasons = strategy.target_weights(broker.closes(C.ALLOWLIST), set(positions), signals)
+            entry["strategy"] = C.STRATEGY
             entry["targets"], entry["reasons"] = weights, reasons
             for o in risk.plan_orders(equity, positions, weights):
                 o["order_id"] = broker.submit(o)

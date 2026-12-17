@@ -1,0 +1,21 @@
+name: backtest
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "alpaca-py>=0.40" "pytest>=8"
+      - run: python -m pytest -q
+      - run: python -m fund.backtest
+        env:
+          ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
+      - run: |
+          git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
+          git pull -q --rebase || true
+          git add backtests && git commit -m "backtest $(date -u +%FT%TZ)" && git push || true

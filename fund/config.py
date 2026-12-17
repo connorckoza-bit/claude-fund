@@ -16,3 +16,24 @@ ALLOWLIST = set(RISK_ASSETS) | {SAFE_ASSET}
 TOP_N = 2                     # hold the 2 strongest trending assets
 MOMENTUM_DAYS = 126           # ~6 months
 TREND_SMA_DAYS = 200
+
+# ---- Strategy selection (per account, set by the workflow) ----
+STRATEGY = os.environ.get("STRATEGY", "trend_etf")
+
+# Aggressive stock momentum (paper account). Liquid, fractionable large caps + sector ETFs.
+AGGR_UNIVERSE = [
+    "AAPL", "MSFT", "NVDA", "AMZN", "META", "GOOGL", "AVGO", "TSLA", "AMD", "NFLX", "CRM", "ORCL",
+    "ADBE", "COST", "LLY", "UNH", "JPM", "V", "MA", "GS", "CAT", "GE", "XOM", "CVX", "UBER",
+    "MU", "QCOM", "TXN", "ANET", "PANW", "NOW", "ISRG", "BKNG", "HD", "WMT", "KO", "PG",
+    "SMH", "XLE", "XLF", "XLK", "XLV", "XLI", "GLD",
+]
+AGGR_TOP_N = 3                # concentrated: 3 names, ~33% each
+AGGR_LOOKBACK = 63            # ~3 months momentum
+AGGR_SKIP = 5                 # skip the last week (short-term reversal)
+AGGR_SMA = 50                 # each pick must be above its 50-day average
+AGGR_KEEP_RANK = 6            # hysteresis: keep a holding while it stays in the top 6
+REGIME_SYMBOL, REGIME_SMA = "SPY", 200   # risk-off to T-bills when SPY is below its 200-day
+INSIDER_BONUS = 0.10          # +10 pts of momentum score for a recent insider cluster buy
+
+LEV_SYMBOLS = ["TQQQ", "QQQ"]   # leveraged trend: 50/50 when QQQ is above its 200-day
+ALLOWLIST = ALLOWLIST | set(AGGR_UNIVERSE) | {REGIME_SYMBOL} | set(LEV_SYMBOLS)

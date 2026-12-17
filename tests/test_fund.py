@@ -143,3 +143,77 @@ def test_paper_mirror_writes_separate_files(tmp_state, monkeypatch):
     assert (tmp_state / "state" / "paper" / "journal.json").exists()
     assert (tmp_state / "STATUS-paper.md").exists() and (tmp_state / "dashboard" / "paper.html").exists()
     assert not (tmp_state / "STATUS.md").exists()
+
+
+# ---- aggressive strategy ----
+def aggr_closes(winners=("NVDA", "AMD", "MU", "AVGO"), spy_up=True):
+    d = {s: series(100, 0.0) for s in C.ALLOWLIST}
+    for i, s in enumerate(winners):
+        d[s] = series(100, 0.002 * (len(winners) - i))
+    d["SPY"] = series(100, 0.0005 if spy_up else -0.0005)
+    return d
+
+
+def test_aggressive_picks_top_momentum():
+    w, _ = strategy.target_weights(aggr_closes(), name="aggressive")
+    assert set(w) == {"NVDA", "AMD", "MU"} and abs(sum(w.values()) - 1) < 1e-9
+
+
+def test_aggressive_risk_off_when_spy_downtrend():
+    w, r = strategy.target_weights(aggr_closes(spy_up=False), name="aggressive")
+    assert w == {C.SAFE_ASSET: 1.0} and "risk-off" in r[C.SAFE_ASSET]
+
+
+def test_aggressive_hysteresis_keeps_holding_in_top6():
+    w, _ = strategy.target_weights(aggr_closes(), held={"AVGO"}, name="aggressive")
+    assert "AVGO" in w and len(w) == 3
+
+
+def test_aggressive_insider_boost():
+    d = aggr_closes()
+    d["MU"], d["AVGO"] = series(100, 0.0022), series(100, 0.002)
+    assert "AVGO" not in strategy.target_weights(d, name="aggressive")[0]
+    w, r = strategy.target_weights(d, signals={"insider_buys": {"AVGO": "insiders bought +$5M"}}, name="aggressive")
+    assert "AVGO" in w and "insider" in r["AVGO"]
+
+
+def test_aggressive_fills_tbills_when_few_trends():
+    w, _ = strategy.target_weights(aggr_closes(winners=("NVDA",)), name="aggressive")
+    assert set(w) == {"NVDA", C.SAFE_ASSET} and abs(w[C.SAFE_ASSET] - 2 / 3) < 1e-9
+
+
+def test_insider_parser_handles_html():
+    from fund import signals
+    html = '<table><tr><td>M</td><td><a href="/NVDA">NVDA</a></td><td>+$4,100,000</td></tr><tr><td>ZZZZ</td></tr></table>'
+    class R:
+        def read(self): return html.encode()
+    import urllib.request
+    orig = urllib.request.urlopen
+    urllib.request.urlopen = lambda *a, **k: R()
+    try:
+        assert signals.insider_cluster_buys({"NVDA"}) == {"NVDA": "insiders bought +$4,100,000"}
+    finally:
+        urllib.request.urlopen = orig
+
+
+def test_insider_fetch_failure_is_empty():
+    from fund import signals
+    import urllib.request
+    orig = urllib.request.urlopen
+    urllib.request.urlopen = lambda *a, **k: (_ for _ in ()).throw(OSError("down"))
+    try:
+        assert signals.insider_cluster_buys({"NVDA"}) == {}
+    finally:
+        urllib.request.urlopen = orig
+
+
+def test_safe_asset_not_capped():
+    o = risk.plan_orders(100, {}, {C.SAFE_ASSET: 1.0})
+    assert o[0]["symbol"] == C.SAFE_ASSET and o[0]["usd"] == 98.0
+
+
+def test_lev_trend():
+    d = closes(); d["QQQ"] = series(100, 0.001)
+    assert strategy.target_weights(d, name="lev_trend")[0] == {"TQQQ": 0.5, "QQQ": 0.5}
+    d["QQQ"] = series(100, -0.001)
+    assert strategy.target_weights(d, name="lev_trend")[0] == {C.SAFE_ASSET: 1.0}
