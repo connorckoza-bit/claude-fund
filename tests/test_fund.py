@@ -87,7 +87,8 @@ def test_halt_is_sticky_even_if_equity_recovers(tmp_state):
     R.run(FakeBroker(100, {}, closes(), is_open=False))
     R.run(FakeBroker(60, {}, closes()))
     b = FakeBroker(150, {}, closes())
-    assert R.run(b) == 0 and not b.submitted  # still halted, alert already sent
+    from datetime import datetime, timezone
+    assert R.run(b, now=datetime(2030, 1, 1, tzinfo=timezone.utc)) == 0 and not b.submitted  # still halted, alert already sent
     assert "HALTED" in json.loads((tmp_state / "journal.json").read_text())[-1]["note"]
 
 
