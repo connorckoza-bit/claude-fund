@@ -1,0 +1,84 @@
+{
+  "t": "2026-12-18T14:53:11+00:00",
+  "rows": [
+    {
+      "strategy": "hourly_scalper",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "ANET",
+        "PANW",
+        "TSLA"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "trend_etf",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SGOV"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "aggressive",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SGOV"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "lev_trend",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SGOV"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "lev_rotation",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SGOV"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "concentrated",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SGOV"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "aggressive_5",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SGOV"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    }
+  ]
+}

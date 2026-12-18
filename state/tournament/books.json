@@ -1,0 +1,177 @@
+{
+ "hourly_scalper": {
+  "cash": 1.4210854715202004e-14,
+  "shares": {
+   "PANW": 0.06751781673252946,
+   "TSLA": 0.08519143568238383,
+   "ANET": 0.14783425406192915
+  },
+  "history": [
+   {
+    "t": "2026-12-18T14:53:11+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T14:53:11+00:00",
+  "ghost": true,
+  "last_trade": {
+   "t": "2026-12-18T14:53:11+00:00",
+   "into": {
+    "PANW": 0.3333333333333333,
+    "TSLA": 0.3333333333333333,
+    "ANET": 0.3333333333333333
+   },
+   "why": {
+    "PANW": "up +5.9% today",
+    "TSLA": "up +4.0% today",
+    "ANET": "up +2.6% today"
+   }
+  },
+  "value": 99.95
+ },
+ "trend_etf": {
+  "cash": 0.0,
+  "shares": {
+   "SGOV": 0.9965601475646841
+  },
+  "history": [
+   {
+    "t": "2026-12-18T14:53:11+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T14:53:11+00:00",
+  "last_trade": {
+   "t": "2026-12-18T14:53:11+00:00",
+   "into": {
+    "SGOV": 1.0
+   },
+   "why": {
+    "SGOV": "parking unused slots in T-bills"
+   }
+  },
+  "value": 99.95
+ },
+ "aggressive": {
+  "cash": 0.0,
+  "shares": {
+   "SGOV": 0.9965601475646841
+  },
+  "history": [
+   {
+    "t": "2026-12-18T14:53:11+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T14:53:11+00:00",
+  "last_trade": {
+   "t": "2026-12-18T14:53:11+00:00",
+   "into": {
+    "SGOV": 1.0
+   },
+   "why": {
+    "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+   }
+  },
+  "value": 99.95
+ },
+ "lev_trend": {
+  "cash": 0.0,
+  "shares": {
+   "SGOV": 0.9965601475646841
+  },
+  "history": [
+   {
+    "t": "2026-12-18T14:53:11+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T14:53:11+00:00",
+  "last_trade": {
+   "t": "2026-12-18T14:53:11+00:00",
+   "into": {
+    "SGOV": 1.0
+   },
+   "why": {
+    "SGOV": "risk-off: QQQ below its 200d avg"
+   }
+  },
+  "value": 99.95
+ },
+ "lev_rotation": {
+  "cash": 0.0,
+  "shares": {
+   "SGOV": 0.9965601475646841
+  },
+  "history": [
+   {
+    "t": "2026-12-18T14:53:11+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T14:53:11+00:00",
+  "last_trade": {
+   "t": "2026-12-18T14:53:11+00:00",
+   "into": {
+    "SGOV": 1.0
+   },
+   "why": {
+    "SGOV": "risk-off: SPY below its 200-day average"
+   }
+  },
+  "value": 99.95
+ },
+ "concentrated": {
+  "cash": 0.0,
+  "shares": {
+   "SGOV": 0.9965601475646841
+  },
+  "history": [
+   {
+    "t": "2026-12-18T14:53:11+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T14:53:11+00:00",
+  "last_trade": {
+   "t": "2026-12-18T14:53:11+00:00",
+   "into": {
+    "SGOV": 1.0
+   },
+   "why": {
+    "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+   }
+  },
+  "value": 99.95
+ },
+ "aggressive_5": {
+  "cash": 0.0,
+  "shares": {
+   "SGOV": 0.9965601475646841
+  },
+  "history": [
+   {
+    "t": "2026-12-18T14:53:11+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T14:53:11+00:00",
+  "last_trade": {
+   "t": "2026-12-18T14:53:11+00:00",
+   "into": {
+    "SGOV": 1.0
+   },
+   "why": {
+    "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+   }
+  },
+  "value": 99.95
+ }
+}

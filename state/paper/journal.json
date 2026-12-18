@@ -46,5 +46,27 @@
     "orders": [],
     "reasons": {},
     "note": "market closed, no trades"
+  },
+  {
+    "t": "2026-12-18T14:53:10+00:00",
+    "mode": "paper",
+    "equity": 100.0,
+    "orders": [
+      {
+        "symbol": "SGOV",
+        "side": "buy",
+        "close": false,
+        "usd": 98.0,
+        "order_id": "5fbc5e78-c084-46e8-8cb9-31c446e0e3a2"
+      }
+    ],
+    "reasons": {
+      "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+    },
+    "strategy": "aggressive_5",
+    "targets": {
+      "SGOV": 1.0
+    },
+    "note": "1 orders placed"
   }
 ]
