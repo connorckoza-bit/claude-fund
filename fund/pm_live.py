@@ -153,10 +153,18 @@ def main():
         else:
             st.setdefault("summary", {})["keys"] = "no keys"
         st.setdefault("summary", {})["switch"] = "on" if live else ("set but not 'true'" if flag else "not set")
+        st["summary"].pop("last_error", None)
         (DIR / "state.json").write_text(json.dumps(st, indent=1))
         print(json.dumps(st.get("summary", {})))
     except Exception as e:
-        print(f"pm_live failed, no orders this run: {e}")
+        msg = str(e)
+        why = "Polymarket's Cloudflare blocked this GitHub server" if "Cloudflare" in msg else f"{type(e).__name__}: {msg[:150]}"
+        print(f"pm_live failed, no orders this run: {why}")
+        DIR.mkdir(parents=True, exist_ok=True)
+        st = _load("state.json", {"bets": {}, "halted": None, "baseline": None, "log": []})
+        st.setdefault("summary", {}).update({"last_error": {"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "why": why},
+                                             "switch": "on" if live else "off"})
+        (DIR / "state.json").write_text(json.dumps(st, indent=1))
     finally:
         client.close()
     return 0
