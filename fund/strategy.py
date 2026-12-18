@@ -137,19 +137,76 @@ def target_weights(closes, held=(), signals=None, name=None):
     return STRATEGIES[name or C.STRATEGY](closes, held, signals)
 
 
-def hourly_scalper(closes, held=(), signals=None):
-    """Ghost-only. Buys today's 3 strongest gainers in the stock universe and must sell them by
-    the next hourly run, so nothing is held longer than about an hour, and never overnight."""
-    moves = []
+# Ghost-only strategies run in the tournament but are never promoted to a real account.
+GHOSTS = {"day_trader": {}}   # handled by tournament.day_trade (needs per-position state)
+
+
+def _ret(px, n):
+    return px[-1] / px[-1 - n] - 1 if len(px) > n else None
+
+
+def dip_buyer(closes, held=(), signals=None):
+    """Mean reversion: buy the 5 large caps that fell hardest over 5 days (no market filter);
+    keep a holding until it is back above its 10-day average."""
+    drops, reasons = [], {}
     for sym in C.AGGR_UNIVERSE:
         px = closes.get(sym) or []
-        if len(px) >= 2 and px[-1] > px[-2]:
-            moves.append((px[-1] / px[-2] - 1, sym))
-    picks = [s for _, s in sorted(moves, reverse=True)[:3]]
-    if not picks:
-        return {"CASH": 1.0}, {"CASH": "nothing is up today"}
-    return {s: 1 / len(picks) for s in picks}, {s: f"up {m:+.1%} today" for m, s in sorted(moves, reverse=True)[:3]}
+        r5 = _ret(px, 5)
+        if r5 is None or len(px) < 10:
+            continue
+        if sym in held and px[-1] < _sma(px, 10):
+            drops.append((-1.0, sym)); reasons[sym] = f"holding until it recovers its 10-day avg (5d {r5:+.1%})"
+        elif r5 < -0.03:
+            drops.append((r5, sym)); reasons[sym] = f"dip: down {r5:.1%} in 5 days"
+    picks = [s for _, s in sorted(drops)[:5]]
+    return _fill(picks, 5, reasons)
 
 
-# Ghost-only strategies run in the tournament but are never promoted to a real account.
-GHOSTS = {"hourly_scalper": {"fn": hourly_scalper, "max_hold_runs": 1, "last_entry_hour_et": 15}}
+def low_vol_defensive(closes, held=(), signals=None):
+    """Defensive: the 5 least volatile names among staples, utilities, health care, gold and bonds."""
+    vols, reasons = [], {}
+    for sym in C.DEFENSIVE:
+        v = _vol(closes.get(sym) or [], 60)
+        if v is not None:
+            vols.append((v, sym)); reasons[sym] = f"low volatility: {v:.0%} a year"
+    picks = [s for _, s in sorted(vols)[:5]]
+    return _fill(picks, 5, reasons)
+
+
+def sector_rotation(closes, held=(), signals=None):
+    """Hold the 3 strongest S&P sectors over the last month, whatever the market is doing."""
+    scored, reasons = [], {}
+    for sym in C.SECTORS:
+        r = _ret(closes.get(sym) or [], 21)
+        if r is not None:
+            scored.append((r, sym)); reasons[sym] = f"sector 1-month {r:+.1%}"
+    ranked = [s for _, s in sorted(scored, reverse=True)]
+    keep = [s for s in held if s in ranked[:5]]
+    picks = (keep + [s for s in ranked if s not in keep])[:3]
+    return _fill(picks, 3, reasons)
+
+
+def breakout(closes, held=(), signals=None):
+    """Buy stocks at a new 20-day high (strongest month first); sell when they fall below the 10-day low."""
+    cands, reasons = [], {}
+    for sym in sorted(set(C.AGGR_UNIVERSE) | set(C.VOLATILE)):
+        px = closes.get(sym) or []
+        if len(px) < 22:
+            continue
+        if sym in held and px[-1] >= min(px[-11:-1]):
+            cands.append((9.0, sym)); reasons[sym] = "holding: still above its 10-day low"
+        elif px[-1] >= max(px[-21:-1]):
+            r = _ret(px, 21); cands.append((r, sym)); reasons[sym] = f"breakout: new 20-day high, 1-month {r:+.1%}"
+    picks = [s for _, s in sorted(cands, reverse=True)[:4]]
+    return _fill(picks, 4, reasons)
+
+
+def lev_rotation_free(closes, held=(), signals=None):
+    """3x ETF rotation with no market filter: the strongest trending 3x ETF, else T-bills."""
+    return with_config(lev_rotation, REGIME_SMA=10**6)(closes, held, signals)
+
+
+STRATEGIES.update({"dip_buyer": dip_buyer, "low_vol_defensive": low_vol_defensive, "sector_rotation": sector_rotation,
+                   "breakout": breakout, "lev_rotation_free": lev_rotation_free})
+# The live tournament roster: each a different style
+TOURNAMENT = ["aggressive_5", "trend_etf", "dip_buyer", "low_vol_defensive", "sector_rotation", "breakout", "lev_rotation_free"]

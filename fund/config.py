@@ -46,3 +46,16 @@ VOL_LOOKBACK = 20
 
 # Extra tournament candidates
 LEV_ROTATION = ["TQQQ", "SOXL", "UPRO", "TECL", "FAS", "TNA"]   # 3x ETFs; hold the strongest one
+
+# ---- More distinct tournament styles ----
+SECTORS = ["XLK", "XLF", "XLV", "XLE", "XLI", "XLY", "XLP", "XLU", "XLB", "XLRE", "XLC"]
+DEFENSIVE = ["KO", "PG", "WMT", "COST", "JNJ", "PEP", "MCD", "XLP", "XLU", "XLV", "GLD", "TLT", "VZ", "DUK"]
+VOLATILE = ["TSLA", "NVDA", "AMD", "COIN", "MSTR", "PLTR", "SMCI", "MARA", "RIOT", "SOFI", "HOOD", "RIVN",
+            "SHOP", "AFRM", "UPST", "ROKU", "SNAP", "MU", "AVGO", "SOXL", "TQQQ", "UBER", "META", "NFLX"]
+ALLOWLIST = ALLOWLIST | set(SECTORS) | set(DEFENSIVE) | set(VOLATILE)
+
+DAY_MAX_POS = 3          # day trader: at most 3 positions
+DAY_TARGET = 0.03        # take profit at +3%
+DAY_STOP = 0.015         # stop loss at -1.5%
+DAY_MAX_RUNS = 3         # exit after ~3 checks if neither target nor stop hit
+DAY_LAST_ENTRY_HOUR = 15 # no new entries at/after 3 PM ET; flat at the last check

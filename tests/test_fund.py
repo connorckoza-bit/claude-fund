@@ -297,12 +297,12 @@ def test_tournament_marks_and_rebalances():
     from fund import tournament as T
     d = aggr_closes()
     books = T.step(d, {}, "t0")
-    assert set(books) == set(strategy.STRATEGIES) | set(strategy.GHOSTS)
-    a = books["aggressive"]
-    assert abs(a["value"] - 100) < 0.2 and a["trades"] == 1 and set(a["shares"]) == {"NVDA", "AMD", "MU"}
+    assert set(books) == set(strategy.TOURNAMENT) | set(strategy.GHOSTS)
+    a = books["aggressive_5"]
+    assert abs(a["value"] - 100) < 0.2 and a["trades"] == 1 and {"NVDA", "AMD", "MU"} <= set(a["shares"])
     d2 = {s: px[:-1] + [px[-1] * 1.01] for s, px in d.items()}   # everything up 1%
     books = T.step(d2, books, "t1")
-    assert 100.8 < books["aggressive"]["value"] < 101.1 and books["aggressive"]["trades"] == 1
+    assert 100.8 < books["aggressive_5"]["value"] < 101.1 and books["aggressive_5"]["trades"] == 1
     lb = T.leaderboard(books)
     assert lb[0]["value"] >= lb[-1]["value"]
 
@@ -320,17 +320,36 @@ def test_promotion_rules():
     assert T.promotion(close, "aggressive")["paper_strategy"] == "aggressive"
 
 
-def test_hourly_scalper_never_holds_past_next_run():
+def test_day_trader_targets_stops_and_flat_at_close():
     from fund import tournament as T
     d = aggr_closes()
-    d["NVDA"] = d["NVDA"][:-1] + [d["NVDA"][-2] * 1.05]
-    b = T.step(d, {}, "2026-12-18T15:35:00+00:00")          # 10:35 ET: buys
-    g = b["hourly_scalper"]
-    assert "NVDA" in g["shares"]
-    b = T.step(d, b, "2026-12-18T16:35:00+00:00")           # next run: sells, rebuys fresh
-    assert b["hourly_scalper"]["trades"] == 3
-    b = T.step(d, b, "2026-12-18T20:35:00+00:00")           # 15:35 ET: last run, goes to cash
-    assert b["hourly_scalper"]["shares"] == {}
+    for sym in C.VOLATILE:
+        d.setdefault(sym, series(100, 0.0))
+    d["COIN"] = d["COIN"][:-1] + [d["COIN"][-2] * 1.04]     # up 4% today -> candidate
+    d["MARA"] = d["MARA"][:-1] + [d["MARA"][-2] * 1.02]
+    b = T.step(d, {}, "2026-12-18T15:35:00+00:00")             # 10:35 ET: buys
+    dt = b["day_trader"]
+    assert {"COIN", "MARA"} <= set(dt["shares"])
+    d2 = {s: list(px) for s, px in d.items()}
+    d2["COIN"][-1] *= 1.035                                     # +3.5% -> target
+    d2["MARA"][-1] *= 0.98                                      # -2% -> stop
+    b = T.step(d2, b, "2026-12-18T16:35:00+00:00")
+    whys = " ".join(e["why"] for e in b["day_trader"]["log"])
+    assert "profit target" in whys and "stop loss" in whys
+    assert "COIN" not in b["day_trader"]["shares"] and "MARA" not in b["day_trader"]["shares"]
+    b = T.step(d2, b, "2026-12-18T20:35:00+00:00")              # 15:35 ET: flat
+    assert b["day_trader"]["shares"] == {}
+
+
+def test_bots_hold_different_things_in_a_downtrend():
+    from fund import tournament as T
+    d = aggr_closes(spy_up=False)
+    for sym in C.ALLOWLIST:
+        d.setdefault(sym, series(100, 0.0))
+    d["XLE"] = series(100, 0.002); d["KO"] = series(100, 0.0001); d["AMD"] = d["AMD"][:-1] + [d["AMD"][-1] * 0.9]
+    b = T.step(d, {}, "2026-12-18T15:35:00+00:00")
+    holdings = {n: frozenset(x["shares"]) for n, x in b.items() if n in strategy.TOURNAMENT}
+    assert len(set(holdings.values())) >= 4
 
 
 def test_ghost_never_promoted():
@@ -338,5 +357,5 @@ def test_ghost_never_promoted():
     def book(vals, ghost=False):
         return {"cash": 0, "shares": {}, "trades": 1, "started": "x", "value": vals[-1], "ghost": ghost,
                 "history": [{"t": f"2027-01-{i + 1:02d}T15:00", "value": v} for i, v in enumerate(vals)]}
-    books = {"aggressive_5": book([100] * 25), "hourly_scalper": book([100] * 24 + [150], ghost=True)}
+    books = {"aggressive_5": book([100] * 25), "day_trader": book([100] * 24 + [150], ghost=True)}
     assert T.promotion(books, "aggressive_5")["paper_strategy"] == "aggressive_5"

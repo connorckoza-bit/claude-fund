@@ -38,10 +38,17 @@ DESCRIPTIONS = {
     "aggressive_5": "Momentum, top 5: the 5 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by insider cluster buying, half to T-bills in very volatile markets, all to T-bills when SPY is below its 200-day average.",
     "concentrated": "Concentrated momentum: the single strongest large-cap stock or sector ETF.",
     "lev_rotation": "3x ETF rotation: the strongest of TQQQ, SOXL, UPRO, TECL, FAS, TNA while SPY is above its 200-day average.",
-    "hourly_scalper": "Ghost: buys the 3 biggest gainers of the day and sells everything at the next hourly check. Never holds overnight.",
+    "day_trader": "Ghost day trader: buys up to 3 volatile stocks (TSLA, COIN, MSTR, PLTR, SOXL...) that are up 1-8% today. Sells each at +3% profit, -1.5% stop, after ~3 hours, or before the close. Never holds overnight.",
+    "dip_buyer": "Mean reversion: buys the 5 large caps that fell hardest in the last 5 days and sells once they recover their 10-day average. No market filter.",
+    "low_vol_defensive": "Defensive: the 5 calmest names among staples, utilities, health care, gold and bonds. Always invested.",
+    "sector_rotation": "Holds the 3 strongest S&P sectors over the last month, whatever the market is doing.",
+    "breakout": "Buys stocks hitting a new 20-day high and sells when they drop below their 10-day low.",
+    "lev_rotation_free": "Holds the strongest trending 3x ETF (TQQQ, SOXL, UPRO, TECL, FAS, TNA), no market filter.",
     "lev_trend": "Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200-day average, otherwise T-bills.",
 }
-NAMES = {"trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
+NAMES = {"dip_buyer": "Dip buyer", "low_vol_defensive": "Defensive low-volatility", "sector_rotation": "Sector rotation",
+         "breakout": "Breakout hunter", "lev_rotation_free": "3x ETF rotation (no market filter)", "day_trader": "Day trader",
+         "trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
          "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation", "hourly_scalper": "Hourly scalper (max 1h hold)"}
 if account == "Tournament":
     lb = load("tournament", "leaderboard.json", {})
@@ -49,7 +56,7 @@ if account == "Tournament":
     books = load("tournament", "books.json", {})
     st.caption("Every strategy runs on its own fake $100, priced with real market data every hour. No real orders. "
                "After 20 trading days the paper account switches to the leader if it is ahead by 3+ points. "
-               "The hourly scalper sells everything at every hourly check and is never promoted.")
+               "The day trader is a ghost and is never promoted.")
     if not lb.get("rows"):
         st.info("The tournament starts at the first market-hours run.")
         st.stop()
