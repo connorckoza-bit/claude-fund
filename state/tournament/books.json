@@ -49,6 +49,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 99.97
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 99.9
    }
   ],
   "trades": 2,
@@ -64,7 +68,7 @@
     "SGOV": "parking unused slots in T-bills"
    }
   },
-  "value": 99.97,
+  "value": 99.9,
   "log": [
    {
     "t": "2026-12-18T14:53:11+00:00",
@@ -140,6 +144,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 99.86
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 99.78
    }
   ],
   "trades": 2,
@@ -163,7 +171,7 @@
     "SGOV": "SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   },
-  "value": 99.86,
+  "value": 99.78,
   "log": [
    {
     "t": "2026-12-18T14:53:11+00:00",
@@ -224,6 +232,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.92
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.91
    }
   ],
   "trades": 15,
@@ -232,17 +244,17 @@
   "pos": {
    "MARA": {
     "entry": 4.895,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T17:09:30+00:00"
    },
    "RIOT": {
     "entry": 17.99,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T17:09:30+00:00"
    },
    "UPST": {
     "entry": 17.815,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T17:09:30+00:00"
    }
   },
@@ -383,7 +395,7 @@
     "why": "UPST: up +2.3% today, target +3% / stop -1.5%"
    }
   ],
-  "value": 100.92
+  "value": 100.91
  },
  "dip_buyer": {
   "cash": -1.4210854715202004e-14,
@@ -421,6 +433,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.36
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.34
    }
   ],
   "trades": 2,
@@ -467,7 +483,7 @@
     "why": "CRM: holding until it recovers its 10-day avg (5d -3.9%); HD: holding until it recovers its 10-day avg (5d -3.8%); LLY: holding until it recovers its 10-day avg (5d -5.0%); SGOV: parking unused slots in T-bills"
    }
   ],
-  "value": 100.36
+  "value": 100.34
  },
  "low_vol_defensive": {
   "cash": -1.4210854715202004e-14,
@@ -506,6 +522,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.32
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.17
    }
   ],
   "trades": 1,
@@ -542,7 +562,7 @@
     "why": "TLT: low volatility: 11% a year; XLU: low volatility: 16% a year; DUK: low volatility: 17% a year; KO: low volatility: 18% a year; XLP: low volatility: 18% a year"
    }
   ],
-  "value": 100.32
+  "value": 100.17
  },
  "sector_rotation": {
   "cash": 1.4210854715202004e-14,
@@ -579,6 +599,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.48
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.46
    }
   ],
   "trades": 1,
@@ -609,7 +633,7 @@
     "why": "XLC: sector 1-month +7.3%; XLRE: sector 1-month +2.2%; XLK: sector 1-month +1.4%"
    }
   ],
-  "value": 100.48
+  "value": 100.46
  },
  "breakout": {
   "cash": 0.0,
@@ -647,6 +671,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 99.06
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 99.2
    }
   ],
   "trades": 1,
@@ -680,7 +708,7 @@
     "why": "PANW: breakout: new 20-day high, 1-month +47.6%; PLTR: breakout: new 20-day high, 1-month +30.2%; SHOP: breakout: new 20-day high, 1-month +21.0%; AFRM: breakout: new 20-day high, 1-month +18.0%"
    }
   ],
-  "value": 99.06
+  "value": 99.2
  },
  "lev_rotation_free": {
   "cash": 0.0,
@@ -715,6 +743,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 99.95
    }
   ],
   "trades": 1,
@@ -744,12 +776,12 @@
  "mega_day_trader": {
   "cash": 0.0,
   "shares": {
-   "RGTI": 1.320363228087055,
-   "TSLL": 1.6778502356915965,
-   "IONQ": 0.4635671232839199,
-   "PLTR": 0.08113332189033366,
-   "RIVN": 1.3384869058242208,
-   "UPST": 0.927725447524393
+   "TSLA": 0.04239668429507714,
+   "TQQQ": 0.3101489655602898,
+   "MARA": 3.3964165860436646,
+   "SOFI": 1.2683067663805665,
+   "NVDL": 1.4556071083044275,
+   "RIOT": 0.9232590841614883
   },
   "history": [
    {
@@ -771,41 +803,45 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 99.41
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 99.6
    }
   ],
-  "trades": 54,
+  "trades": 66,
   "started": "2026-12-18T16:23:05+00:00",
   "ghost": true,
   "pos": {
-   "RGTI": {
-    "entry": 12.555,
+   "TSLA": {
+    "entry": 391.74,
     "runs": 0,
-    "t": "2026-12-18T17:09:30+00:00"
+    "t": "2026-12-18T17:38:02+00:00"
    },
-   "TSLL": {
-    "entry": 9.88,
+   "TQQQ": {
+    "entry": 53.55,
     "runs": 0,
-    "t": "2026-12-18T17:09:30+00:00"
+    "t": "2026-12-18T17:38:02+00:00"
    },
-   "IONQ": {
-    "entry": 35.76,
+   "MARA": {
+    "entry": 4.89,
     "runs": 0,
-    "t": "2026-12-18T17:09:30+00:00"
+    "t": "2026-12-18T17:38:02+00:00"
    },
-   "PLTR": {
-    "entry": 204.32,
+   "SOFI": {
+    "entry": 13.095,
     "runs": 0,
-    "t": "2026-12-18T17:09:30+00:00"
+    "t": "2026-12-18T17:38:02+00:00"
    },
-   "RIVN": {
-    "entry": 12.385,
+   "NVDL": {
+    "entry": 11.41,
     "runs": 0,
-    "t": "2026-12-18T17:09:30+00:00"
+    "t": "2026-12-18T17:38:02+00:00"
    },
-   "UPST": {
-    "entry": 17.815,
+   "RIOT": {
+    "entry": 17.935,
     "runs": 0,
-    "t": "2026-12-18T17:09:30+00:00"
+    "t": "2026-12-18T17:38:02+00:00"
    }
   },
   "log": [
@@ -1294,9 +1330,117 @@
     ],
     "value": 99.51,
     "why": "UPST: up +2.3% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [
+     "RGTI"
+    ],
+    "bought": [],
+    "value": 99.7,
+    "why": "RGTI: time limit (+0.6%)"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [
+     "TSLL"
+    ],
+    "bought": [],
+    "value": 99.7,
+    "why": "TSLL: time limit (+0.1%)"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [
+     "IONQ"
+    ],
+    "bought": [],
+    "value": 99.7,
+    "why": "IONQ: time limit (+0.4%)"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [
+     "PLTR"
+    ],
+    "bought": [],
+    "value": 99.7,
+    "why": "PLTR: time limit (+0.0%)"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [
+     "RIVN"
+    ],
+    "bought": [],
+    "value": 99.7,
+    "why": "RIVN: time limit (+0.2%)"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [
+     "UPST"
+    ],
+    "bought": [],
+    "value": 99.7,
+    "why": "UPST: time limit (+0.4%)"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [],
+    "bought": [
+     "TSLA"
+    ],
+    "value": 99.7,
+    "why": "TSLA: up +4.2% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [],
+    "bought": [
+     "TQQQ"
+    ],
+    "value": 99.7,
+    "why": "TQQQ: up +3.9% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [],
+    "bought": [
+     "MARA"
+    ],
+    "value": 99.7,
+    "why": "MARA: up +3.8% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [],
+    "bought": [
+     "SOFI"
+    ],
+    "value": 99.7,
+    "why": "SOFI: up +3.8% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [],
+    "bought": [
+     "NVDL"
+    ],
+    "value": 99.7,
+    "why": "NVDL: up +2.6% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [],
+    "bought": [
+     "RIOT"
+    ],
+    "value": 99.7,
+    "why": "RIOT: up +2.3% today, target +2% / stop -1.0%"
    }
   ],
-  "value": 99.41
+  "value": 99.6
  },
  "core_satellite": {
   "cash": 1.4210854715202004e-14,
@@ -1326,6 +1470,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.06
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.05
    }
   ],
   "trades": 2,
@@ -1379,7 +1527,7 @@
     "why": "SPY: core: always held; QQQ: core: always held; PG: #1: 3m momentum +18.4%, above 50d avg; PANW: #2: 3m momentum +17.5%, above 50d avg; MA: #3: 3m momentum +15.2%, above 50d avg; V: #4: 3m momentum +14.4%, above 50d avg; GE: #5: 3m momentum +9.0%, above 50d avg; SGOV: SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   ],
-  "value": 100.06
+  "value": 100.05
  },
  "dual_momentum": {
   "cash": 1.4210854715202004e-14,
@@ -1402,6 +1550,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.09
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.07
    }
   ],
   "trades": 1,
@@ -1426,7 +1578,7 @@
     "why": "SPY: 12-month +8.2%, beats T-bills"
    }
   ],
-  "value": 100.09
+  "value": 100.07
  },
  "all_weather": {
   "cash": 0.0,
@@ -1453,6 +1605,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.01
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.0
    }
   ],
   "trades": 1,
@@ -1489,7 +1645,7 @@
     "why": "VTI: all-weather fixed mix; TLT: all-weather fixed mix; IEF: all-weather fixed mix; GLD: all-weather fixed mix; DBC: all-weather fixed mix"
    }
   ],
-  "value": 100.01
+  "value": 100.0
  },
  "qqq_hold": {
   "cash": 0.0,
@@ -1512,6 +1668,10 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 100.19
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.24
    }
   ],
   "trades": 1,
@@ -1536,7 +1696,7 @@
     "why": "QQQ: buy and hold benchmark"
    }
   ],
-  "value": 100.19
+  "value": 100.24
  },
  "polymarket": {
   "started": "2026-12-18T17:03:57+00:00",
@@ -1545,7 +1705,7 @@
     "q": "Will Bitcoin reach $48,000 December 14-20?",
     "outcome": "No",
     "entry": 0.845,
-    "price": 0.865,
+    "price": 0.885,
     "stake": 10.0,
     "shares": 11.715976331360947,
     "t": "2026-12-18T17:03:57+00:00"
@@ -1572,7 +1732,7 @@
     "q": "Will Ethereum reach $1,600 December 14-20?",
     "outcome": "No",
     "entry": 0.8265,
-    "price": 0.839,
+    "price": 0.8975,
     "stake": 10.0,
     "shares": 11.978221415607985,
     "t": "2026-12-18T17:03:57+00:00"
@@ -1581,7 +1741,7 @@
     "q": "Will Bitcoin dip to $42,000 December 14-20?",
     "outcome": "No",
     "entry": 0.895,
-    "price": 0.885,
+    "price": 0.91,
     "stake": 10.0,
     "shares": 11.061452513966481,
     "t": "2026-12-18T17:03:57+00:00"
@@ -1599,13 +1759,22 @@
     "q": "Will the price of Bitcoin be above $44,000 on December 20?",
     "outcome": "Yes",
     "entry": 0.855,
-    "price": 0.855,
+    "price": 0.875,
     "stake": 10.0,
     "shares": 11.578947368421053,
     "t": "2026-12-18T17:03:57+00:00"
+   },
+   "7491736": {
+    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "outcome": "Yes",
+    "entry": 0.9425,
+    "price": 0.9425,
+    "stake": 10.1,
+    "shares": 10.6107615462867,
+    "t": "2026-12-18T17:38:02+00:00"
    }
   },
-  "cash": 30.0,
+  "cash": 19.898340649115944,
   "history": [
    {
     "t": "2026-12-18T17:03:57+00:00",
@@ -1614,9 +1783,13 @@
    {
     "t": "2026-12-18T17:09:30+00:00",
     "value": 99.57
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "value": 100.92
    }
   ],
-  "trades": 7,
+  "trades": 8,
   "ghost": true,
   "shares": {},
   "log": [
@@ -1668,17 +1841,25 @@
     "bought": [],
     "value": 100.0,
     "why": "BET $10.00 on 'Yes' at 86%: Will the price of Bitcoin be above $44,000 on December 20?"
+   },
+   {
+    "t": "2026-12-18T17:38:02+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 101.02,
+    "why": "BET $10.10 on 'Yes' at 94%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?"
    }
   ],
-  "value": 99.57,
+  "value": 100.92,
   "holding_text": [
-   "No @ 86%: Will Bitcoin reach $48,000 December 14-20?",
+   "No @ 88%: Will Bitcoin reach $48,000 December 14-20?",
    "Seahawks @ 84%: Seahawks vs. Eagles",
    "Yes @ 82%: US x Iran effective ceasefire continues through December 22,",
-   "No @ 84%: Will Ethereum reach $1,600 December 14-20?",
-   "No @ 88%: Will Bitcoin dip to $42,000 December 14-20?",
+   "No @ 90%: Will Ethereum reach $1,600 December 14-20?",
+   "No @ 91%: Will Bitcoin dip to $42,000 December 14-20?",
    "Yes @ 88%: Will FC Barcelona win on 2026-12-19?",
-   "Yes @ 86%: Will the price of Bitcoin be above $44,000 on December 20?"
+   "Yes @ 88%: Will the price of Bitcoin be above $44,000 on December 20?",
+   "Yes @ 94%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
   ]
  }
 }
