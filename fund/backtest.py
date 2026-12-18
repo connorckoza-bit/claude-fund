@@ -67,20 +67,8 @@ def main():
     runs = {"SPY buy & hold": (lambda c, h, s: ({"SPY": 1.0}, {}))}
     runs.update({k: v for k, v in strategy.STRATEGIES.items()})
 
-    def variant(**cfg):
-        def fn(c, h, sig):
-            old = {k: getattr(C, k) for k in cfg}
-            for k, v in cfg.items():
-                setattr(C, k, v)
-            try:
-                return strategy.aggressive(c, h, sig)
-            finally:
-                for k, v in old.items():
-                    setattr(C, k, v)
-        return fn
-    runs["aggressive, no playbook rules"] = variant(TRAIL_STOP_PCT=0, VOL_BRAKE=0)
-    runs["aggressive + loser cut only"] = variant(VOL_BRAKE=0)
-    runs["aggressive + volatility brake only"] = variant(TRAIL_STOP_PCT=0)
+    runs["aggressive, no playbook rules"] = strategy.with_config(strategy.aggressive, TRAIL_STOP_PCT=0, VOL_BRAKE=0)
+    runs["aggressive + loser cut"] = strategy.with_config(strategy.aggressive, TRAIL_STOP_PCT=0.12)
     lines = ["# Backtest results", "",
              f"Generated {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC from Alpaca daily data since {START} "
              f"(first {WINDOW} days used as warm-up). 5 bps cost per trade side. $70 stop applied from a $100 start.",

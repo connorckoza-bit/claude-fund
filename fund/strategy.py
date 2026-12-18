@@ -95,7 +95,42 @@ def lev_trend(closes, held=(), signals=None):
     return {C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "risk-off: QQQ below its 200d avg"}
 
 
-STRATEGIES = {"trend_etf": trend_etf, "aggressive": aggressive, "lev_trend": lev_trend}
+def lev_rotation(closes, held=(), signals=None):
+    """Hold the single strongest 3x ETF (3-month momentum, above its 50d avg) while SPY is above its 200d avg."""
+    spy = closes.get(C.REGIME_SYMBOL) or []
+    if len(spy) >= C.REGIME_SMA and spy[-1] < _sma(spy, C.REGIME_SMA):
+        return {C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "risk-off: SPY below its 200-day average"}
+    cands = {}
+    for sym in C.LEV_ROTATION:
+        px = closes.get(sym) or []
+        if len(px) >= 64 and px[-1] > _sma(px, 50) and px[-1] / px[-64] > 1:
+            cands[sym] = px[-1] / px[-64] - 1
+    best = max(((m, s) for s, m in cands.items()), default=None)
+    kept = [s for s in held if s in cands and cands[s] >= 0.8 * best[0]] if best else []
+    if kept:
+        best = (cands[kept[0]], kept[0])
+    if not best:
+        return {C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "no 3x ETF is trending"}
+    return {best[1]: 1.0}, {best[1]: f"strongest 3x ETF: 3m {best[0]:+.1%}"}
+
+
+def with_config(fn, **cfg):
+    """Run a strategy with some config values temporarily overridden (for variants)."""
+    def wrapped(closes, held=(), signals=None):
+        old = {k: getattr(C, k) for k in cfg}
+        for k, v in cfg.items():
+            setattr(C, k, v)
+        try:
+            return fn(closes, held, signals)
+        finally:
+            for k, v in old.items():
+                setattr(C, k, v)
+    return wrapped
+
+
+STRATEGIES = {"trend_etf": trend_etf, "aggressive": aggressive, "lev_trend": lev_trend, "lev_rotation": lev_rotation,
+              "concentrated": with_config(aggressive, AGGR_TOP_N=1, AGGR_KEEP_RANK=2),
+              "aggressive_5": with_config(aggressive, AGGR_TOP_N=5, AGGR_KEEP_RANK=10)}
 
 
 def target_weights(closes, held=(), signals=None, name=None):

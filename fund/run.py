@@ -1,6 +1,6 @@
 """One trading run. Designed to be called once per trading day by a scheduler.
 Exit code 2 = halted (the scheduler turns that into an alert)."""
-import json, sys
+import json, os, sys
 from datetime import datetime, timezone
 from pathlib import Path
 from . import config as C, risk, strategy
@@ -47,6 +47,10 @@ def run(broker, now=None) -> int:
         if not broker.market_open():
             entry["note"] = "market closed, no trades"
         else:
+            if ACCOUNT == "paper" and os.environ.get("AUTO_PROMOTE") == "true":
+                prom = STATE.parent / "tournament" / "promotion.json"
+                if prom.exists():
+                    C.STRATEGY = json.loads(prom.read_text()).get("paper_strategy", C.STRATEGY)
             signals = {}
             if C.STRATEGY == "aggressive":
                 from .signals import insider_cluster_buys

@@ -274,3 +274,47 @@ def test_headlines_drop_stale(monkeypatch):
         def read(self): return xml.encode()
     monkeypatch.setattr(urllib.request, "urlopen", lambda *a, **k: R())
     assert [h["title"] for h in signals.headlines()] == ["Fresh"]
+
+
+def test_lev_rotation_picks_strongest_and_keeps_close_holding():
+    d = aggr_closes()
+    d["SOXL"], d["TQQQ"] = series(100, 0.004), series(100, 0.0036)
+    assert strategy.target_weights(d, name="lev_rotation")[0] == {"SOXL": 1.0}
+    assert strategy.target_weights(d, held={"TQQQ"}, name="lev_rotation")[0] == {"TQQQ": 1.0}
+    d["SPY"] = series(100, -0.001)
+    assert strategy.target_weights(d, name="lev_rotation")[0] == {C.SAFE_ASSET: 1.0}
+
+
+def test_concentrated_and_aggressive5():
+    w1, _ = strategy.target_weights(aggr_closes(), name="concentrated")
+    assert w1 == {"NVDA": 1.0}
+    w5, _ = strategy.target_weights(aggr_closes(winners=("NVDA", "AMD", "MU", "AVGO", "META", "TSLA")), name="aggressive_5")
+    assert len(w5) == 5
+    assert C.AGGR_TOP_N == 3  # override restored
+
+
+def test_tournament_marks_and_rebalances():
+    from fund import tournament as T
+    d = aggr_closes()
+    books = T.step(d, {}, "t0")
+    assert set(books) == set(strategy.STRATEGIES)
+    a = books["aggressive"]
+    assert abs(a["value"] - 100) < 0.2 and a["trades"] == 1 and set(a["shares"]) == {"NVDA", "AMD", "MU"}
+    d2 = {s: px[:-1] + [px[-1] * 1.01] for s, px in d.items()}   # everything up 1%
+    books = T.step(d2, books, "t1")
+    assert 100.8 < books["aggressive"]["value"] < 101.1 and books["aggressive"]["trades"] == 1
+    lb = T.leaderboard(books)
+    assert lb[0]["value"] >= lb[-1]["value"]
+
+
+def test_promotion_rules():
+    from fund import tournament as T
+    def book(vals):
+        return {"cash": 0, "shares": {}, "trades": 1, "started": "x", "value": vals[-1],
+                "history": [{"t": f"2027-01-{i + 1:02d}T15:00", "value": v} for i, v in enumerate(vals)]}
+    books = {"aggressive": book([100] * 25), "lev_rotation": book([100] * 24 + [110])}
+    assert T.promotion(books, "aggressive")["paper_strategy"] == "lev_rotation"
+    short = {"aggressive": book([100] * 5), "lev_rotation": book([100] * 4 + [130])}
+    assert T.promotion(short, "aggressive")["paper_strategy"] == "aggressive"
+    close = {"aggressive": book([100] * 25), "lev_rotation": book([100] * 24 + [102])}
+    assert T.promotion(close, "aggressive")["paper_strategy"] == "aggressive"

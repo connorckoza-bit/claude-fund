@@ -36,10 +36,13 @@ REGIME_SYMBOL, REGIME_SMA = "SPY", 200   # risk-off to T-bills when SPY is below
 INSIDER_BONUS = 0.10          # +10 pts of momentum score for a recent insider cluster buy
 
 LEV_SYMBOLS = ["TQQQ", "QQQ"]   # leveraged trend: 50/50 when QQQ is above its 200-day
-ALLOWLIST = ALLOWLIST | set(AGGR_UNIVERSE) | {REGIME_SYMBOL} | set(LEV_SYMBOLS)
+ALLOWLIST = ALLOWLIST | set(AGGR_UNIVERSE) | {REGIME_SYMBOL} | set(LEV_SYMBOLS) | {"TQQQ", "SOXL", "UPRO", "TECL", "FAS", "TNA"}
 
 # Playbook rules (see PLAYBOOK.md). Each was backtested before being turned on.
 TRAIL_STOP_PCT = float(os.environ.get("TRAIL_STOP_PCT", "0"))      # off: backtest showed it cut returns (0.12 = drop picks >12% below 20d high)
 TRAIL_LOOKBACK = 20
 VOL_BRAKE = float(os.environ.get("VOL_BRAKE", "0.30"))             # SPY 20d annualized vol above this -> half exposure (0 = off)
 VOL_LOOKBACK = 20
+
+# Extra tournament candidates
+LEV_ROTATION = ["TQQQ", "SOXL", "UPRO", "TECL", "FAS", "TNA"]   # 3x ETFs; hold the strongest one

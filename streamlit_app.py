@@ -29,8 +29,38 @@ def load(account: str, name: str, default):
 
 
 st.markdown("## Claude Fund")
-account = st.segmented_control("Account", ["Real money", "Paper mirror"], default="Real money",
+account = st.segmented_control("Account", ["Real money", "Paper mirror", "Tournament"], default="Real money",
                                label_visibility="collapsed") or "Real money"
+
+NAMES = {"trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
+         "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation"}
+if account == "Tournament":
+    lb = load("tournament", "leaderboard.json", {})
+    prom = load("tournament", "promotion.json", {})
+    books = load("tournament", "books.json", {})
+    st.caption("Every strategy runs on its own fake $100, priced with real market data every hour. No real orders. "
+               "After 20 trading days the paper account switches to the leader if it is ahead by 3+ points.")
+    if not lb.get("rows"):
+        st.info("The tournament starts at the first market-hours run.")
+        st.stop()
+    if prom:
+        st.markdown(f"**Paper account is running:** {NAMES.get(prom['paper_strategy'], prom['paper_strategy'])}. {prom['why']}.")
+    st.dataframe(pd.DataFrame([{"Rank": i + 1, "Strategy": NAMES.get(r["strategy"], r["strategy"]), "Value": f"${r['value']:,.2f}",
+                                "Return": f"{r['return']:+.1%}", "Worst drop": f"{r['worst_drop']:.1%}", "Trades": r["trades"],
+                                "Holding": ", ".join(r["holding"])} for i, r in enumerate(lb["rows"])]),
+                 hide_index=True, use_container_width=True)
+    hist = [{"t": p["t"], "Strategy": NAMES.get(n, n), "value": p["value"]} for n, b in books.items() for p in b.get("history", [])]
+    if len({h["t"] for h in hist}) >= 2:
+        df = pd.DataFrame(hist); df["t"] = pd.to_datetime(df["t"]).dt.tz_convert("America/New_York")
+        palette = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17"]
+        order = [NAMES.get(r["strategy"], r["strategy"]) for r in lb["rows"]]
+        ch = alt.Chart(df).mark_line(strokeWidth=2).encode(
+            x=alt.X("t:T", title=None, axis=alt.Axis(format="%b %d", grid=False)),
+            y=alt.Y("value:Q", title=None, scale=alt.Scale(zero=False), axis=alt.Axis(format="$,.0f", gridColor="#ececec")),
+            color=alt.Color("Strategy:N", scale=alt.Scale(domain=sorted(NAMES.values()), range=palette), legend=alt.Legend(orient="bottom", title=None)),
+            tooltip=["Strategy", alt.Tooltip("t:T", format="%b %d %I:%M %p", title="Time"), alt.Tooltip("value:Q", format="$,.2f", title="Value")])
+        st.altair_chart(ch.properties(height=280), use_container_width=True)
+    st.stop()
 acct = "live" if account == "Real money" else "paper"
 
 journal = load(acct, "journal.json", [])

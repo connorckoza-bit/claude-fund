@@ -34,6 +34,15 @@ jobs:
           FUND_ACCOUNT: paper
           SHEETS_WEBHOOK_URL: ${{ secrets.SHEETS_WEBHOOK_URL }}
           STRATEGY: ${{ vars.PAPER_STRATEGY || 'aggressive' }}
+          AUTO_PROMOTE: "true"
+          ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
+          ALPACA_PAPER: "true"
+      - id: tournament
+        name: Strategy tournament (fake money)
+        run: python -m fund.tournament
+        continue-on-error: true
+        env:
           ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
           ALPACA_PAPER: "true"
