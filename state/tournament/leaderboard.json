@@ -1,25 +1,25 @@
 {
-  "t": "2026-12-18T17:03:57+00:00",
+  "t": "2026-12-18T17:09:30+00:00",
   "rows": [
     {
       "strategy": "day_trader",
-      "value": 101.07,
-      "return": 0.010699999999999932,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 9,
+      "value": 100.92,
+      "return": 0.009200000000000097,
+      "worst_drop": -0.0014841199168892372,
+      "trades": 15,
       "holding": [
-        "NFLX",
-        "SOFI",
-        "TQQQ"
+        "MARA",
+        "RIOT",
+        "UPST"
       ],
       "since": "2026-12-18T15:44:26+00:00",
       "eliminated": null
     },
     {
       "strategy": "sector_rotation",
-      "value": 100.58,
-      "return": 0.005800000000000027,
-      "worst_drop": -0.0004999999999999449,
+      "value": 100.48,
+      "return": 0.0048000000000001375,
+      "worst_drop": -0.0009942334460130153,
       "trades": 1,
       "holding": [
         "XLC",
@@ -31,9 +31,9 @@
     },
     {
       "strategy": "dip_buyer",
-      "value": 100.49,
-      "return": 0.004899999999999904,
-      "worst_drop": -0.0004999999999999449,
+      "value": 100.36,
+      "return": 0.0036000000000000476,
+      "worst_drop": -0.0013930348258706093,
       "trades": 2,
       "holding": [
         "CRM",
@@ -46,8 +46,8 @@
     },
     {
       "strategy": "low_vol_defensive",
-      "value": 100.31,
-      "return": 0.0031000000000001027,
+      "value": 100.32,
+      "return": 0.0031999999999998696,
       "worst_drop": -0.0007968921207290869,
       "trades": 1,
       "holding": [
@@ -62,9 +62,9 @@
     },
     {
       "strategy": "qqq_hold",
-      "value": 100.3,
-      "return": 0.0029999999999998916,
-      "worst_drop": -0.0004999999999999449,
+      "value": 100.19,
+      "return": 0.0019000000000000128,
+      "worst_drop": -0.00109670987038879,
       "trades": 1,
       "holding": [
         "QQQ"
@@ -74,9 +74,9 @@
     },
     {
       "strategy": "dual_momentum",
-      "value": 100.16,
-      "return": 0.0016000000000000458,
-      "worst_drop": -0.0004999999999999449,
+      "value": 100.09,
+      "return": 0.0009000000000001229,
+      "worst_drop": -0.0006988817891373511,
       "trades": 1,
       "holding": [
         "SPY"
@@ -86,9 +86,9 @@
     },
     {
       "strategy": "core_satellite",
-      "value": 100.13,
-      "return": 0.0012999999999998568,
-      "worst_drop": -0.0004999999999999449,
+      "value": 100.06,
+      "return": 0.0005999999999999339,
+      "worst_drop": -0.000699091181464051,
       "trades": 2,
       "holding": [
         "GE",
@@ -105,8 +105,8 @@
     },
     {
       "strategy": "all_weather",
-      "value": 100.0,
-      "return": 0.0,
+      "value": 100.01,
+      "return": 9.999999999998899e-05,
       "worst_drop": -0.0004999999999999449,
       "trades": 1,
       "holding": [
@@ -121,8 +121,8 @@
     },
     {
       "strategy": "trend_etf",
-      "value": 99.98,
-      "return": -0.00019999999999997797,
+      "value": 99.97,
+      "return": -0.00029999999999996696,
       "worst_drop": -0.0009999999999998899,
       "trades": 2,
       "holding": [
@@ -146,9 +146,9 @@
     },
     {
       "strategy": "aggressive_5",
-      "value": 99.9,
-      "return": -0.0009999999999998899,
-      "worst_drop": -0.0009999999999998899,
+      "value": 99.86,
+      "return": -0.0013999999999999568,
+      "worst_drop": -0.0013999999999999568,
       "trades": 2,
       "holding": [
         "GE",
@@ -162,34 +162,17 @@
       "eliminated": null
     },
     {
-      "strategy": "mega_day_trader",
-      "value": 99.43,
-      "return": -0.005699999999999927,
-      "worst_drop": -0.005699999999999927,
-      "trades": 42,
-      "holding": [
-        "MARA",
-        "NFLX",
-        "RIOT",
-        "SOFI",
-        "TQQQ",
-        "TSLA"
-      ],
-      "since": "2026-12-18T16:23:05+00:00",
-      "eliminated": null
-    },
-    {
       "strategy": "polymarket",
-      "value": 99.3,
-      "return": -0.007000000000000006,
+      "value": 99.57,
+      "return": -0.0043000000000000815,
       "worst_drop": -0.007000000000000006,
       "trades": 7,
       "holding": [
-        "No @ 84%: Will Bitcoin reach $48,000 December 14-20?",
+        "No @ 86%: Will Bitcoin reach $48,000 December 14-20?",
         "Seahawks @ 84%: Seahawks vs. Eagles",
         "Yes @ 82%: US x Iran effective ceasefire continues through December 22,",
-        "No @ 83%: Will Ethereum reach $1,600 December 14-20?",
-        "No @ 90%: Will Bitcoin dip to $42,000 December 14-20?",
+        "No @ 84%: Will Ethereum reach $1,600 December 14-20?",
+        "No @ 88%: Will Bitcoin dip to $42,000 December 14-20?",
         "Yes @ 88%: Will FC Barcelona win on 2026-12-19?",
         "Yes @ 86%: Will the price of Bitcoin be above $44,000 on December 20?"
       ],
@@ -197,10 +180,27 @@
       "eliminated": null
     },
     {
+      "strategy": "mega_day_trader",
+      "value": 99.41,
+      "return": -0.005900000000000016,
+      "worst_drop": -0.005900000000000016,
+      "trades": 54,
+      "holding": [
+        "IONQ",
+        "PLTR",
+        "RGTI",
+        "RIVN",
+        "TSLL",
+        "UPST"
+      ],
+      "since": "2026-12-18T16:23:05+00:00",
+      "eliminated": null
+    },
+    {
       "strategy": "breakout",
-      "value": 99.07,
-      "return": -0.009300000000000086,
-      "worst_drop": -0.009300000000000086,
+      "value": 99.06,
+      "return": -0.009399999999999964,
+      "worst_drop": -0.009399999999999964,
       "trades": 1,
       "holding": [
         "AFRM",
