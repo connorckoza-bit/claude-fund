@@ -1,33 +1,33 @@
 {
-  "t": "2026-12-18T22:03:46+00:00",
+  "t": "2026-12-18T22:06:03+00:00",
   "rows": [
     {
       "strategy": "pm_objective",
-      "value": 117.15,
-      "return": 0.17149999999999999,
+      "value": 118.02,
+      "return": 0.18019999999999992,
       "worst_drop": -0.25129999999999997,
       "trades": 5,
       "holding": [
-        "Yes @ 21%: Will Bitcoin reach $48,000 December 14-20?",
+        "Yes @ 20%: Will Bitcoin reach $48,000 December 14-20?",
         "Yes @ 19%: Will Bitcoin reach $47,000 on December 18?",
-        "Yes @ 25%: Will Ethereum reach $1,600 December 14-20?",
+        "Yes @ 27%: Will Ethereum reach $1,600 December 14-20?",
         "Yes @ 100%: Will Bitcoin reach $46,000 on December 18?",
-        "Yes @ 51%: Will the price of Bitcoin be above $46,000 on December 19?"
+        "Yes @ 52%: Will the price of Bitcoin be above $46,000 on December 19?"
       ],
       "since": "2026-12-18T18:35:41+00:00",
       "eliminated": null
     },
     {
       "strategy": "pm_momentum",
-      "value": 116.12,
-      "return": 0.1612,
-      "worst_drop": -0.024611507769844554,
+      "value": 115.97,
+      "return": 0.15969999999999995,
+      "worst_drop": -0.025871482570348547,
       "trades": 10,
       "holding": [
         "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
         "No @ 68%: Will 4 Jensen Huang affairs be reported by December 31?",
         "No @ 78%: Will Bitcoin reach $52,500 in December?",
-        "No @ 48%: Will the price of Bitcoin be above $46,000 on December 20?",
+        "No @ 46%: Will the price of Bitcoin be above $46,000 on December 20?",
         "Yes @ 73%: Will OpenAI have the best AI model at the end of December 20",
         "No @ 59%: Will the average Ornn B300 rental price in December 2026 be ",
         "Texas Tech @ 50%: Spread: Miami (FL) (-7.5)",
@@ -243,6 +243,22 @@
       "eliminated": null
     },
     {
+      "strategy": "pm_momentum_max",
+      "value": 99.43,
+      "return": -0.005699999999999927,
+      "worst_drop": -0.010000000000000009,
+      "trades": 5,
+      "holding": [
+        "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
+        "No @ 73%: Will Bitcoin dip to $40,000 in December?",
+        "No @ 72%: Will Bitcoin dip to $40,000 by December 31, 2026?",
+        "No @ 68%: Will Solana dip to $50 by December 31, 2026?",
+        "Yes @ 54%: Will the price of Bitcoin be above $46,000 on December 20?"
+      ],
+      "since": "2026-12-18T22:03:46+00:00",
+      "eliminated": null
+    },
+    {
       "strategy": "pm_sure_thing",
       "value": 99.42,
       "return": -0.005800000000000027,
@@ -266,8 +282,8 @@
     },
     {
       "strategy": "pm_momentum_fast",
-      "value": 99.04,
-      "return": -0.009599999999999942,
+      "value": 99.37,
+      "return": -0.006299999999999972,
       "worst_drop": -0.009599999999999942,
       "trades": 8,
       "holding": [
@@ -275,26 +291,10 @@
         "Rockets @ 66%: Rockets vs. Grizzlies",
         "Yes @ 52%: Will the price of Bitcoin be above $46,000 on December 19?",
         "Yes @ 36%: Will Hornchurch FC vs. Harrogate Town AFC end in a draw?",
-        "Yes @ 52%: Will the price of Bitcoin be above $46,000 on December 20?",
+        "Yes @ 54%: Will the price of Bitcoin be above $46,000 on December 20?",
         "Marsborne @ 76%: Counter-Strike: Without a Roof vs Marsborne (BO3) - NSTLGA L",
         "Over @ 52%: Bulls vs. Spurs: O/U 223.5",
         "Yes @ 48%: Will Elon Musk post 115-139 tweets from December 17 to Decem"
-      ],
-      "since": "2026-12-18T22:03:46+00:00",
-      "eliminated": null
-    },
-    {
-      "strategy": "pm_momentum_max",
-      "value": 99.0,
-      "return": -0.010000000000000009,
-      "worst_drop": -0.010000000000000009,
-      "trades": 5,
-      "holding": [
-        "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
-        "No @ 73%: Will Bitcoin dip to $40,000 in December?",
-        "No @ 72%: Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "No @ 68%: Will Solana dip to $50 by December 31, 2026?",
-        "Yes @ 52%: Will the price of Bitcoin be above $46,000 on December 20?"
       ],
       "since": "2026-12-18T22:03:46+00:00",
       "eliminated": null
