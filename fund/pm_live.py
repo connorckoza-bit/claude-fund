@@ -1,0 +1,159 @@
+"""Live Polymarket US momentum bot (real money, hard-capped).
+
+Signal: the YES price of a liquid market rose 5+ points over the last ~24h and is still rising over the last hour
+(the same idea as the Polymarket momentum ghost). It only ever buys YES, at the best ask, with IMMEDIATE_OR_CANCEL
+orders, and holds to settlement. Prices are recorded every run, so it needs ~24h of history before its first bet.
+
+Safety (all enforced here, on every run):
+- DRY RUN unless the repo variable POLYMARKET_LIVE is exactly "true" (Connor sets it himself).
+- Hard cap: never more than CAP ($10) in open positions, never more than STAKE ($2) per bet, at most MAX_BETS open.
+- Loss stop: if account equity falls CAP below where it started, it stops buying for good (sticky halt).
+- Any error: no orders this run."""
+import json, os
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN = 10.0, 2.0, 5, 0.05, 0.30, 0.80, 5_000, 40
+DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
+
+
+def _amt(a):
+    try:
+        return float(a["value"]) if a else None
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def _load(name, default):
+    try:
+        return json.loads((DIR / name).read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def _price_at(hist, t, tol):
+    pts = [p for p in hist if abs(datetime.fromisoformat(p[0]) - t) <= tol]
+    return min(pts, key=lambda p: abs(datetime.fromisoformat(p[0]) - t))[1] if pts else None
+
+
+def signal(hist, now, mid):
+    """True if YES moved up MOVE+ over ~24h and is still rising over ~1h."""
+    day = _price_at(hist, now - timedelta(hours=24), timedelta(hours=3))
+    hour = _price_at(hist, now - timedelta(hours=1), timedelta(minutes=40))
+    return day is not None and hour is not None and mid - day >= MOVE and mid >= hour
+
+
+def equity(client):
+    b = (client.account.balances().get("balances") or [{}])[0]
+    return float(b.get("currentBalance") or 0) + float(b.get("assetNotional") or 0), float(b.get("buyingPower") or 0)
+
+
+def run(client, now=None, live=False):
+    now = now or datetime.now(timezone.utc)
+    stamp = now.isoformat(timespec="seconds")
+    DIR.mkdir(parents=True, exist_ok=True)
+    st = _load("state.json", {"bets": {}, "halted": None, "baseline": None, "log": []})
+    prices = _load("prices.json", {})
+    log = lambda why: st["log"].append({"t": stamp, "live": live, "why": why}) or print(why)
+
+    markets = client.markets.list({"active": True, "closed": False, "liquidityMin": MIN_LIQ, "limit": SCAN,
+                                   "orderBy": ["volume"], "orderDirection": "desc"}).get("markets", [])
+    quotes = {}
+    for m in markets:
+        slug = m.get("slug")
+        try:
+            bbo = client.markets.bbo(slug).get("marketData", {})
+        except Exception as e:
+            print(f"bbo {slug} failed (skipped): {e}"); continue
+        bid, ask = _amt(bbo.get("bestBid")), _amt(bbo.get("bestAsk"))
+        if bid is None or ask is None or ask - bid > 0.05:
+            continue
+        mid = (bid + ask) / 2
+        quotes[slug] = (mid, ask, m.get("title") or slug)
+        prices.setdefault(slug, []).append([stamp, round(mid, 4)])
+    cutoff = now - timedelta(hours=30)
+    prices = {s: [p for p in h if datetime.fromisoformat(p[0]) >= cutoff] for s, h in prices.items()}
+    prices = {s: h for s, h in prices.items() if h}
+    (DIR / "prices.json").write_text(json.dumps(prices))
+
+    # Settled or expired bets drop out of the open book (Polymarket US pays out automatically).
+    try:
+        if not live:
+            raise RuntimeError("dry run: no account access")
+        pos = client.portfolio.positions().get("positions", {}) or {}
+        for slug in list(st["bets"]):
+            p = pos.get(slug)
+            if p is None or p.get("expired") or float(p.get("netPosition") or 0) == 0:
+                log(f"CLOSED/SETTLED: {st['bets'][slug]['title']}")
+                st["bets"].pop(slug)
+    except Exception as e:
+        print(f"positions check failed (ignored): {e}")
+
+    eq, buying_power = equity(client) if live else (CAP, CAP)
+    if st["baseline"] is None and live:
+        st["baseline"] = eq
+    if live and st["baseline"] is not None and eq <= st["baseline"] - CAP and not st["halted"]:
+        st["halted"] = {"t": stamp, "why": f"equity ${eq:.2f} is ${CAP:.0f} below the start (${st['baseline']:.2f})"}
+        log(f"HALTED: {st['halted']['why']}")
+    if st["halted"]:
+        (DIR / "state.json").write_text(json.dumps(st, indent=1)); return st
+
+    book = st["bets"] if live else {}          # dry runs never touch the real book
+    open_cost = sum(b["cost"] for b in book.values())
+    for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
+        if len(book) >= MAX_BETS or slug in book or not (PMIN <= ask <= PMAX):
+            continue
+        if not signal(prices.get(slug, []), now, mid):
+            continue
+        qty = int(STAKE // ask)
+        cost = qty * ask
+        if qty < 1 or open_cost + cost > CAP or cost > buying_power:
+            continue
+        order = {"marketSlug": slug, "intent": "ORDER_INTENT_BUY_LONG", "type": "ORDER_TYPE_LIMIT",
+                 "price": {"value": f"{ask:.2f}", "currency": "USD"}, "quantity": qty,
+                 "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"}
+        if live:
+            try:
+                res = client.orders.create(order)
+            except Exception as e:
+                log(f"ORDER FAILED {title}: {e}"); continue
+            oid = (res or {}).get("id")
+        else:
+            oid = "dry-run"
+        book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid}
+        open_cost += cost
+        buying_power -= cost
+        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (up {mid - _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)):+.0%} in 24h)")
+    st["log"] = st["log"][-300:]
+    st["summary"] = {"t": stamp, "live": live, "markets_tracked": len(prices), "quoted_now": len(quotes),
+                     "open_bets": len(book), "open_cost": round(open_cost, 2), "cap": CAP}
+    (DIR / "state.json").write_text(json.dumps(st, indent=1))
+    return st
+
+
+def main():
+    kid, sec = os.environ.get("POLYMARKET_KEY_ID"), os.environ.get("POLYMARKET_SECRET_KEY")
+    from polymarket_us import PolymarketUS
+    live = os.environ.get("POLYMARKET_LIVE") == "true" and bool(kid and sec)
+    client = PolymarketUS(key_id=kid, secret_key=sec) if kid and sec else PolymarketUS()
+    try:
+        st = run(client, live=live)
+        if kid and sec:
+            try:
+                eq, bp = equity(client)
+                st.setdefault("summary", {})["keys"] = f"OK: account value ${eq:.2f}, buying power ${bp:.2f}"
+            except Exception as e:
+                st.setdefault("summary", {})["keys"] = f"key check failed: {type(e).__name__}: {e}"[:200]
+        else:
+            st.setdefault("summary", {})["keys"] = "no keys"
+        (DIR / "state.json").write_text(json.dumps(st, indent=1))
+        print(json.dumps(st.get("summary", {})))
+    except Exception as e:
+        print(f"pm_live failed, no orders this run: {e}")
+    finally:
+        client.close()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

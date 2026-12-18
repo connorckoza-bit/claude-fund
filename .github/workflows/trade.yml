@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
-      - run: pip install "alpaca-py>=0.40" "pytest>=8" "pmxt>=2.54"
+      - run: pip install "alpaca-py>=0.40" "pytest>=8" "pmxt>=2.54" "polymarket-us>=2.4"
       - run: python -m pytest -q          # never trade on broken code
       - id: trade
         name: Live account
@@ -35,6 +35,13 @@ jobs:
           ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
           ALPACA_PAPER: "true"
+      - name: Live Polymarket US bot ($10 cap; dry run unless POLYMARKET_LIVE is "true")
+        run: python -m fund.pm_live
+        continue-on-error: true
+        env:
+          POLYMARKET_KEY_ID: ${{ secrets.POLYMARKET_KEY_ID }}
+          POLYMARKET_SECRET_KEY: ${{ secrets.POLYMARKET_SECRET_KEY }}
+          POLYMARKET_LIVE: ${{ vars.POLYMARKET_LIVE }}
       - name: Save journal and dashboard
         run: |
           git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"

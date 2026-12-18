@@ -590,3 +590,63 @@ def test_momentum_variants_registered():
         assert v in PM.ACTIVE and PM.PROFILES[v]["pick"] == "momentum"
     assert PM.PROFILES["pm_momentum_strict"]["min_liq"] > 10_000
     assert PM.PROFILES["pm_momentum_fast"]["hmax"] <= 48
+
+
+class _FakePMUS:
+    """Minimal stand-in for the polymarket_us client."""
+    def __init__(self, quotes, balance=10.0):
+        self.quotes, self.orders_made, self.bal = quotes, [], balance
+        fake = self
+
+        class M:
+            def list(self, params): return {"markets": [{"slug": s, "title": s} for s in fake.quotes]}
+            def bbo(self, slug):
+                b, a = fake.quotes[slug]
+                return {"marketData": {"bestBid": {"value": str(b)}, "bestAsk": {"value": str(a)}}}
+
+        class O:
+            def create(self, o): fake.orders_made.append(o); return {"id": f"o{len(fake.orders_made)}"}
+
+        class A:
+            def balances(self): return {"balances": [{"currentBalance": fake.bal, "assetNotional": 0, "buyingPower": fake.bal}]}
+
+        class P:
+            def positions(self): return {"positions": {o["marketSlug"]: {"netPosition": "1"} for o in fake.orders_made}}
+        self.markets, self.orders, self.account, self.portfolio = M(), O(), A(), P()
+
+
+def test_pm_live_caps_and_dry_run(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    t0 = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
+    slugs = [f"m{i}" for i in range(8)]
+    c = _FakePMUS({s: (0.40, 0.42) for s in slugs})
+    L.run(c, t0 - timedelta(hours=24), live=True)                  # history: YES at 0.41
+    L.run(c, t0 - timedelta(hours=1), live=True)
+    assert c.orders_made == []                                      # no 24h history yet: no bets
+    c.quotes = {s: (0.50, 0.52) for s in slugs}                     # +10 points in a day, rising
+    st = L.run(c, t0, live=True)
+    assert len(c.orders_made) == L.MAX_BETS and all(o["tif"] == "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL" for o in c.orders_made)
+    assert sum(b["cost"] for b in st["bets"].values()) <= L.CAP and all(b["cost"] <= L.STAKE for b in st["bets"].values())
+    assert all(o["intent"] == "ORDER_INTENT_BUY_LONG" for o in c.orders_made)
+    # dry run: same signal, zero orders
+    monkeypatch.setattr(L, "DIR", tmp_path / "dry")
+    d = _FakePMUS({s: (0.40, 0.42) for s in slugs})
+    L.run(d, t0 - timedelta(hours=24)); L.run(d, t0 - timedelta(hours=1))
+    d.quotes = {s: (0.50, 0.52) for s in slugs}
+    st = L.run(d, t0)
+    assert d.orders_made == [] and any("DRY RUN" in e["why"] for e in st["log"])
+
+
+def test_pm_live_loss_stop_is_sticky(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    c = _FakePMUS({"m": (0.40, 0.42)}, balance=10.0)
+    L.run(c, datetime(2026, 12, 20, tzinfo=timezone.utc), live=True)
+    c.bal = 0.0
+    st = L.run(c, datetime(2026, 12, 21, tzinfo=timezone.utc), live=True)
+    assert st["halted"]
+    c.bal = 50.0
+    assert L.run(c, datetime(2026, 12, 22, tzinfo=timezone.utc), live=True)["halted"]
