@@ -32,6 +32,15 @@ st.markdown("## Claude Fund")
 account = st.segmented_control("Account", ["Real money", "Paper mirror", "Tournament"], default="Real money",
                                label_visibility="collapsed") or "Real money"
 
+DESCRIPTIONS = {
+    "trend_etf": "Trend-following ETF rotation: the 2 strongest of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ above their 200-day average, otherwise T-bills.",
+    "aggressive": "Aggressive momentum: the 3 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by recent insider cluster buying. Moves to T-bills when SPY falls below its 200-day average.",
+    "aggressive_5": "Momentum, top 5: the 5 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by insider cluster buying, half to T-bills in very volatile markets, all to T-bills when SPY is below its 200-day average.",
+    "concentrated": "Concentrated momentum: the single strongest large-cap stock or sector ETF.",
+    "lev_rotation": "3x ETF rotation: the strongest of TQQQ, SOXL, UPRO, TECL, FAS, TNA while SPY is above its 200-day average.",
+    "hourly_scalper": "Ghost: buys the 3 biggest gainers of the day and sells everything at the next hourly check. Never holds overnight.",
+    "lev_trend": "Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200-day average, otherwise T-bills.",
+}
 NAMES = {"trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
          "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation", "hourly_scalper": "Hourly scalper (max 1h hold)"}
 if account == "Tournament":
@@ -50,17 +59,34 @@ if account == "Tournament":
                                 "Return": f"{r['return']:+.1%}", "Worst drop": f"{r['worst_drop']:.1%}", "Trades": r["trades"],
                                 "Holding": ", ".join(r["holding"])} for i, r in enumerate(lb["rows"])]),
                  hide_index=True, use_container_width=True)
-    hist = [{"t": p["t"], "Strategy": NAMES.get(n, n), "value": p["value"]} for n, b in books.items() for p in b.get("history", [])]
-    if len({h["t"] for h in hist}) >= 2:
-        df = pd.DataFrame(hist); df["t"] = pd.to_datetime(df["t"]).dt.tz_convert("America/New_York")
-        palette = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2"]
-        order = [NAMES.get(r["strategy"], r["strategy"]) for r in lb["rows"]]
-        ch = alt.Chart(df).mark_line(strokeWidth=2).encode(
-            x=alt.X("t:T", title=None, axis=alt.Axis(format="%b %d", grid=False)),
-            y=alt.Y("value:Q", title=None, scale=alt.Scale(zero=False), axis=alt.Axis(format="$,.0f", gridColor="#ececec")),
-            color=alt.Color("Strategy:N", scale=alt.Scale(domain=sorted(NAMES.values()), range=palette), legend=alt.Legend(orient="bottom", title=None)),
-            tooltip=["Strategy", alt.Tooltip("t:T", format="%b %d %I:%M %p", title="Time"), alt.Tooltip("value:Q", format="$,.2f", title="Value")])
-        st.altair_chart(ch.properties(height=280), use_container_width=True)
+    for i, r in enumerate(lb["rows"]):
+        b = books.get(r["strategy"], {})
+        with st.container(border=True):
+            tag = " · ghost, never promoted" if b.get("ghost") else (" · running on the paper account" if prom.get("paper_strategy") == r["strategy"] else "")
+            st.markdown(f"##### #{i + 1} {NAMES.get(r['strategy'], r['strategy'])}{tag}")
+            st.caption(DESCRIPTIONS.get(r["strategy"], ""))
+            m1, m2, m3, m4 = st.columns(4)
+            m1.metric("Value", f"${r['value']:,.2f}")
+            m2.metric("Return", f"{r['return']:+.1%}")
+            m3.metric("Worst drop", f"{r['worst_drop']:.1%}")
+            m4.metric("Trades", r["trades"])
+            st.markdown(f"**Holding now:** {', '.join(r['holding']) or 'cash'}")
+            h = b.get("history", [])
+            if len(h) >= 2:
+                df = pd.DataFrame(h); df["t"] = pd.to_datetime(df["t"]).dt.tz_convert("America/New_York")
+                ch = alt.Chart(df).mark_line(color=BLUE, strokeWidth=2).encode(
+                    x=alt.X("t:T", title=None, axis=alt.Axis(format="%b %d", grid=False)),
+                    y=alt.Y("value:Q", title=None, scale=alt.Scale(zero=False), axis=alt.Axis(format="$,.0f", gridColor="#ececec")),
+                    tooltip=[alt.Tooltip("t:T", format="%b %d %I:%M %p", title="Time"), alt.Tooltip("value:Q", format="$,.2f", title="Value")])
+                st.altair_chart(ch.properties(height=160), use_container_width=True)
+            log = b.get("log", [])
+            if log:
+                st.dataframe(pd.DataFrame([{"When (ET)": pd.Timestamp(e["t"]).tz_convert("America/New_York").strftime("%b %d %I:%M %p"),
+                                            "Sold": ", ".join(e["sold"]) or "—", "Bought": ", ".join(e["bought"]) or "—",
+                                            "Value": f"${e['value']:,.2f}", "Why": e["why"]} for e in reversed(log[-30:])]),
+                             hide_index=True, use_container_width=True)
+            else:
+                st.caption("No trades yet.")
     st.stop()
 acct = "live" if account == "Real money" else "paper"
 
@@ -148,13 +174,5 @@ if news.get("items"):
     for h in news["items"][:6]:
         st.markdown(f"- [{h['title']}]({h['link']})")
 
-DESCRIPTIONS = {
-    "trend_etf": "Trend-following ETF rotation: the 2 strongest of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ above their 200-day average, otherwise T-bills.",
-    "aggressive": "Aggressive momentum: the 3 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by recent insider cluster buying. Moves to T-bills when SPY falls below its 200-day average.",
-    "aggressive_5": "Momentum, top 5: the 5 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by insider cluster buying, half to T-bills in very volatile markets, all to T-bills when SPY is below its 200-day average.",
-    "concentrated": "Concentrated momentum: the single strongest large-cap stock or sector ETF.",
-    "lev_rotation": "3x ETF rotation: the strongest of TQQQ, SOXL, UPRO, TECL, FAS, TNA while SPY is above its 200-day average.",
-    "lev_trend": "Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200-day average, otherwise T-bills.",
-}
 strat = next((e["strategy"] for e in reversed(journal) if e.get("strategy")), "aggressive_5" if acct == "paper" else "trend_etf")
 st.caption(f"Strategy: {DESCRIPTIONS.get(strat, strat)} Not investment advice; losses are possible.")

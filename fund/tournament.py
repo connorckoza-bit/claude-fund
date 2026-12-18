@@ -10,8 +10,19 @@ COST = 0.0005
 START = 100.0
 
 
+def _log(b, now, sold, bought, value, why):
+    b.setdefault("log", []).append({"t": now, "sold": sorted(sold), "bought": sorted(bought),
+                                    "value": round(value, 2), "why": why})
+    b["log"] = b["log"][-500:]
+
+
 def step(closes: dict, books: dict, now: str, signals=None) -> dict:
     """Mark every book to the latest prices, then rebalance any whose target set changed."""
+    for b in books.values():   # backfill logs for books created before per-bot logs existed
+        if "log" not in b and b.get("last_trade"):
+            lt = b["last_trade"]
+            b["log"] = [{"t": lt["t"], "sold": [], "bought": sorted(lt["into"]), "value": b.get("value", START),
+                         "why": "; ".join(f"{k}: {v}" for k, v in lt.get("why", {}).items())}]
     last = {s: px[-1] for s, px in closes.items() if px}
     last["CASH"] = 1.0
     from datetime import datetime as _dt
@@ -25,6 +36,7 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
         value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
         if b["shares"]:                       # strict rule: close everything every run
             value -= value * COST
+            _log(b, now, b["shares"], [], value, "1-hour rule: closing all positions")
             b["shares"], b["cash"] = {}, value
             b["trades"] += 1
         if hour_et < g["last_entry_hour_et"]:  # no new positions in the last hour (nothing held overnight)
@@ -36,6 +48,7 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
                 b["cash"] = value - sum(q * last[s] for s, q in b["shares"].items())
                 b["trades"] += 1
                 b["last_trade"] = {"t": now, "into": weights, "why": reasons}
+                _log(b, now, [], weights, value, "; ".join(f"{k}: {v}" for k, v in reasons.items() if k in weights))
         b["value"] = round(value, 2)
         b["history"] = (b["history"] + [{"t": now, "value": round(value, 2)}])[-3000:]
     for name, fn in strategy.STRATEGIES.items():
@@ -50,6 +63,8 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
             b["cash"] = value - sum(q * last[s] for s, q in b["shares"].items())
             b["trades"] += 1
             b["last_trade"] = {"t": now, "into": weights, "why": {s: reasons.get(s, "") for s in weights}}
+            _log(b, now, set(current) - set(weights), set(weights) - set(current), value,
+                 "; ".join(f"{k}: {reasons.get(k, '')}" for k in weights))
         b["value"] = round(value, 2)
         b["history"] = (b["history"] + [{"t": now, "value": round(value, 2)}])[-3000:]
     return books
