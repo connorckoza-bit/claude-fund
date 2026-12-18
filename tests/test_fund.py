@@ -447,3 +447,15 @@ def test_polymarket_api_down_is_harmless():
         raise OSError("down")
     b = PM.step({"started": "x"}, "2026-12-18T15:00:00+00:00", get)
     assert b["value"] == 100.0
+
+
+def test_polymarket_profiles_pick_differently():
+    from fund import polymarket as PM
+    m = {"id": "9", "question": "Q?", "endDate": "2026-12-19T20:00:00Z", "outcomes": '["Yes", "No"]',
+         "outcomePrices": '["0.97", "0.03"]', "liquidityNum": 50000, "volume24hr": 5, "oneDayPriceChange": 0.0}
+    assert PM._candidates(m, PM.PROFILES["pm_sure_thing"]) == [("Yes", 0.97)]
+    assert PM._candidates(m, PM.PROFILES["polymarket"]) == []
+    m2 = dict(m, outcomePrices='["0.60", "0.40"]', oneDayPriceChange=-0.08)
+    assert PM._candidates(m2, PM.PROFILES["pm_momentum"]) == [("No", 0.40)]
+    m3 = dict(m, outcomePrices='["0.80", "0.20"]')
+    assert PM._candidates(m3, PM.PROFILES["pm_underdog"]) == [("No", 0.20)]

@@ -1,4 +1,4 @@
-"""Polymarket ghost bot (fake money, no real bets). Strategy: back strong favorites (80-95%) in liquid
+"""Polymarket ghost bots (fake money, no real bets). Original strategy: back strong favorites (80-95%) in liquid
 markets that resolve within 1-7 days, betting that favorites win slightly more often than their price says.
 Each bet is 10% of the bankroll; at most 8 open bets. Prices come from Polymarket's public Gamma API."""
 import json
@@ -6,8 +6,15 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 API = "https://gamma-api.polymarket.com"
-START, STAKE, MAX_BETS, ENTRY_COST = 100.0, 0.10, 8, 0.01
-PMIN, PMAX, MIN_LIQ = 0.80, 0.95, 10_000
+START, ENTRY_COST, MIN_LIQ = 100.0, 0.01, 10_000
+
+# Each Polymarket bot is a profile: which outcomes it backs, in which time window, and how big.
+PROFILES = {
+    "polymarket":      {"pmin": 0.80, "pmax": 0.95, "hmin": 24, "hmax": 24 * 7, "stake": 0.10, "max_bets": 8, "pick": "price_band"},
+    "pm_sure_thing":   {"pmin": 0.95, "pmax": 0.99, "hmin": 2, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "price_band"},
+    "pm_underdog":     {"pmin": 0.10, "pmax": 0.30, "hmin": 24, "hmax": 24 * 7, "stake": 0.05, "max_bets": 15, "pick": "price_band"},
+    "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05},
+}
 
 
 def _get(path):
@@ -26,7 +33,22 @@ def _log(b, now, text, value):
     b["log"] = b["log"][-500:]
 
 
-def step(b: dict, now: str, get=_get) -> dict:
+def _candidates(m, P):
+    """Return [(outcome, price)] this profile would back in market m."""
+    prices = _prices(m)
+    if P["pick"] == "momentum":
+        outs = list(prices)
+        chg = float(m.get("oneDayPriceChange") or 0)
+        if len(outs) != 2 or abs(chg) < P["move"]:
+            return []
+        side = outs[0] if chg > 0 else outs[1]          # follow the 24h move
+        return [(side, prices[side])] if P["pmin"] <= prices[side] <= P["pmax"] else []
+    return [(o, p) for o, p in prices.items() if P["pmin"] <= p <= P["pmax"]]
+
+
+def step(b: dict, now: str, get=_get, profile: str = "polymarket") -> dict:
+    P = PROFILES[profile]
+    STAKE, MAX_BETS = P["stake"], P["max_bets"]
     b.setdefault("bets", {}); b.setdefault("cash", START); b.setdefault("history", []); b.setdefault("trades", 0)
     b["ghost"], b["shares"] = True, {}
     t_now = datetime.fromisoformat(now)
@@ -64,12 +86,12 @@ def step(b: dict, now: str, get=_get) -> dict:
                 end = datetime.fromisoformat(m["endDate"].replace("Z", "+00:00"))
             except (KeyError, ValueError, AttributeError):
                 continue
-            if mid in b["bets"] or not (t_now + timedelta(hours=24) <= end <= t_now + timedelta(days=7)):
+            if mid in b["bets"] or not (t_now + timedelta(hours=P["hmin"]) <= end <= t_now + timedelta(hours=P["hmax"])):
                 continue
             if float(m.get("liquidityNum") or 0) < MIN_LIQ:
                 continue
-            for outcome, p in _prices(m).items():
-                if PMIN <= p <= PMAX:
+            for outcome, p in _candidates(m, P):
+                if True:
                     cands.append((float(m.get("volume24hr") or 0), mid, outcome, p, m.get("question", "")))
         for _, mid, outcome, p, q in sorted(cands, reverse=True):
             if len(b["bets"]) >= MAX_BETS:
@@ -82,6 +104,8 @@ def step(b: dict, now: str, get=_get) -> dict:
                               "shares": stake * (1 - ENTRY_COST) / p, "t": now}
             b["trades"] += 1
             _log(b, now, f"BET ${stake:.2f} on '{outcome}' at {p:.0%}: {q[:120]}", value)
+            if P["pick"] == "momentum":
+                b["log"][-1]["why"] += " (following its 24h price move)"
     value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
     b["value"] = round(value, 2)
     b["holding_text"] = [f"{x['outcome']} @ {x['price']:.0%}: {x['q'][:60]}" for x in b["bets"].values()]

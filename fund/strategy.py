@@ -258,3 +258,6 @@ def qqq_hold(closes, held=(), signals=None):
 aggressive_5 = STRATEGIES["aggressive_5"]
 STRATEGIES.update({"core_satellite": core_satellite, "dual_momentum": dual_momentum, "all_weather": all_weather, "qqq_hold": qqq_hold})
 TOURNAMENT += ["core_satellite", "dual_momentum", "all_weather", "qqq_hold"]
+# Trimmed Dec 18: cut the bots with little chance of winning (weak backtests or extreme drawdowns)
+CUT = {"trend_etf", "all_weather", "dual_momentum", "low_vol_defensive", "lev_rotation_free"}
+TOURNAMENT = [s for s in TOURNAMENT if s not in CUT]

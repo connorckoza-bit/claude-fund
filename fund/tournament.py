@@ -31,8 +31,10 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
         hour_et = _dt.fromisoformat(now).astimezone(ZoneInfo("America/New_York")).hour
     except ValueError:
         hour_et = 12
-    for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS and k != "polymarket"]:
-        books.pop(name)   # retired bots are dropped
+    for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS
+                 and not k.startswith(("polymarket", "pm_")) and not books[k].get("eliminated")]:
+        books[name]["eliminated"] = {"t": now, "why": "cut by Claude: unlikely to win"}
+        books[name]["shares"] = {}
     for gname, prof in strategy.GHOSTS.items():
         if books.get(gname, {}).get("eliminated"):
             continue
@@ -134,7 +136,7 @@ MIN_LEAD = 0.03        # leader must beat the current paper strategy by 3 points
 
 ELIM_MIN_DAYS = 20       # a bot gets 20 trading days before it can be cut
 ELIM_GAP = 0.05          # cut if last place AND more than 5 points behind the Nasdaq benchmark
-PROTECTED = {"qqq_hold"} # the benchmark is never cut
+PROTECTED = {"qqq_hold", "day_trader", "polymarket"}  # benchmark + Connor's picks are never auto-cut
 
 
 def eliminate(books: dict, now: str, protect=()) -> str | None:
@@ -178,9 +180,10 @@ def main():
     p = DIR / "books.json"
     books = json.loads(p.read_text()) if p.exists() else {}
     books = step(br.closes(C.ALLOWLIST), books, now)
-    if not books.get("polymarket", {}).get("eliminated"):
-        from . import polymarket
-        books["polymarket"] = polymarket.step(books.get("polymarket", {"started": now}), now)
+    from . import polymarket
+    for pm in polymarket.PROFILES:
+        if not books.get(pm, {}).get("eliminated"):
+            books[pm] = polymarket.step(books.get(pm, {"started": now}), now, profile=pm)
     p.write_text(json.dumps(books, indent=1))
     lb = leaderboard(books)
     prom_p = DIR / "promotion.json"
