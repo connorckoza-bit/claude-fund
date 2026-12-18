@@ -1,17 +1,17 @@
 {
-  "t": "2026-12-18T20:10:39+00:00",
+  "t": "2026-12-18T20:14:43+00:00",
   "rows": [
     {
       "strategy": "pm_momentum",
-      "value": 117.52,
-      "return": 0.17520000000000002,
+      "value": 117.32,
+      "return": 0.17320000000000002,
       "worst_drop": -0.008000000000000007,
       "trades": 10,
       "holding": [
         "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
         "No @ 62%: Will 4 Jensen Huang affairs be reported by December 31?",
         "No @ 80%: Will Bitcoin reach $52,500 in December?",
-        "No @ 58%: Will the price of Bitcoin be above $46,000 on December 20?",
+        "No @ 57%: Will the price of Bitcoin be above $46,000 on December 20?",
         "Yes @ 74%: Will OpenAI have the best AI model at the end of December 20",
         "No @ 58%: Will the average Ornn B300 rental price in December 2026 be ",
         "Texas Tech @ 50%: Spread: Miami (FL) (-7.5)",
@@ -22,20 +22,18 @@
     },
     {
       "strategy": "day_trader",
-      "value": 100.74,
-      "return": 0.007399999999999851,
+      "value": 100.65,
+      "return": 0.00649999999999995,
       "worst_drop": -0.00633224497872753,
-      "trades": 29,
-      "holding": [
-        "SMCI"
-      ],
+      "trades": 30,
+      "holding": [],
       "since": "2026-12-18T15:44:26+00:00",
       "eliminated": null
     },
     {
       "strategy": "polymarket",
-      "value": 100.62,
-      "return": 0.006199999999999983,
+      "value": 100.49,
+      "return": 0.004899999999999904,
       "worst_drop": -0.0073325406262385595,
       "trades": 8,
       "holding": [
@@ -46,15 +44,15 @@
         "No @ 92%: Will Bitcoin dip to $42,000 December 14-20?",
         "Yes @ 86%: Will FC Barcelona win on 2026-12-19?",
         "Yes @ 90%: Will the price of Bitcoin be above $44,000 on December 20?",
-        "Yes @ 91%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
+        "Yes @ 90%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
       ],
       "since": "2026-12-18T17:03:57+00:00",
       "eliminated": null
     },
     {
       "strategy": "sector_rotation",
-      "value": 100.5,
-      "return": 0.004999999999999893,
+      "value": 100.45,
+      "return": 0.0044999999999999485,
       "worst_drop": -0.0038775104394511706,
       "trades": 1,
       "holding": [
@@ -67,8 +65,8 @@
     },
     {
       "strategy": "dip_buyer",
-      "value": 100.47,
-      "return": 0.0046999999999999265,
+      "value": 100.44,
+      "return": 0.0043999999999999595,
       "worst_drop": -0.003383084577114448,
       "trades": 2,
       "holding": [
@@ -82,8 +80,8 @@
     },
     {
       "strategy": "qqq_hold",
-      "value": 100.33,
-      "return": 0.0033000000000000806,
+      "value": 100.29,
+      "return": 0.0029000000000001247,
       "worst_drop": -0.003988035892322994,
       "trades": 1,
       "holding": [
@@ -120,8 +118,8 @@
     },
     {
       "strategy": "regime_switcher",
-      "value": 100.04,
-      "return": 0.00039999999999995595,
+      "value": 100.01,
+      "return": 9.999999999998899e-05,
       "worst_drop": -0.0004999999999999449,
       "trades": 1,
       "holding": [
@@ -131,25 +129,6 @@
         "XLRE"
       ],
       "since": "2026-12-18T19:21:49+00:00",
-      "eliminated": null
-    },
-    {
-      "strategy": "core_satellite",
-      "value": 100.02,
-      "return": 0.00019999999999997797,
-      "worst_drop": -0.003495455907320477,
-      "trades": 2,
-      "holding": [
-        "GE",
-        "MA",
-        "PANW",
-        "PG",
-        "QQQ",
-        "SGOV",
-        "SPY",
-        "V"
-      ],
-      "since": "2026-12-18T16:33:50+00:00",
       "eliminated": null
     },
     {
@@ -164,6 +143,25 @@
         "t": "2026-12-18T17:56:20+00:00",
         "why": "cut by Claude: unlikely to win"
       }
+    },
+    {
+      "strategy": "core_satellite",
+      "value": 99.99,
+      "return": -0.00010000000000010001,
+      "worst_drop": -0.003495455907320477,
+      "trades": 2,
+      "holding": [
+        "GE",
+        "MA",
+        "PANW",
+        "PG",
+        "QQQ",
+        "SGOV",
+        "SPY",
+        "V"
+      ],
+      "since": "2026-12-18T16:33:50+00:00",
+      "eliminated": null
     },
     {
       "strategy": "lev_rotation_free",
@@ -193,9 +191,9 @@
     },
     {
       "strategy": "aggressive_5",
-      "value": 99.65,
-      "return": -0.0034999999999999476,
-      "worst_drop": -0.0037000000000000366,
+      "value": 99.62,
+      "return": -0.0037999999999999146,
+      "worst_drop": -0.0037999999999999146,
       "trades": 2,
       "holding": [
         "GE",
@@ -210,8 +208,8 @@
     },
     {
       "strategy": "pm_sure_thing",
-      "value": 99.57,
-      "return": -0.0043000000000000815,
+      "value": 99.54,
+      "return": -0.0045999999999999375,
       "worst_drop": -0.010800000000000032,
       "trades": 8,
       "holding": [
@@ -222,15 +220,15 @@
         "No @ 98%: Will the price of Bitcoin be above $48,000 on December 19?",
         "No @ 99%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw",
         "No @ 98%: Will Ethereum reach $1,600 on December 18?",
-        "No @ 95%: Will the price of Bitcoin be above $48,000 on December 20?"
+        "No @ 96%: Will the price of Bitcoin be above $48,000 on December 20?"
       ],
       "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
     },
     {
       "strategy": "breakout",
-      "value": 98.99,
-      "return": -0.010099999999999998,
+      "value": 98.96,
+      "return": -0.010400000000000076,
       "worst_drop": -0.011900000000000022,
       "trades": 1,
       "holding": [
@@ -248,18 +246,19 @@
       "return": -0.01090000000000002,
       "worst_drop": -0.016599999999999948,
       "trades": 143,
-      "holding": [
-        "MARA"
-      ],
+      "holding": [],
       "since": "2026-12-18T16:23:05+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-18T20:14:43+00:00",
+        "why": "cut by Connor: heavy trading lost money to costs (143 trades, -1.1% on day 1)"
+      }
     },
     {
       "strategy": "pm_underdog",
-      "value": 93.62,
-      "return": -0.06379999999999997,
+      "value": 94.57,
+      "return": -0.054300000000000015,
       "worst_drop": -0.06379999999999997,
-      "trades": 20,
+      "trades": 21,
       "holding": [
         "Yes @ 14%: Will Bitcoin reach $48,000 December 14-20?",
         "Texas Tech @ 28%: Texas Tech vs. Miami (FL)",
@@ -272,17 +271,18 @@
         "No @ 10%: Will the price of Bitcoin be above $44,000 on December 20?",
         "No @ 14%: Will FC Barcelona win on 2026-12-19?",
         "Valentina Mediorreal Arias @ 2%: W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Ar",
-        "Yes @ 17%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw",
-        "Yes @ 10%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be at l",
-        "Eduardo Ribeiro @ 14%: Blumenau: Oriol Roca Batalla vs Eduardo Ribeiro"
+        "Yes @ 16%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw",
+        "Yes @ 11%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be at l",
+        "Eduardo Ribeiro @ 16%: Blumenau: Oriol Roca Batalla vs Eduardo Ribeiro",
+        "No @ 10%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
       ],
       "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
     },
     {
       "strategy": "pm_objective",
-      "value": 83.28,
-      "return": -0.16720000000000002,
+      "value": 83.45,
+      "return": -0.16549999999999998,
       "worst_drop": -0.16720000000000002,
       "trades": 5,
       "holding": [
@@ -290,7 +290,7 @@
         "Yes @ 9%: Will Bitcoin reach $47,000 on December 18?",
         "Yes @ 12%: Will Ethereum reach $1,600 December 14-20?",
         "Yes @ 62%: Will Bitcoin reach $46,000 on December 18?",
-        "Yes @ 34%: Will the price of Bitcoin be above $46,000 on December 19?"
+        "Yes @ 35%: Will the price of Bitcoin be above $46,000 on December 19?"
       ],
       "since": "2026-12-18T18:35:41+00:00",
       "eliminated": null
