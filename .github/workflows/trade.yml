@@ -41,7 +41,7 @@ jobs:
         env:
           POLYMARKET_KEY_ID: ${{ secrets.POLYMARKET_KEY_ID }}
           POLYMARKET_SECRET_KEY: ${{ secrets.POLYMARKET_SECRET_KEY }}
-          POLYMARKET_LIVE: ${{ vars.POLYMARKET_LIVE }}
+          POLYMARKET_LIVE: ${{ vars.POLYMARKET_LIVE || secrets.POLYMARKET_LIVE }}
       - name: Save journal and dashboard
         run: |
           git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"

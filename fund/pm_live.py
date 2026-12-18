@@ -138,7 +138,9 @@ def run(client, now=None, live=False):
 def main():
     kid, sec = os.environ.get("POLYMARKET_KEY_ID"), os.environ.get("POLYMARKET_SECRET_KEY")
     from polymarket_us import PolymarketUS
-    live = os.environ.get("POLYMARKET_LIVE") == "true" and bool(kid and sec)
+    flag = (os.environ.get("POLYMARKET_LIVE") or "").strip().strip('"').lower()
+    live = flag in ("true", "yes", "1", "on") and bool(kid and sec)
+    print(f"live switch: {'seen' if flag else 'not set'}{' (' + str(len(flag)) + ' chars)' if flag else ''}; live={live}")
     client = PolymarketUS(key_id=kid, secret_key=sec) if kid and sec else PolymarketUS()
     try:
         st = run(client, live=live)
@@ -150,6 +152,7 @@ def main():
                 st.setdefault("summary", {})["keys"] = f"key check failed: {type(e).__name__}: {e}"[:200]
         else:
             st.setdefault("summary", {})["keys"] = "no keys"
+        st.setdefault("summary", {})["switch"] = "on" if live else ("set but not 'true'" if flag else "not set")
         (DIR / "state.json").write_text(json.dumps(st, indent=1))
         print(json.dumps(st.get("summary", {})))
     except Exception as e:
