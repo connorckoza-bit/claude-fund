@@ -1,6 +1,6 @@
 # Backtest results
 
-Generated 2026-12-18 15:47 UTC from Alpaca daily data since 2016-01-01 (first 260 days used as warm-up). 5 bps cost per trade side. $70 stop applied from a $100 start.
+Generated 2026-12-18 16:33 UTC from Alpaca daily data since 2016-01-01 (first 260 days used as warm-up). 5 bps cost per trade side. $70 stop applied from a $100 start.
 
 **Caveat:** the aggressive stock universe is today's large caps, so it has survivorship bias and overstates past returns. Insider and politician signals can't be backtested here and are excluded.
 
@@ -8,18 +8,22 @@ Generated 2026-12-18 15:47 UTC from Alpaca daily data since 2016-01-01 (first 26
 
 | Strategy | Yearly return | Worst drop | Return per unit of drop | $100 became | Lowest point | Hit $70 stop? | Switches |
 |---|---|---|---|---|---|---|---|
-| SPY buy & hold | +14.1% | -33.8% | 0.42 | $370 | $99 | no | 1 |
+| SPY buy & hold | +14.1% | -33.8% | 0.42 | $372 | $99 | no | 1 |
 | trend_etf | +5.7% | -32.9% | 0.17 | $173 | $87 | no | 427 |
 | aggressive | +27.0% | -40.3% | 0.67 | $1,071 | $96 | no | 363 |
 | lev_trend | +25.7% | -41.5% | 0.62 | $970 | $99 | no | 44 |
 | lev_rotation | +17.6% | -59.6% | 0.29 | $499 | $75 | no | 240 |
-| concentrated | +38.5% | -62.7% | 0.62 | $2,545 | $89 | no | 239 |
+| concentrated | +38.6% | -62.7% | 0.62 | $2,546 | $89 | no | 239 |
 | aggressive_5 | +24.5% | -29.6% | 0.83 | $877 | $97 | no | 476 |
-| dip_buyer | +19.0% | -45.8% | 0.41 | $561 | $99 | no | 1307 |
+| dip_buyer | +19.0% | -45.8% | 0.41 | $563 | $99 | no | 1307 |
 | low_vol_defensive | +6.6% | -21.6% | 0.31 | $189 | $100 | no | 449 |
-| sector_rotation | +10.1% | -33.5% | 0.30 | $261 | $83 | no | 506 |
-| breakout | +30.5% | -56.8% | 0.54 | $1,404 | $99 | no | 520 |
-| lev_rotation_free | +15.4% | -72.8% | 0.21 | $415 | $85 | no | 248 |
+| sector_rotation | +10.2% | -33.5% | 0.30 | $262 | $83 | no | 506 |
+| breakout | +30.5% | -56.8% | 0.54 | $1,406 | $99 | no | 520 |
+| lev_rotation_free | +15.4% | -72.8% | 0.21 | $416 | $85 | no | 248 |
+| core_satellite | +19.7% | -27.9% | 0.71 | $598 | $99 | no | 476 |
+| dual_momentum | +4.6% | -30.0% | 0.15 | $156 | $93 | no | 119 |
+| all_weather | +5.9% | -24.0% | 0.25 | $177 | $99 | no | 1 |
+| qqq_hold | +19.5% | -35.0% | 0.56 | $585 | $100 | no | 1 |
 | aggressive, no playbook rules | +26.8% | -40.6% | 0.66 | $1,053 | $96 | no | 363 |
 | aggressive + loser cut | +22.5% | -33.1% | 0.68 | $752 | $96 | no | 424 |
 
@@ -27,37 +31,45 @@ Generated 2026-12-18 15:47 UTC from Alpaca daily data since 2016-01-01 (first 26
 
 | Strategy | Yearly return | Worst drop | Return per unit of drop | $100 became | Lowest point | Hit $70 stop? | Switches |
 |---|---|---|---|---|---|---|---|
-| SPY buy & hold | +17.6% | -18.8% | 0.94 | $163 | $100 | no | 1 |
-| trend_etf | +10.2% | -19.5% | 0.53 | $134 | $100 | no | 139 |
-| aggressive | +28.4% | -40.3% | 0.70 | $213 | $96 | no | 117 |
+| SPY buy & hold | +17.8% | -18.8% | 0.95 | $164 | $100 | no | 1 |
+| trend_etf | +10.3% | -19.5% | 0.53 | $134 | $100 | no | 139 |
+| aggressive | +28.4% | -40.3% | 0.71 | $213 | $96 | no | 117 |
 | lev_trend | +20.5% | -30.6% | 0.67 | $176 | $100 | no | 10 |
 | lev_rotation | +41.6% | -59.4% | 0.70 | $287 | $82 | no | 85 |
 | concentrated | +24.9% | -50.5% | 0.49 | $196 | $100 | no | 83 |
 | aggressive_5 | +28.6% | -29.6% | 0.97 | $214 | $96 | no | 150 |
-| dip_buyer | +16.2% | -28.8% | 0.56 | $158 | $97 | no | 389 |
-| low_vol_defensive | +11.3% | -11.1% | 1.02 | $138 | $100 | no | 122 |
-| sector_rotation | +19.1% | -20.9% | 0.92 | $170 | $100 | no | 148 |
-| breakout | +36.5% | -41.4% | 0.88 | $257 | $93 | no | 168 |
+| dip_buyer | +16.4% | -28.8% | 0.57 | $158 | $97 | no | 389 |
+| low_vol_defensive | +11.5% | -11.1% | 1.03 | $139 | $100 | no | 122 |
+| sector_rotation | +19.3% | -20.9% | 0.92 | $170 | $100 | no | 148 |
+| breakout | +36.6% | -41.4% | 0.88 | $257 | $93 | no | 168 |
 | lev_rotation_free | +41.6% | -59.4% | 0.70 | $287 | $82 | no | 85 |
+| core_satellite | +22.6% | -18.7% | 1.21 | $186 | $100 | no | 150 |
+| dual_momentum | +7.3% | -23.9% | 0.30 | $124 | $100 | no | 41 |
+| all_weather | +8.2% | -7.0% | 1.17 | $127 | $100 | no | 1 |
+| qqq_hold | +20.2% | -22.8% | 0.89 | $175 | $100 | no | 1 |
 | aggressive, no playbook rules | +28.5% | -40.6% | 0.70 | $214 | $96 | no | 117 |
-| aggressive + loser cut | +16.2% | -33.1% | 0.49 | $158 | $96 | no | 147 |
+| aggressive + loser cut | +16.3% | -33.1% | 0.49 | $158 | $96 | no | 147 |
 
 ## Last 12 months
 
 | Strategy | Yearly return | Worst drop | Return per unit of drop | $100 became | Lowest point | Hit $70 stop? | Switches |
 |---|---|---|---|---|---|---|---|
-| SPY buy & hold | +6.4% | -11.6% | 0.55 | $107 | $92 | no | 1 |
-| trend_etf | -3.3% | -19.5% | -0.17 | $97 | $96 | no | 48 |
+| SPY buy & hold | +6.9% | -11.6% | 0.60 | $107 | $92 | no | 1 |
+| trend_etf | -3.2% | -19.5% | -0.16 | $97 | $96 | no | 48 |
 | aggressive | +9.8% | -40.3% | 0.24 | $110 | $94 | no | 51 |
 | lev_trend | -11.4% | -30.6% | -0.37 | $88 | $84 | no | 6 |
 | lev_rotation | +54.9% | -59.4% | 0.93 | $156 | $78 | no | 35 |
 | concentrated | +3.3% | -50.5% | 0.07 | $103 | $85 | no | 28 |
 | aggressive_5 | +18.0% | -29.6% | 0.61 | $118 | $95 | no | 60 |
-| dip_buyer | +0.5% | -23.3% | 0.02 | $101 | $87 | no | 115 |
-| low_vol_defensive | +6.7% | -11.1% | 0.60 | $107 | $98 | no | 33 |
-| sector_rotation | +24.6% | -6.0% | 4.12 | $125 | $100 | no | 50 |
-| breakout | +8.5% | -41.4% | 0.20 | $109 | $85 | no | 64 |
+| dip_buyer | +1.0% | -23.3% | 0.04 | $101 | $87 | no | 115 |
+| low_vol_defensive | +7.0% | -11.1% | 0.63 | $107 | $98 | no | 33 |
+| sector_rotation | +25.1% | -6.0% | 4.21 | $126 | $100 | no | 50 |
+| breakout | +8.7% | -41.4% | 0.21 | $109 | $85 | no | 64 |
 | lev_rotation_free | +54.9% | -59.4% | 0.93 | $156 | $78 | no | 35 |
+| core_satellite | +11.6% | -17.5% | 0.66 | $112 | $96 | no | 60 |
+| dual_momentum | +4.8% | -13.9% | 0.34 | $105 | $99 | no | 21 |
+| all_weather | +1.7% | -5.8% | 0.29 | $102 | $99 | no | 1 |
+| qqq_hold | +7.7% | -19.9% | 0.39 | $108 | $89 | no | 1 |
 | aggressive, no playbook rules | +9.9% | -40.6% | 0.24 | $110 | $94 | no | 51 |
 | aggressive + loser cut | -0.9% | -33.1% | -0.03 | $99 | $94 | no | 61 |
 
