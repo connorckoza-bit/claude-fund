@@ -33,13 +33,14 @@ account = st.segmented_control("Account", ["Real money", "Paper mirror", "Tourna
                                label_visibility="collapsed") or "Real money"
 
 NAMES = {"trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
-         "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation"}
+         "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation", "hourly_scalper": "Hourly scalper (max 1h hold)"}
 if account == "Tournament":
     lb = load("tournament", "leaderboard.json", {})
     prom = load("tournament", "promotion.json", {})
     books = load("tournament", "books.json", {})
     st.caption("Every strategy runs on its own fake $100, priced with real market data every hour. No real orders. "
-               "After 20 trading days the paper account switches to the leader if it is ahead by 3+ points.")
+               "After 20 trading days the paper account switches to the leader if it is ahead by 3+ points. "
+               "The hourly scalper sells everything at every hourly check and is never promoted.")
     if not lb.get("rows"):
         st.info("The tournament starts at the first market-hours run.")
         st.stop()
@@ -52,7 +53,7 @@ if account == "Tournament":
     hist = [{"t": p["t"], "Strategy": NAMES.get(n, n), "value": p["value"]} for n, b in books.items() for p in b.get("history", [])]
     if len({h["t"] for h in hist}) >= 2:
         df = pd.DataFrame(hist); df["t"] = pd.to_datetime(df["t"]).dt.tz_convert("America/New_York")
-        palette = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17"]
+        palette = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2"]
         order = [NAMES.get(r["strategy"], r["strategy"]) for r in lb["rows"]]
         ch = alt.Chart(df).mark_line(strokeWidth=2).encode(
             x=alt.X("t:T", title=None, axis=alt.Axis(format="%b %d", grid=False)),

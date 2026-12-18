@@ -297,7 +297,7 @@ def test_tournament_marks_and_rebalances():
     from fund import tournament as T
     d = aggr_closes()
     books = T.step(d, {}, "t0")
-    assert set(books) == set(strategy.STRATEGIES)
+    assert set(books) == set(strategy.STRATEGIES) | set(strategy.GHOSTS)
     a = books["aggressive"]
     assert abs(a["value"] - 100) < 0.2 and a["trades"] == 1 and set(a["shares"]) == {"NVDA", "AMD", "MU"}
     d2 = {s: px[:-1] + [px[-1] * 1.01] for s, px in d.items()}   # everything up 1%
@@ -318,3 +318,25 @@ def test_promotion_rules():
     assert T.promotion(short, "aggressive")["paper_strategy"] == "aggressive"
     close = {"aggressive": book([100] * 25), "lev_rotation": book([100] * 24 + [102])}
     assert T.promotion(close, "aggressive")["paper_strategy"] == "aggressive"
+
+
+def test_hourly_scalper_never_holds_past_next_run():
+    from fund import tournament as T
+    d = aggr_closes()
+    d["NVDA"] = d["NVDA"][:-1] + [d["NVDA"][-2] * 1.05]
+    b = T.step(d, {}, "2026-12-18T15:35:00+00:00")          # 10:35 ET: buys
+    g = b["hourly_scalper"]
+    assert "NVDA" in g["shares"]
+    b = T.step(d, b, "2026-12-18T16:35:00+00:00")           # next run: sells, rebuys fresh
+    assert b["hourly_scalper"]["trades"] == 3
+    b = T.step(d, b, "2026-12-18T20:35:00+00:00")           # 15:35 ET: last run, goes to cash
+    assert b["hourly_scalper"]["shares"] == {}
+
+
+def test_ghost_never_promoted():
+    from fund import tournament as T
+    def book(vals, ghost=False):
+        return {"cash": 0, "shares": {}, "trades": 1, "started": "x", "value": vals[-1], "ghost": ghost,
+                "history": [{"t": f"2027-01-{i + 1:02d}T15:00", "value": v} for i, v in enumerate(vals)]}
+    books = {"aggressive_5": book([100] * 25), "hourly_scalper": book([100] * 24 + [150], ghost=True)}
+    assert T.promotion(books, "aggressive_5")["paper_strategy"] == "aggressive_5"

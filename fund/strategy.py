@@ -135,3 +135,21 @@ STRATEGIES = {"trend_etf": trend_etf, "aggressive": aggressive, "lev_trend": lev
 
 def target_weights(closes, held=(), signals=None, name=None):
     return STRATEGIES[name or C.STRATEGY](closes, held, signals)
+
+
+def hourly_scalper(closes, held=(), signals=None):
+    """Ghost-only. Buys today's 3 strongest gainers in the stock universe and must sell them by
+    the next hourly run, so nothing is held longer than about an hour, and never overnight."""
+    moves = []
+    for sym in C.AGGR_UNIVERSE:
+        px = closes.get(sym) or []
+        if len(px) >= 2 and px[-1] > px[-2]:
+            moves.append((px[-1] / px[-2] - 1, sym))
+    picks = [s for _, s in sorted(moves, reverse=True)[:3]]
+    if not picks:
+        return {"CASH": 1.0}, {"CASH": "nothing is up today"}
+    return {s: 1 / len(picks) for s in picks}, {s: f"up {m:+.1%} today" for m, s in sorted(moves, reverse=True)[:3]}
+
+
+# Ghost-only strategies run in the tournament but are never promoted to a real account.
+GHOSTS = {"hourly_scalper": {"fn": hourly_scalper, "max_hold_runs": 1, "last_entry_hour_et": 15}}

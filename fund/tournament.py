@@ -13,6 +13,31 @@ START = 100.0
 def step(closes: dict, books: dict, now: str, signals=None) -> dict:
     """Mark every book to the latest prices, then rebalance any whose target set changed."""
     last = {s: px[-1] for s, px in closes.items() if px}
+    last["CASH"] = 1.0
+    from datetime import datetime as _dt
+    from zoneinfo import ZoneInfo
+    try:
+        hour_et = _dt.fromisoformat(now).astimezone(ZoneInfo("America/New_York")).hour
+    except ValueError:
+        hour_et = 12
+    for name, g in strategy.GHOSTS.items():
+        b = books.setdefault(name, {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now, "ghost": True})
+        value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
+        if b["shares"]:                       # strict rule: close everything every run
+            value -= value * COST
+            b["shares"], b["cash"] = {}, value
+            b["trades"] += 1
+        if hour_et < g["last_entry_hour_et"]:  # no new positions in the last hour (nothing held overnight)
+            weights, reasons = g["fn"](closes, (), signals)
+            weights = {s: w for s, w in weights.items() if s != "CASH"}
+            if weights:
+                value -= value * COST * sum(weights.values())
+                b["shares"] = {s: w * value / last[s] for s, w in weights.items() if last.get(s)}
+                b["cash"] = value - sum(q * last[s] for s, q in b["shares"].items())
+                b["trades"] += 1
+                b["last_trade"] = {"t": now, "into": weights, "why": reasons}
+        b["value"] = round(value, 2)
+        b["history"] = (b["history"] + [{"t": now, "value": round(value, 2)}])[-3000:]
     for name, fn in strategy.STRATEGIES.items():
         b = books.setdefault(name, {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now})
         value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
@@ -48,7 +73,7 @@ MIN_LEAD = 0.03        # leader must beat the current paper strategy by 3 points
 
 def promotion(books: dict, current: str) -> dict:
     """Paper-only auto-promotion: after MIN_DAYS, switch paper to the leader if it leads by MIN_LEAD."""
-    lb = leaderboard(books)
+    lb = [r for r in leaderboard(books) if not books[r["strategy"]].get("ghost")]
     days = len({p["t"][:10] for p in books.get(current, {}).get("history", [])})
     cur = next((r for r in lb if r["strategy"] == current), None)
     lead = lb[0] if lb else None
