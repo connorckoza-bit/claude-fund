@@ -39,6 +39,7 @@ DESCRIPTIONS = {
     "concentrated": "Concentrated momentum: the single strongest large-cap stock or sector ETF.",
     "lev_rotation": "3x ETF rotation: the strongest of TQQQ, SOXL, UPRO, TECL, FAS, TNA while SPY is above its 200-day average.",
     "day_trader": "Ghost day trader: buys up to 3 volatile stocks (TSLA, COIN, MSTR, PLTR, SOXL...) that are up 1-8% today. Sells each at +3% profit, -1.5% stop, after ~3 hours, or at the close unless it's up 1%+ and worth holding overnight.",
+    "polymarket": "Ghost prediction-market bettor: backs strong favorites (priced 80-95%) in liquid Polymarket markets that resolve in 1-7 days, 10% of its bankroll per bet, up to 8 bets. Priced from real Polymarket odds; no real bets.",
     "mega_day_trader": "Ghost, maximum aggression: up to 6 of the hottest movers (up 2-20% today, incl. 3x ETFs and meme stocks), +2% target, -1% stop, out by the next check either way, re-buys the same names freely, all money in play. Trades every half hour and holds winners overnight when they're up 1%+.",
     "core_satellite": "70% always in the S&P 500 and Nasdaq, 30% in the momentum top-5 sleeve. The most realistic hands-off setup.",
     "dual_momentum": "Owns US or international stocks, whichever did better over 12 months, and switches to bonds when stocks lag T-bills. Trades a few times a year.",
@@ -52,7 +53,7 @@ DESCRIPTIONS = {
     "lev_trend": "Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200-day average, otherwise T-bills.",
 }
 NAMES = {"dip_buyer": "Dip buyer", "low_vol_defensive": "Defensive low-volatility", "sector_rotation": "Sector rotation",
-         "breakout": "Breakout hunter", "lev_rotation_free": "3x ETF rotation (no market filter)", "day_trader": "Day trader", "core_satellite": "Core + satellite", "dual_momentum": "Dual momentum",
+         "breakout": "Breakout hunter", "lev_rotation_free": "3x ETF rotation (no market filter)", "day_trader": "Day trader", "polymarket": "Polymarket favorites", "core_satellite": "Core + satellite", "dual_momentum": "Dual momentum",
          "all_weather": "All-weather", "qqq_hold": "Nasdaq buy & hold (benchmark)", "mega_day_trader": "Mega day trader",
          "trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
          "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation", "hourly_scalper": "Hourly scalper (max 1h hold)"}
@@ -84,7 +85,7 @@ if account == "Tournament":
             m2.metric("Return", f"{r['return']:+.1%}")
             m3.metric("Worst drop", f"{r['worst_drop']:.1%}")
             m4.metric("Trades", r["trades"])
-            st.markdown(f"**Holding now:** {', '.join(r['holding']) or 'cash'}")
+            st.markdown(f"**Holding now:** {'; '.join(r['holding']) or 'cash'}")
             h = b.get("history", [])
             if len(h) >= 2:
                 df = pd.DataFrame(h); df["t"] = pd.to_datetime(df["t"]).dt.tz_convert("America/New_York")

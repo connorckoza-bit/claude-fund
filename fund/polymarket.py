@@ -1,0 +1,89 @@
+"""Polymarket ghost bot (fake money, no real bets). Strategy: back strong favorites (80-95%) in liquid
+markets that resolve within 1-7 days, betting that favorites win slightly more often than their price says.
+Each bet is 10% of the bankroll; at most 8 open bets. Prices come from Polymarket's public Gamma API."""
+import json
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+API = "https://gamma-api.polymarket.com"
+START, STAKE, MAX_BETS, ENTRY_COST = 100.0, 0.10, 8, 0.01
+PMIN, PMAX, MIN_LIQ = 0.80, 0.95, 10_000
+
+
+def _get(path):
+    req = urllib.request.Request(API + path, headers={"User-Agent": "claude-fund-research"})
+    return json.loads(urllib.request.urlopen(req, timeout=20).read())
+
+
+def _prices(m):
+    outs = json.loads(m.get("outcomes") or "[]")
+    px = [float(x) for x in json.loads(m.get("outcomePrices") or "[]")]
+    return dict(zip(outs, px))
+
+
+def _log(b, now, text, value):
+    b.setdefault("log", []).append({"t": now, "sold": [], "bought": [], "value": round(value, 2), "why": text})
+    b["log"] = b["log"][-500:]
+
+
+def step(b: dict, now: str, get=_get) -> dict:
+    b.setdefault("bets", {}); b.setdefault("cash", START); b.setdefault("history", []); b.setdefault("trades", 0)
+    b["ghost"], b["shares"] = True, {}
+    t_now = datetime.fromisoformat(now)
+    # 1) mark open bets, settle resolved ones
+    for mid, bet in list(b["bets"].items()):
+        try:
+            m = get(f"/markets/{mid}")
+        except Exception:
+            continue
+        p = _prices(m).get(bet["outcome"], bet["price"])
+        bet["price"] = p
+        if m.get("closed"):
+            payout = bet["shares"] * (1.0 if p >= 0.99 else 0.0 if p <= 0.01 else p)
+            b["cash"] += payout
+            b["trades"] += 1
+            won = "WON" if p >= 0.99 else "LOST" if p <= 0.01 else "settled"
+            _log(b, now, f"{won}: {bet['q']} ({bet['outcome']}) paid ${payout:.2f} on ${bet['stake']:.2f}", 0)
+            del b["bets"][mid]
+    value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
+    # 2) place new bets
+    if len(b["bets"]) < MAX_BETS:
+        markets = []
+        for off in range(0, 500, 100):   # the API pages at 100
+            try:
+                page = get(f"/markets?active=true&closed=false&limit=100&offset={off}&order=volume24hr&ascending=false")
+            except Exception:
+                break
+            markets += page
+            if len(page) < 100:
+                break
+        cands = []
+        for m in markets:
+            mid = str(m.get("id"))
+            try:
+                end = datetime.fromisoformat(m["endDate"].replace("Z", "+00:00"))
+            except (KeyError, ValueError, AttributeError):
+                continue
+            if mid in b["bets"] or not (t_now + timedelta(hours=24) <= end <= t_now + timedelta(days=7)):
+                continue
+            if float(m.get("liquidityNum") or 0) < MIN_LIQ:
+                continue
+            for outcome, p in _prices(m).items():
+                if PMIN <= p <= PMAX:
+                    cands.append((float(m.get("volume24hr") or 0), mid, outcome, p, m.get("question", "")))
+        for _, mid, outcome, p, q in sorted(cands, reverse=True):
+            if len(b["bets"]) >= MAX_BETS:
+                break
+            stake = min(b["cash"], value * STAKE)
+            if stake < 1:
+                break
+            b["cash"] -= stake
+            b["bets"][mid] = {"q": q[:120], "outcome": outcome, "entry": p, "price": p, "stake": round(stake, 2),
+                              "shares": stake * (1 - ENTRY_COST) / p, "t": now}
+            b["trades"] += 1
+            _log(b, now, f"BET ${stake:.2f} on '{outcome}' at {p:.0%}: {q[:120]}", value)
+    value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
+    b["value"] = round(value, 2)
+    b["holding_text"] = [f"{x['outcome']} @ {x['price']:.0%}: {x['q'][:60]}" for x in b["bets"].values()]
+    b["history"] = (b["history"] + [{"t": now, "value": round(value, 2)}])[-3000:]
+    return b

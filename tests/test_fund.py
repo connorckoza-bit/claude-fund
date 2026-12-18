@@ -416,3 +416,31 @@ def test_elimination_cuts_worst_after_20_days_only():
     assert T.eliminate(young, "2027-01-02T15:00") is None
     close = {"qqq_hold": book([100] * 21 + [103]), "dip_buyer": book([100] * 21 + [99])}
     assert T.eliminate(close, "2027-01-22T15:00") is None           # within 5 points
+
+
+def test_polymarket_bets_and_settles():
+    from fund import polymarket as PM
+    end = "2026-12-21T00:00:00Z"
+    market = {"id": "1", "question": "Will X win?", "endDate": end, "outcomes": '["Yes", "No"]',
+              "outcomePrices": '["0.88", "0.12"]', "liquidityNum": 50000, "volume24hr": 1000, "closed": False}
+    state = {"closed": False}
+    def get(path):
+        if path.startswith("/markets?"):
+            return [] if state["closed"] else [market]
+        m = dict(market)
+        if state["closed"]:
+            m.update(closed=True, outcomePrices='["1", "0"]')
+        return m
+    b = PM.step({"started": "x"}, "2026-12-18T15:00:00+00:00", get)
+    assert "1" in b["bets"] and b["bets"]["1"]["outcome"] == "Yes" and b["trades"] == 1
+    state["closed"] = True
+    b = PM.step(b, "2026-12-19T15:00:00+00:00", get)
+    assert "1" not in b["bets"] and b["value"] > 100 and any("WON" in e["why"] for e in b["log"])
+
+
+def test_polymarket_api_down_is_harmless():
+    from fund import polymarket as PM
+    def get(path):
+        raise OSError("down")
+    b = PM.step({"started": "x"}, "2026-12-18T15:00:00+00:00", get)
+    assert b["value"] == 100.0

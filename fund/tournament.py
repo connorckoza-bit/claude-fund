@@ -31,7 +31,7 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
         hour_et = _dt.fromisoformat(now).astimezone(ZoneInfo("America/New_York")).hour
     except ValueError:
         hour_et = 12
-    for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS]:
+    for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS and k != "polymarket"]:
         books.pop(name)   # retired bots are dropped
     for gname, prof in strategy.GHOSTS.items():
         if books.get(gname, {}).get("eliminated"):
@@ -123,7 +123,7 @@ def leaderboard(books: dict) -> list[dict]:
         for p in h:
             peak = max(peak, p["value"]); dd = min(dd, p["value"] / peak - 1)
         rows.append({"strategy": name, "value": b.get("value", START), "return": b.get("value", START) / START - 1,
-                     "worst_drop": dd, "trades": b["trades"], "holding": sorted(b["shares"]), "since": b["started"],
+                     "worst_drop": dd, "trades": b["trades"], "holding": b.get("holding_text") or sorted(b["shares"]), "since": b.get("started", ""),
                      "eliminated": b.get("eliminated")})
     return sorted(rows, key=lambda r: r["value"], reverse=True)
 
@@ -178,6 +178,9 @@ def main():
     p = DIR / "books.json"
     books = json.loads(p.read_text()) if p.exists() else {}
     books = step(br.closes(C.ALLOWLIST), books, now)
+    if not books.get("polymarket", {}).get("eliminated"):
+        from . import polymarket
+        books["polymarket"] = polymarket.step(books.get("polymarket", {"started": now}), now)
     p.write_text(json.dumps(books, indent=1))
     lb = leaderboard(books)
     prom_p = DIR / "promotion.json"
