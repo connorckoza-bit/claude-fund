@@ -25,6 +25,10 @@
    {
     "t": "2026-12-18T15:44:26+00:00",
     "value": 99.9
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "value": 99.95
    }
   ],
   "trades": 2,
@@ -40,7 +44,7 @@
     "SGOV": "parking unused slots in T-bills"
    }
   },
-  "value": 99.9,
+  "value": 99.95,
   "log": [
    {
     "t": "2026-12-18T14:53:11+00:00",
@@ -87,6 +91,10 @@
    {
     "t": "2026-12-18T15:44:26+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "value": 99.95
    }
   ],
   "trades": 1,
@@ -124,6 +132,10 @@
    {
     "t": "2026-12-18T15:44:26+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "value": 100.72
    }
   ],
   "trades": 3,
@@ -132,17 +144,17 @@
   "pos": {
    "PLTR": {
     "entry": 204.0,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T15:44:26+00:00"
    },
    "TSLA": {
     "entry": 387.06,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T15:44:26+00:00"
    },
    "RIVN": {
     "entry": 12.175,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T15:44:26+00:00"
    }
   },
@@ -175,40 +187,41 @@
     "why": "RIVN: up +3.0% today, target +3% / stop -1.5%"
    }
   ],
-  "value": 99.95
+  "value": 100.72
  },
  "dip_buyer": {
   "cash": -1.4210854715202004e-14,
   "shares": {
-   "LLY": 0.01538260280719035,
-   "CRM": 0.1266071315472798,
-   "HD": 0.06020358992892423,
-   "BKNG": 0.13311137006825371,
-   "GE": 0.05972512697938453
+   "CRM": 0.12677206981583639,
+   "HD": 0.06027783972729007,
+   "LLY": 0.015357956783166123,
+   "SGOV": 0.3999469826476281
   },
   "history": [
    {
     "t": "2026-12-18T15:44:26+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "value": 100.28
    }
   ],
-  "trades": 1,
+  "trades": 2,
   "started": "2026-12-18T15:44:26+00:00",
   "last_trade": {
-   "t": "2026-12-18T15:44:26+00:00",
+   "t": "2026-12-18T16:11:35+00:00",
    "into": {
-    "LLY": 0.2,
     "CRM": 0.2,
     "HD": 0.2,
-    "BKNG": 0.2,
-    "GE": 0.2
+    "LLY": 0.2,
+    "SGOV": 0.4
    },
    "why": {
-    "LLY": "dip: down -5.5% in 5 days",
-    "CRM": "dip: down -4.1% in 5 days",
-    "HD": "dip: down -4.0% in 5 days",
-    "BKNG": "dip: down -3.4% in 5 days",
-    "GE": "dip: down -3.3% in 5 days"
+    "CRM": "holding until it recovers its 10-day avg (5d -3.9%)",
+    "HD": "holding until it recovers its 10-day avg (5d -3.8%)",
+    "LLY": "holding until it recovers its 10-day avg (5d -5.0%)",
+    "SGOV": "parking unused slots in T-bills"
    }
   },
   "log": [
@@ -224,9 +237,21 @@
     ],
     "value": 99.95,
     "why": "LLY: dip: down -5.5% in 5 days; CRM: dip: down -4.1% in 5 days; HD: dip: down -4.0% in 5 days; BKNG: dip: down -3.4% in 5 days; GE: dip: down -3.3% in 5 days"
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "sold": [
+     "BKNG",
+     "GE"
+    ],
+    "bought": [
+     "SGOV"
+    ],
+    "value": 100.28,
+    "why": "CRM: holding until it recovers its 10-day avg (5d -3.9%); HD: holding until it recovers its 10-day avg (5d -3.8%); LLY: holding until it recovers its 10-day avg (5d -5.0%); SGOV: parking unused slots in T-bills"
    }
   ],
-  "value": 99.95
+  "value": 100.28
  },
  "low_vol_defensive": {
   "cash": -1.4210854715202004e-14,
@@ -241,6 +266,10 @@
    {
     "t": "2026-12-18T15:44:26+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "value": 100.28
    }
   ],
   "trades": 1,
@@ -277,7 +306,7 @@
     "why": "TLT: low volatility: 11% a year; XLU: low volatility: 16% a year; DUK: low volatility: 17% a year; KO: low volatility: 18% a year; XLP: low volatility: 18% a year"
    }
   ],
-  "value": 99.95
+  "value": 100.28
  },
  "sector_rotation": {
   "cash": 1.4210854715202004e-14,
@@ -290,6 +319,10 @@
    {
     "t": "2026-12-18T15:44:26+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "value": 100.31
    }
   ],
   "trades": 1,
@@ -320,7 +353,7 @@
     "why": "XLC: sector 1-month +7.3%; XLRE: sector 1-month +2.2%; XLK: sector 1-month +1.4%"
    }
   ],
-  "value": 99.95
+  "value": 100.31
  },
  "breakout": {
   "cash": 0.0,
@@ -334,6 +367,10 @@
    {
     "t": "2026-12-18T15:44:26+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
+    "value": 99.96
    }
   ],
   "trades": 1,
@@ -367,7 +404,7 @@
     "why": "PANW: breakout: new 20-day high, 1-month +47.6%; PLTR: breakout: new 20-day high, 1-month +30.2%; SHOP: breakout: new 20-day high, 1-month +21.0%; AFRM: breakout: new 20-day high, 1-month +18.0%"
    }
   ],
-  "value": 99.95
+  "value": 99.96
  },
  "lev_rotation_free": {
   "cash": 0.0,
@@ -377,6 +414,10 @@
   "history": [
    {
     "t": "2026-12-18T15:44:26+00:00",
+    "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:11:35+00:00",
     "value": 99.95
    }
   ],
