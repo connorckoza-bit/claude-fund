@@ -40,11 +40,21 @@ def _price_at(hist, t, tol):
     return min(pts, key=lambda p: abs(datetime.fromisoformat(p[0]) - t))[1] if pts else None
 
 
+def _base(hist, now):
+    """Reference price for the move: ~24h ago if we have it, else ~12h ago (an 8-point move in half the time is a
+    stronger signal, and lets the bot start ~12 hours after it began recording)."""
+    for hrs, tol in ((24, timedelta(hours=3)), (12, timedelta(hours=2))):
+        p = _price_at(hist, now - timedelta(hours=hrs), tol)
+        if p is not None:
+            return p
+    return None
+
+
 def signal(hist, now, mid):
-    """True if YES moved up MOVE+ over ~24h and is still rising over ~1h."""
-    day = _price_at(hist, now - timedelta(hours=24), timedelta(hours=3))
+    """True if YES moved up MOVE+ over ~24h (or ~12h) and is still rising over ~1h."""
+    base = _base(hist, now)
     hour = _price_at(hist, now - timedelta(hours=1), timedelta(minutes=40))
-    return day is not None and hour is not None and mid - day >= MOVE and mid >= hour
+    return base is not None and hour is not None and mid - base >= MOVE and mid >= hour
 
 
 def equity(client):
@@ -127,7 +137,7 @@ def run(client, now=None, live=False):
         book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid}
         open_cost += cost
         buying_power -= cost
-        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (up {mid - _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)):+.0%} in 24h)")
+        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (up {mid - _base(prices[slug], now):+.0%} since ~{12 if _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)) is None else 24}h ago)")
     st["log"] = st["log"][-300:]
     st["summary"] = {"t": stamp, "live": live, "markets_tracked": len(prices), "quoted_now": len(quotes),
                      "open_bets": len(book), "open_cost": round(open_cost, 2), "cap": CAP}

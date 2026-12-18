@@ -662,3 +662,12 @@ def test_pm_live_respects_buying_power(tmp_path, monkeypatch):
     c.quotes = {k: (0.50, 0.52) for k in c.quotes}
     L.run(c, t0, live=True)
     assert sum(float(o["price"]["value"]) * o["quantity"] for o in c.orders_made) <= 5.0
+
+
+def test_pm_live_signal_uses_12h_when_no_24h_history():
+    from datetime import datetime, timedelta, timezone
+    from fund import pm_live as L
+    now = datetime(2026, 12, 19, 12, tzinfo=timezone.utc)
+    h = [[(now - timedelta(hours=12)).isoformat(), 0.40], [(now - timedelta(hours=1)).isoformat(), 0.47]]
+    assert L.signal(h, now, 0.49) and not L.signal(h, now, 0.46)
+    assert not L.signal(h[1:], now, 0.60)              # only 1h of history: no signal
