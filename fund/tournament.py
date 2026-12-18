@@ -213,20 +213,23 @@ def main():
         print("No keys; skipping tournament."); return 0
     from .broker import AlpacaBroker
     br = AlpacaBroker()
-    if not br.market_open() and not os.environ.get("TOURNAMENT_FORCE"):
-        print("Market closed; tournament not updated."); return 0
+    # Polymarket never closes: the Polymarket bots run on every call; the stock bots only while the market is open.
+    stocks = not os.environ.get("POLY_ONLY") and (br.market_open() or os.environ.get("TOURNAMENT_FORCE"))
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     DIR.mkdir(parents=True, exist_ok=True)
     p = DIR / "books.json"
     books = json.loads(p.read_text()) if p.exists() else {}
-    sig = {}
-    try:
-        sig["intraday"] = br.intraday(C.VOLATILE)
-    except Exception as e:
-        print(f"intraday bars failed (ignored): {e}")
-    from .signals import earnings_soon
-    sig["earnings"] = earnings_soon(set(C.VOLATILE))
-    books = step(br.closes(C.ALLOWLIST), books, now, sig)
+    if stocks:
+        sig = {}
+        try:
+            sig["intraday"] = br.intraday(C.VOLATILE)
+        except Exception as e:
+            print(f"intraday bars failed (ignored): {e}")
+        from .signals import earnings_soon
+        sig["earnings"] = earnings_soon(set(C.VOLATILE))
+        books = step(br.closes(C.ALLOWLIST), books, now, sig)
+    else:
+        print("Stock market closed (or Polymarket-only run): stock bots unchanged.")
     from . import polymarket, fairvalue
     polymarket.PROFILES["pm_objective"]["ctx"] = {"now": datetime.now(timezone.utc), "crypto": fairvalue.crypto_context(),
                                                   "sports": fairvalue.sports_context(), "kalshi": kalshi.kalshi_context()}

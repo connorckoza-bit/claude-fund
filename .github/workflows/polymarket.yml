@@ -1,0 +1,27 @@
+name: polymarket
+on:
+  schedule:
+    - cron: "5 0-12,21-23 * * 1-5"   # hourly when the stock workflow isn't running
+    - cron: "5 * * * 0,6"            # hourly all weekend
+  workflow_dispatch: {}
+concurrency: { group: trade, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install "alpaca-py>=0.40" "pmxt>=2.54"
+      - run: python -m fund.tournament
+        env:
+          POLY_ONLY: "1"
+          ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      - run: |
+          git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
+          git add state && git commit -qm "polymarket $(date -u +%FT%TZ)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done

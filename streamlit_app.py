@@ -21,6 +21,12 @@ BOTS = {
                         "Reads the market's mood. Calm uptrend: breakout + momentum. Choppy: dip buying. Downtrend: strongest sectors + half T-bills. Panic: sits out."),
     "aggressive_5": ("Momentum top 5", "#d28e05",
                      "Holds the 5 strongest large-cap stocks or sector ETFs, boosted by insider buying. Keeps half in the market during downtrends."),
+    "pm_momentum_max": ("Polymarket momentum MAX", "#e24d8b",
+                        "Same signal as Polymarket momentum, dialed up: 20% of its bankroll per bet and up to 10 bets open."),
+    "pm_momentum_fast": ("Polymarket momentum fast", "#0aac23",
+                         "Same signal, but only markets that settle within 2 days, so it gets feedback (and compounds) faster."),
+    "pm_momentum_strict": ("Polymarket momentum strict", "#eb6263",
+                           "Only big moves (10+ points in a day) in very liquid markets ($50k+), 15% per bet, up to 6 bets."),
     "pm_objective": ("Polymarket objective pricer", "#9887ef",
                      "Works out its own odds (crypto from live prices and volatility, sports from sportsbook consensus) and bets only when the crowd is off by 8+ points. One bet per coin, quarter-Kelly sizing."),
 }
@@ -57,7 +63,7 @@ rows = {r["strategy"]: r for r in lb.get("rows", []) if r["strategy"] in BOTS}
 st.markdown("## Claude Fund")
 upd = f" · updated {pd.Timestamp(lb['t']).tz_convert('America/New_York'):%b %d, %I:%M %p} ET" if lb.get("t") else ""
 st.markdown(f"<div class='sub'>Five bots, each on its own fake $100 priced with real market data. "
-            f"They check the market every 10 minutes during trading hours{upd}.</div>", unsafe_allow_html=True)
+            f"Stock bots check every 10 minutes in market hours; Polymarket bots run around the clock{upd}.</div>", unsafe_allow_html=True)
 if not rows:
     st.info("Waiting for the first run.")
     st.stop()

@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 API = "https://gamma-api.polymarket.com"
 START, ENTRY_COST, MIN_LIQ = 100.0, 0.01, 10_000
 
-ACTIVE = ["pm_momentum", "pm_objective"]   # the Polymarket bots still competing
+ACTIVE = ["pm_momentum", "pm_objective", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"]
 
 # Each Polymarket bot is a profile: which outcomes it backs, in which time window, and how big.
 PROFILES = {
@@ -20,6 +20,10 @@ PROFILES = {
     "pm_objective":    {"min_edge": 0.08, "hmin": 1, "hmax": 24 * 10, "stake": 0.0, "max_bets": 5, "pick": "objective",
                         "kelly": 0.25, "cap": 0.15, "pmin": 0.10, "pmax": 0.92, "max_edge": 0.25, "one_per_underlying": True},
     "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05, "confirm_hour": True},
+    # Dec 18 (Connor): optimise momentum. Three variants race the original on fake money.
+    "pm_momentum_max":    {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.20, "max_bets": 10, "pick": "momentum", "move": 0.05, "confirm_hour": True},
+    "pm_momentum_fast":   {"pmin": 0.30, "pmax": 0.80, "hmin": 1, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "momentum", "move": 0.05, "confirm_hour": True},
+    "pm_momentum_strict": {"pmin": 0.35, "pmax": 0.75, "hmin": 6, "hmax": 24 * 14, "stake": 0.15, "max_bets": 6, "pick": "momentum", "move": 0.10, "confirm_hour": True, "min_liq": 50_000},
 }
 
 
@@ -119,7 +123,7 @@ def step(b: dict, now: str, get=_get, profile: str = "polymarket") -> dict:
                 continue
             if mid in b["bets"] or not (t_now + timedelta(hours=P["hmin"]) <= end <= t_now + timedelta(hours=P["hmax"])):
                 continue
-            if float(m.get("liquidityNum") or 0) < MIN_LIQ:
+            if float(m.get("liquidityNum") or 0) < P.get("min_liq", MIN_LIQ):
                 continue
             for c in _candidates(m, P):
                 outcome, p = c[0], c[1]

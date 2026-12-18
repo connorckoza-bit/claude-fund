@@ -490,10 +490,11 @@ def test_regime_switcher_changes_style():
     assert w == {C.SAFE_ASSET: 1.0}
 
 
-def test_final_five_roster():
+def test_roster():
     from fund import polymarket as PM
     assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(PM.ACTIVE) == \
-        {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum", "pm_objective"}
+        {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum", "pm_objective",
+         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"}
 
 
 def test_day_trader_time_limit_is_clock_based():
@@ -581,3 +582,11 @@ def test_daytrader_sweep_runs_on_synthetic_bars():
     assert entries.any().any() and exits.any().all()
     res = sweep.run(stocks, entries, exits)
     assert len(res) > 5 and res["_avg"].is_monotonic_decreasing
+
+
+def test_momentum_variants_registered():
+    from fund import polymarket as PM
+    for v in ["pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"]:
+        assert v in PM.ACTIVE and PM.PROFILES[v]["pick"] == "momentum"
+    assert PM.PROFILES["pm_momentum_strict"]["min_liq"] > 10_000
+    assert PM.PROFILES["pm_momentum_fast"]["hmax"] <= 48
