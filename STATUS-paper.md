@@ -16,6 +16,7 @@ Running. Kill switch at $70.00.
 
 | When (UTC) | Value | What happened | Orders |
 |---|---|---|---|
+| 2026-12-18 15:03 | $100.00 | on target, no trades | - |
 | 2026-12-18 14:53 | $100.00 | 1 orders placed | buy SGOV $98.00 |
 | 2026-12-18 03:27 | $100.00 | market closed, no trades | - |
 | 2026-12-17 23:58 | $100.00 | market closed, no trades | - |

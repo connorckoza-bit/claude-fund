@@ -1,19 +1,6 @@
 {
-  "t": "2026-12-18T14:53:11+00:00",
+  "t": "2026-12-18T15:03:32+00:00",
   "rows": [
-    {
-      "strategy": "hourly_scalper",
-      "value": 99.95,
-      "return": -0.0004999999999999449,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 1,
-      "holding": [
-        "ANET",
-        "PANW",
-        "TSLA"
-      ],
-      "since": "2026-12-18T14:53:11+00:00"
-    },
     {
       "strategy": "trend_etf",
       "value": 99.95,
@@ -77,6 +64,19 @@
       "trades": 1,
       "holding": [
         "SGOV"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "hourly_scalper",
+      "value": 99.13,
+      "return": -0.008700000000000041,
+      "worst_drop": -0.008700000000000041,
+      "trades": 3,
+      "holding": [
+        "ANET",
+        "PANW",
+        "TSLA"
       ],
       "since": "2026-12-18T14:53:11+00:00"
     }
