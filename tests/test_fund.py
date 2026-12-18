@@ -547,3 +547,37 @@ def test_pm_momentum_skips_reversing_moves():
     assert PM._candidates(m, PM.PROFILES["pm_momentum"]) == []
     m["oneHourPriceChange"] = 0.01
     assert PM._candidates(m, PM.PROFILES["pm_momentum"]) == [("Yes", 0.60)]
+
+
+def test_kalshi_interpolation_and_blend():
+    from datetime import datetime, timezone, timedelta
+    from fund import kalshi as K, fairvalue as F
+    end = datetime(2026, 12, 19, 17, tzinfo=timezone.utc)
+    rows = [("BTC/USD", end, 44000.0, 0.80), ("BTC/USD", end, 46000.0, 0.50), ("BTC/USD", end, 48000.0, 0.20)]
+    assert abs(K.prob_above("BTC/USD", 47000, end + timedelta(hours=3), rows) - 0.35) < 1e-9
+    assert K.prob_above("BTC/USD", 50000, end, rows) is None            # outside quoted strikes
+    assert K.prob_above("ETH/USD", 2000, end, rows) is None
+    assert K._strike("$56,000 or above") == 56000.0
+    now = end - timedelta(days=1)
+    ctx = {"BTC/USD": (46000.0, 0.5)}
+    q = "Will the price of Bitcoin be above $47,000 on December 19?"
+    model = F.crypto_fair(q, end, now, ctx)["Yes"]
+    blended = F.crypto_fair(q, end, now, ctx, rows)
+    assert abs(blended["Yes"] - (model + 0.35) / 2) < 1e-9 and "Kalshi" in blended["_src"]
+    far = [(c, t, k, 0.97) for c, t, k, _ in rows]                      # Kalshi says near-certain: direction clash
+    assert F.crypto_fair(q, end, now, ctx, far) is None
+
+
+def test_daytrader_sweep_runs_on_synthetic_bars():
+    import pytest
+    pytest.importorskip("vectorbt")                      # only installed in the backtest workflow
+    import numpy as np, pandas as pd
+    from fund import sweep
+    idx = pd.date_range("2026-12-14 09:30", "2026-12-18 15:50", freq="10min", tz="America/New_York")
+    idx = idx[(idx.hour * 60 + idx.minute >= 570) & (idx.hour < 16)]
+    rng = np.random.default_rng(0)
+    px = pd.DataFrame({s: 100 * np.exp(np.cumsum(rng.normal(0.0008, 0.006, len(idx)))) for s in ["TSLA", "COIN", "SPY"]}, index=idx)
+    stocks, entries, exits = sweep.signals(px)
+    assert entries.any().any() and exits.any().all()
+    res = sweep.run(stocks, entries, exits)
+    assert len(res) > 5 and res["_avg"].is_monotonic_decreasing

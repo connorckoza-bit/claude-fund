@@ -3,7 +3,7 @@ prices on every run. No orders are sent. Results go to state/tournament/."""
 import json, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
-from . import config as C, strategy
+from . import kalshi, config as C, strategy
 
 DIR = Path(__file__).resolve().parent.parent / "state" / "tournament"
 COST = 0.0005
@@ -229,7 +229,7 @@ def main():
     books = step(br.closes(C.ALLOWLIST), books, now, sig)
     from . import polymarket, fairvalue
     polymarket.PROFILES["pm_objective"]["ctx"] = {"now": datetime.now(timezone.utc), "crypto": fairvalue.crypto_context(),
-                                                  "sports": fairvalue.sports_context()}
+                                                  "sports": fairvalue.sports_context(), "kalshi": kalshi.kalshi_context()}
     for pm in [k for k in books if k.startswith(("polymarket", "pm_")) and k not in polymarket.ACTIVE and not books[k].get("eliminated")]:
         books[pm]["eliminated"] = {"t": now, "why": strategy.CUT_REASONS.get(pm, "retired")}
     for pm in polymarket.ACTIVE:

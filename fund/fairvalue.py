@@ -37,7 +37,7 @@ def crypto_context():
         return {}
 
 
-def crypto_fair(question: str, end: datetime, now: datetime, ctx) -> dict | None:
+def crypto_fair(question: str, end: datetime, now: datetime, ctx, kalshi_rows=()) -> dict | None:
     """Fair P(Yes) for 'above $X on date', 'reach $X', 'dip to $X' crypto questions."""
     q = question.lower()
     coin = next((COINS[k] for k in COINS if re.search(rf"\b{k}\b", q)), None)
@@ -48,17 +48,27 @@ def crypto_fair(question: str, end: datetime, now: datetime, ctx) -> dict | None
     s, vol = ctx[coin]
     t = max((end - now).total_seconds() / (365 * 86400), 1 / (365 * 24))
     sd = vol * math.sqrt(t)
+    kind = None
     if "above" in q or "higher than" in q:
-        p = _ncdf(math.log(s / k) / sd)
+        p, kind = _ncdf(math.log(s / k) / sd), "above"
     elif "below" in q or "lower than" in q:
-        p = 1 - _ncdf(math.log(s / k) / sd)
+        p, kind = 1 - _ncdf(math.log(s / k) / sd), "below"
     elif ("reach" in q or "hit" in q) and k > s:
         p = min(1.0, 2 * (1 - _ncdf(math.log(k / s) / sd)))      # chance of touching an upper level
     elif "dip" in q and k < s:
         p = min(1.0, 2 * (1 - _ncdf(math.log(s / k) / sd)))      # chance of touching a lower level
     else:
         return None
-    return {"Yes": p, "No": 1 - p, "_src": f"{coin} ${s:,.0f}, vol {vol:.0%}/yr, {t * 365:.1f} days left"}
+    src = f"{coin} ${s:,.0f}, vol {vol:.0%}/yr, {t * 365:.1f} days left"
+    if kind and kalshi_rows:
+        from .kalshi import prob_above
+        ka = prob_above(coin, k, end, kalshi_rows)
+        if ka is not None:
+            kp = ka if kind == "above" else 1 - ka
+            if (p - 0.5) * (kp - 0.5) < 0 and abs(p - kp) > 0.15:
+                return None                                   # model and Kalshi disagree on direction: no bet
+            p, src = (p + kp) / 2, src + f"; blended with Kalshi {kp:.0%}"
+    return {"Yes": p, "No": 1 - p, "_src": src}
 
 
 def sports_context():

@@ -49,7 +49,7 @@ def _candidates(m, P):
             end = datetime.fromisoformat(m["endDate"].replace("Z", "+00:00"))
         except (KeyError, ValueError, AttributeError):
             return []
-        fair = (fairvalue.crypto_fair(m.get("question", ""), end, ctx["now"], ctx.get("crypto", {})) if "now" in ctx else None) \
+        fair = (fairvalue.crypto_fair(m.get("question", ""), end, ctx["now"], ctx.get("crypto", {}), ctx.get("kalshi", ())) if "now" in ctx else None) \
             or fairvalue.sports_fair(list(prices), ctx.get("sports", []))
         if not fair:
             return []
