@@ -44,6 +44,7 @@ jobs:
         run: python -m fund.tournament
         continue-on-error: true
         env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           PAPER_DEFAULT: ${{ vars.PAPER_STRATEGY || 'aggressive_5' }}
           ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}

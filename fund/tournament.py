@@ -180,7 +180,9 @@ def main():
     p = DIR / "books.json"
     books = json.loads(p.read_text()) if p.exists() else {}
     books = step(br.closes(C.ALLOWLIST), books, now)
-    from . import polymarket
+    from . import polymarket, fairvalue
+    polymarket.PROFILES["pm_objective"]["ctx"] = {"now": datetime.now(timezone.utc), "crypto": fairvalue.crypto_context(),
+                                                  "sports": fairvalue.sports_context()}
     for pm in polymarket.PROFILES:
         if not books.get(pm, {}).get("eliminated"):
             books[pm] = polymarket.step(books.get(pm, {"started": now}), now, profile=pm)

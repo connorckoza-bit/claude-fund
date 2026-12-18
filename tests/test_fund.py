@@ -459,3 +459,32 @@ def test_polymarket_profiles_pick_differently():
     assert PM._candidates(m2, PM.PROFILES["pm_momentum"]) == [("No", 0.40)]
     m3 = dict(m, outcomePrices='["0.80", "0.20"]')
     assert PM._candidates(m3, PM.PROFILES["pm_underdog"]) == [("No", 0.20)]
+
+
+def test_fairvalue_crypto_and_sports():
+    from fund import fairvalue as F
+    from datetime import datetime, timedelta, timezone
+    now = datetime(2026, 12, 18, 18, tzinfo=timezone.utc)
+    ctx = {"BTC/USD": (45000.0, 0.5)}
+    f = F.crypto_fair("Will the price of Bitcoin be above $44,000 on December 20?", now + timedelta(days=2), now, ctx)
+    assert 0.6 < f["Yes"] < 0.8
+    f = F.crypto_fair("Will Bitcoin reach $60,000 December 14-20?", now + timedelta(days=2), now, ctx)
+    assert f["Yes"] < 0.01
+    assert F.crypto_fair("Will Ethereum reach $5k?", now + timedelta(days=2), now, ctx) is None   # no ETH context
+    sports = [{"teams": {"seahawks": 0.62, "eagles": 0.38}, "full": {}, "books": 5}]
+    f = F.sports_fair(["Seahawks", "Eagles"], sports)
+    assert f["Seahawks"] == 0.62 and "5 sportsbooks" in f["_src"]
+
+
+def test_objective_pricer_bets_big_only_on_edge():
+    from fund import polymarket as PM
+    from datetime import datetime, timezone
+    P = dict(PM.PROFILES["pm_objective"])
+    P["ctx"] = {"now": datetime(2026, 12, 18, 18, tzinfo=timezone.utc), "crypto": {},
+                "sports": [{"teams": {"seahawks": 0.62, "eagles": 0.38}, "full": {}, "books": 5}]}
+    m = {"question": "Seahawks vs. Eagles", "endDate": "2026-12-21T00:00:00Z", "outcomes": '["Seahawks", "Eagles"]',
+         "outcomePrices": '["0.50", "0.50"]'}
+    c = PM._candidates(m, P)
+    assert len(c) == 1 and c[0][0] == "Seahawks" and 0.10 < c[0][2] <= 0.30     # half-Kelly, capped at 30%
+    m2 = dict(m, outcomePrices='["0.60", "0.40"]')                                  # only 2-point edge: pass
+    assert PM._candidates(m2, P) == []

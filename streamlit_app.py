@@ -42,6 +42,7 @@ DESCRIPTIONS = {
     "polymarket": "Ghost prediction-market bettor: backs strong favorites (priced 80-95%) in liquid Polymarket markets that resolve in 1-7 days, 10% of its bankroll per bet, up to 8 bets. Priced from real Polymarket odds; no real bets.",
     "pm_sure_thing": "Ghost: backs 95-99% favorites that settle within 2-48 hours. Small, steady wins; one upset hurts.",
     "pm_underdog": "Ghost contrarian: backs 10-30% underdogs with small 5% bets (up to 15), testing whether long shots are underpriced.",
+    "pm_objective": "Ghost value bettor: prices each market itself (crypto from live prices and volatility, sports from the sportsbook consensus) and bets only when the crowd is off by 6+ points. Bets rarely but big: half-Kelly sizing, up to 30% of its bankroll on one bet.",
     "pm_momentum": "Ghost: follows markets whose odds moved 5+ points in the last 24 hours, betting the move continues.",
     "mega_day_trader": "Ghost, maximum aggression: up to 6 of the hottest movers (up 2-20% today, incl. 3x ETFs and meme stocks), +2% target, -1% stop, out by the next check either way, re-buys the same names freely, all money in play. Trades every half hour and holds winners overnight when they're up 1%+.",
     "core_satellite": "70% always in the S&P 500 and Nasdaq, 30% in the momentum top-5 sleeve. The most realistic hands-off setup.",
@@ -57,7 +58,7 @@ DESCRIPTIONS = {
 }
 NAMES = {"dip_buyer": "Dip buyer", "low_vol_defensive": "Defensive low-volatility", "sector_rotation": "Sector rotation",
          "breakout": "Breakout hunter", "lev_rotation_free": "3x ETF rotation (no market filter)", "day_trader": "Day trader", "polymarket": "Polymarket favorites", "pm_sure_thing": "Polymarket near-certainties",
-         "pm_underdog": "Polymarket underdogs", "pm_momentum": "Polymarket momentum", "core_satellite": "Core + satellite", "dual_momentum": "Dual momentum",
+         "pm_underdog": "Polymarket underdogs", "pm_momentum": "Polymarket momentum", "pm_objective": "Polymarket objective pricer", "core_satellite": "Core + satellite", "dual_momentum": "Dual momentum",
          "all_weather": "All-weather", "qqq_hold": "Nasdaq buy & hold (benchmark)", "mega_day_trader": "Mega day trader",
          "trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
          "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation", "hourly_scalper": "Hourly scalper (max 1h hold)"}

@@ -13,6 +13,8 @@ PROFILES = {
     "polymarket":      {"pmin": 0.80, "pmax": 0.95, "hmin": 24, "hmax": 24 * 7, "stake": 0.10, "max_bets": 8, "pick": "price_band"},
     "pm_sure_thing":   {"pmin": 0.95, "pmax": 0.99, "hmin": 2, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "price_band"},
     "pm_underdog":     {"pmin": 0.10, "pmax": 0.30, "hmin": 24, "hmax": 24 * 7, "stake": 0.05, "max_bets": 15, "pick": "price_band"},
+    "pm_objective":    {"min_edge": 0.06, "hmin": 1, "hmax": 24 * 10, "stake": 0.0, "max_bets": 5, "pick": "objective",
+                        "kelly": 0.5, "cap": 0.30, "pmin": 0.10, "pmax": 0.92},
     "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05},
 }
 
@@ -34,8 +36,30 @@ def _log(b, now, text, value):
 
 
 def _candidates(m, P):
-    """Return [(outcome, price)] this profile would back in market m."""
+    """Return [(outcome, price)] or [(outcome, price, stake_fraction, note)] this profile would back in market m."""
     prices = _prices(m)
+    if P["pick"] == "objective":
+        from . import fairvalue
+        ctx = P.get("ctx", {})
+        try:
+            end = datetime.fromisoformat(m["endDate"].replace("Z", "+00:00"))
+        except (KeyError, ValueError, AttributeError):
+            return []
+        fair = (fairvalue.crypto_fair(m.get("question", ""), end, ctx["now"], ctx.get("crypto", {})) if "now" in ctx else None) \
+            or fairvalue.sports_fair(list(prices), ctx.get("sports", []))
+        if not fair:
+            return []
+        best = []
+        for o, p in prices.items():
+            f = fair.get(o)
+            if f is None or not (P["pmin"] <= p <= P["pmax"]):
+                continue
+            edge = f - p
+            if edge >= P["min_edge"]:
+                kelly = edge / (1 - p)                      # Kelly fraction for a binary bet at price p
+                frac = min(P["cap"], P["kelly"] * kelly)
+                best.append((o, p, frac, f"fair {f:.0%} vs market {p:.0%} (edge {edge:+.0%}; {fair['_src']})"))
+        return best
     if P["pick"] == "momentum":
         outs = list(prices)
         chg = float(m.get("oneDayPriceChange") or 0)
@@ -90,13 +114,15 @@ def step(b: dict, now: str, get=_get, profile: str = "polymarket") -> dict:
                 continue
             if float(m.get("liquidityNum") or 0) < MIN_LIQ:
                 continue
-            for outcome, p in _candidates(m, P):
-                if True:
-                    cands.append((float(m.get("volume24hr") or 0), mid, outcome, p, m.get("question", "")))
-        for _, mid, outcome, p, q in sorted(cands, reverse=True):
+            for c in _candidates(m, P):
+                outcome, p = c[0], c[1]
+                frac, note = (c[2], c[3]) if len(c) > 2 else (STAKE, "")
+                score = frac if len(c) > 2 else float(m.get("volume24hr") or 0)
+                cands.append((score, mid, outcome, p, m.get("question", ""), frac, note))
+        for _, mid, outcome, p, q, frac, note in sorted(cands, reverse=True, key=lambda c: c[0]):
             if len(b["bets"]) >= MAX_BETS:
                 break
-            stake = min(b["cash"], value * STAKE)
+            stake = min(b["cash"], value * frac)
             if stake < 1:
                 break
             b["cash"] -= stake
@@ -106,6 +132,8 @@ def step(b: dict, now: str, get=_get, profile: str = "polymarket") -> dict:
             _log(b, now, f"BET ${stake:.2f} on '{outcome}' at {p:.0%}: {q[:120]}", value)
             if P["pick"] == "momentum":
                 b["log"][-1]["why"] += " (following its 24h price move)"
+            if note:
+                b["log"][-1]["why"] += f" | {note}"
     value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
     b["value"] = round(value, 2)
     b["holding_text"] = [f"{x['outcome']} @ {x['price']:.0%}: {x['q'][:60]}" for x in b["bets"].values()]
