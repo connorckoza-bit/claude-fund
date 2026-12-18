@@ -1,6 +1,6 @@
 """Virtual strategy tournament. Every strategy gets its own fake $100 and is marked to real
 prices on every run. No orders are sent. Results go to state/tournament/."""
-import json, os, sys
+import json, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
 from . import config as C, strategy
@@ -184,6 +184,23 @@ def promotion(books: dict, current: str) -> dict:
     return {"paper_strategy": current, "why": f"keeping {current} ({days}/{MIN_DAYS} days of results)"}
 
 
+def real_money_alerts(books: dict) -> list[dict]:
+    """High-bar signals worth texting Connor about. Never acts on them; a person decides."""
+    alerts = []
+    for r in leaderboard(books):
+        b = books[r["strategy"]]
+        days = len({p["t"][:10] for p in b.get("history", [])})
+        if not b.get("eliminated") and days >= 20 and r["return"] >= 0.10 and r["worst_drop"] > -0.15:
+            alerts.append({"id": f"proven-{r['strategy']}-{r['return']:.2f}",
+                           "text": f"{r['strategy']} is up {r['return']:+.1%} over {days} trading days with a worst drop of "
+                                   f"{r['worst_drop']:.1%}. That's a consistent live edge, worth considering for real money."})
+    for e in books.get("pm_objective", {}).get("log", [])[-20:]:
+        m = re.search(r"edge \+(\d+)%; consensus of (\d+) sportsbooks", e["why"])
+        if m and int(m.group(1)) >= 12 and int(m.group(2)) >= 5:
+            alerts.append({"id": f"edge-{e['t']}-{e['why'][:40]}", "text": f"Big sports mispricing on Polymarket: {e['why'][:300]}"})
+    return alerts
+
+
 def main():
     if not (os.environ.get("ALPACA_KEY_ID") and os.environ.get("ALPACA_SECRET_KEY")):
         print("No keys; skipping tournament."); return 0
@@ -214,6 +231,8 @@ def main():
         p.write_text(json.dumps(books, indent=1))
     prom = promotion(books, current)
     prom_p.write_text(json.dumps({"t": now, **prom}, indent=2))
+    sent = set(json.loads((DIR / "alerts_sent.json").read_text())) if (DIR / "alerts_sent.json").exists() else set()
+    (DIR / "alerts.json").write_text(json.dumps([a for a in real_money_alerts(books) if a["id"] not in sent], indent=2))
     (DIR / "leaderboard.json").write_text(json.dumps({"t": now, "rows": lb}, indent=2))
     for r in lb:
         print(f"{r['strategy']:15s} ${r['value']:8.2f}  {r['return']:+.1%}  holding {','.join(r['holding'])}")

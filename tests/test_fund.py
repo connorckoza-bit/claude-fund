@@ -470,7 +470,7 @@ def test_objective_pricer_bets_big_only_on_edge():
     m = {"question": "Seahawks vs. Eagles", "endDate": "2026-12-21T00:00:00Z", "outcomes": '["Seahawks", "Eagles"]',
          "outcomePrices": '["0.50", "0.50"]'}
     c = PM._candidates(m, P)
-    assert len(c) == 1 and c[0][0] == "Seahawks" and 0.10 < c[0][2] <= 0.30     # half-Kelly, capped at 30%
+    assert len(c) == 1 and c[0][0] == "Seahawks" and 0.04 < c[0][2] <= 0.15     # quarter-Kelly, capped at 15%
     m2 = dict(m, outcomePrices='["0.60", "0.40"]')                                  # only 2-point edge: pass
     assert PM._candidates(m2, P) == []
 
@@ -499,3 +499,30 @@ def test_final_five_roster():
 def test_day_trader_time_limit_is_clock_based():
     from fund import tournament as T
     assert T._age_min({"t": "2026-12-21T15:00:00+00:00"}, "2026-12-21T17:05:00+00:00") == 125
+
+
+def test_objective_one_bet_per_underlying():
+    from fund import polymarket as PM
+    from datetime import datetime, timezone
+    mk = lambda i, k: {"id": str(i), "question": f"Will the price of Bitcoin be above ${k:,} on December 20?",
+                       "endDate": "2026-12-20T17:00:00Z", "outcomes": '["Yes", "No"]', "outcomePrices": '["0.40", "0.60"]',
+                       "liquidityNum": 50000, "volume24hr": 10, "closed": False}
+    markets = [mk(1, 44000), mk(2, 44500), mk(3, 45000)]
+    get = lambda path: markets if path.startswith("/markets?") else markets[0]
+    PM.PROFILES["pm_objective"]["ctx"] = {"now": datetime(2026, 12, 18, 18, tzinfo=timezone.utc),
+                                          "crypto": {"BTC/USD": (45000.0, 0.5)}, "sports": []}
+    b = PM.step({"started": "x"}, "2026-12-18T18:00:00+00:00", get, profile="pm_objective")
+    assert len(b["bets"]) == 1 and max(x["stake"] for x in b["bets"].values()) <= 15.01
+
+
+def test_real_money_alerts_high_bar():
+    from fund import tournament as T
+    def book(vals):
+        return {"cash": 0, "shares": {}, "trades": 1, "started": "x", "value": vals[-1],
+                "history": [{"t": f"2027-01-{i + 1:02d}T15:00", "value": v} for i, v in enumerate(vals)]}
+    assert T.real_money_alerts({"day_trader": book([100] * 5 + [130])}) == []            # too few days
+    a = T.real_money_alerts({"day_trader": book([100 + i for i in range(22)])})
+    assert len(a) == 1 and "day_trader" in a[0]["text"]
+    b = {"pm_objective": {"history": [], "value": 100, "trades": 1, "shares": {}, "started": "x",
+                          "log": [{"t": "t1", "why": "BET $10 | fair 70% vs market 55% (edge +15%; consensus of 6 sportsbooks)"}]}}
+    assert len(T.real_money_alerts(b)) == 1

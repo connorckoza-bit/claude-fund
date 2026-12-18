@@ -15,8 +15,10 @@ PROFILES = {
     "polymarket":      {"pmin": 0.80, "pmax": 0.95, "hmin": 24, "hmax": 24 * 7, "stake": 0.10, "max_bets": 8, "pick": "price_band"},
     "pm_sure_thing":   {"pmin": 0.95, "pmax": 0.99, "hmin": 2, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "price_band"},
     "pm_underdog":     {"pmin": 0.10, "pmax": 0.30, "hmin": 24, "hmax": 24 * 7, "stake": 0.05, "max_bets": 15, "pick": "price_band"},
-    "pm_objective":    {"min_edge": 0.06, "hmin": 1, "hmax": 24 * 10, "stake": 0.0, "max_bets": 5, "pick": "objective",
-                        "kelly": 0.5, "cap": 0.30, "pmin": 0.10, "pmax": 0.92, "max_edge": 0.25},
+    # Day-1 lesson: five correlated "Bitcoin goes up" bets lost 25% when BTC fell. Now: one bet per underlying,
+    # quarter-Kelly, max 15% per bet, and a bigger edge required.
+    "pm_objective":    {"min_edge": 0.08, "hmin": 1, "hmax": 24 * 10, "stake": 0.0, "max_bets": 5, "pick": "objective",
+                        "kelly": 0.25, "cap": 0.15, "pmin": 0.10, "pmax": 0.92, "max_edge": 0.25, "one_per_underlying": True},
     "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05},
 }
 
@@ -121,9 +123,17 @@ def step(b: dict, now: str, get=_get, profile: str = "polymarket") -> dict:
                 frac, note = (c[2], c[3]) if len(c) > 2 else (STAKE, "")
                 score = frac if len(c) > 2 else float(m.get("volume24hr") or 0)
                 cands.append((score, mid, outcome, p, m.get("question", ""), frac, note))
+        def _under(text):
+            t = text.lower()
+            return next((u for u in ("bitcoin", "ethereum", "solana") if u in t), None)
+        held_under = {_under(x["q"]) for x in b["bets"].values()} - {None}
         for _, mid, outcome, p, q, frac, note in sorted(cands, reverse=True, key=lambda c: c[0]):
             if len(b["bets"]) >= MAX_BETS:
                 break
+            if P.get("one_per_underlying") and _under(q):
+                if _under(q) in held_under:
+                    continue
+                held_under.add(_under(q))
             stake = min(b["cash"], value * frac)
             if stake < 1:
                 break
