@@ -147,10 +147,10 @@ def target_weights(closes, held=(), signals=None, name=None):
 GHOSTS = {
     # v2 (Dec 18): cut losers faster, let winners run. 2-8% movers only, only when SPY is green today,
     # -1.2% stop, dead money out after 2 checks, no profit cap: once +2% a trailing stop follows 1% behind the peak.
-    "day_trader": {"min_move": 0.02, "stop": 0.012, "max_runs": 2, "target": None, "trail_start": 0.02, "trail": 0.01,
+    "day_trader": {"min_move": 0.02, "stop": 0.012, "max_minutes": 120, "target": None, "trail_start": 0.02, "trail": 0.01,
                    "need_tailwind": True},
     # A/B control: same entries and stop as v2, but a hard +3% profit cap instead of the trailing stop.
-    "day_trader_fixed": {"min_move": 0.02, "stop": 0.012, "max_runs": 2, "target": 0.03, "need_tailwind": True},
+    "day_trader_fixed": {"min_move": 0.02, "stop": 0.012, "max_minutes": 120, "target": 0.03, "need_tailwind": True},
 }
 
 
@@ -300,3 +300,10 @@ STRATEGIES["regime_switcher"] = regime_switcher
 TOURNAMENT.append("regime_switcher")
 
 CUT_REASONS = {"mega_day_trader": "cut by Connor: heavy trading lost money to costs (143 trades, -1.1% on day 1)"}
+
+# Dec 18 (Connor): the final five. Only these compete; everything else is retired.
+TOURNAMENT = ["aggressive_5", "regime_switcher"]
+GHOSTS = {"day_trader": GHOSTS["day_trader"]}
+CUT_REASONS.update({k: "retired Dec 18: tournament cut to the final five" for k in
+                    ["breakout", "dip_buyer", "sector_rotation", "core_satellite", "qqq_hold", "day_trader_fixed",
+                     "polymarket", "pm_sure_thing", "pm_underdog"]})

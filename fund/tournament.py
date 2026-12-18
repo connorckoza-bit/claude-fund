@@ -28,7 +28,8 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
     from datetime import datetime as _dt
     from zoneinfo import ZoneInfo
     try:
-        hour_et = _dt.fromisoformat(now).astimezone(ZoneInfo("America/New_York")).hour
+        _t = _dt.fromisoformat(now).astimezone(ZoneInfo("America/New_York"))
+        hour_et = _t.hour + _t.minute / 60
     except ValueError:
         hour_et = 12
     for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS
@@ -62,11 +63,18 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
     return books
 
 
+def _age_min(info, now):
+    try:
+        return (datetime.fromisoformat(now) - datetime.fromisoformat(info["t"])).total_seconds() / 60
+    except (KeyError, ValueError, TypeError):
+        return info.get("runs", 0) * 60
+
+
 def day_trade(b, closes, last, now, hour_et, prof=None):
     """Day trader ghost: up to DAY_MAX_POS volatile stocks that are up 1-8% today. Each position exits at
     +DAY_TARGET (profit), -DAY_STOP (stop loss), after DAY_MAX_RUNS checks, or at the last check of the day."""
     P = {"max_pos": C.DAY_MAX_POS, "target": C.DAY_TARGET, "stop": C.DAY_STOP, "max_runs": C.DAY_MAX_RUNS,
-         "min_move": 0.01, "max_move": 0.08, "rebuy": False, "universe": C.VOLATILE,
+         "min_move": 0.01, "max_move": 0.08, "rebuy": False, "universe": C.VOLATILE, "max_minutes": 180,
          "overnight_min_gain": 0.01}   # winners up 1%+ at the last check may be held overnight
     P.update(prof or {})
     b.setdefault("pos", {})
@@ -84,7 +92,7 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
                else "flat before the close (not strong enough to hold overnight)" if closing_time and chg < P["overnight_min_gain"]
                else None if closing_time
                else None if trailing                                   # let winners run under the trailing stop
-               else f"time limit ({chg:+.1%})" if info["runs"] >= P["max_runs"] else None)
+               else f"time limit ({chg:+.1%})" if _age_min(info, now) >= P["max_minutes"] else None)
         if closing_time and not why and not info.get("overnight"):
             info["overnight"] = True
             _log(b, now, [], [], value, f"{sym}: holding overnight, up {chg:+.1%} and still working")
@@ -144,7 +152,7 @@ MIN_LEAD = 0.03        # leader must beat the current paper strategy by 3 points
 
 ELIM_MIN_DAYS = 20       # a bot gets 20 trading days before it can be cut
 ELIM_GAP = 0.05          # cut if last place AND more than 5 points behind the Nasdaq benchmark
-PROTECTED = {"qqq_hold", "day_trader", "polymarket"}  # benchmark + Connor's picks are never auto-cut
+PROTECTED = {"qqq_hold", "day_trader", "pm_momentum"}  # benchmark + Connor's picks are never auto-cut
 
 
 def eliminate(books: dict, now: str, protect=()) -> str | None:
@@ -191,7 +199,9 @@ def main():
     from . import polymarket, fairvalue
     polymarket.PROFILES["pm_objective"]["ctx"] = {"now": datetime.now(timezone.utc), "crypto": fairvalue.crypto_context(),
                                                   "sports": fairvalue.sports_context()}
-    for pm in polymarket.PROFILES:
+    for pm in [k for k in books if k.startswith(("polymarket", "pm_")) and k not in polymarket.ACTIVE and not books[k].get("eliminated")]:
+        books[pm]["eliminated"] = {"t": now, "why": strategy.CUT_REASONS.get(pm, "retired")}
+    for pm in polymarket.ACTIVE:
         if not books.get(pm, {}).get("eliminated"):
             books[pm] = polymarket.step(books.get(pm, {"started": now}), now, profile=pm)
     p.write_text(json.dumps(books, indent=1))

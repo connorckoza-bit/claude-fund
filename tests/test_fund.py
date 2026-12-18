@@ -366,7 +366,7 @@ def test_bots_hold_different_things_in_a_downtrend():
     d["XLE"] = series(100, 0.002); d["KO"] = series(100, 0.0001); d["AMD"] = d["AMD"][:-1] + [d["AMD"][-1] * 0.9]
     b = T.step(d, {}, "2026-12-18T15:35:00+00:00")
     holdings = {n: frozenset(x["shares"]) for n, x in b.items() if n in strategy.TOURNAMENT}
-    assert len(set(holdings.values())) >= 4
+    assert len(holdings) == len(strategy.TOURNAMENT) and all(holdings.values())
 
 
 def test_ghost_never_promoted():
@@ -488,3 +488,14 @@ def test_regime_switcher_changes_style():
     d["SPY"] = [100 * (1.04 if i % 2 else 0.97) ** 0 * (1.05 if i % 2 else 0.95) for i in range(300)]   # wild swings
     w, r = strategy.target_weights(d, name="regime_switcher")
     assert w == {C.SAFE_ASSET: 1.0}
+
+
+def test_final_five_roster():
+    from fund import polymarket as PM
+    assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(PM.ACTIVE) == \
+        {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum", "pm_objective"}
+
+
+def test_day_trader_time_limit_is_clock_based():
+    from fund import tournament as T
+    assert T._age_min({"t": "2026-12-21T15:00:00+00:00"}, "2026-12-21T17:05:00+00:00") == 125

@@ -1,0 +1,17 @@
+name: paper-liquidate
+on: { workflow_dispatch: {} }
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "alpaca-py>=0.40"
+      - run: python -m fund.run
+        env:
+          LIQUIDATE_ONLY: "true"
+          FUND_ACCOUNT: paper
+          ALPACA_PAPER: "true"
+          ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}

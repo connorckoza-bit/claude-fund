@@ -59,7 +59,7 @@ DAY_MAX_POS = 3          # day trader: at most 3 positions
 DAY_TARGET = 0.03        # take profit at +3%
 DAY_STOP = 0.015         # stop loss at -1.5%
 DAY_MAX_RUNS = 3         # exit after ~3 checks if neither target nor stop hit
-DAY_LAST_ENTRY_HOUR = 15 # no new entries at/after 3 PM ET; flat at the last check
+DAY_LAST_ENTRY_HOUR = 15.75  # from 3:45 PM ET: no new entries, and only strong winners are held overnight
 
 ALLOWLIST = ALLOWLIST | {"SOXS", "SQQQ", "LABU", "NVDL", "TSLL", "CONL", "IONQ", "RGTI", "GME", "AMC"}
 ALLOWLIST = ALLOWLIST | {"AGG", "IEF", "DBC", "SCHD", "VTI", "BIL"}

@@ -1,8 +1,7 @@
 name: trade
 on:
   schedule:
-    - cron: "35 14-20 * * 1-5"   # hourly during US market hours (UTC)
-    - cron: "5 15-20 * * 1-5"    # backup: GitHub sometimes delays or skips scheduled runs
+    - cron: "*/10 13-20 * * 1-5"   # every 10 minutes around US market hours (runs exit fast when closed)
   workflow_dispatch: {}
 concurrency: { group: trade, cancel-in-progress: false }
 permissions: { contents: write, issues: write }
@@ -13,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with: { python-version: "3.12", cache: pip }
       - run: pip install "alpaca-py>=0.40" "pytest>=8"
       - run: python -m pytest -q          # never trade on broken code
       - id: trade
@@ -27,25 +26,12 @@ jobs:
           ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
           ALPACA_PAPER: ${{ vars.ALPACA_PAPER || 'true' }}
-      - id: paper
-        name: Paper mirror
-        run: python -m fund.run
-        continue-on-error: true
-        env:
-          FUND_ACCOUNT: paper
-          SHEETS_WEBHOOK_URL: ${{ secrets.SHEETS_WEBHOOK_URL }}
-          STRATEGY: ${{ vars.PAPER_STRATEGY || 'aggressive_5' }}
-          AUTO_PROMOTE: "true"
-          ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
-          ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
-          ALPACA_PAPER: "true"
       - id: tournament
         name: Strategy tournament (fake money)
         run: python -m fund.tournament
         continue-on-error: true
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          PAPER_DEFAULT: ${{ vars.PAPER_STRATEGY || 'aggressive_5' }}
           ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
           ALPACA_PAPER: "true"
@@ -55,10 +41,10 @@ jobs:
           git add -A state dashboard STATUS*.md && git commit -m "run $(date -u +%FT%TZ)" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push && break; sleep 10; done
       - name: Alert on halt or error
-        if: steps.trade.outcome == 'failure' || steps.paper.outcome == 'failure'
+        if: steps.trade.outcome == 'failure'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           gh issue create --title "⛔ Claude Fund needs attention $(date -u +%F)" \
-            --body "The trading run stopped or errored (live: ${{ steps.trade.outcome }}, paper: ${{ steps.paper.outcome }}). See state/journal.json and the run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --body "The trading run stopped or errored (live: ${{ steps.trade.outcome }}). See state/journal.json and the run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
             --assignee "${{ github.repository_owner }}"
           exit 1

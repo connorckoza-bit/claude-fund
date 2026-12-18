@@ -29,7 +29,7 @@ def load(account: str, name: str, default):
 
 
 st.markdown("## Claude Fund")
-account = st.segmented_control("Account", ["Real money", "Paper mirror", "Tournament"], default="Real money",
+account = st.segmented_control("Account", ["Tournament", "Real money"], default="Tournament",
                                label_visibility="collapsed") or "Real money"
 
 DESCRIPTIONS = {
@@ -68,23 +68,23 @@ if account == "Tournament":
     lb = load("tournament", "leaderboard.json", {})
     prom = load("tournament", "promotion.json", {})
     books = load("tournament", "books.json", {})
-    st.caption("Every strategy runs on its own fake $100, priced with real market data every hour. No real orders. "
+    st.caption("The final five. Every bot checks the market every 10 minutes. Each runs on its own fake $100, priced with real market data every hour. No real orders. "
                "After 20 trading days the paper account switches to the leader if it is ahead by 3+ points. "
                "Ghost day traders are never promoted. Death of the losers: after 20 trading days, the last-place bot is cut "
                "if it trails the Nasdaq benchmark by more than 5 points (at most one per day).")
     if not lb.get("rows"):
         st.info("The tournament starts at the first market-hours run.")
         st.stop()
-    if prom:
-        st.markdown(f"**Paper account is running:** {NAMES.get(prom['paper_strategy'], prom['paper_strategy'])}. {prom['why']}.")
     st.dataframe(pd.DataFrame([{"Rank": i + 1, "Strategy": NAMES.get(r["strategy"], r["strategy"]), "Value": f"${r['value']:,.2f}",
                                 "Return": f"{r['return']:+.1%}", "Worst drop": f"{r['worst_drop']:.1%}", "Trades": r["trades"],
                                 "Holding": ", ".join(r["holding"])} for i, r in enumerate(lb["rows"])]),
                  hide_index=True, use_container_width=True)
-    for i, r in enumerate(lb["rows"]):
+    active = [r for r in lb["rows"] if not books.get(r["strategy"], {}).get("eliminated")]
+    retired = [r for r in lb["rows"] if books.get(r["strategy"], {}).get("eliminated")]
+    for i, r in enumerate(active):
         b = books.get(r["strategy"], {})
         with st.container(border=True):
-            tag = f" · ☠️ ELIMINATED {b['eliminated']['t'][:10]}: {b['eliminated']['why']}" if b.get("eliminated") else " · ghost, never promoted" if b.get("ghost") else (" · running on the paper account" if prom.get("paper_strategy") == r["strategy"] else "")
+            tag = ""
             st.markdown(f"##### #{i + 1} {NAMES.get(r['strategy'], r['strategy'])}{tag}")
             st.caption(DESCRIPTIONS.get(r["strategy"], ""))
             m1, m2, m3, m4 = st.columns(4)
@@ -109,6 +109,10 @@ if account == "Tournament":
                              hide_index=True, use_container_width=True)
             else:
                 st.caption("No trades yet.")
+    if retired:
+        with st.expander(f"Retired bots ({len(retired)})"):
+            st.dataframe(pd.DataFrame([{"Bot": NAMES.get(r["strategy"], r["strategy"]), "Final value": f"${r['value']:,.2f}",
+                                        "Why": books[r["strategy"]]["eliminated"]["why"]} for r in retired]), hide_index=True, use_container_width=True)
     st.stop()
 acct = "live" if account == "Real money" else "paper"
 

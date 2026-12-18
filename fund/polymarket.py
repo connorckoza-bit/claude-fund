@@ -8,6 +8,8 @@ from datetime import datetime, timedelta, timezone
 API = "https://gamma-api.polymarket.com"
 START, ENTRY_COST, MIN_LIQ = 100.0, 0.01, 10_000
 
+ACTIVE = ["pm_momentum", "pm_objective"]   # the Polymarket bots still competing
+
 # Each Polymarket bot is a profile: which outcomes it backs, in which time window, and how big.
 PROFILES = {
     "polymarket":      {"pmin": 0.80, "pmax": 0.95, "hmin": 24, "hmax": 24 * 7, "stake": 0.10, "max_bets": 8, "pick": "price_band"},

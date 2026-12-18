@@ -95,6 +95,9 @@ if __name__ == "__main__":
         sys.exit(0)
     from .broker import AlpacaBroker
     from . import dashboard
+    if os.environ.get("LIQUIDATE_ONLY") == "true":
+        AlpacaBroker().liquidate()
+        print("Closed all positions and cancelled open orders."); sys.exit(0)
     rc = run(AlpacaBroker())
     dashboard.build()
     sys.exit(rc)
