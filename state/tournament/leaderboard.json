@@ -1,10 +1,10 @@
 {
-  "t": "2026-12-18T16:33:50+00:00",
+  "t": "2026-12-18T16:39:29+00:00",
   "rows": [
     {
       "strategy": "day_trader",
-      "value": 100.73,
-      "return": 0.007300000000000084,
+      "value": 100.84,
+      "return": 0.008399999999999963,
       "worst_drop": -0.0004999999999999449,
       "trades": 9,
       "holding": [
@@ -16,8 +16,8 @@
     },
     {
       "strategy": "dip_buyer",
-      "value": 100.44,
-      "return": 0.0043999999999999595,
+      "value": 100.5,
+      "return": 0.004999999999999893,
       "worst_drop": -0.0004999999999999449,
       "trades": 2,
       "holding": [
@@ -30,8 +30,8 @@
     },
     {
       "strategy": "sector_rotation",
-      "value": 100.42,
-      "return": 0.0041999999999999815,
+      "value": 100.44,
+      "return": 0.0043999999999999595,
       "worst_drop": -0.0004999999999999449,
       "trades": 1,
       "holding": [
@@ -43,8 +43,8 @@
     },
     {
       "strategy": "low_vol_defensive",
-      "value": 100.31,
-      "return": 0.0031000000000001027,
+      "value": 100.39,
+      "return": 0.0039000000000000146,
       "worst_drop": -0.0004999999999999449,
       "trades": 1,
       "holding": [
@@ -57,9 +57,44 @@
       "since": "2026-12-18T15:44:26+00:00"
     },
     {
+      "strategy": "qqq_hold",
+      "value": 100.06,
+      "return": 0.0005999999999999339,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "QQQ"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
+    },
+    {
+      "strategy": "dual_momentum",
+      "value": 100.03,
+      "return": 0.00029999999999996696,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SPY"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
+    },
+    {
+      "strategy": "core_satellite",
+      "value": 100.01,
+      "return": 9.999999999998899e-05,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "QQQ",
+        "SGOV",
+        "SPY"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
+    },
+    {
       "strategy": "trend_etf",
-      "value": 99.98,
-      "return": -0.00019999999999997797,
+      "value": 100.0,
+      "return": 0.0,
       "worst_drop": -0.0009999999999998899,
       "trades": 2,
       "holding": [
@@ -67,6 +102,21 @@
         "VNQ"
       ],
       "since": "2026-12-18T14:53:11+00:00"
+    },
+    {
+      "strategy": "all_weather",
+      "value": 99.98,
+      "return": -0.00019999999999997797,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "DBC",
+        "GLD",
+        "IEF",
+        "TLT",
+        "VTI"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
     },
     {
       "strategy": "aggressive_5",
@@ -91,61 +141,11 @@
       "since": "2026-12-18T15:44:26+00:00"
     },
     {
-      "strategy": "core_satellite",
-      "value": 99.95,
-      "return": -0.0004999999999999449,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 1,
-      "holding": [
-        "QQQ",
-        "SGOV",
-        "SPY"
-      ],
-      "since": "2026-12-18T16:33:50+00:00"
-    },
-    {
-      "strategy": "dual_momentum",
-      "value": 99.95,
-      "return": -0.0004999999999999449,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 1,
-      "holding": [
-        "SPY"
-      ],
-      "since": "2026-12-18T16:33:50+00:00"
-    },
-    {
-      "strategy": "all_weather",
-      "value": 99.95,
-      "return": -0.0004999999999999449,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 1,
-      "holding": [
-        "DBC",
-        "GLD",
-        "IEF",
-        "TLT",
-        "VTI"
-      ],
-      "since": "2026-12-18T16:33:50+00:00"
-    },
-    {
-      "strategy": "qqq_hold",
-      "value": 99.95,
-      "return": -0.0004999999999999449,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 1,
-      "holding": [
-        "QQQ"
-      ],
-      "since": "2026-12-18T16:33:50+00:00"
-    },
-    {
       "strategy": "mega_day_trader",
-      "value": 99.9,
-      "return": -0.0009999999999998899,
-      "worst_drop": -0.0009999999999998899,
-      "trades": 18,
+      "value": 99.76,
+      "return": -0.0023999999999999577,
+      "worst_drop": -0.0023999999999999577,
+      "trades": 30,
       "holding": [
         "IONQ",
         "PLTR",
@@ -158,9 +158,9 @@
     },
     {
       "strategy": "breakout",
-      "value": 99.57,
-      "return": -0.0043000000000000815,
-      "worst_drop": -0.0043000000000000815,
+      "value": 99.4,
+      "return": -0.005999999999999894,
+      "worst_drop": -0.005999999999999894,
       "trades": 1,
       "holding": [
         "AFRM",

@@ -4,7 +4,7 @@ Running. Kill switch at $70.00.
 
 | Account value | Profit / loss | Distance to stop | Mode |
 |---|---|---|---|
-| $99.99 | -$0.01 (-0.0%) | $29.99 | paper |
+| $100.00 | +$0.00 (+0.0%) | $30.00 | paper |
 
 ## Holdings target
 
@@ -16,6 +16,7 @@ Running. Kill switch at $70.00.
 
 | When (UTC) | Value | What happened | Orders |
 |---|---|---|---|
+| 2026-12-18 16:39 | $100.00 | on target, no trades | - |
 | 2026-12-18 16:33 | $99.99 | on target, no trades | - |
 | 2026-12-18 16:23 | $100.00 | on target, no trades | - |
 | 2026-12-18 16:11 | $99.99 | on target, no trades | - |

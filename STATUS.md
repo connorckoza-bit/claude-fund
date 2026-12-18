@@ -10,6 +10,7 @@ Running. Kill switch at $70.00.
 
 | When (UTC) | Value | What happened | Orders |
 |---|---|---|---|
+| 2026-12-18 16:39 | $0.00 | account not funded yet ($0.00); kill switch not armed, no trades | - |
 | 2026-12-18 16:33 | $0.00 | account not funded yet ($0.00); kill switch not armed, no trades | - |
 | 2026-12-18 16:23 | $0.00 | account not funded yet ($0.00); kill switch not armed, no trades | - |
 | 2026-12-18 16:11 | $0.00 | account not funded yet ($0.00); kill switch not armed, no trades | - |
