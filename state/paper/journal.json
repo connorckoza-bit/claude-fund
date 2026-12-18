@@ -110,5 +110,19 @@
       "SGOV": 1.0
     },
     "note": "on target, no trades"
+  },
+  {
+    "t": "2026-12-18T15:44:25+00:00",
+    "mode": "paper",
+    "equity": 99.99,
+    "orders": [],
+    "reasons": {
+      "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+    },
+    "strategy": "aggressive_5",
+    "targets": {
+      "SGOV": 1.0
+    },
+    "note": "on target, no trades"
   }
 ]
