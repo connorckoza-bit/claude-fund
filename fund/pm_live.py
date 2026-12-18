@@ -6,14 +6,16 @@ orders, and holds to settlement. Prices are recorded every run, so it needs ~24h
 
 Safety (all enforced here, on every run):
 - DRY RUN unless the repo variable POLYMARKET_LIVE is exactly "true" (Connor sets it himself).
-- Hard cap: never more than CAP ($10) in open positions, never more than STAKE ($2) per bet, at most MAX_BETS open.
+- Hard cap: never more than CAP ($25) in open positions, never more than STAKE ($2.50) per bet, at most MAX_BETS open.
 - Loss stop: if account equity falls CAP below where it started, it stops buying for good (sticky halt).
 - Any error: no orders this run."""
 import json, os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN = 10.0, 2.0, 5, 0.05, 0.30, 0.80, 5_000, 40
+# Dec 18 (Connor): $25.33 to play with; "be extremely careful, high degree of confidence".
+# So the live bar is stricter than the ghost: an 8+ point move, $20k+ liquidity, a tight 3-cent spread.
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 25.0, 2.5, 6, 0.08, 0.30, 0.80, 20_000, 40, 0.03
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 
@@ -66,7 +68,7 @@ def run(client, now=None, live=False):
         except Exception as e:
             print(f"bbo {slug} failed (skipped): {e}"); continue
         bid, ask = _amt(bbo.get("bestBid")), _amt(bbo.get("bestAsk"))
-        if bid is None or ask is None or ask - bid > 0.05:
+        if bid is None or ask is None or ask - bid > MAX_SPREAD:
             continue
         mid = (bid + ask) / 2
         quotes[slug] = (mid, ask, m.get("title") or slug)

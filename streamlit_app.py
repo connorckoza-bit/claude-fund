@@ -61,6 +61,54 @@ lb, books = load("leaderboard.json", {}), load("books.json", {})
 rows = {r["strategy"]: r for r in lb.get("rows", []) if r["strategy"] in BOTS}
 
 st.markdown("## Claude Fund")
+page = st.segmented_control("Page", ["Tournament", "Real money: Polymarket"], default="Tournament",
+                            label_visibility="collapsed") or "Tournament"
+
+if page == "Real money: Polymarket":
+    live = json.loads((Path(__file__).parent / "state" / "pm_live" / "state.json").read_text()) \
+        if (Path(__file__).parent / "state" / "pm_live" / "state.json").exists() else {}
+    sm = live.get("summary", {})
+    mode = "LIVE" if sm.get("live") else "DRY RUN (no real bets yet)"
+    halted = live.get("halted")
+    color = DOWN if halted else (UP if sm.get("live") else INK2)
+    status = f"STOPPED: {halted['why']}" if halted else mode
+    st.markdown(f"<div style='margin:6px 0 14px'><span style='border:1px solid {color};color:{color};border-radius:999px;padding:4px 12px;font-weight:600;font-size:0.85rem'>{status}</span></div>",
+                unsafe_allow_html=True)
+    st.markdown(f"<div class='sub'>Real money on Polymarket US. Momentum strategy with a strict bar: YES up 8+ points in a day and still rising, "
+                f"$20k+ liquidity, spread of 3 cents or less. Hard limits: ${sm.get('cap', 25):.0f} max in open bets, $2.50 per bet, 6 bets, "
+                f"and a permanent stop if the account falls $25 below its starting value. It needs about 24 hours of price history before its first bet.</div>",
+                unsafe_allow_html=True)
+    st.write("")
+    with st.container(border=True):
+        acct = sm.get("keys", "")
+        val = acct.split("$")[1].split(",")[0] if acct.startswith("OK") else "—"
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric("Account value", f"${val}" if val != "—" else val)
+        m2.metric("Open bets", sm.get("open_bets", 0))
+        m3.metric("In open bets", f"${sm.get('open_cost', 0):,.2f}")
+        m4.metric("Markets watched", sm.get("markets_tracked", 0))
+        if live.get("baseline"):
+            st.caption(f"Starting value when it went live: ${live['baseline']:,.2f}")
+        bets = live.get("bets", {})
+        st.markdown("**Open bets**")
+        if bets:
+            st.dataframe(pd.DataFrame([{"Placed (ET)": pd.Timestamp(b["t"]).tz_convert("America/New_York").strftime("%b %d %I:%M %p"),
+                                        "Market": b["title"], "YES shares": b["qty"], "Price": f"{b['price']:.2f}", "Cost": f"${b['cost']:.2f}"}
+                                       for b in bets.values()]), hide_index=True, width="stretch")
+        else:
+            st.caption("None yet.")
+        st.markdown("**Activity**")
+        lg = live.get("log", [])
+        if lg:
+            st.dataframe(pd.DataFrame([{"When (ET)": pd.Timestamp(e["t"]).tz_convert("America/New_York").strftime("%b %d %I:%M %p"),
+                                        "Mode": "live" if e.get("live") else "dry run", "What": e["why"]} for e in reversed(lg[-50:])]),
+                         hide_index=True, width="stretch")
+        else:
+            st.caption("No signals yet. It's building price history.")
+        if sm.get("t"):
+            st.caption(f"Last check: {pd.Timestamp(sm['t']).tz_convert('America/New_York'):%b %d, %I:%M %p} ET")
+    st.stop()
+
 upd = f" · updated {pd.Timestamp(lb['t']).tz_convert('America/New_York'):%b %d, %I:%M %p} ET" if lb.get("t") else ""
 st.markdown(f"<div class='sub'>Five bots, each on its own fake $100 priced with real market data. "
             f"Stock bots check every 10 minutes in market hours; Polymarket bots run around the clock{upd}.</div>", unsafe_allow_html=True)

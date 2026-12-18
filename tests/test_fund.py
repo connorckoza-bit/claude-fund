@@ -621,7 +621,7 @@ def test_pm_live_caps_and_dry_run(tmp_path, monkeypatch):
     monkeypatch.setattr(L, "DIR", tmp_path)
     t0 = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
     slugs = [f"m{i}" for i in range(8)]
-    c = _FakePMUS({s: (0.40, 0.42) for s in slugs})
+    c = _FakePMUS({s: (0.40, 0.42) for s in slugs}, balance=30.0)
     L.run(c, t0 - timedelta(hours=24), live=True)                  # history: YES at 0.41
     L.run(c, t0 - timedelta(hours=1), live=True)
     assert c.orders_made == []                                      # no 24h history yet: no bets
@@ -643,10 +643,22 @@ def test_pm_live_loss_stop_is_sticky(tmp_path, monkeypatch):
     from datetime import datetime, timezone
     from fund import pm_live as L
     monkeypatch.setattr(L, "DIR", tmp_path)
-    c = _FakePMUS({"m": (0.40, 0.42)}, balance=10.0)
+    c = _FakePMUS({"m": (0.40, 0.42)}, balance=30.0)
     L.run(c, datetime(2026, 12, 20, tzinfo=timezone.utc), live=True)
-    c.bal = 0.0
+    c.bal = 5.0                                                     # lost $25: stop
     st = L.run(c, datetime(2026, 12, 21, tzinfo=timezone.utc), live=True)
     assert st["halted"]
-    c.bal = 50.0
+    c.bal = 80.0
     assert L.run(c, datetime(2026, 12, 22, tzinfo=timezone.utc), live=True)["halted"]
+
+
+def test_pm_live_respects_buying_power(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    t0 = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
+    c = _FakePMUS({f"m{i}": (0.40, 0.42) for i in range(8)}, balance=5.0)
+    L.run(c, t0 - timedelta(hours=24), live=True); L.run(c, t0 - timedelta(hours=1), live=True)
+    c.quotes = {k: (0.50, 0.52) for k in c.quotes}
+    L.run(c, t0, live=True)
+    assert sum(float(o["price"]["value"]) * o["quantity"] for o in c.orders_made) <= 5.0
