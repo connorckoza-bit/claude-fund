@@ -76,3 +76,20 @@ def headlines(limit=8, max_age_days=3) -> list[dict]:
         if h["title"] not in seen:
             seen.add(h["title"]); uniq.append(h)
     return uniq[:limit]
+
+
+def earnings_soon(symbols, days=2) -> set:
+    """Symbols reporting earnings today or within `days` (free Nasdaq calendar). Best-effort."""
+    import json
+    from datetime import date, timedelta as _td
+    out = set()
+    for i in range(days):
+        d = (date.today() + _td(days=i)).isoformat()
+        try:
+            req = urllib.request.Request(f"https://api.nasdaq.com/api/calendar/earnings?date={d}",
+                                         headers={**UA, "Accept": "application/json"})
+            rows = (json.loads(urllib.request.urlopen(req, timeout=15).read()).get("data") or {}).get("rows") or []
+            out |= {r.get("symbol") for r in rows if r.get("symbol") in symbols}
+        except Exception:
+            pass
+    return out

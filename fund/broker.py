@@ -31,6 +31,16 @@ class AlpacaBroker:
         bars = self.d.get_stock_bars(req).data
         return {s: [b.close for b in bars.get(s, [])] for s in symbols}
 
+    def intraday(self, symbols, minutes=40) -> dict[str, list[float]]:
+        """Recent 5-minute closes (IEX, free) for the last `minutes`."""
+        from alpaca.data.requests import StockBarsRequest
+        from alpaca.data.timeframe import TimeFrame, TimeFrameUnit
+        from alpaca.data.enums import DataFeed
+        req = StockBarsRequest(symbol_or_symbols=list(symbols), timeframe=TimeFrame(5, TimeFrameUnit.Minute),
+                               start=datetime.now(timezone.utc) - timedelta(minutes=minutes), feed=DataFeed.IEX)
+        bars = self.d.get_stock_bars(req).data
+        return {s: [b.close for b in bars.get(s, [])] for s in symbols}
+
     def submit(self, o: dict) -> str:
         if o["close"]:
             return str(self.t.close_position(o["symbol"]).id)

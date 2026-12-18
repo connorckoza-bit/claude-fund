@@ -17,6 +17,7 @@ def _log(b, now, sold, bought, value, why):
 
 
 def step(closes: dict, books: dict, now: str, signals=None) -> dict:
+    signals = signals or {}
     """Mark every book to the latest prices, then rebalance any whose target set changed."""
     for b in books.values():   # backfill logs for books created before per-bot logs existed
         if "log" not in b and b.get("last_trade"):
@@ -40,7 +41,7 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
         if books.get(gname, {}).get("eliminated"):
             continue
         day_trade(books.setdefault(gname, {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now,
-                                           "ghost": True, "pos": {}}), closes, last, now, hour_et, prof)
+                                           "ghost": True, "pos": {}}), closes, last, now, hour_et, prof, signals)
     for name in strategy.TOURNAMENT:
         if books.get(name, {}).get("eliminated"):
             continue
@@ -70,7 +71,7 @@ def _age_min(info, now):
         return info.get("runs", 0) * 60
 
 
-def day_trade(b, closes, last, now, hour_et, prof=None):
+def day_trade(b, closes, last, now, hour_et, prof=None, signals=None):
     """Day trader ghost: up to DAY_MAX_POS volatile stocks that are up 1-8% today. Each position exits at
     +DAY_TARGET (profit), -DAY_STOP (stop loss), after DAY_MAX_RUNS checks, or at the last check of the day."""
     P = {"max_pos": C.DAY_MAX_POS, "target": C.DAY_TARGET, "stop": C.DAY_STOP, "max_runs": C.DAY_MAX_RUNS,
@@ -115,8 +116,14 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
             px = closes.get(sym) or []
             if len(px) >= 2 and sym not in b["shares"] and sym not in traded_today and sym not in sold_now:
                 move = px[-1] / px[-2] - 1
-                if P["min_move"] <= move <= P["max_move"]:
-                    cands.append((move, sym))
+                if not (P["min_move"] <= move <= P["max_move"]):
+                    continue
+                if sym in (signals or {}).get("earnings", set()):
+                    continue                                            # no earnings gambles
+                bars = (signals or {}).get("intraday", {}).get(sym)
+                if bars is not None and (len(bars) < 4 or bars[-1] / bars[-4] - 1 < P.get("min_recent", 0.002)):
+                    continue                                            # must still be rising over the last ~15 min
+                cands.append((move, sym))
         slots = P["max_pos"] - len(b["shares"])
         for move, sym in sorted(cands, reverse=True)[:max(slots, 0)]:
             stake = min(b["cash"], value / P["max_pos"])
@@ -212,7 +219,14 @@ def main():
     DIR.mkdir(parents=True, exist_ok=True)
     p = DIR / "books.json"
     books = json.loads(p.read_text()) if p.exists() else {}
-    books = step(br.closes(C.ALLOWLIST), books, now)
+    sig = {}
+    try:
+        sig["intraday"] = br.intraday(C.VOLATILE)
+    except Exception as e:
+        print(f"intraday bars failed (ignored): {e}")
+    from .signals import earnings_soon
+    sig["earnings"] = earnings_soon(set(C.VOLATILE))
+    books = step(br.closes(C.ALLOWLIST), books, now, sig)
     from . import polymarket, fairvalue
     polymarket.PROFILES["pm_objective"]["ctx"] = {"now": datetime.now(timezone.utc), "crypto": fairvalue.crypto_context(),
                                                   "sports": fairvalue.sports_context()}

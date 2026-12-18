@@ -19,7 +19,7 @@ PROFILES = {
     # quarter-Kelly, max 15% per bet, and a bigger edge required.
     "pm_objective":    {"min_edge": 0.08, "hmin": 1, "hmax": 24 * 10, "stake": 0.0, "max_bets": 5, "pick": "objective",
                         "kelly": 0.25, "cap": 0.15, "pmin": 0.10, "pmax": 0.92, "max_edge": 0.25, "one_per_underlying": True},
-    "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05},
+    "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05, "confirm_hour": True},
 }
 
 
@@ -70,6 +70,9 @@ def _candidates(m, P):
         if len(outs) != 2 or abs(chg) < P["move"]:
             return []
         side = outs[0] if chg > 0 else outs[1]          # follow the 24h move
+        hr = float(m.get("oneHourPriceChange") or 0)
+        if P.get("confirm_hour") and hr * chg < 0:      # move reversing in the last hour: skip
+            return []
         return [(side, prices[side])] if P["pmin"] <= prices[side] <= P["pmax"] else []
     return [(o, p) for o, p in prices.items() if P["pmin"] <= p <= P["pmax"]]
 

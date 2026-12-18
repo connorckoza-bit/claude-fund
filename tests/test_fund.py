@@ -526,3 +526,24 @@ def test_real_money_alerts_high_bar():
     b = {"pm_objective": {"history": [], "value": 100, "trades": 1, "shares": {}, "started": "x",
                           "log": [{"t": "t1", "why": "BET $10 | fair 70% vs market 55% (edge +15%; consensus of 6 sportsbooks)"}]}}
     assert len(T.real_money_alerts(b)) == 1
+
+
+def test_day_trader_needs_live_rise_and_no_earnings():
+    from fund import tournament as T
+    d = aggr_closes()
+    for sym in C.VOLATILE:
+        d.setdefault(sym, series(100, 0.0))
+    for sym in ("COIN", "MARA", "TSLA"):
+        d[sym] = d[sym][:-1] + [d[sym][-2] * 1.04]
+    sig = {"intraday": {"COIN": [100, 100.2, 100.4, 100.8], "MARA": [101, 100.8, 100.5, 100.2], "TSLA": [100, 100.5, 101, 101.5]},
+           "earnings": {"TSLA"}}
+    b = T.step(d, {}, "2026-12-21T15:35:00+00:00", sig)
+    assert set(b["day_trader"]["shares"]) == {"COIN"}      # MARA fading, TSLA has earnings
+
+
+def test_pm_momentum_skips_reversing_moves():
+    from fund import polymarket as PM
+    m = {"outcomes": '["Yes", "No"]', "outcomePrices": '["0.60", "0.40"]', "oneDayPriceChange": 0.08, "oneHourPriceChange": -0.02}
+    assert PM._candidates(m, PM.PROFILES["pm_momentum"]) == []
+    m["oneHourPriceChange"] = 0.01
+    assert PM._candidates(m, PM.PROFILES["pm_momentum"]) == [("Yes", 0.60)]
