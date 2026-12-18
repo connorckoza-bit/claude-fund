@@ -17,5 +17,5 @@ jobs:
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
       - run: |
           git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
-          git pull -q --rebase || true
-          git add backtests && git commit -m "backtest $(date -u +%FT%TZ)" && git push || true
+          git add backtests && git commit -m "backtest $(date -u +%FT%TZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push && break; sleep 10; done
