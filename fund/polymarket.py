@@ -14,7 +14,7 @@ PROFILES = {
     "pm_sure_thing":   {"pmin": 0.95, "pmax": 0.99, "hmin": 2, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "price_band"},
     "pm_underdog":     {"pmin": 0.10, "pmax": 0.30, "hmin": 24, "hmax": 24 * 7, "stake": 0.05, "max_bets": 15, "pick": "price_band"},
     "pm_objective":    {"min_edge": 0.06, "hmin": 1, "hmax": 24 * 10, "stake": 0.0, "max_bets": 5, "pick": "objective",
-                        "kelly": 0.5, "cap": 0.30, "pmin": 0.10, "pmax": 0.92},
+                        "kelly": 0.5, "cap": 0.30, "pmin": 0.10, "pmax": 0.92, "max_edge": 0.25},
     "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05},
 }
 
@@ -55,7 +55,7 @@ def _candidates(m, P):
             if f is None or not (P["pmin"] <= p <= P["pmax"]):
                 continue
             edge = f - p
-            if edge >= P["min_edge"]:
+            if P["min_edge"] <= edge <= P["max_edge"]:      # a 25+ point "edge" is more likely a model error
                 kelly = edge / (1 - p)                      # Kelly fraction for a binary bet at price p
                 frac = min(P["cap"], P["kelly"] * kelly)
                 best.append((o, p, frac, f"fair {f:.0%} vs market {p:.0%} (edge {edge:+.0%}; {fair['_src']})"))
