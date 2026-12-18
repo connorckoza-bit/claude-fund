@@ -159,7 +159,10 @@ def test_aggressive_picks_top_momentum():
     assert set(w) == {"NVDA", "AMD", "MU"} and abs(sum(w.values()) - 1) < 1e-9
 
 
-def test_aggressive_risk_off_when_spy_downtrend():
+def test_aggressive_risk_off_when_spy_downtrend(monkeypatch):
+    w, r = strategy.target_weights(aggr_closes(spy_up=False), name="aggressive")
+    assert abs(w[C.SAFE_ASSET] - 0.5) < 1e-9 and "NVDA" in w and abs(sum(w.values()) - 1) < 1e-9
+    monkeypatch.setattr(C, "RISKOFF_EXPOSURE", 0.0)
     w, r = strategy.target_weights(aggr_closes(spy_up=False), name="aggressive")
     assert w == {C.SAFE_ASSET: 1.0} and "risk-off" in r[C.SAFE_ASSET]
 
