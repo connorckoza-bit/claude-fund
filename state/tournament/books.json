@@ -41,6 +41,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.0
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 99.98
    }
   ],
   "trades": 2,
@@ -56,7 +60,7 @@
     "SGOV": "parking unused slots in T-bills"
    }
   },
-  "value": 100.0,
+  "value": 99.98,
   "log": [
    {
     "t": "2026-12-18T14:53:11+00:00",
@@ -81,7 +85,12 @@
  "aggressive_5": {
   "cash": 0.0,
   "shares": {
-   "SGOV": 0.9965601475646841
+   "PG": 0.05713512050484017,
+   "PANW": 0.02024400293657224,
+   "MA": 0.015145135909801245,
+   "V": 0.023179655812758156,
+   "GE": 0.02956436848994127,
+   "SGOV": 0.4980309337454509
   },
   "history": [
    {
@@ -119,20 +128,34 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 99.9
    }
   ],
-  "trades": 1,
+  "trades": 2,
   "started": "2026-12-18T14:53:11+00:00",
   "last_trade": {
-   "t": "2026-12-18T14:53:11+00:00",
+   "t": "2026-12-18T17:03:57+00:00",
    "into": {
-    "SGOV": 1.0
+    "PG": 0.1,
+    "PANW": 0.1,
+    "MA": 0.1,
+    "V": 0.1,
+    "GE": 0.1,
+    "SGOV": 0.5
    },
    "why": {
-    "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+    "PG": "#1: 3m momentum +18.4%, above 50d avg",
+    "PANW": "#2: 3m momentum +17.5%, above 50d avg",
+    "MA": "#3: 3m momentum +15.2%, above 50d avg",
+    "V": "#4: 3m momentum +14.4%, above 50d avg",
+    "GE": "#5: 3m momentum +9.0%, above 50d avg",
+    "SGOV": "SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   },
-  "value": 99.95,
+  "value": 99.9,
   "log": [
    {
     "t": "2026-12-18T14:53:11+00:00",
@@ -142,6 +165,19 @@
     ],
     "value": 99.95,
     "why": "SGOV: risk-off: SPY below its 200-day average, sitting in T-bills"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "GE",
+     "MA",
+     "PANW",
+     "PG",
+     "V"
+    ],
+    "value": 99.9,
+    "why": "PG: #1: 3m momentum +18.4%, above 50d avg; PANW: #2: 3m momentum +17.5%, above 50d avg; MA: #3: 3m momentum +15.2%, above 50d avg; V: #4: 3m momentum +14.4%, above 50d avg; GE: #5: 3m momentum +9.0%, above 50d avg; SGOV: SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   ]
  },
@@ -172,6 +208,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.84
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 101.07
    }
   ],
   "trades": 9,
@@ -180,17 +220,17 @@
   "pos": {
    "SOFI": {
     "entry": 12.99,
-    "runs": 1,
+    "runs": 2,
     "t": "2026-12-18T16:33:50+00:00"
    },
    "TQQQ": {
     "entry": 53.025,
-    "runs": 1,
+    "runs": 2,
     "t": "2026-12-18T16:33:50+00:00"
    },
    "NFLX": {
     "entry": 62.17,
-    "runs": 1,
+    "runs": 2,
     "t": "2026-12-18T16:33:50+00:00"
    }
   },
@@ -277,7 +317,7 @@
     "why": "NFLX: up +2.8% today, target +3% / stop -1.5%"
    }
   ],
-  "value": 100.84
+  "value": 101.07
  },
  "dip_buyer": {
   "cash": -1.4210854715202004e-14,
@@ -307,6 +347,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.5
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 100.49
    }
   ],
   "trades": 2,
@@ -353,7 +397,7 @@
     "why": "CRM: holding until it recovers its 10-day avg (5d -3.9%); HD: holding until it recovers its 10-day avg (5d -3.8%); LLY: holding until it recovers its 10-day avg (5d -5.0%); SGOV: parking unused slots in T-bills"
    }
   ],
-  "value": 100.5
+  "value": 100.49
  },
  "low_vol_defensive": {
   "cash": -1.4210854715202004e-14,
@@ -384,6 +428,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.39
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 100.31
    }
   ],
   "trades": 1,
@@ -420,7 +468,7 @@
     "why": "TLT: low volatility: 11% a year; XLU: low volatility: 16% a year; DUK: low volatility: 17% a year; KO: low volatility: 18% a year; XLP: low volatility: 18% a year"
    }
   ],
-  "value": 100.39
+  "value": 100.31
  },
  "sector_rotation": {
   "cash": 1.4210854715202004e-14,
@@ -449,6 +497,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.44
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 100.58
    }
   ],
   "trades": 1,
@@ -479,7 +531,7 @@
     "why": "XLC: sector 1-month +7.3%; XLRE: sector 1-month +2.2%; XLK: sector 1-month +1.4%"
    }
   ],
-  "value": 100.44
+  "value": 100.58
  },
  "breakout": {
   "cash": 0.0,
@@ -509,6 +561,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 99.4
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 99.07
    }
   ],
   "trades": 1,
@@ -542,7 +598,7 @@
     "why": "PANW: breakout: new 20-day high, 1-month +47.6%; PLTR: breakout: new 20-day high, 1-month +30.2%; SHOP: breakout: new 20-day high, 1-month +21.0%; AFRM: breakout: new 20-day high, 1-month +18.0%"
    }
   ],
-  "value": 99.4
+  "value": 99.07
  },
  "lev_rotation_free": {
   "cash": 0.0,
@@ -568,6 +624,10 @@
    },
    {
     "t": "2026-12-18T16:39:29+00:00",
+    "value": 99.95
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
     "value": 99.95
    }
   ],
@@ -598,12 +658,12 @@
  "mega_day_trader": {
   "cash": 0.0,
   "shares": {
-   "RGTI": 1.3351149092303498,
-   "TSLL": 1.695772861265052,
-   "IONQ": 0.4713950628792905,
-   "PLTR": 0.08125595549753413,
-   "SOXS": 0.4929046450077085,
-   "RIVN": 1.3424221103766218
+   "TSLA": 0.04235983998772414,
+   "TQQQ": 0.30934142476109927,
+   "MARA": 3.40466126636446,
+   "SOFI": 1.2744581373708626,
+   "RIOT": 0.9219182856377494,
+   "NFLX": 0.26652089102931575
   },
   "history": [
    {
@@ -617,41 +677,45 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 99.76
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 99.43
    }
   ],
-  "trades": 30,
+  "trades": 42,
   "started": "2026-12-18T16:23:05+00:00",
   "ghost": true,
   "pos": {
-   "RGTI": {
-    "entry": 12.46,
+   "TSLA": {
+    "entry": 391.425,
     "runs": 0,
-    "t": "2026-12-18T16:39:29+00:00"
+    "t": "2026-12-18T17:03:57+00:00"
    },
-   "TSLL": {
-    "entry": 9.81,
+   "TQQQ": {
+    "entry": 53.6,
     "runs": 0,
-    "t": "2026-12-18T16:39:29+00:00"
+    "t": "2026-12-18T17:03:57+00:00"
    },
-   "IONQ": {
-    "entry": 35.29,
+   "MARA": {
+    "entry": 4.87,
     "runs": 0,
-    "t": "2026-12-18T16:39:29+00:00"
+    "t": "2026-12-18T17:03:57+00:00"
    },
-   "PLTR": {
-    "entry": 204.73,
+   "SOFI": {
+    "entry": 13.01,
     "runs": 0,
-    "t": "2026-12-18T16:39:29+00:00"
+    "t": "2026-12-18T17:03:57+00:00"
    },
-   "SOXS": {
-    "entry": 33.75,
+   "RIOT": {
+    "entry": 17.985,
     "runs": 0,
-    "t": "2026-12-18T16:39:29+00:00"
+    "t": "2026-12-18T17:03:57+00:00"
    },
-   "RIVN": {
-    "entry": 12.355,
+   "NFLX": {
+    "entry": 62.025,
     "runs": 0,
-    "t": "2026-12-18T16:39:29+00:00"
+    "t": "2026-12-18T17:03:57+00:00"
    }
   },
   "log": [
@@ -924,16 +988,129 @@
     ],
     "value": 99.86,
     "why": "RIVN: up +4.5% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [
+     "RGTI"
+    ],
+    "bought": [],
+    "value": 99.53,
+    "why": "RGTI: time limit (+0.0%)"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [
+     "TSLL"
+    ],
+    "bought": [],
+    "value": 99.53,
+    "why": "TSLL: time limit (+0.5%)"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [
+     "IONQ"
+    ],
+    "bought": [],
+    "value": 99.53,
+    "why": "IONQ: time limit (+0.8%)"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [
+     "PLTR"
+    ],
+    "bought": [],
+    "value": 99.53,
+    "why": "PLTR: time limit (+0.0%)"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [
+     "SOXS"
+    ],
+    "bought": [],
+    "value": 99.53,
+    "why": "SOXS: stop loss hit (-3.1%)"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [
+     "RIVN"
+    ],
+    "bought": [],
+    "value": 99.53,
+    "why": "RIVN: time limit (+0.3%)"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "TSLA"
+    ],
+    "value": 99.53,
+    "why": "TSLA: up +4.1% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "TQQQ"
+    ],
+    "value": 99.53,
+    "why": "TQQQ: up +4.0% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "MARA"
+    ],
+    "value": 99.53,
+    "why": "MARA: up +3.4% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "SOFI"
+    ],
+    "value": 99.53,
+    "why": "SOFI: up +3.1% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "RIOT"
+    ],
+    "value": 99.53,
+    "why": "RIOT: up +2.6% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "NFLX"
+    ],
+    "value": 99.53,
+    "why": "NFLX: up +2.5% today, target +2% / stop -1.0%"
    }
   ],
-  "value": 99.76
+  "value": 99.43
  },
  "core_satellite": {
-  "cash": 0.0,
+  "cash": 1.4210854715202004e-14,
   "shares": {
-   "SPY": 0.048157733526978386,
-   "QQQ": 0.05189242510773065,
-   "SGOV": 0.2989829494466048
+   "SPY": 0.048142866468020455,
+   "QQQ": 0.051805353715288265,
+   "PG": 0.017181253940774837,
+   "PANW": 0.006087627927582196,
+   "MA": 0.004554334072189441,
+   "V": 0.0069704159063603876,
+   "GE": 0.008890379824810064,
+   "SGOV": 0.14976420575356825
   },
   "history": [
    {
@@ -943,21 +1120,35 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.01
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 100.13
    }
   ],
-  "trades": 1,
+  "trades": 2,
   "started": "2026-12-18T16:33:50+00:00",
   "last_trade": {
-   "t": "2026-12-18T16:33:50+00:00",
+   "t": "2026-12-18T17:03:57+00:00",
    "into": {
     "SPY": 0.35,
     "QQQ": 0.35,
-    "SGOV": 0.3
+    "PG": 0.03,
+    "PANW": 0.03,
+    "MA": 0.03,
+    "V": 0.03,
+    "GE": 0.03,
+    "SGOV": 0.15
    },
    "why": {
     "SPY": "core: always held",
     "QQQ": "core: always held",
-    "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+    "PG": "#1: 3m momentum +18.4%, above 50d avg",
+    "PANW": "#2: 3m momentum +17.5%, above 50d avg",
+    "MA": "#3: 3m momentum +15.2%, above 50d avg",
+    "V": "#4: 3m momentum +14.4%, above 50d avg",
+    "GE": "#5: 3m momentum +9.0%, above 50d avg",
+    "SGOV": "SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   },
   "log": [
@@ -971,9 +1162,22 @@
     ],
     "value": 99.95,
     "why": "SPY: core: always held; QQQ: core: always held; SGOV: risk-off: SPY below its 200-day average, sitting in T-bills"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [
+     "GE",
+     "MA",
+     "PANW",
+     "PG",
+     "V"
+    ],
+    "value": 100.13,
+    "why": "SPY: core: always held; QQQ: core: always held; PG: #1: 3m momentum +18.4%, above 50d avg; PANW: #2: 3m momentum +17.5%, above 50d avg; MA: #3: 3m momentum +15.2%, above 50d avg; V: #4: 3m momentum +14.4%, above 50d avg; GE: #5: 3m momentum +9.0%, above 50d avg; SGOV: SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   ],
-  "value": 100.01
+  "value": 100.13
  },
  "dual_momentum": {
   "cash": 1.4210854715202004e-14,
@@ -988,6 +1192,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.03
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 100.16
    }
   ],
   "trades": 1,
@@ -1012,7 +1220,7 @@
     "why": "SPY: 12-month +8.2%, beats T-bills"
    }
   ],
-  "value": 100.03
+  "value": 100.16
  },
  "all_weather": {
   "cash": 0.0,
@@ -1031,6 +1239,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 99.98
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 100.0
    }
   ],
   "trades": 1,
@@ -1067,7 +1279,7 @@
     "why": "VTI: all-weather fixed mix; TLT: all-weather fixed mix; IEF: all-weather fixed mix; GLD: all-weather fixed mix; DBC: all-weather fixed mix"
    }
   ],
-  "value": 99.98
+  "value": 100.0
  },
  "qqq_hold": {
   "cash": 0.0,
@@ -1082,6 +1294,10 @@
    {
     "t": "2026-12-18T16:39:29+00:00",
     "value": 100.06
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 100.3
    }
   ],
   "trades": 1,
@@ -1106,6 +1322,145 @@
     "why": "QQQ: buy and hold benchmark"
    }
   ],
-  "value": 100.06
+  "value": 100.3
+ },
+ "polymarket": {
+  "started": "2026-12-18T17:03:57+00:00",
+  "bets": {
+   "7819998": {
+    "q": "Will Bitcoin reach $48,000 December 14-20?",
+    "outcome": "No",
+    "entry": 0.845,
+    "price": 0.845,
+    "stake": 10.0,
+    "shares": 11.715976331360947,
+    "t": "2026-12-18T17:03:57+00:00"
+   },
+   "7597093": {
+    "q": "Seahawks vs. Eagles",
+    "outcome": "Seahawks",
+    "entry": 0.835,
+    "price": 0.835,
+    "stake": 10.0,
+    "shares": 11.856287425149702,
+    "t": "2026-12-18T17:03:57+00:00"
+   },
+   "7503886": {
+    "q": "US x Iran effective ceasefire continues through December 22, 2026?",
+    "outcome": "Yes",
+    "entry": 0.815,
+    "price": 0.815,
+    "stake": 10.0,
+    "shares": 12.147239263803682,
+    "t": "2026-12-18T17:03:57+00:00"
+   },
+   "7807995": {
+    "q": "Will Ethereum reach $1,600 December 14-20?",
+    "outcome": "No",
+    "entry": 0.8265,
+    "price": 0.8265,
+    "stake": 10.0,
+    "shares": 11.978221415607985,
+    "t": "2026-12-18T17:03:57+00:00"
+   },
+   "7807926": {
+    "q": "Will Bitcoin dip to $42,000 December 14-20?",
+    "outcome": "No",
+    "entry": 0.895,
+    "price": 0.895,
+    "stake": 10.0,
+    "shares": 11.061452513966481,
+    "t": "2026-12-18T17:03:57+00:00"
+   },
+   "7751356": {
+    "q": "Will FC Barcelona win on 2026-12-19?",
+    "outcome": "Yes",
+    "entry": 0.875,
+    "price": 0.875,
+    "stake": 10.0,
+    "shares": 11.314285714285715,
+    "t": "2026-12-18T17:03:57+00:00"
+   },
+   "7799421": {
+    "q": "Will the price of Bitcoin be above $44,000 on December 20?",
+    "outcome": "Yes",
+    "entry": 0.855,
+    "price": 0.855,
+    "stake": 10.0,
+    "shares": 11.578947368421053,
+    "t": "2026-12-18T17:03:57+00:00"
+   }
+  },
+  "cash": 30.0,
+  "history": [
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "value": 99.3
+   }
+  ],
+  "trades": 7,
+  "ghost": true,
+  "shares": {},
+  "log": [
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 100.0,
+    "why": "BET $10.00 on 'No' at 84%: Will Bitcoin reach $48,000 December 14-20?"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 100.0,
+    "why": "BET $10.00 on 'Seahawks' at 84%: Seahawks vs. Eagles"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 100.0,
+    "why": "BET $10.00 on 'Yes' at 82%: US x Iran effective ceasefire continues through December 22, 2026?"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 100.0,
+    "why": "BET $10.00 on 'No' at 83%: Will Ethereum reach $1,600 December 14-20?"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 100.0,
+    "why": "BET $10.00 on 'No' at 90%: Will Bitcoin dip to $42,000 December 14-20?"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 100.0,
+    "why": "BET $10.00 on 'Yes' at 88%: Will FC Barcelona win on 2026-12-19?"
+   },
+   {
+    "t": "2026-12-18T17:03:57+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 100.0,
+    "why": "BET $10.00 on 'Yes' at 86%: Will the price of Bitcoin be above $44,000 on December 20?"
+   }
+  ],
+  "value": 99.3,
+  "holding_text": [
+   "No @ 84%: Will Bitcoin reach $48,000 December 14-20?",
+   "Seahawks @ 84%: Seahawks vs. Eagles",
+   "Yes @ 82%: US x Iran effective ceasefire continues through December 22,",
+   "No @ 83%: Will Ethereum reach $1,600 December 14-20?",
+   "No @ 90%: Will Bitcoin dip to $42,000 December 14-20?",
+   "Yes @ 88%: Will FC Barcelona win on 2026-12-19?",
+   "Yes @ 86%: Will the price of Bitcoin be above $44,000 on December 20?"
+  ]
  }
 }

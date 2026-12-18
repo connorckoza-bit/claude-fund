@@ -180,5 +180,76 @@
       "SGOV": 1.0
     },
     "note": "on target, no trades"
+  },
+  {
+    "t": "2026-12-18T17:03:54+00:00",
+    "mode": "paper",
+    "equity": 100.0,
+    "orders": [
+      {
+        "symbol": "SGOV",
+        "side": "sell",
+        "close": false,
+        "usd": 48.99,
+        "order_id": "491a6374-d913-42de-bb1e-a02c6b75beb0"
+      },
+      {
+        "symbol": "PG",
+        "side": "buy",
+        "close": false,
+        "usd": 9.8,
+        "order_id": "e7cda1f1-357e-4055-9fc3-2d889e297633"
+      },
+      {
+        "symbol": "GE",
+        "side": "buy",
+        "close": false,
+        "usd": 9.8,
+        "order_id": "a0bab57b-91c3-4cde-ad90-833413c6414a"
+      },
+      {
+        "symbol": "V",
+        "side": "buy",
+        "close": false,
+        "usd": 9.8,
+        "order_id": "8bea381f-d694-4014-9c05-3c217f923f18"
+      },
+      {
+        "symbol": "MA",
+        "side": "buy",
+        "close": false,
+        "usd": 9.8,
+        "order_id": "9021fdbb-24e5-4285-8e0b-274ee2109383"
+      },
+      {
+        "symbol": "PANW",
+        "side": "buy",
+        "close": false,
+        "usd": 9.8,
+        "order_id": "23bb22cf-2e4c-47ee-bb26-20f255531eef"
+      }
+    ],
+    "reasons": {
+      "PG": "#1: 3m momentum +18.4%, above 50d avg",
+      "PANW": "#2: 3m momentum +17.5%, above 50d avg",
+      "MA": "#3: 3m momentum +15.2%, above 50d avg",
+      "V": "#4: 3m momentum +14.4%, above 50d avg",
+      "GE": "#5: 3m momentum +9.0%, above 50d avg",
+      "TXN": "#6: 3m momentum +4.7%, above 50d avg",
+      "META": "#7: 3m momentum +3.2%, above 50d avg",
+      "AVGO": "#8: 3m momentum +1.7%, above 50d avg",
+      "ANET": "#9: 3m momentum +0.9%, above 50d avg",
+      "SGOV": "SPY below its 200-day average: 50% in T-bills, still buying the leaders"
+    },
+    "strategy": "aggressive_5",
+    "targets": {
+      "PG": 0.1,
+      "PANW": 0.1,
+      "MA": 0.1,
+      "V": 0.1,
+      "GE": 0.1,
+      "SGOV": 0.5
+    },
+    "note": "6 orders placed"
   }
 ]
