@@ -2,6 +2,7 @@ name: trade
 on:
   schedule:
     - cron: "35 14-20 * * 1-5"   # hourly during US market hours (UTC)
+    - cron: "5 15-20 * * 1-5"    # backup: GitHub sometimes delays or skips scheduled runs
   workflow_dispatch: {}
 concurrency: { group: trade, cancel-in-progress: false }
 permissions: { contents: write, issues: write }
