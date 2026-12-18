@@ -1,16 +1,17 @@
 {
  "bets": {},
  "halted": null,
- "baseline": null,
+ "baseline": 35.336,
  "log": [],
  "summary": {
-  "t": "2026-12-18T22:25:21+00:00",
-  "live": false,
+  "t": "2026-12-18T22:32:40+00:00",
+  "live": true,
   "markets_tracked": 31,
   "quoted_now": 31,
   "open_bets": 0,
   "open_cost": 0,
   "cap": 36.0,
-  "keys": "OK: account value $35.34, buying power $35.34"
+  "keys": "OK: account value $35.34, buying power $35.34",
+  "switch": "on"
  }
 }
