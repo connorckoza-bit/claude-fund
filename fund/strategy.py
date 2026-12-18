@@ -149,6 +149,8 @@ GHOSTS = {
     # -1.2% stop, dead money out after 2 checks, no profit cap: once +2% a trailing stop follows 1% behind the peak.
     "day_trader": {"min_move": 0.02, "stop": 0.012, "max_runs": 2, "target": None, "trail_start": 0.02, "trail": 0.01,
                    "need_tailwind": True},
+    # A/B control: same entries and stop as v2, but a hard +3% profit cap instead of the trailing stop.
+    "day_trader_fixed": {"min_move": 0.02, "stop": 0.012, "max_runs": 2, "target": 0.03, "need_tailwind": True},
 }
 
 
