@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-18T15:17:30+00:00",
+  "t": "2026-12-18T15:39:57+00:00",
   "rows": [
     {
       "strategy": "trend_etf",
@@ -69,12 +69,12 @@
     },
     {
       "strategy": "hourly_scalper",
-      "value": 99.56,
-      "return": -0.0043999999999999595,
+      "value": 99.66,
+      "return": -0.0034000000000000696,
       "worst_drop": -0.008700000000000041,
-      "trades": 5,
+      "trades": 7,
       "holding": [
-        "ANET",
+        "ISRG",
         "PANW",
         "TSLA"
       ],
