@@ -80,7 +80,6 @@ if account == "Tournament":
                                 "Holding": ", ".join(r["holding"])} for i, r in enumerate(lb["rows"])]),
                  hide_index=True, use_container_width=True)
     active = [r for r in lb["rows"] if not books.get(r["strategy"], {}).get("eliminated")]
-    retired = [r for r in lb["rows"] if books.get(r["strategy"], {}).get("eliminated")]
     for i, r in enumerate(active):
         b = books.get(r["strategy"], {})
         with st.container(border=True):
@@ -109,10 +108,6 @@ if account == "Tournament":
                              hide_index=True, use_container_width=True)
             else:
                 st.caption("No trades yet.")
-    if retired:
-        with st.expander(f"Retired bots ({len(retired)})"):
-            st.dataframe(pd.DataFrame([{"Bot": NAMES.get(r["strategy"], r["strategy"]), "Final value": f"${r['value']:,.2f}",
-                                        "Why": books[r["strategy"]]["eliminated"]["why"]} for r in retired]), hide_index=True, use_container_width=True)
     st.stop()
 acct = "live" if account == "Real money" else "paper"
 
