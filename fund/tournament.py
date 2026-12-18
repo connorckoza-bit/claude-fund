@@ -60,7 +60,8 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
     """Day trader ghost: up to DAY_MAX_POS volatile stocks that are up 1-8% today. Each position exits at
     +DAY_TARGET (profit), -DAY_STOP (stop loss), after DAY_MAX_RUNS checks, or at the last check of the day."""
     P = {"max_pos": C.DAY_MAX_POS, "target": C.DAY_TARGET, "stop": C.DAY_STOP, "max_runs": C.DAY_MAX_RUNS,
-         "min_move": 0.01, "max_move": 0.08, "rebuy": False, "universe": C.VOLATILE}
+         "min_move": 0.01, "max_move": 0.08, "rebuy": False, "universe": C.VOLATILE,
+         "overnight_min_gain": 0.01}   # winners up 1%+ at the last check may be held overnight
     P.update(prof or {})
     b.setdefault("pos", {})
     value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
@@ -70,7 +71,12 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
         info["runs"] += 1
         chg = p / info["entry"] - 1 if p and info["entry"] else 0
         why = (f"profit target hit ({chg:+.1%})" if chg >= P["target"] else f"stop loss hit ({chg:+.1%})" if chg <= -P["stop"]
-               else "flat before the close" if closing_time else f"time limit ({chg:+.1%})" if info["runs"] >= P["max_runs"] else None)
+               else "flat before the close (not strong enough to hold overnight)" if closing_time and chg < P["overnight_min_gain"]
+               else None if closing_time
+               else f"time limit ({chg:+.1%})" if info["runs"] >= P["max_runs"] else None)
+        if closing_time and not why and not info.get("overnight"):
+            info["overnight"] = True
+            _log(b, now, [], [], value, f"{sym}: holding overnight, up {chg:+.1%} and still working")
         if why:
             proceeds = b["shares"].pop(sym) * p * (1 - COST)
             b["cash"] += proceeds

@@ -337,8 +337,22 @@ def test_day_trader_targets_stops_and_flat_at_close():
     whys = " ".join(e["why"] for e in b["day_trader"]["log"])
     assert "profit target" in whys and "stop loss" in whys
     assert "COIN" not in b["day_trader"]["shares"] and "MARA" not in b["day_trader"]["shares"]
-    b = T.step(d2, b, "2026-12-18T20:35:00+00:00")              # 15:35 ET: flat
-    assert b["day_trader"]["shares"] == {}
+    b = T.step(d2, b, "2026-12-18T20:35:00+00:00")              # 15:35 ET: flat unless a winner
+    assert all(b["day_trader"]["pos"][s].get("overnight") for s in b["day_trader"]["shares"])
+
+
+def test_day_trader_holds_winner_overnight_and_cuts_flat_ones():
+    from fund import tournament as T
+    d = aggr_closes()
+    for sym in C.VOLATILE:
+        d.setdefault(sym, series(100, 0.0))
+    d["COIN"] = d["COIN"][:-1] + [d["COIN"][-2] * 1.04]
+    d["MARA"] = d["MARA"][:-1] + [d["MARA"][-2] * 1.02]
+    b = T.step(d, {}, "2026-12-18T18:35:00+00:00")
+    d2 = {s: list(px) for s, px in d.items()}
+    d2["COIN"][-1] *= 1.015                                      # +1.5%: hold overnight
+    b = T.step(d2, b, "2026-12-18T20:35:00+00:00")
+    assert set(b["day_trader"]["shares"]) == {"COIN"}
 
 
 def test_bots_hold_different_things_in_a_downtrend():
