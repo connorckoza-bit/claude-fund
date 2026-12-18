@@ -33,6 +33,10 @@
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 99.94
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.98
    }
   ],
   "trades": 2,
@@ -48,7 +52,7 @@
     "SGOV": "parking unused slots in T-bills"
    }
   },
-  "value": 99.94,
+  "value": 99.98,
   "log": [
    {
     "t": "2026-12-18T14:53:11+00:00",
@@ -103,6 +107,10 @@
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.95
    }
   ],
   "trades": 1,
@@ -132,9 +140,9 @@
  "day_trader": {
   "cash": 0.0,
   "shares": {
-   "PLTR": 0.1633169934640523,
-   "TSLA": 0.08607623279767135,
-   "RIVN": 2.7364818617385342
+   "SOFI": 2.5860730237014304,
+   "TQQQ": 0.6335330236281298,
+   "NFLX": 0.5395319116135562
   },
   "history": [
    {
@@ -148,26 +156,30 @@
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 100.69
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 100.73
    }
   ],
-  "trades": 3,
+  "trades": 9,
   "started": "2026-12-18T15:44:26+00:00",
   "ghost": true,
   "pos": {
-   "PLTR": {
-    "entry": 204.0,
-    "runs": 2,
-    "t": "2026-12-18T15:44:26+00:00"
+   "SOFI": {
+    "entry": 12.99,
+    "runs": 0,
+    "t": "2026-12-18T16:33:50+00:00"
    },
-   "TSLA": {
-    "entry": 387.06,
-    "runs": 2,
-    "t": "2026-12-18T15:44:26+00:00"
+   "TQQQ": {
+    "entry": 53.025,
+    "runs": 0,
+    "t": "2026-12-18T16:33:50+00:00"
    },
-   "RIVN": {
-    "entry": 12.175,
-    "runs": 2,
-    "t": "2026-12-18T15:44:26+00:00"
+   "NFLX": {
+    "entry": 62.17,
+    "runs": 0,
+    "t": "2026-12-18T16:33:50+00:00"
    }
   },
   "log": [
@@ -197,9 +209,63 @@
     ],
     "value": 100.0,
     "why": "RIVN: up +3.0% today, target +3% / stop -1.5%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "PLTR"
+    ],
+    "bought": [],
+    "value": 100.83,
+    "why": "PLTR: time limit (+0.5%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "TSLA"
+    ],
+    "bought": [],
+    "value": 100.83,
+    "why": "TSLA: time limit (+0.9%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "RIVN"
+    ],
+    "bought": [],
+    "value": 100.83,
+    "why": "RIVN: time limit (+1.2%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "SOFI"
+    ],
+    "value": 100.83,
+    "why": "SOFI: up +2.9% today, target +3% / stop -1.5%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "TQQQ"
+    ],
+    "value": 100.83,
+    "why": "TQQQ: up +2.9% today, target +3% / stop -1.5%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "NFLX"
+    ],
+    "value": 100.83,
+    "why": "NFLX: up +2.8% today, target +3% / stop -1.5%"
    }
   ],
-  "value": 100.69
+  "value": 100.73
  },
  "dip_buyer": {
   "cash": -1.4210854715202004e-14,
@@ -221,6 +287,10 @@
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 100.37
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 100.44
    }
   ],
   "trades": 2,
@@ -267,7 +337,7 @@
     "why": "CRM: holding until it recovers its 10-day avg (5d -3.9%); HD: holding until it recovers its 10-day avg (5d -3.8%); LLY: holding until it recovers its 10-day avg (5d -5.0%); SGOV: parking unused slots in T-bills"
    }
   ],
-  "value": 100.37
+  "value": 100.44
  },
  "low_vol_defensive": {
   "cash": -1.4210854715202004e-14,
@@ -290,6 +360,10 @@
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 100.27
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 100.31
    }
   ],
   "trades": 1,
@@ -326,7 +400,7 @@
     "why": "TLT: low volatility: 11% a year; XLU: low volatility: 16% a year; DUK: low volatility: 17% a year; KO: low volatility: 18% a year; XLP: low volatility: 18% a year"
    }
   ],
-  "value": 100.27
+  "value": 100.31
  },
  "sector_rotation": {
   "cash": 1.4210854715202004e-14,
@@ -347,6 +421,10 @@
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 100.31
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 100.42
    }
   ],
   "trades": 1,
@@ -377,7 +455,7 @@
     "why": "XLC: sector 1-month +7.3%; XLRE: sector 1-month +2.2%; XLK: sector 1-month +1.4%"
    }
   ],
-  "value": 100.31
+  "value": 100.42
  },
  "breakout": {
   "cash": 0.0,
@@ -399,6 +477,10 @@
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 99.66
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.57
    }
   ],
   "trades": 1,
@@ -432,7 +514,7 @@
     "why": "PANW: breakout: new 20-day high, 1-month +47.6%; PLTR: breakout: new 20-day high, 1-month +30.2%; SHOP: breakout: new 20-day high, 1-month +21.0%; AFRM: breakout: new 20-day high, 1-month +18.0%"
    }
   ],
-  "value": 99.66
+  "value": 99.57
  },
  "lev_rotation_free": {
   "cash": 0.0,
@@ -450,6 +532,10 @@
    },
    {
     "t": "2026-12-18T16:23:05+00:00",
+    "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
     "value": 99.95
    }
   ],
@@ -480,52 +566,56 @@
  "mega_day_trader": {
   "cash": 0.0,
   "shares": {
-   "RGTI": 1.3543360433604337,
-   "TSLL": 1.6894861392832998,
-   "SOXS": 0.48651674454828664,
-   "IONQ": 0.4746640072185022,
-   "PLTR": 0.08137527884975494,
-   "TSLA": 0.04260170918312976
+   "RGTI": 1.3429284854007917,
+   "TSLL": 1.692990636320815,
+   "IONQ": 0.47299908748997216,
+   "SOXS": 0.4902597958033202,
+   "PLTR": 0.08121600946468807,
+   "RIVN": 1.34813723845882
   },
   "history": [
    {
     "t": "2026-12-18T16:23:05+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.9
    }
   ],
-  "trades": 6,
+  "trades": 18,
   "started": "2026-12-18T16:23:05+00:00",
   "ghost": true,
   "pos": {
    "RGTI": {
-    "entry": 12.3,
+    "entry": 12.405,
     "runs": 0,
-    "t": "2026-12-18T16:23:05+00:00"
+    "t": "2026-12-18T16:33:50+00:00"
    },
    "TSLL": {
-    "entry": 9.86,
+    "entry": 9.84,
     "runs": 0,
-    "t": "2026-12-18T16:23:05+00:00"
-   },
-   "SOXS": {
-    "entry": 34.24,
-    "runs": 0,
-    "t": "2026-12-18T16:23:05+00:00"
+    "t": "2026-12-18T16:33:50+00:00"
    },
    "IONQ": {
-    "entry": 35.095,
+    "entry": 35.22,
     "runs": 0,
-    "t": "2026-12-18T16:23:05+00:00"
+    "t": "2026-12-18T16:33:50+00:00"
+   },
+   "SOXS": {
+    "entry": 33.98,
+    "runs": 0,
+    "t": "2026-12-18T16:33:50+00:00"
    },
    "PLTR": {
-    "entry": 204.71,
+    "entry": 205.12,
     "runs": 0,
-    "t": "2026-12-18T16:23:05+00:00"
+    "t": "2026-12-18T16:33:50+00:00"
    },
-   "TSLA": {
-    "entry": 391.025,
+   "RIVN": {
+    "entry": 12.32,
     "runs": 0,
-    "t": "2026-12-18T16:23:05+00:00"
+    "t": "2026-12-18T16:33:50+00:00"
    }
   },
   "log": [
@@ -582,6 +672,278 @@
     ],
     "value": 100.0,
     "why": "TSLA: up +4.0% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "RGTI"
+    ],
+    "bought": [],
+    "value": 100.0,
+    "why": "RGTI: time limit (+0.9%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "TSLL"
+    ],
+    "bought": [],
+    "value": 100.0,
+    "why": "TSLL: time limit (-0.2%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "SOXS"
+    ],
+    "bought": [],
+    "value": 100.0,
+    "why": "SOXS: time limit (-0.8%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "IONQ"
+    ],
+    "bought": [],
+    "value": 100.0,
+    "why": "IONQ: time limit (+0.4%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "PLTR"
+    ],
+    "bought": [],
+    "value": 100.0,
+    "why": "PLTR: time limit (+0.2%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [
+     "TSLA"
+    ],
+    "bought": [],
+    "value": 100.0,
+    "why": "TSLA: time limit (-0.1%)"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "RGTI"
+    ],
+    "value": 100.0,
+    "why": "RGTI: up +10.1% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "TSLL"
+    ],
+    "value": 100.0,
+    "why": "TSLL: up +7.8% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "IONQ"
+    ],
+    "value": 100.0,
+    "why": "IONQ: up +6.4% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "SOXS"
+    ],
+    "value": 100.0,
+    "why": "SOXS: up +5.3% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "PLTR"
+    ],
+    "value": 100.0,
+    "why": "PLTR: up +5.3% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "RIVN"
+    ],
+    "value": 100.0,
+    "why": "RIVN: up +4.2% today, target +2% / stop -1.0%"
+   }
+  ],
+  "value": 99.9
+ },
+ "core_satellite": {
+  "cash": 0.0,
+  "shares": {
+   "SPY": 0.048157733526978386,
+   "QQQ": 0.05189242510773065,
+   "SGOV": 0.2989829494466048
+  },
+  "history": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T16:33:50+00:00",
+  "last_trade": {
+   "t": "2026-12-18T16:33:50+00:00",
+   "into": {
+    "SPY": 0.35,
+    "QQQ": 0.35,
+    "SGOV": 0.3
+   },
+   "why": {
+    "SPY": "core: always held",
+    "QQQ": "core: always held",
+    "SGOV": "risk-off: SPY below its 200-day average, sitting in T-bills"
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "QQQ",
+     "SGOV",
+     "SPY"
+    ],
+    "value": 99.95,
+    "why": "SPY: core: always held; QQQ: core: always held; SGOV: risk-off: SPY below its 200-day average, sitting in T-bills"
+   }
+  ],
+  "value": 99.95
+ },
+ "dual_momentum": {
+  "cash": 1.4210854715202004e-14,
+  "shares": {
+   "SPY": 0.13759352436279537
+  },
+  "history": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T16:33:50+00:00",
+  "last_trade": {
+   "t": "2026-12-18T16:33:50+00:00",
+   "into": {
+    "SPY": 1.0
+   },
+   "why": {
+    "SPY": "12-month +8.2%, beats T-bills"
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "SPY"
+    ],
+    "value": 99.95,
+    "why": "SPY: 12-month +8.2%, beats T-bills"
+   }
+  ],
+  "value": 99.95
+ },
+ "all_weather": {
+  "cash": 0.0,
+  "shares": {
+   "VTI": 0.08341447130497677,
+   "TLT": 0.4977589641434264,
+   "IEF": 0.16489771227452704,
+   "GLD": 0.022457309766327142,
+   "DBC": 0.2571612349914237
+  },
+  "history": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T16:33:50+00:00",
+  "last_trade": {
+   "t": "2026-12-18T16:33:50+00:00",
+   "into": {
+    "VTI": 0.3,
+    "TLT": 0.4,
+    "IEF": 0.15,
+    "GLD": 0.075,
+    "DBC": 0.075
+   },
+   "why": {
+    "VTI": "all-weather fixed mix",
+    "TLT": "all-weather fixed mix",
+    "IEF": "all-weather fixed mix",
+    "GLD": "all-weather fixed mix",
+    "DBC": "all-weather fixed mix"
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "DBC",
+     "GLD",
+     "IEF",
+     "TLT",
+     "VTI"
+    ],
+    "value": 99.95,
+    "why": "VTI: all-weather fixed mix; TLT: all-weather fixed mix; IEF: all-weather fixed mix; GLD: all-weather fixed mix; DBC: all-weather fixed mix"
+   }
+  ],
+  "value": 99.95
+ },
+ "qqq_hold": {
+  "cash": 0.0,
+  "shares": {
+   "QQQ": 0.1482640717363733
+  },
+  "history": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "value": 99.95
+   }
+  ],
+  "trades": 1,
+  "started": "2026-12-18T16:33:50+00:00",
+  "last_trade": {
+   "t": "2026-12-18T16:33:50+00:00",
+   "into": {
+    "QQQ": 1.0
+   },
+   "why": {
+    "QQQ": "buy and hold benchmark"
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-18T16:33:50+00:00",
+    "sold": [],
+    "bought": [
+     "QQQ"
+    ],
+    "value": 99.95,
+    "why": "QQQ: buy and hold benchmark"
    }
   ],
   "value": 99.95

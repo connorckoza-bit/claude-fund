@@ -1,23 +1,23 @@
 {
-  "t": "2026-12-18T16:23:05+00:00",
+  "t": "2026-12-18T16:33:50+00:00",
   "rows": [
     {
       "strategy": "day_trader",
-      "value": 100.69,
-      "return": 0.006899999999999906,
+      "value": 100.73,
+      "return": 0.007300000000000084,
       "worst_drop": -0.0004999999999999449,
-      "trades": 3,
+      "trades": 9,
       "holding": [
-        "PLTR",
-        "RIVN",
-        "TSLA"
+        "NFLX",
+        "SOFI",
+        "TQQQ"
       ],
       "since": "2026-12-18T15:44:26+00:00"
     },
     {
       "strategy": "dip_buyer",
-      "value": 100.37,
-      "return": 0.0037000000000000366,
+      "value": 100.44,
+      "return": 0.0043999999999999595,
       "worst_drop": -0.0004999999999999449,
       "trades": 2,
       "holding": [
@@ -30,8 +30,8 @@
     },
     {
       "strategy": "sector_rotation",
-      "value": 100.31,
-      "return": 0.0031000000000001027,
+      "value": 100.42,
+      "return": 0.0041999999999999815,
       "worst_drop": -0.0004999999999999449,
       "trades": 1,
       "holding": [
@@ -43,8 +43,8 @@
     },
     {
       "strategy": "low_vol_defensive",
-      "value": 100.27,
-      "return": 0.0026999999999999247,
+      "value": 100.31,
+      "return": 0.0031000000000001027,
       "worst_drop": -0.0004999999999999449,
       "trades": 1,
       "holding": [
@@ -55,6 +55,18 @@
         "XLU"
       ],
       "since": "2026-12-18T15:44:26+00:00"
+    },
+    {
+      "strategy": "trend_etf",
+      "value": 99.98,
+      "return": -0.00019999999999997797,
+      "worst_drop": -0.0009999999999998899,
+      "trades": 2,
+      "holding": [
+        "SGOV",
+        "VNQ"
+      ],
+      "since": "2026-12-18T14:53:11+00:00"
     },
     {
       "strategy": "aggressive_5",
@@ -79,38 +91,76 @@
       "since": "2026-12-18T15:44:26+00:00"
     },
     {
-      "strategy": "mega_day_trader",
+      "strategy": "core_satellite",
       "value": 99.95,
       "return": -0.0004999999999999449,
       "worst_drop": -0.0004999999999999449,
-      "trades": 6,
+      "trades": 1,
+      "holding": [
+        "QQQ",
+        "SGOV",
+        "SPY"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
+    },
+    {
+      "strategy": "dual_momentum",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SPY"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
+    },
+    {
+      "strategy": "all_weather",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "DBC",
+        "GLD",
+        "IEF",
+        "TLT",
+        "VTI"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
+    },
+    {
+      "strategy": "qqq_hold",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "QQQ"
+      ],
+      "since": "2026-12-18T16:33:50+00:00"
+    },
+    {
+      "strategy": "mega_day_trader",
+      "value": 99.9,
+      "return": -0.0009999999999998899,
+      "worst_drop": -0.0009999999999998899,
+      "trades": 18,
       "holding": [
         "IONQ",
         "PLTR",
         "RGTI",
+        "RIVN",
         "SOXS",
-        "TSLA",
         "TSLL"
       ],
       "since": "2026-12-18T16:23:05+00:00"
     },
     {
-      "strategy": "trend_etf",
-      "value": 99.94,
-      "return": -0.0006000000000000449,
-      "worst_drop": -0.0009999999999998899,
-      "trades": 2,
-      "holding": [
-        "SGOV",
-        "VNQ"
-      ],
-      "since": "2026-12-18T14:53:11+00:00"
-    },
-    {
       "strategy": "breakout",
-      "value": 99.66,
-      "return": -0.0034000000000000696,
-      "worst_drop": -0.0034000000000000696,
+      "value": 99.57,
+      "return": -0.0043000000000000815,
+      "worst_drop": -0.0043000000000000815,
       "trades": 1,
       "holding": [
         "AFRM",
