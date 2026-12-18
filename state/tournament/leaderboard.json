@@ -1,42 +1,28 @@
 {
-  "t": "2026-12-18T17:56:20+00:00",
+  "t": "2026-12-18T18:00:55+00:00",
   "rows": [
     {
       "strategy": "day_trader",
-      "value": 100.48,
-      "return": 0.0048000000000001375,
+      "value": 100.92,
+      "return": 0.009200000000000097,
       "worst_drop": -0.005837538339764414,
-      "trades": 15,
+      "trades": 21,
       "holding": [
-        "MARA",
-        "RIOT",
-        "UPST"
-      ],
-      "since": "2026-12-18T15:44:26+00:00",
-      "eliminated": null
-    },
-    {
-      "strategy": "sector_rotation",
-      "value": 100.19,
-      "return": 0.0019000000000000128,
-      "worst_drop": -0.0038775104394511706,
-      "trades": 1,
-      "holding": [
-        "XLC",
-        "XLK",
-        "XLRE"
+        "AFRM",
+        "META",
+        "UBER"
       ],
       "since": "2026-12-18T15:44:26+00:00",
       "eliminated": null
     },
     {
       "strategy": "polymarket",
-      "value": 100.18,
-      "return": 0.0018000000000000238,
+      "value": 100.33,
+      "return": 0.0033000000000000806,
       "worst_drop": -0.0073325406262385595,
       "trades": 8,
       "holding": [
-        "No @ 84%: Will Bitcoin reach $48,000 December 14-20?",
+        "No @ 85%: Will Bitcoin reach $48,000 December 14-20?",
         "Seahawks @ 84%: Seahawks vs. Eagles",
         "Yes @ 82%: US x Iran effective ceasefire continues through December 22,",
         "No @ 88%: Will Ethereum reach $1,600 December 14-20?",
@@ -46,6 +32,20 @@
         "Yes @ 93%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
       ],
       "since": "2026-12-18T17:03:57+00:00",
+      "eliminated": null
+    },
+    {
+      "strategy": "sector_rotation",
+      "value": 100.28,
+      "return": 0.0027999999999999137,
+      "worst_drop": -0.0038775104394511706,
+      "trades": 1,
+      "holding": [
+        "XLC",
+        "XLK",
+        "XLRE"
+      ],
+      "since": "2026-12-18T15:44:26+00:00",
       "eliminated": null
     },
     {
@@ -103,6 +103,18 @@
       }
     },
     {
+      "strategy": "qqq_hold",
+      "value": 99.99,
+      "return": -0.00010000000000010001,
+      "worst_drop": -0.003988035892322994,
+      "trades": 1,
+      "holding": [
+        "QQQ"
+      ],
+      "since": "2026-12-18T16:33:50+00:00",
+      "eliminated": null
+    },
+    {
       "strategy": "lev_rotation_free",
       "value": 99.95,
       "return": -0.0004999999999999449,
@@ -129,21 +141,28 @@
       }
     },
     {
-      "strategy": "qqq_hold",
-      "value": 99.9,
-      "return": -0.0009999999999998899,
-      "worst_drop": -0.003988035892322994,
-      "trades": 1,
+      "strategy": "pm_momentum",
+      "value": 99.88,
+      "return": -0.0012000000000000899,
+      "worst_drop": -0.008000000000000007,
+      "trades": 8,
       "holding": [
-        "QQQ"
+        "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
+        "No @ 64%: Will 4 Jensen Huang affairs be reported by December 31?",
+        "No @ 78%: Will Bitcoin reach $52,500 in December?",
+        "No @ 56%: Will the price of Bitcoin be above $46,000 on December 20?",
+        "Bruno Fernandez @ 38%: La Paz 2: Bruno Fernandez vs Luciano Emanuel Ambrogi",
+        "Yes @ 72%: Will OpenAI have the best AI model at the end of December 20",
+        "No @ 60%: Will the average Ornn B300 rental price in December 2026 be ",
+        "Texas Tech @ 52%: Spread: Miami (FL) (-7.5)"
       ],
-      "since": "2026-12-18T16:33:50+00:00",
+      "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
     },
     {
       "strategy": "core_satellite",
-      "value": 99.78,
-      "return": -0.0021999999999999797,
+      "value": 99.85,
+      "return": -0.0015000000000000568,
       "worst_drop": -0.003495455907320477,
       "trades": 2,
       "holding": [
@@ -161,8 +180,8 @@
     },
     {
       "strategy": "aggressive_5",
-      "value": 99.66,
-      "return": -0.0034000000000000696,
+      "value": 99.69,
+      "return": -0.0030999999999999917,
       "worst_drop": -0.0034000000000000696,
       "trades": 2,
       "holding": [
@@ -177,50 +196,26 @@
       "eliminated": null
     },
     {
-      "strategy": "pm_underdog",
-      "value": 99.45,
-      "return": -0.005499999999999949,
-      "worst_drop": -0.005499999999999949,
-      "trades": 11,
+      "strategy": "mega_day_trader",
+      "value": 99.1,
+      "return": -0.009000000000000008,
+      "worst_drop": -0.011900000000000022,
+      "trades": 90,
       "holding": [
-        "Yes @ 16%: Will Bitcoin reach $48,000 December 14-20?",
-        "Santiago Rodriguez Taverna @ 28%: Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
-        "Texas Tech @ 30%: Texas Tech vs. Miami (FL)",
-        "Eagles @ 16%: Seahawks vs. Eagles",
-        "Yes @ 14%: Will Ethereum reach $1,600 December 14-20?",
-        "No @ 18%: US x Iran effective ceasefire continues through December 22,",
-        "Raiders @ 26%: Broncos vs. Raiders",
-        "Yes @ 20%: Will Elon Musk post 320-339 tweets from December 15 to Decem",
-        "Yes @ 20%: Will Elon Musk post 300-319 tweets from December 15 to Decem",
-        "No @ 12%: Will the price of Bitcoin be above $44,000 on December 20?",
-        "No @ 12%: Will FC Barcelona win on 2026-12-19?"
+        "MARA",
+        "NFLX",
+        "RIOT",
+        "SOFI",
+        "TQQQ",
+        "TSLA"
       ],
-      "since": "2026-12-18T17:56:20+00:00",
-      "eliminated": null
-    },
-    {
-      "strategy": "pm_momentum",
-      "value": 99.2,
-      "return": -0.008000000000000007,
-      "worst_drop": -0.008000000000000007,
-      "trades": 8,
-      "holding": [
-        "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
-        "No @ 64%: Will 4 Jensen Huang affairs be reported by December 31?",
-        "No @ 78%: Will Bitcoin reach $52,500 in December?",
-        "No @ 56%: Will the price of Bitcoin be above $46,000 on December 20?",
-        "Bruno Fernandez @ 34%: La Paz 2: Bruno Fernandez vs Luciano Emanuel Ambrogi",
-        "Yes @ 72%: Will OpenAI have the best AI model at the end of December 20",
-        "No @ 60%: Will the average Ornn B300 rental price in December 2026 be ",
-        "Texas Tech @ 54%: Spread: Miami (FL) (-7.5)"
-      ],
-      "since": "2026-12-18T17:56:20+00:00",
+      "since": "2026-12-18T16:23:05+00:00",
       "eliminated": null
     },
     {
       "strategy": "pm_sure_thing",
-      "value": 99.04,
-      "return": -0.009599999999999942,
+      "value": 99.08,
+      "return": -0.009199999999999986,
       "worst_drop": -0.009599999999999942,
       "trades": 8,
       "holding": [
@@ -238,8 +233,8 @@
     },
     {
       "strategy": "breakout",
-      "value": 98.88,
-      "return": -0.011200000000000099,
+      "value": 98.95,
+      "return": -0.010499999999999954,
       "worst_drop": -0.011200000000000099,
       "trades": 1,
       "holding": [
@@ -252,20 +247,28 @@
       "eliminated": null
     },
     {
-      "strategy": "mega_day_trader",
-      "value": 98.81,
-      "return": -0.011900000000000022,
-      "worst_drop": -0.011900000000000022,
-      "trades": 78,
+      "strategy": "pm_underdog",
+      "value": 98.34,
+      "return": -0.016599999999999948,
+      "worst_drop": -0.016599999999999948,
+      "trades": 14,
       "holding": [
-        "IONQ",
-        "PLTR",
-        "RGTI",
-        "RIVN",
-        "SOXS",
-        "TSLL"
+        "Yes @ 15%: Will Bitcoin reach $48,000 December 14-20?",
+        "Santiago Rodriguez Taverna @ 28%: Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
+        "Texas Tech @ 30%: Texas Tech vs. Miami (FL)",
+        "Eagles @ 16%: Seahawks vs. Eagles",
+        "Yes @ 12%: Will Ethereum reach $1,600 December 14-20?",
+        "No @ 18%: US x Iran effective ceasefire continues through December 22,",
+        "Raiders @ 26%: Broncos vs. Raiders",
+        "Yes @ 20%: Will Elon Musk post 320-339 tweets from December 15 to Decem",
+        "Yes @ 21%: Will Elon Musk post 300-319 tweets from December 15 to Decem",
+        "No @ 12%: Will the price of Bitcoin be above $44,000 on December 20?",
+        "No @ 12%: Will FC Barcelona win on 2026-12-19?",
+        "Lan Mi @ 29%: W35 Lima: Lan Mi vs Allegra Korpanec Davies",
+        "Valentina Mediorreal Arias @ 10%: W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Ar",
+        "Galatasaray @ 24%: Trabzonspor vs. Galatasaray"
       ],
-      "since": "2026-12-18T16:23:05+00:00",
+      "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
     }
   ]

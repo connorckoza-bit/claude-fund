@@ -166,5 +166,13 @@
     "orders": [],
     "reasons": {},
     "note": "account not funded yet ($0.00); kill switch not armed, no trades"
+  },
+  {
+    "t": "2026-12-18T18:00:51+00:00",
+    "mode": "LIVE",
+    "equity": 0.0,
+    "orders": [],
+    "reasons": {},
+    "note": "account not funded yet ($0.00); kill switch not armed, no trades"
   }
 ]
