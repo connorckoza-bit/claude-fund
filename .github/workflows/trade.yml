@@ -33,7 +33,7 @@ jobs:
         env:
           FUND_ACCOUNT: paper
           SHEETS_WEBHOOK_URL: ${{ secrets.SHEETS_WEBHOOK_URL }}
-          STRATEGY: ${{ vars.PAPER_STRATEGY || 'aggressive' }}
+          STRATEGY: ${{ vars.PAPER_STRATEGY || 'aggressive_5' }}
           AUTO_PROMOTE: "true"
           ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
@@ -43,6 +43,7 @@ jobs:
         run: python -m fund.tournament
         continue-on-error: true
         env:
+          PAPER_DEFAULT: ${{ vars.PAPER_STRATEGY || 'aggressive_5' }}
           ALPACA_KEY_ID: ${{ secrets.PAPER_ALPACA_KEY_ID }}
           ALPACA_SECRET_KEY: ${{ secrets.PAPER_ALPACA_SECRET_KEY }}
           ALPACA_PAPER: "true"

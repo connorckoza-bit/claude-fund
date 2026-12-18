@@ -150,7 +150,10 @@ if news.get("items"):
 DESCRIPTIONS = {
     "trend_etf": "Trend-following ETF rotation: the 2 strongest of SPY, QQQ, IWM, EFA, EEM, TLT, GLD, VNQ above their 200-day average, otherwise T-bills.",
     "aggressive": "Aggressive momentum: the 3 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by recent insider cluster buying. Moves to T-bills when SPY falls below its 200-day average.",
+    "aggressive_5": "Momentum, top 5: the 5 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by insider cluster buying, half to T-bills in very volatile markets, all to T-bills when SPY is below its 200-day average.",
+    "concentrated": "Concentrated momentum: the single strongest large-cap stock or sector ETF.",
+    "lev_rotation": "3x ETF rotation: the strongest of TQQQ, SOXL, UPRO, TECL, FAS, TNA while SPY is above its 200-day average.",
     "lev_trend": "Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200-day average, otherwise T-bills.",
 }
-strat = next((e["strategy"] for e in reversed(journal) if e.get("strategy")), "aggressive" if acct == "paper" else "trend_etf")
+strat = next((e["strategy"] for e in reversed(journal) if e.get("strategy")), "aggressive_5" if acct == "paper" else "trend_etf")
 st.caption(f"Strategy: {DESCRIPTIONS.get(strat, strat)} Not investment advice; losses are possible.")
