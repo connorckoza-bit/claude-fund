@@ -4,7 +4,7 @@ Running. Kill switch at $70.00.
 
 | Account value | Profit / loss | Distance to stop | Mode |
 |---|---|---|---|
-| $99.73 | -$0.27 (-0.3%) | $29.73 | paper |
+| $99.76 | -$0.24 (-0.2%) | $29.76 | paper |
 
 ## Holdings target
 
@@ -25,6 +25,7 @@ Running. Kill switch at $70.00.
 
 | When (UTC) | Value | What happened | Orders |
 |---|---|---|---|
+| 2026-12-18 19:45 | $99.76 | on target, no trades | - |
 | 2026-12-18 19:21 | $99.73 | on target, no trades | - |
 | 2026-12-18 18:48 | $99.74 | on target, no trades | - |
 | 2026-12-18 18:35 | $99.77 | on target, no trades | - |
@@ -44,4 +45,3 @@ Running. Kill switch at $70.00.
 | 2026-12-18 14:53 | $100.00 | 1 orders placed | buy SGOV $98.00 |
 | 2026-12-18 03:27 | $100.00 | market closed, no trades | - |
 | 2026-12-17 23:58 | $100.00 | market closed, no trades | - |
-| 2026-12-17 23:56 | $100.00 | market closed, no trades | - |

@@ -169,6 +169,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 99.63
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 99.67
    }
   ],
   "trades": 2,
@@ -192,7 +196,7 @@
     "SGOV": "SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   },
-  "value": 99.63,
+  "value": 99.67,
   "log": [
    {
     "t": "2026-12-18T14:53:11+00:00",
@@ -277,6 +281,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 100.43
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 100.74
    }
   ],
   "trades": 27,
@@ -285,17 +293,17 @@
   "pos": {
    "SMCI": {
     "entry": 25.765,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T19:21:49+00:00"
    },
    "AMD": {
     "entry": 513.565,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T19:21:49+00:00"
    },
    "HOOD": {
     "entry": 73.22,
-    "runs": 0,
+    "runs": 1,
     "t": "2026-12-18T19:21:49+00:00"
    }
   },
@@ -544,7 +552,7 @@
     "why": "HOOD: up +1.0% today, target +3% / stop -1.5%"
    }
   ],
-  "value": 100.43
+  "value": 100.74
  },
  "dip_buyer": {
   "cash": -1.4210854715202004e-14,
@@ -606,6 +614,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 100.25
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 100.4
    }
   ],
   "trades": 2,
@@ -652,7 +664,7 @@
     "why": "CRM: holding until it recovers its 10-day avg (5d -3.9%); HD: holding until it recovers its 10-day avg (5d -3.8%); LLY: holding until it recovers its 10-day avg (5d -5.0%); SGOV: parking unused slots in T-bills"
    }
   ],
-  "value": 100.25
+  "value": 100.4
  },
  "low_vol_defensive": {
   "cash": -1.4210854715202004e-14,
@@ -790,6 +802,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 100.32
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 100.4
    }
   ],
   "trades": 1,
@@ -820,7 +836,7 @@
     "why": "XLC: sector 1-month +7.3%; XLRE: sector 1-month +2.2%; XLK: sector 1-month +1.4%"
    }
   ],
-  "value": 100.32
+  "value": 100.4
  },
  "breakout": {
   "cash": 0.0,
@@ -882,6 +898,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 98.83
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 98.84
    }
   ],
   "trades": 1,
@@ -915,7 +935,7 @@
     "why": "PANW: breakout: new 20-day high, 1-month +47.6%; PLTR: breakout: new 20-day high, 1-month +30.2%; SHOP: breakout: new 20-day high, 1-month +21.0%; AFRM: breakout: new 20-day high, 1-month +18.0%"
    }
   ],
-  "value": 98.83
+  "value": 98.84
  },
  "lev_rotation_free": {
   "cash": 0.0,
@@ -985,12 +1005,12 @@
  "mega_day_trader": {
   "cash": 0.0,
   "shares": {
-   "RGTI": 1.285151969226749,
-   "IONQ": 0.4528732153364628,
-   "TSLL": 1.6836282471594783,
-   "RIVN": 1.3240645238056779,
-   "PLTR": 0.08044809226517523,
-   "UPST": 0.9088017515259216
+   "TQQQ": 0.30653288876790125,
+   "MARA": 3.360253059062664,
+   "SOFI": 1.256397718600927,
+   "TSLA": 0.0422170572334785,
+   "RIOT": 0.9129497326763688,
+   "NFLX": 0.26481539943269494
   },
   "history": [
    {
@@ -1036,41 +1056,45 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 98.34
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 98.44
    }
   ],
-  "trades": 126,
+  "trades": 138,
   "started": "2026-12-18T16:23:05+00:00",
   "ghost": true,
   "pos": {
-   "RGTI": {
-    "entry": 12.76,
+   "TQQQ": {
+    "entry": 53.55,
     "runs": 0,
-    "t": "2026-12-18T19:21:49+00:00"
+    "t": "2026-12-18T19:45:17+00:00"
    },
-   "IONQ": {
-    "entry": 36.21,
+   "MARA": {
+    "entry": 4.885,
     "runs": 0,
-    "t": "2026-12-18T19:21:49+00:00"
+    "t": "2026-12-18T19:45:17+00:00"
    },
-   "TSLL": {
-    "entry": 9.74,
+   "SOFI": {
+    "entry": 13.065,
     "runs": 0,
-    "t": "2026-12-18T19:21:49+00:00"
+    "t": "2026-12-18T19:45:17+00:00"
    },
-   "RIVN": {
-    "entry": 12.385,
+   "TSLA": {
+    "entry": 388.82,
     "runs": 0,
-    "t": "2026-12-18T19:21:49+00:00"
+    "t": "2026-12-18T19:45:17+00:00"
    },
-   "PLTR": {
-    "entry": 203.84,
+   "RIOT": {
+    "entry": 17.98,
     "runs": 0,
-    "t": "2026-12-18T19:21:49+00:00"
+    "t": "2026-12-18T19:45:17+00:00"
    },
-   "UPST": {
-    "entry": 17.99,
+   "NFLX": {
+    "entry": 61.8,
     "runs": 0,
-    "t": "2026-12-18T19:21:49+00:00"
+    "t": "2026-12-18T19:45:17+00:00"
    }
   },
   "log": [
@@ -2207,9 +2231,117 @@
     ],
     "value": 98.44,
     "why": "UPST: up +3.3% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [
+     "RGTI"
+    ],
+    "bought": [],
+    "value": 98.54,
+    "why": "RGTI: time limit (+0.6%)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [
+     "IONQ"
+    ],
+    "bought": [],
+    "value": 98.54,
+    "why": "IONQ: time limit (+0.1%)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [
+     "TSLL"
+    ],
+    "bought": [],
+    "value": 98.54,
+    "why": "TSLL: time limit (+0.0%)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [
+     "RIVN"
+    ],
+    "bought": [],
+    "value": 98.54,
+    "why": "RIVN: time limit (-0.0%)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [
+     "PLTR"
+    ],
+    "bought": [],
+    "value": 98.54,
+    "why": "PLTR: time limit (+0.1%)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [
+     "UPST"
+    ],
+    "bought": [],
+    "value": 98.54,
+    "why": "UPST: time limit (+0.4%)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [
+     "TQQQ"
+    ],
+    "value": 98.54,
+    "why": "TQQQ: up +3.9% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [
+     "MARA"
+    ],
+    "value": 98.54,
+    "why": "MARA: up +3.7% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [
+     "SOFI"
+    ],
+    "value": 98.54,
+    "why": "SOFI: up +3.5% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [
+     "TSLA"
+    ],
+    "value": 98.54,
+    "why": "TSLA: up +3.4% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [
+     "RIOT"
+    ],
+    "value": 98.54,
+    "why": "RIOT: up +2.6% today, target +2% / stop -1.0%"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [
+     "NFLX"
+    ],
+    "value": 98.54,
+    "why": "NFLX: up +2.2% today, target +2% / stop -1.0%"
    }
   ],
-  "value": 98.34
+  "value": 98.44
  },
  "core_satellite": {
   "cash": 1.4210854715202004e-14,
@@ -2263,6 +2395,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 99.89
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 99.99
    }
   ],
   "trades": 2,
@@ -2316,7 +2452,7 @@
     "why": "SPY: core: always held; QQQ: core: always held; PG: #1: 3m momentum +18.4%, above 50d avg; PANW: #2: 3m momentum +17.5%, above 50d avg; MA: #3: 3m momentum +15.2%, above 50d avg; V: #4: 3m momentum +14.4%, above 50d avg; GE: #5: 3m momentum +9.0%, above 50d avg; SGOV: SPY below its 200-day average: 50% in T-bills, still buying the leaders"
    }
   ],
-  "value": 99.89
+  "value": 99.99
  },
  "dual_momentum": {
   "cash": 1.4210854715202004e-14,
@@ -2481,6 +2617,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 100.15
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 100.26
    }
   ],
   "trades": 1,
@@ -2505,7 +2645,7 @@
     "why": "QQQ: buy and hold benchmark"
    }
   ],
-  "value": 100.15
+  "value": 100.26
  },
  "polymarket": {
   "started": "2026-12-18T17:03:57+00:00",
@@ -2514,7 +2654,7 @@
     "q": "Will Bitcoin reach $48,000 December 14-20?",
     "outcome": "No",
     "entry": 0.845,
-    "price": 0.835,
+    "price": 0.855,
     "stake": 10.0,
     "shares": 11.715976331360947,
     "t": "2026-12-18T17:03:57+00:00"
@@ -2532,7 +2672,7 @@
     "q": "US x Iran effective ceasefire continues through December 22, 2026?",
     "outcome": "Yes",
     "entry": 0.815,
-    "price": 0.825,
+    "price": 0.83,
     "stake": 10.0,
     "shares": 12.147239263803682,
     "t": "2026-12-18T17:03:57+00:00"
@@ -2541,7 +2681,7 @@
     "q": "Will Ethereum reach $1,600 December 14-20?",
     "outcome": "No",
     "entry": 0.8265,
-    "price": 0.8735,
+    "price": 0.8475,
     "stake": 10.0,
     "shares": 11.978221415607985,
     "t": "2026-12-18T17:03:57+00:00"
@@ -2568,7 +2708,7 @@
     "q": "Will the price of Bitcoin be above $44,000 on December 20?",
     "outcome": "Yes",
     "entry": 0.855,
-    "price": 0.915,
+    "price": 0.905,
     "stake": 10.0,
     "shares": 11.578947368421053,
     "t": "2026-12-18T17:03:57+00:00"
@@ -2577,7 +2717,7 @@
     "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
     "outcome": "Yes",
     "entry": 0.9425,
-    "price": 0.932,
+    "price": 0.9305,
     "stake": 10.1,
     "shares": 10.6107615462867,
     "t": "2026-12-18T17:38:02+00:00"
@@ -2616,6 +2756,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 100.68
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 100.53
    }
   ],
   "trades": 8,
@@ -2679,15 +2823,15 @@
     "why": "BET $10.10 on 'Yes' at 94%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?"
    }
   ],
-  "value": 100.68,
+  "value": 100.53,
   "holding_text": [
-   "No @ 84%: Will Bitcoin reach $48,000 December 14-20?",
+   "No @ 86%: Will Bitcoin reach $48,000 December 14-20?",
    "Seahawks @ 84%: Seahawks vs. Eagles",
-   "Yes @ 82%: US x Iran effective ceasefire continues through December 22,",
-   "No @ 87%: Will Ethereum reach $1,600 December 14-20?",
+   "Yes @ 83%: US x Iran effective ceasefire continues through December 22,",
+   "No @ 85%: Will Ethereum reach $1,600 December 14-20?",
    "No @ 94%: Will Bitcoin dip to $42,000 December 14-20?",
    "Yes @ 86%: Will FC Barcelona win on 2026-12-19?",
-   "Yes @ 92%: Will the price of Bitcoin be above $44,000 on December 20?",
+   "Yes @ 90%: Will the price of Bitcoin be above $44,000 on December 20?",
    "Yes @ 93%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
   ]
  },
@@ -2698,7 +2842,7 @@
     "q": "Will Bitcoin dip to $42,000 on December 18?",
     "outcome": "No",
     "entry": 0.987,
-    "price": 0.986,
+    "price": 0.9885,
     "stake": 12.0,
     "shares": 12.036474164133738,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2707,7 +2851,7 @@
     "q": "Israel x Iran ceasefire continues through December 19?",
     "outcome": "Yes",
     "entry": 0.989,
-    "price": 0.9895,
+    "price": 0.9905,
     "stake": 12.0,
     "shares": 12.012133468149646,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2716,7 +2860,7 @@
     "q": "Will Bitcoin dip to $43,000 on December 18?",
     "outcome": "No",
     "entry": 0.965,
-    "price": 0.97,
+    "price": 0.971,
     "stake": 12.0,
     "shares": 12.310880829015543,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2725,7 +2869,7 @@
     "q": "Will Bitcoin reach $48,000 on December 18?",
     "outcome": "No",
     "entry": 0.9655,
-    "price": 0.9695,
+    "price": 0.9775,
     "stake": 12.0,
     "shares": 12.304505437597099,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2734,7 +2878,7 @@
     "q": "Will the price of Bitcoin be above $48,000 on December 19?",
     "outcome": "No",
     "entry": 0.963,
-    "price": 0.9735,
+    "price": 0.9765,
     "stake": 12.0,
     "shares": 12.33644859813084,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2752,7 +2896,7 @@
     "q": "Will Ethereum reach $1,600 on December 18?",
     "outcome": "No",
     "entry": 0.9735,
-    "price": 0.98,
+    "price": 0.978,
     "stake": 12.0,
     "shares": 12.203389830508474,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2761,7 +2905,7 @@
     "q": "Will the price of Bitcoin be above $48,000 on December 20?",
     "outcome": "No",
     "entry": 0.9505,
-    "price": 0.9485,
+    "price": 0.953,
     "stake": 12.0,
     "shares": 12.498684902682797,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2788,6 +2932,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 99.3
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 99.53
    }
   ],
   "trades": 8,
@@ -2851,13 +2999,13 @@
     "why": "BET $12.00 on 'No' at 95%: Will the price of Bitcoin be above $48,000 on December 20?"
    }
   ],
-  "value": 99.3,
+  "value": 99.53,
   "holding_text": [
    "No @ 99%: Will Bitcoin dip to $42,000 on December 18?",
    "Yes @ 99%: Israel x Iran ceasefire continues through December 19?",
    "No @ 97%: Will Bitcoin dip to $43,000 on December 18?",
-   "No @ 97%: Will Bitcoin reach $48,000 on December 18?",
-   "No @ 97%: Will the price of Bitcoin be above $48,000 on December 19?",
+   "No @ 98%: Will Bitcoin reach $48,000 on December 18?",
+   "No @ 98%: Will the price of Bitcoin be above $48,000 on December 19?",
    "No @ 99%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw",
    "No @ 98%: Will Ethereum reach $1,600 on December 18?",
    "No @ 95%: Will the price of Bitcoin be above $48,000 on December 20?"
@@ -2870,7 +3018,7 @@
     "q": "Will Bitcoin reach $48,000 December 14-20?",
     "outcome": "Yes",
     "entry": 0.16,
-    "price": 0.165,
+    "price": 0.145,
     "stake": 5.0,
     "shares": 30.9375,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2879,7 +3027,7 @@
     "q": "Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
     "outcome": "Santiago Rodriguez Taverna",
     "entry": 0.285,
-    "price": 0.155,
+    "price": 0.0005,
     "stake": 5.0,
     "shares": 17.368421052631582,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2906,7 +3054,7 @@
     "q": "Will Ethereum reach $1,600 December 14-20?",
     "outcome": "Yes",
     "entry": 0.136,
-    "price": 0.1265,
+    "price": 0.1525,
     "stake": 5.0,
     "shares": 36.39705882352941,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2915,7 +3063,7 @@
     "q": "US x Iran effective ceasefire continues through December 22, 2026?",
     "outcome": "No",
     "entry": 0.185,
-    "price": 0.175,
+    "price": 0.17,
     "stake": 5.0,
     "shares": 26.756756756756758,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2951,7 +3099,7 @@
     "q": "Will the price of Bitcoin be above $44,000 on December 20?",
     "outcome": "No",
     "entry": 0.115,
-    "price": 0.085,
+    "price": 0.095,
     "stake": 5.0,
     "shares": 43.04347826086956,
     "t": "2026-12-18T17:56:20+00:00"
@@ -2978,7 +3126,7 @@
     "q": "W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Arias",
     "outcome": "Valentina Mediorreal Arias",
     "entry": 0.105,
-    "price": 0.0145,
+    "price": 0.011,
     "stake": 4.92,
     "shares": 46.42964276949549,
     "t": "2026-12-18T18:00:55+00:00"
@@ -2996,7 +3144,7 @@
     "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
     "outcome": "Yes",
     "entry": 0.218,
-    "price": 0.1705,
+    "price": 0.162,
     "stake": 4.88,
     "shares": 22.17164081814108,
     "t": "2026-12-18T18:35:41+00:00"
@@ -3023,6 +3171,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 97.21
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 94.8
    }
   ],
   "trades": 15,
@@ -3135,23 +3287,23 @@
     "why": "BET $4.88 on 'Yes' at 22%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?"
    }
   ],
-  "value": 97.21,
+  "value": 94.8,
   "holding_text": [
-   "Yes @ 16%: Will Bitcoin reach $48,000 December 14-20?",
-   "Santiago Rodriguez Taverna @ 16%: Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
+   "Yes @ 14%: Will Bitcoin reach $48,000 December 14-20?",
+   "Santiago Rodriguez Taverna @ 0%: Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
    "Texas Tech @ 30%: Texas Tech vs. Miami (FL)",
    "Eagles @ 16%: Seahawks vs. Eagles",
-   "Yes @ 13%: Will Ethereum reach $1,600 December 14-20?",
-   "No @ 18%: US x Iran effective ceasefire continues through December 22,",
+   "Yes @ 15%: Will Ethereum reach $1,600 December 14-20?",
+   "No @ 17%: US x Iran effective ceasefire continues through December 22,",
    "Raiders @ 26%: Broncos vs. Raiders",
    "Yes @ 20%: Will Elon Musk post 320-339 tweets from December 15 to Decem",
    "Yes @ 20%: Will Elon Musk post 300-319 tweets from December 15 to Decem",
-   "No @ 8%: Will the price of Bitcoin be above $44,000 on December 20?",
+   "No @ 10%: Will the price of Bitcoin be above $44,000 on December 20?",
    "No @ 14%: Will FC Barcelona win on 2026-12-19?",
    "Lan Mi @ 100%: W35 Lima: Lan Mi vs Allegra Korpanec Davies",
    "Valentina Mediorreal Arias @ 1%: W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Ar",
    "Galatasaray @ 0%: Trabzonspor vs. Galatasaray",
-   "Yes @ 17%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
+   "Yes @ 16%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
   ]
  },
  "pm_momentum": {
@@ -3188,7 +3340,7 @@
     "q": "Will the price of Bitcoin be above $46,000 on December 20?",
     "outcome": "No",
     "entry": 0.565,
-    "price": 0.555,
+    "price": 0.565,
     "stake": 10.0,
     "shares": 17.52212389380531,
     "t": "2026-12-18T17:56:20+00:00"
@@ -3197,7 +3349,7 @@
     "q": "Will OpenAI have the best AI model at the end of December 2026?",
     "outcome": "Yes",
     "entry": 0.7195,
-    "price": 0.743,
+    "price": 0.7405,
     "stake": 10.0,
     "shares": 13.759555246699097,
     "t": "2026-12-18T17:56:20+00:00"
@@ -3224,7 +3376,7 @@
     "q": "Will Solana dip to $50 by December 31, 2026?",
     "outcome": "No",
     "entry": 0.69,
-    "price": 0.69,
+    "price": 0.678,
     "stake": 11.77,
     "shares": 16.893689449502467,
     "t": "2026-12-18T19:21:49+00:00"
@@ -3251,6 +3403,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 117.63
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 117.56
    }
   ],
   "trades": 10,
@@ -3328,7 +3484,7 @@
     "why": "BET $11.77 on 'No' at 69%: Will Solana dip to $50 by December 31, 2026? (following its 24h price move)"
    }
   ],
-  "value": 117.63,
+  "value": 117.56,
   "holding_text": [
    "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
    "No @ 62%: Will 4 Jensen Huang affairs be reported by December 31?",
@@ -3337,7 +3493,7 @@
    "Yes @ 74%: Will OpenAI have the best AI model at the end of December 20",
    "No @ 60%: Will the average Ornn B300 rental price in December 2026 be ",
    "Texas Tech @ 52%: Spread: Miami (FL) (-7.5)",
-   "No @ 69%: Will Solana dip to $50 by December 31, 2026?"
+   "No @ 68%: Will Solana dip to $50 by December 31, 2026?"
   ]
  },
  "pm_objective": {
@@ -3347,7 +3503,7 @@
     "q": "Will Bitcoin reach $48,000 December 14-20?",
     "outcome": "Yes",
     "entry": 0.18,
-    "price": 0.165,
+    "price": 0.145,
     "stake": 20.64,
     "shares": 113.50303471412906,
     "t": "2026-12-18T18:35:41+00:00"
@@ -3356,7 +3512,7 @@
     "q": "Will Bitcoin reach $47,000 on December 18?",
     "outcome": "Yes",
     "entry": 0.209,
-    "price": 0.129,
+    "price": 0.0955,
     "stake": 12.97,
     "shares": 61.45960814093967,
     "t": "2026-12-18T18:35:41+00:00"
@@ -3365,13 +3521,31 @@
     "q": "Will Ethereum reach $1,600 December 14-20?",
     "outcome": "Yes",
     "entry": 0.1635,
-    "price": 0.1265,
+    "price": 0.1525,
     "stake": 10.75,
     "shares": 65.11746222865659,
     "t": "2026-12-18T18:35:41+00:00"
+   },
+   "7895392": {
+    "q": "Will Bitcoin reach $46,000 on December 18?",
+    "outcome": "Yes",
+    "entry": 0.6695,
+    "price": 0.6695,
+    "stake": 16.13,
+    "shares": 23.847200114587583,
+    "t": "2026-12-18T19:45:17+00:00"
+   },
+   "7775526": {
+    "q": "Will the price of Bitcoin be above $46,000 on December 19?",
+    "outcome": "Yes",
+    "entry": 0.37,
+    "price": 0.37,
+    "stake": 4.22,
+    "shares": 11.29904664863568,
+    "t": "2026-12-18T19:45:17+00:00"
    }
   },
-  "cash": 55.63403088445962,
+  "cash": 35.28418468576104,
   "history": [
    {
     "t": "2026-12-18T18:35:41+00:00",
@@ -3384,9 +3558,13 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 90.53
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 87.69
    }
   ],
-  "trades": 3,
+  "trades": 5,
   "ghost": true,
   "shares": {},
   "log": [
@@ -3410,13 +3588,29 @@
     "bought": [],
     "value": 100.0,
     "why": "BET $10.75 on 'Yes' at 16%: Will Ethereum reach $1,600 December 14-20? | fair 34% vs market 16% (edge +18%; ETH/USD $1,505, vol 79%/yr, 2.4 days left)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 87.89,
+    "why": "BET $16.13 on 'Yes' at 67%: Will Bitcoin reach $46,000 on December 18? | fair 79% vs market 67% (edge +12%; BTC/USD $45,663, vol 85%/yr, 0.4 days left)"
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "sold": [],
+    "bought": [],
+    "value": 87.89,
+    "why": "BET $4.22 on 'Yes' at 37%: Will the price of Bitcoin be above $46,000 on December 19? | fair 43% vs market 37% (edge +6%; BTC/USD $45,663, vol 85%/yr, 0.9 days left)"
    }
   ],
-  "value": 90.53,
+  "value": 87.69,
   "holding_text": [
-   "Yes @ 16%: Will Bitcoin reach $48,000 December 14-20?",
-   "Yes @ 13%: Will Bitcoin reach $47,000 on December 18?",
-   "Yes @ 13%: Will Ethereum reach $1,600 December 14-20?"
+   "Yes @ 14%: Will Bitcoin reach $48,000 December 14-20?",
+   "Yes @ 10%: Will Bitcoin reach $47,000 on December 18?",
+   "Yes @ 15%: Will Ethereum reach $1,600 December 14-20?",
+   "Yes @ 67%: Will Bitcoin reach $46,000 on December 18?",
+   "Yes @ 37%: Will the price of Bitcoin be above $46,000 on December 19?"
   ]
  },
  "regime_switcher": {
@@ -3431,6 +3625,10 @@
    {
     "t": "2026-12-18T19:21:49+00:00",
     "value": 99.95
+   },
+   {
+    "t": "2026-12-18T19:45:17+00:00",
+    "value": 99.99
    }
   ],
   "trades": 1,
@@ -3464,6 +3662,6 @@
     "why": "XLC: [downtrend, SPY vol 29%] sector 1-month +7.8%; XLK: [downtrend, SPY vol 29%] sector 1-month +2.3%; XLRE: [downtrend, SPY vol 29%] sector 1-month +2.0%; SGOV: [downtrend, SPY vol 29%] half in T-bills"
    }
   ],
-  "value": 99.95
+  "value": 99.99
  }
 }

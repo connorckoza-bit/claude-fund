@@ -1,10 +1,10 @@
 {
-  "t": "2026-12-18T19:21:49+00:00",
+  "t": "2026-12-18T19:45:17+00:00",
   "rows": [
     {
       "strategy": "pm_momentum",
-      "value": 117.63,
-      "return": 0.1762999999999999,
+      "value": 117.56,
+      "return": 0.17559999999999998,
       "worst_drop": -0.008000000000000007,
       "trades": 10,
       "holding": [
@@ -15,34 +15,15 @@
         "Yes @ 74%: Will OpenAI have the best AI model at the end of December 20",
         "No @ 60%: Will the average Ornn B300 rental price in December 2026 be ",
         "Texas Tech @ 52%: Spread: Miami (FL) (-7.5)",
-        "No @ 69%: Will Solana dip to $50 by December 31, 2026?"
+        "No @ 68%: Will Solana dip to $50 by December 31, 2026?"
       ],
       "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
     },
     {
-      "strategy": "polymarket",
-      "value": 100.68,
-      "return": 0.006800000000000139,
-      "worst_drop": -0.0073325406262385595,
-      "trades": 8,
-      "holding": [
-        "No @ 84%: Will Bitcoin reach $48,000 December 14-20?",
-        "Seahawks @ 84%: Seahawks vs. Eagles",
-        "Yes @ 82%: US x Iran effective ceasefire continues through December 22,",
-        "No @ 87%: Will Ethereum reach $1,600 December 14-20?",
-        "No @ 94%: Will Bitcoin dip to $42,000 December 14-20?",
-        "Yes @ 86%: Will FC Barcelona win on 2026-12-19?",
-        "Yes @ 92%: Will the price of Bitcoin be above $44,000 on December 20?",
-        "Yes @ 93%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
-      ],
-      "since": "2026-12-18T17:03:57+00:00",
-      "eliminated": null
-    },
-    {
       "strategy": "day_trader",
-      "value": 100.43,
-      "return": 0.0042999999999999705,
+      "value": 100.74,
+      "return": 0.007399999999999851,
       "worst_drop": -0.00633224497872753,
       "trades": 27,
       "holding": [
@@ -54,9 +35,43 @@
       "eliminated": null
     },
     {
+      "strategy": "polymarket",
+      "value": 100.53,
+      "return": 0.005300000000000082,
+      "worst_drop": -0.0073325406262385595,
+      "trades": 8,
+      "holding": [
+        "No @ 86%: Will Bitcoin reach $48,000 December 14-20?",
+        "Seahawks @ 84%: Seahawks vs. Eagles",
+        "Yes @ 83%: US x Iran effective ceasefire continues through December 22,",
+        "No @ 85%: Will Ethereum reach $1,600 December 14-20?",
+        "No @ 94%: Will Bitcoin dip to $42,000 December 14-20?",
+        "Yes @ 86%: Will FC Barcelona win on 2026-12-19?",
+        "Yes @ 90%: Will the price of Bitcoin be above $44,000 on December 20?",
+        "Yes @ 93%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
+      ],
+      "since": "2026-12-18T17:03:57+00:00",
+      "eliminated": null
+    },
+    {
+      "strategy": "dip_buyer",
+      "value": 100.4,
+      "return": 0.0040000000000000036,
+      "worst_drop": -0.003383084577114448,
+      "trades": 2,
+      "holding": [
+        "CRM",
+        "HD",
+        "LLY",
+        "SGOV"
+      ],
+      "since": "2026-12-18T15:44:26+00:00",
+      "eliminated": null
+    },
+    {
       "strategy": "sector_rotation",
-      "value": 100.32,
-      "return": 0.0031999999999998696,
+      "value": 100.4,
+      "return": 0.0040000000000000036,
       "worst_drop": -0.0038775104394511706,
       "trades": 1,
       "holding": [
@@ -68,18 +83,15 @@
       "eliminated": null
     },
     {
-      "strategy": "dip_buyer",
-      "value": 100.25,
-      "return": 0.0024999999999999467,
-      "worst_drop": -0.003383084577114448,
-      "trades": 2,
+      "strategy": "qqq_hold",
+      "value": 100.26,
+      "return": 0.0026000000000001577,
+      "worst_drop": -0.003988035892322994,
+      "trades": 1,
       "holding": [
-        "CRM",
-        "HD",
-        "LLY",
-        "SGOV"
+        "QQQ"
       ],
-      "since": "2026-12-18T15:44:26+00:00",
+      "since": "2026-12-18T16:33:50+00:00",
       "eliminated": null
     },
     {
@@ -94,18 +106,6 @@
         "t": "2026-12-18T17:56:20+00:00",
         "why": "cut by Claude: unlikely to win"
       }
-    },
-    {
-      "strategy": "qqq_hold",
-      "value": 100.15,
-      "return": 0.0015000000000000568,
-      "worst_drop": -0.003988035892322994,
-      "trades": 1,
-      "holding": [
-        "QQQ"
-      ],
-      "since": "2026-12-18T16:33:50+00:00",
-      "eliminated": null
     },
     {
       "strategy": "dual_momentum",
@@ -134,50 +134,9 @@
       }
     },
     {
-      "strategy": "lev_rotation_free",
-      "value": 99.95,
-      "return": -0.0004999999999999449,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 1,
-      "holding": [],
-      "since": "2026-12-18T15:44:26+00:00",
-      "eliminated": {
-        "t": "2026-12-18T17:56:20+00:00",
-        "why": "cut by Claude: unlikely to win"
-      }
-    },
-    {
-      "strategy": "regime_switcher",
-      "value": 99.95,
-      "return": -0.0004999999999999449,
-      "worst_drop": -0.0004999999999999449,
-      "trades": 1,
-      "holding": [
-        "SGOV",
-        "XLC",
-        "XLK",
-        "XLRE"
-      ],
-      "since": "2026-12-18T19:21:49+00:00",
-      "eliminated": null
-    },
-    {
-      "strategy": "trend_etf",
-      "value": 99.9,
-      "return": -0.0009999999999998899,
-      "worst_drop": -0.0009999999999998899,
-      "trades": 2,
-      "holding": [],
-      "since": "2026-12-18T14:53:11+00:00",
-      "eliminated": {
-        "t": "2026-12-18T17:56:20+00:00",
-        "why": "cut by Claude: unlikely to win"
-      }
-    },
-    {
       "strategy": "core_satellite",
-      "value": 99.89,
-      "return": -0.0010999999999999899,
+      "value": 99.99,
+      "return": -0.00010000000000010001,
       "worst_drop": -0.003495455907320477,
       "trades": 2,
       "holding": [
@@ -194,9 +153,50 @@
       "eliminated": null
     },
     {
+      "strategy": "regime_switcher",
+      "value": 99.99,
+      "return": -0.00010000000000010001,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [
+        "SGOV",
+        "XLC",
+        "XLK",
+        "XLRE"
+      ],
+      "since": "2026-12-18T19:21:49+00:00",
+      "eliminated": null
+    },
+    {
+      "strategy": "lev_rotation_free",
+      "value": 99.95,
+      "return": -0.0004999999999999449,
+      "worst_drop": -0.0004999999999999449,
+      "trades": 1,
+      "holding": [],
+      "since": "2026-12-18T15:44:26+00:00",
+      "eliminated": {
+        "t": "2026-12-18T17:56:20+00:00",
+        "why": "cut by Claude: unlikely to win"
+      }
+    },
+    {
+      "strategy": "trend_etf",
+      "value": 99.9,
+      "return": -0.0009999999999998899,
+      "worst_drop": -0.0009999999999998899,
+      "trades": 2,
+      "holding": [],
+      "since": "2026-12-18T14:53:11+00:00",
+      "eliminated": {
+        "t": "2026-12-18T17:56:20+00:00",
+        "why": "cut by Claude: unlikely to win"
+      }
+    },
+    {
       "strategy": "aggressive_5",
-      "value": 99.63,
-      "return": -0.0037000000000000366,
+      "value": 99.67,
+      "return": -0.0032999999999999696,
       "worst_drop": -0.0037000000000000366,
       "trades": 2,
       "holding": [
@@ -212,16 +212,16 @@
     },
     {
       "strategy": "pm_sure_thing",
-      "value": 99.3,
-      "return": -0.007000000000000006,
+      "value": 99.53,
+      "return": -0.0047000000000000375,
       "worst_drop": -0.010800000000000032,
       "trades": 8,
       "holding": [
         "No @ 99%: Will Bitcoin dip to $42,000 on December 18?",
         "Yes @ 99%: Israel x Iran ceasefire continues through December 19?",
         "No @ 97%: Will Bitcoin dip to $43,000 on December 18?",
-        "No @ 97%: Will Bitcoin reach $48,000 on December 18?",
-        "No @ 97%: Will the price of Bitcoin be above $48,000 on December 19?",
+        "No @ 98%: Will Bitcoin reach $48,000 on December 18?",
+        "No @ 98%: Will the price of Bitcoin be above $48,000 on December 19?",
         "No @ 99%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw",
         "No @ 98%: Will Ethereum reach $1,600 on December 18?",
         "No @ 95%: Will the price of Bitcoin be above $48,000 on December 20?"
@@ -231,8 +231,8 @@
     },
     {
       "strategy": "breakout",
-      "value": 98.83,
-      "return": -0.011700000000000044,
+      "value": 98.84,
+      "return": -0.011599999999999944,
       "worst_drop": -0.011900000000000022,
       "trades": 1,
       "holding": [
@@ -246,57 +246,59 @@
     },
     {
       "strategy": "mega_day_trader",
-      "value": 98.34,
-      "return": -0.016599999999999948,
+      "value": 98.44,
+      "return": -0.015600000000000058,
       "worst_drop": -0.016599999999999948,
-      "trades": 126,
+      "trades": 138,
       "holding": [
-        "IONQ",
-        "PLTR",
-        "RGTI",
-        "RIVN",
-        "TSLL",
-        "UPST"
+        "MARA",
+        "NFLX",
+        "RIOT",
+        "SOFI",
+        "TQQQ",
+        "TSLA"
       ],
       "since": "2026-12-18T16:23:05+00:00",
       "eliminated": null
     },
     {
       "strategy": "pm_underdog",
-      "value": 97.21,
-      "return": -0.027900000000000036,
-      "worst_drop": -0.027900000000000036,
+      "value": 94.8,
+      "return": -0.052000000000000046,
+      "worst_drop": -0.052000000000000046,
       "trades": 15,
       "holding": [
-        "Yes @ 16%: Will Bitcoin reach $48,000 December 14-20?",
-        "Santiago Rodriguez Taverna @ 16%: Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
+        "Yes @ 14%: Will Bitcoin reach $48,000 December 14-20?",
+        "Santiago Rodriguez Taverna @ 0%: Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
         "Texas Tech @ 30%: Texas Tech vs. Miami (FL)",
         "Eagles @ 16%: Seahawks vs. Eagles",
-        "Yes @ 13%: Will Ethereum reach $1,600 December 14-20?",
-        "No @ 18%: US x Iran effective ceasefire continues through December 22,",
+        "Yes @ 15%: Will Ethereum reach $1,600 December 14-20?",
+        "No @ 17%: US x Iran effective ceasefire continues through December 22,",
         "Raiders @ 26%: Broncos vs. Raiders",
         "Yes @ 20%: Will Elon Musk post 320-339 tweets from December 15 to Decem",
         "Yes @ 20%: Will Elon Musk post 300-319 tweets from December 15 to Decem",
-        "No @ 8%: Will the price of Bitcoin be above $44,000 on December 20?",
+        "No @ 10%: Will the price of Bitcoin be above $44,000 on December 20?",
         "No @ 14%: Will FC Barcelona win on 2026-12-19?",
         "Lan Mi @ 100%: W35 Lima: Lan Mi vs Allegra Korpanec Davies",
         "Valentina Mediorreal Arias @ 1%: W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Ar",
         "Galatasaray @ 0%: Trabzonspor vs. Galatasaray",
-        "Yes @ 17%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
+        "Yes @ 16%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
       ],
       "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
     },
     {
       "strategy": "pm_objective",
-      "value": 90.53,
-      "return": -0.0947,
-      "worst_drop": -0.0947,
-      "trades": 3,
+      "value": 87.69,
+      "return": -0.12309999999999999,
+      "worst_drop": -0.12309999999999999,
+      "trades": 5,
       "holding": [
-        "Yes @ 16%: Will Bitcoin reach $48,000 December 14-20?",
-        "Yes @ 13%: Will Bitcoin reach $47,000 on December 18?",
-        "Yes @ 13%: Will Ethereum reach $1,600 December 14-20?"
+        "Yes @ 14%: Will Bitcoin reach $48,000 December 14-20?",
+        "Yes @ 10%: Will Bitcoin reach $47,000 on December 18?",
+        "Yes @ 15%: Will Ethereum reach $1,600 December 14-20?",
+        "Yes @ 67%: Will Bitcoin reach $46,000 on December 18?",
+        "Yes @ 37%: Will the price of Bitcoin be above $46,000 on December 19?"
       ],
       "since": "2026-12-18T18:35:41+00:00",
       "eliminated": null
