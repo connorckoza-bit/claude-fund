@@ -67,6 +67,8 @@ def main():
     runs = {"SPY buy & hold": (lambda c, h, s: ({"SPY": 1.0}, {}))}
     runs.update({k: v for k, v in strategy.STRATEGIES.items()})
 
+    runs["aggressive_5, 50% invested in downtrends"] = strategy.with_config(strategy.STRATEGIES["aggressive_5"], RISKOFF_EXPOSURE=0.5)
+    runs["aggressive_5, fully invested always"] = strategy.with_config(strategy.STRATEGIES["aggressive_5"], RISKOFF_EXPOSURE=1.0)
     runs["aggressive, no playbook rules"] = strategy.with_config(strategy.aggressive, TRAIL_STOP_PCT=0, VOL_BRAKE=0)
     runs["aggressive + loser cut"] = strategy.with_config(strategy.aggressive, TRAIL_STOP_PCT=0.12)
     lines = ["# Backtest results", "",

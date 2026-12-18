@@ -32,7 +32,8 @@ AGGR_LOOKBACK = 63            # ~3 months momentum
 AGGR_SKIP = 5                 # skip the last week (short-term reversal)
 AGGR_SMA = 50                 # each pick must be above its 50-day average
 AGGR_KEEP_RANK = 6            # hysteresis: keep a holding while it stays in the top 6
-REGIME_SYMBOL, REGIME_SMA = "SPY", 200   # risk-off to T-bills when SPY is below its 200-day
+REGIME_SYMBOL, REGIME_SMA = "SPY", 200   # risk-off when SPY is below its 200-day
+RISKOFF_EXPOSURE = float(os.environ.get("RISKOFF_EXPOSURE", "0"))  # share kept invested when risk-off (0 = all T-bills)
 INSIDER_BONUS = 0.10          # +10 pts of momentum score for a recent insider cluster buy
 
 LEV_SYMBOLS = ["TQQQ", "QQQ"]   # leveraged trend: 50/50 when QQQ is above its 200-day

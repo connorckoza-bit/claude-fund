@@ -62,7 +62,8 @@ if account == "Tournament":
     books = load("tournament", "books.json", {})
     st.caption("Every strategy runs on its own fake $100, priced with real market data every hour. No real orders. "
                "After 20 trading days the paper account switches to the leader if it is ahead by 3+ points. "
-               "The day trader is a ghost and is never promoted.")
+               "Ghost day traders are never promoted. Death of the losers: after 20 trading days, the last-place bot is cut "
+               "if it trails the Nasdaq benchmark by more than 5 points (at most one per day).")
     if not lb.get("rows"):
         st.info("The tournament starts at the first market-hours run.")
         st.stop()
@@ -75,7 +76,7 @@ if account == "Tournament":
     for i, r in enumerate(lb["rows"]):
         b = books.get(r["strategy"], {})
         with st.container(border=True):
-            tag = " · ghost, never promoted" if b.get("ghost") else (" · running on the paper account" if prom.get("paper_strategy") == r["strategy"] else "")
+            tag = f" · ☠️ ELIMINATED {b['eliminated']['t'][:10]}: {b['eliminated']['why']}" if b.get("eliminated") else " · ghost, never promoted" if b.get("ghost") else (" · running on the paper account" if prom.get("paper_strategy") == r["strategy"] else "")
             st.markdown(f"##### #{i + 1} {NAMES.get(r['strategy'], r['strategy'])}{tag}")
             st.caption(DESCRIPTIONS.get(r["strategy"], ""))
             m1, m2, m3, m4 = st.columns(4)

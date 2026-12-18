@@ -32,7 +32,8 @@ def aggressive(closes, held=(), signals=None):
     """Concentrated stock momentum with a market-regime switch and an insider-buying boost."""
     reasons = {}
     spy = closes.get(C.REGIME_SYMBOL) or []
-    if len(spy) >= C.REGIME_SMA and spy[-1] < _sma(spy, C.REGIME_SMA):
+    risk_off = len(spy) >= C.REGIME_SMA and spy[-1] < _sma(spy, C.REGIME_SMA)
+    if risk_off and C.RISKOFF_EXPOSURE <= 0:
         reasons[C.SAFE_ASSET] = "risk-off: SPY below its 200-day average, sitting in T-bills"
         return {C.SAFE_ASSET: 1.0}, reasons
     insiders = (signals or {}).get("insider_buys", {})
@@ -60,6 +61,10 @@ def aggressive(closes, held=(), signals=None):
     keep = [s for s in held if s in ranked[: C.AGGR_KEEP_RANK]]
     picks = (keep + [s for s in ranked if s not in keep])[: C.AGGR_TOP_N]
     weights, reasons = _fill(picks, C.AGGR_TOP_N, reasons)
+    if risk_off:
+        weights = {k: v * C.RISKOFF_EXPOSURE for k, v in weights.items()}
+        weights[C.SAFE_ASSET] = weights.get(C.SAFE_ASSET, 0) + 1 - C.RISKOFF_EXPOSURE
+        reasons[C.SAFE_ASSET] = f"SPY below its 200-day average: {1 - C.RISKOFF_EXPOSURE:.0%} in T-bills, still buying the leaders"
     vol = _vol(spy, C.VOL_LOOKBACK)
     if C.VOL_BRAKE and vol and vol > C.VOL_BRAKE:
         weights = {s: w / 2 for s, w in weights.items()}

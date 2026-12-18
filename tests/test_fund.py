@@ -383,10 +383,11 @@ def test_mega_day_trader_trades_heavily():
     for sym in ["COIN", "MSTR", "GME", "SOXL", "TSLA", "PLTR", "AMC"]:
         d[sym] = d[sym][:-1] + [d[sym][-2] * 1.05]
     b = T.step(d, {}, "2026-12-18T15:05:00+00:00")
-    assert len(b["mega_day_trader"]["shares"]) == 6
-    b = T.step(d, b, "2026-12-18T15:35:00+00:00")       # next check: everything exits (max_runs 1), then re-buys
+    first = set(b["mega_day_trader"]["shares"])
+    assert len(first) == 6
+    b = T.step(d, b, "2026-12-18T15:35:00+00:00")       # next check: everything exits (max_runs 1), buys fresh names
     m = b["mega_day_trader"]
-    assert m["trades"] >= 18 and len(m["shares"]) == 6
+    assert m["trades"] >= 13 and not (set(m["shares"]) & first)
 
 
 def test_new_hands_off_bots():
@@ -400,3 +401,18 @@ def test_new_hands_off_bots():
     d["EFA"] = series(100, -0.001); d["SPY"] = series(100, -0.001)
     assert strategy.target_weights(d, name="dual_momentum")[0] == {"AGG": 1.0}
     assert abs(sum(strategy.target_weights(d, name="all_weather")[0].values()) - 1) < 1e-9
+
+
+def test_elimination_cuts_worst_after_20_days_only():
+    from fund import tournament as T
+    def book(vals):
+        return {"cash": 0, "shares": {}, "trades": 1, "started": "x", "value": vals[-1],
+                "history": [{"t": f"2027-01-{i + 1:02d}T15:00", "value": v} for i, v in enumerate(vals)]}
+    books = {"qqq_hold": book([100] * 21 + [105]), "dip_buyer": book([100] * 21 + [95]), "breakout": book([100] * 21 + [104])}
+    assert T.eliminate(books, "2027-01-22T15:00") == "dip_buyer"
+    assert books["dip_buyer"]["eliminated"]
+    assert T.eliminate(books, "2027-01-22T16:00") is None            # one per day
+    young = {"qqq_hold": book([100, 105]), "dip_buyer": book([100, 80])}
+    assert T.eliminate(young, "2027-01-02T15:00") is None
+    close = {"qqq_hold": book([100] * 21 + [103]), "dip_buyer": book([100] * 21 + [99])}
+    assert T.eliminate(close, "2027-01-22T15:00") is None           # within 5 points

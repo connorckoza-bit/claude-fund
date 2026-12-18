@@ -34,9 +34,13 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
     for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS]:
         books.pop(name)   # retired bots are dropped
     for gname, prof in strategy.GHOSTS.items():
+        if books.get(gname, {}).get("eliminated"):
+            continue
         day_trade(books.setdefault(gname, {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now,
                                            "ghost": True, "pos": {}}), closes, last, now, hour_et, prof)
     for name in strategy.TOURNAMENT:
+        if books.get(name, {}).get("eliminated"):
+            continue
         fn = strategy.STRATEGIES[name]
         b = books.setdefault(name, {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now})
         value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
@@ -85,13 +89,14 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
             _log(b, now, [sym], [], value, f"{sym}: {why}")
         else:
             b["pos"][sym] = info
+    sold_now = {e["sold"][0] for e in b.get("log", []) if e["t"] == now and e["sold"]}
     if not closing_time:
         today = now[:10]
         traded_today = set() if P["rebuy"] else {s for e in b.get("log", []) if e["t"][:10] == today for s in e["bought"]}
         cands = []
         for sym in P["universe"]:
             px = closes.get(sym) or []
-            if len(px) >= 2 and sym not in b["shares"] and sym not in traded_today:
+            if len(px) >= 2 and sym not in b["shares"] and sym not in traded_today and sym not in sold_now:
                 move = px[-1] / px[-2] - 1
                 if P["min_move"] <= move <= P["max_move"]:
                     cands.append((move, sym))
@@ -118,7 +123,8 @@ def leaderboard(books: dict) -> list[dict]:
         for p in h:
             peak = max(peak, p["value"]); dd = min(dd, p["value"] / peak - 1)
         rows.append({"strategy": name, "value": b.get("value", START), "return": b.get("value", START) / START - 1,
-                     "worst_drop": dd, "trades": b["trades"], "holding": sorted(b["shares"]), "since": b["started"]})
+                     "worst_drop": dd, "trades": b["trades"], "holding": sorted(b["shares"]), "since": b["started"],
+                     "eliminated": b.get("eliminated")})
     return sorted(rows, key=lambda r: r["value"], reverse=True)
 
 
@@ -126,9 +132,32 @@ MIN_DAYS = 20          # trading days of results before anything gets promoted
 MIN_LEAD = 0.03        # leader must beat the current paper strategy by 3 points
 
 
+ELIM_MIN_DAYS = 20       # a bot gets 20 trading days before it can be cut
+ELIM_GAP = 0.05          # cut if last place AND more than 5 points behind the Nasdaq benchmark
+PROTECTED = {"qqq_hold"} # the benchmark is never cut
+
+
+def eliminate(books: dict, now: str, protect=()) -> str | None:
+    """Death of the losers: at most one bot per day is cut (stops trading, panel stays as a record)."""
+    if any(b.get("eliminated", {}).get("t", "")[:10] == now[:10] for b in books.values()):
+        return None
+    live = [r for r in leaderboard(books) if not books[r["strategy"]].get("eliminated")]
+    bench = next((r for r in live if r["strategy"] == "qqq_hold"), None)
+    cands = [r for r in live if r["strategy"] not in PROTECTED | set(protect)
+             and len({p["t"][:10] for p in books[r["strategy"]]["history"]}) >= ELIM_MIN_DAYS]
+    if not cands or not bench:
+        return None
+    worst = min(cands, key=lambda r: r["return"])
+    if worst == min(live, key=lambda r: r["return"]) and bench["return"] - worst["return"] > ELIM_GAP:
+        books[worst["strategy"]]["eliminated"] = {"t": now, "why": f"last place at {worst['return']:+.1%}, "
+                                                  f"{bench['return'] - worst['return']:.1%} behind the Nasdaq benchmark"}
+        return worst["strategy"]
+    return None
+
+
 def promotion(books: dict, current: str) -> dict:
     """Paper-only auto-promotion: after MIN_DAYS, switch paper to the leader if it leads by MIN_LEAD."""
-    lb = [r for r in leaderboard(books) if not books[r["strategy"]].get("ghost")]
+    lb = [r for r in leaderboard(books) if not books[r["strategy"]].get("ghost") and not books[r["strategy"]].get("eliminated")]
     days = len({p["t"][:10] for p in books.get(current, {}).get("history", [])})
     cur = next((r for r in lb if r["strategy"] == current), None)
     lead = lb[0] if lb else None
@@ -153,6 +182,10 @@ def main():
     lb = leaderboard(books)
     prom_p = DIR / "promotion.json"
     current = json.loads(prom_p.read_text())["paper_strategy"] if prom_p.exists() else os.environ.get("PAPER_DEFAULT", "aggressive")
+    cut = eliminate(books, now, protect={current})
+    if cut:
+        print(f"ELIMINATED: {cut}")
+        p.write_text(json.dumps(books, indent=1))
     prom = promotion(books, current)
     prom_p.write_text(json.dumps({"t": now, **prom}, indent=2))
     (DIR / "leaderboard.json").write_text(json.dumps({"t": now, "rows": lb}, indent=2))
