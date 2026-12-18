@@ -98,12 +98,24 @@ def run(client, now=None, live=False):
         for slug in list(st["bets"]):
             p = pos.get(slug)
             if p is None or p.get("expired") or float(p.get("netPosition") or 0) == 0:
-                log(f"CLOSED/SETTLED: {st['bets'][slug]['title']}")
-                st["bets"].pop(slug)
+                b = st["bets"].pop(slug)
+                payout = None
+                try:
+                    payout = float(client.markets.settlement(slug).get("settlement")) * b["qty"]
+                except Exception:
+                    pass
+                pnl = None if payout is None else round(payout - b["cost"], 2)
+                st.setdefault("closed", []).append({**b, "slug": slug, "closed_t": stamp, "payout": payout, "pnl": pnl})
+                log(f"CLOSED/SETTLED: {b['title']}" + ("" if pnl is None else f" P&L {pnl:+.2f}"))
     except Exception as e:
         print(f"positions check failed (ignored): {e}")
 
     eq, buying_power = equity(client) if live else (CAP, CAP)
+    if live:
+        hist = st.setdefault("equity_log", [])
+        if not hist or hist[-1][1] != round(eq, 2) or datetime.fromisoformat(hist[-1][0]) <= now - timedelta(hours=1):
+            hist.append([stamp, round(eq, 2)])
+        st["equity_log"] = hist[-3000:]
     if st["baseline"] is None and live:
         st["baseline"] = eq
     if live and st["baseline"] is not None and eq <= st["baseline"] * (1 - LOSS_STOP) and not st["halted"]:

@@ -595,11 +595,12 @@ def test_momentum_variants_registered():
 class _FakePMUS:
     """Minimal stand-in for the polymarket_us client."""
     def __init__(self, quotes, balance=10.0):
-        self.quotes, self.orders_made, self.bal = quotes, [], balance
+        self.quotes, self.orders_made, self.bal, self.settled = quotes, [], balance, {}
         fake = self
 
         class M:
             def list(self, params): return {"markets": [{"slug": s, "title": s} for s in fake.quotes]}
+            def settlement(self, slug): return {"slug": slug, "settlement": fake.settled[slug]}
             def bbo(self, slug):
                 b, a = fake.quotes[slug]
                 return {"marketData": {"bestBid": {"value": str(b)}, "bestAsk": {"value": str(a)}}}
@@ -611,7 +612,8 @@ class _FakePMUS:
             def balances(self): return {"balances": [{"currentBalance": fake.bal, "assetNotional": 0, "buyingPower": fake.bal}]}
 
         class P:
-            def positions(self): return {"positions": {o["marketSlug"]: {"netPosition": "1"} for o in fake.orders_made}}
+            def positions(self): return {"positions": {o["marketSlug"]: {"netPosition": "1"} for o in fake.orders_made
+                                                       if o["marketSlug"] not in fake.settled}}
         self.markets, self.orders, self.account, self.portfolio = M(), O(), A(), P()
 
 
@@ -671,3 +673,19 @@ def test_pm_live_signal_uses_12h_when_no_24h_history():
     h = [[(now - timedelta(hours=12)).isoformat(), 0.40], [(now - timedelta(hours=1)).isoformat(), 0.47]]
     assert L.signal(h, now, 0.49) and not L.signal(h, now, 0.46)
     assert not L.signal(h[1:], now, 0.60)              # only 1h of history: no signal
+
+
+def test_pm_live_records_settlement_pnl_and_equity(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    t0 = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
+    c = _FakePMUS({"a": (0.40, 0.42), "b": (0.40, 0.42)}, balance=30.0)
+    L.run(c, t0 - timedelta(hours=24), live=True); L.run(c, t0 - timedelta(hours=1), live=True)
+    c.quotes = {k: (0.50, 0.52) for k in c.quotes}
+    L.run(c, t0, live=True)
+    c.settled = {"a": 1.0, "b": 0.0}
+    st = L.run(c, t0 + timedelta(hours=5), live=True)
+    pnl = {x["slug"]: x["pnl"] for x in st["closed"]}
+    assert pnl["a"] > 0 and pnl["b"] < 0 and not st["bets"]
+    assert len(st["equity_log"]) >= 1
