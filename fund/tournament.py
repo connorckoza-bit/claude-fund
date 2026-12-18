@@ -33,8 +33,9 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
         hour_et = 12
     for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS]:
         books.pop(name)   # retired bots are dropped
-    day_trade(books.setdefault("day_trader", {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now,
-                                               "ghost": True, "pos": {}}), closes, last, now, hour_et)
+    for gname, prof in strategy.GHOSTS.items():
+        day_trade(books.setdefault(gname, {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now,
+                                           "ghost": True, "pos": {}}), closes, last, now, hour_et, prof)
     for name in strategy.TOURNAMENT:
         fn = strategy.STRATEGIES[name]
         b = books.setdefault(name, {"cash": START, "shares": {}, "history": [], "trades": 0, "started": now})
@@ -55,9 +56,12 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
     return books
 
 
-def day_trade(b, closes, last, now, hour_et):
+def day_trade(b, closes, last, now, hour_et, prof=None):
     """Day trader ghost: up to DAY_MAX_POS volatile stocks that are up 1-8% today. Each position exits at
     +DAY_TARGET (profit), -DAY_STOP (stop loss), after DAY_MAX_RUNS checks, or at the last check of the day."""
+    P = {"max_pos": C.DAY_MAX_POS, "target": C.DAY_TARGET, "stop": C.DAY_STOP, "max_runs": C.DAY_MAX_RUNS,
+         "min_move": 0.01, "max_move": 0.08, "rebuy": False, "universe": C.VOLATILE}
+    P.update(prof or {})
     b.setdefault("pos", {})
     value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
     closing_time = hour_et >= C.DAY_LAST_ENTRY_HOUR
@@ -65,8 +69,8 @@ def day_trade(b, closes, last, now, hour_et):
         p, info = last.get(sym), b["pos"].get(sym, {"entry": last.get(sym), "runs": 0})
         info["runs"] += 1
         chg = p / info["entry"] - 1 if p and info["entry"] else 0
-        why = (f"profit target hit ({chg:+.1%})" if chg >= C.DAY_TARGET else f"stop loss hit ({chg:+.1%})" if chg <= -C.DAY_STOP
-               else "flat before the close" if closing_time else f"time limit ({chg:+.1%})" if info["runs"] >= C.DAY_MAX_RUNS else None)
+        why = (f"profit target hit ({chg:+.1%})" if chg >= P["target"] else f"stop loss hit ({chg:+.1%})" if chg <= -P["stop"]
+               else "flat before the close" if closing_time else f"time limit ({chg:+.1%})" if info["runs"] >= P["max_runs"] else None)
         if why:
             proceeds = b["shares"].pop(sym) * p * (1 - COST)
             b["cash"] += proceeds
@@ -77,24 +81,24 @@ def day_trade(b, closes, last, now, hour_et):
             b["pos"][sym] = info
     if not closing_time:
         today = now[:10]
-        traded_today = {s for e in b.get("log", []) if e["t"][:10] == today for s in e["bought"]}
+        traded_today = set() if P["rebuy"] else {s for e in b.get("log", []) if e["t"][:10] == today for s in e["bought"]}
         cands = []
-        for sym in C.VOLATILE:
+        for sym in P["universe"]:
             px = closes.get(sym) or []
             if len(px) >= 2 and sym not in b["shares"] and sym not in traded_today:
                 move = px[-1] / px[-2] - 1
-                if 0.01 <= move <= 0.08:
+                if P["min_move"] <= move <= P["max_move"]:
                     cands.append((move, sym))
-        slots = C.DAY_MAX_POS - len(b["shares"])
+        slots = P["max_pos"] - len(b["shares"])
         for move, sym in sorted(cands, reverse=True)[:max(slots, 0)]:
-            stake = min(b["cash"], value / C.DAY_MAX_POS)
+            stake = min(b["cash"], value / P["max_pos"])
             if stake < 1:
                 break
             b["shares"][sym] = stake * (1 - COST) / last[sym]
             b["cash"] -= stake
             b["pos"][sym] = {"entry": last[sym], "runs": 0, "t": now}
             b["trades"] += 1
-            _log(b, now, [], [sym], value, f"{sym}: up {move:+.1%} today, target +{C.DAY_TARGET:.0%} / stop -{C.DAY_STOP:.1%}")
+            _log(b, now, [], [sym], value, f"{sym}: up {move:+.1%} today, target +{P['target']:.0%} / stop -{P['stop']:.1%}")
     value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
     b["value"] = round(value, 2)
     b["history"] = (b["history"] + [{"t": now, "value": round(value, 2)}])[-3000:]

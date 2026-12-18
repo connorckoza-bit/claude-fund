@@ -53,7 +53,7 @@ def test_plan_sells_first_and_respects_buffer():
 
 def test_plan_rejects_non_allowlisted():
     with pytest.raises(ValueError):
-        risk.plan_orders(100, {}, {"GME": 1.0})
+        risk.plan_orders(100, {}, {"ZZZZ": 1.0})
 
 
 def test_position_cap():
@@ -359,3 +359,17 @@ def test_ghost_never_promoted():
                 "history": [{"t": f"2027-01-{i + 1:02d}T15:00", "value": v} for i, v in enumerate(vals)]}
     books = {"aggressive_5": book([100] * 25), "day_trader": book([100] * 24 + [150], ghost=True)}
     assert T.promotion(books, "aggressive_5")["paper_strategy"] == "aggressive_5"
+
+
+def test_mega_day_trader_trades_heavily():
+    from fund import tournament as T
+    d = aggr_closes()
+    for sym in C.ALLOWLIST:
+        d.setdefault(sym, series(100, 0.0))
+    for sym in ["COIN", "MSTR", "GME", "SOXL", "TSLA", "PLTR", "AMC"]:
+        d[sym] = d[sym][:-1] + [d[sym][-2] * 1.05]
+    b = T.step(d, {}, "2026-12-18T15:05:00+00:00")
+    assert len(b["mega_day_trader"]["shares"]) == 6
+    b = T.step(d, b, "2026-12-18T15:35:00+00:00")       # next check: everything exits (max_runs 1), then re-buys
+    m = b["mega_day_trader"]
+    assert m["trades"] >= 18 and len(m["shares"]) == 6

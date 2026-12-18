@@ -138,7 +138,12 @@ def target_weights(closes, held=(), signals=None, name=None):
 
 
 # Ghost-only strategies run in the tournament but are never promoted to a real account.
-GHOSTS = {"day_trader": {}}   # handled by tournament.day_trade (needs per-position state)
+# Ghost day traders, run by tournament.day_trade with these profiles (fake money only, never promoted)
+GHOSTS = {
+    "day_trader": {},
+    "mega_day_trader": {"max_pos": 6, "target": 0.02, "stop": 0.01, "max_runs": 1, "min_move": 0.02, "max_move": 0.20,
+                        "rebuy": True, "universe": C.VOLATILE + ["SOXS", "SQQQ", "LABU", "NVDL", "TSLL", "CONL", "IONQ", "RGTI", "GME", "AMC"]},
+}
 
 
 def _ret(px, n):
