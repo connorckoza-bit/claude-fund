@@ -1,5 +1,6 @@
 """External 'smart money' signals. Every fetch is best-effort: a failure returns nothing
 and the strategy simply runs without the boost."""
+import html
 import re
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -69,7 +70,7 @@ def headlines(limit=8, max_age_days=3) -> list[dict]:
             except (TypeError, ValueError):
                 continue
             if when.tzinfo and datetime.now(timezone.utc) - when < timedelta(days=max_age_days):
-                out.append({"title": t.group(1).strip(), "link": l.group(1).strip(), "published": when.isoformat()})
+                out.append({"title": html.unescape(t.group(1).strip()), "link": l.group(1).strip(), "published": when.isoformat()})
     seen, uniq = set(), []
     for h in out:
         if h["title"] not in seen:
