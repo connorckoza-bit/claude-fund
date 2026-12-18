@@ -60,7 +60,7 @@ function chart(pts, base) {
   for (let i = 0; i < 4; i++) {
     const v = xs[0] + (xs[xs.length - 1] - xs[0]) * i / 3;
     const lab = new Date(v).toLocaleString("en-US", {timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric"});
-    g += `<text x="${x(v)}" y="${H - 6}" text-anchor="middle">${lab}</text>`;
+    g += `<text x="${x(v)}" y="${H - 6}" text-anchor="${i === 0 ? "start" : i === 3 ? "end" : "middle"}">${lab}</text>`;
   }
   if (base) g += `<line x1="${L}" x2="${W - R}" y1="${y(base)}" y2="${y(base)}" stroke="#9c9c9c" stroke-dasharray="4 4"/><text x="${W - R}" y="${y(base) - 6}" text-anchor="end">start ${usd(base)}</text>`;
   const d = pts.map((p, i) => `${i ? "L" : "M"}${x(xs[i]).toFixed(1)},${y(p[1]).toFixed(1)}`).join("");
