@@ -627,7 +627,7 @@ def test_pm_live_caps_and_dry_run(tmp_path, monkeypatch):
     assert c.orders_made == []                                      # no 24h history yet: no bets
     c.quotes = {s: (0.50, 0.52) for s in slugs}                     # +10 points in a day, rising
     st = L.run(c, t0, live=True)
-    assert len(c.orders_made) == L.MAX_BETS and all(o["tif"] == "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL" for o in c.orders_made)
+    assert len(c.orders_made) == min(L.MAX_BETS, 8) and all(o["tif"] == "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL" for o in c.orders_made)
     assert sum(b["cost"] for b in st["bets"].values()) <= L.CAP and all(b["cost"] <= L.STAKE for b in st["bets"].values())
     assert all(o["intent"] == "ORDER_INTENT_BUY_LONG" for o in c.orders_made)
     # dry run: same signal, zero orders
@@ -645,7 +645,7 @@ def test_pm_live_loss_stop_is_sticky(tmp_path, monkeypatch):
     monkeypatch.setattr(L, "DIR", tmp_path)
     c = _FakePMUS({"m": (0.40, 0.42)}, balance=30.0)
     L.run(c, datetime(2026, 12, 20, tzinfo=timezone.utc), live=True)
-    c.bal = 5.0                                                     # lost $25: stop
+    c.bal = 17.0                                                    # down 43%: stop
     st = L.run(c, datetime(2026, 12, 21, tzinfo=timezone.utc), live=True)
     assert st["halted"]
     c.bal = 80.0

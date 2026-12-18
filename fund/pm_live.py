@@ -6,8 +6,8 @@ orders, and holds to settlement. Prices are recorded every run, so it needs ~24h
 
 Safety (all enforced here, on every run):
 - DRY RUN unless the repo variable POLYMARKET_LIVE is exactly "true" (Connor sets it himself).
-- Hard cap: never more than CAP ($25) in open positions, never more than STAKE ($2.50) per bet, at most MAX_BETS open.
-- Loss stop: if account equity falls CAP below where it started, it stops buying for good (sticky halt).
+- Hard cap: never more than CAP (the full ~$35 balance) in open positions, STAKE ($3) per bet, at most MAX_BETS (10) open.
+- Loss stop: if account equity falls 40% below where it started, it stops buying for good (sticky halt).
 - Any error: no orders this run."""
 import json, os
 from datetime import datetime, timedelta, timezone
@@ -15,7 +15,9 @@ from pathlib import Path
 
 # Dec 18 (Connor): $25.33 to play with; "be extremely careful, high degree of confidence".
 # So the live bar is stricter than the ghost: an 8+ point move, $20k+ liquidity, a tight 3-cent spread.
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 25.0, 2.5, 6, 0.08, 0.30, 0.80, 20_000, 40, 0.03
+# Dec 18 later (Connor): "use the full money". Cap = the full ~$35 balance; per-bet size and the bar stay strict.
+LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.08, 0.30, 0.80, 20_000, 40, 0.03
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 
@@ -94,8 +96,8 @@ def run(client, now=None, live=False):
     eq, buying_power = equity(client) if live else (CAP, CAP)
     if st["baseline"] is None and live:
         st["baseline"] = eq
-    if live and st["baseline"] is not None and eq <= st["baseline"] - CAP and not st["halted"]:
-        st["halted"] = {"t": stamp, "why": f"equity ${eq:.2f} is ${CAP:.0f} below the start (${st['baseline']:.2f})"}
+    if live and st["baseline"] is not None and eq <= st["baseline"] * (1 - LOSS_STOP) and not st["halted"]:
+        st["halted"] = {"t": stamp, "why": f"equity ${eq:.2f} is down {LOSS_STOP:.0%}+ from the start (${st['baseline']:.2f})"}
         log(f"HALTED: {st['halted']['why']}")
     if st["halted"]:
         (DIR / "state.json").write_text(json.dumps(st, indent=1)); return st
