@@ -488,3 +488,18 @@ def test_objective_pricer_bets_big_only_on_edge():
     assert len(c) == 1 and c[0][0] == "Seahawks" and 0.10 < c[0][2] <= 0.30     # half-Kelly, capped at 30%
     m2 = dict(m, outcomePrices='["0.60", "0.40"]')                                  # only 2-point edge: pass
     assert PM._candidates(m2, P) == []
+
+
+def test_regime_switcher_changes_style():
+    d = aggr_closes()
+    for sym in C.ALLOWLIST:
+        d.setdefault(sym, series(100, 0.0))
+    d["SPY"] = series(100, 0.001)                                   # calm uptrend
+    w, r = strategy.target_weights(d, name="regime_switcher")
+    assert abs(sum(w.values()) - 1) < 1e-9 and any("calm uptrend" in v for v in r.values())
+    d["SPY"] = series(100, -0.001)                                  # downtrend
+    w, r = strategy.target_weights(d, name="regime_switcher")
+    assert w.get(C.SAFE_ASSET, 0) >= 0.5 and any("downtrend" in v for v in r.values())
+    d["SPY"] = [100 * (1.04 if i % 2 else 0.97) ** 0 * (1.05 if i % 2 else 0.95) for i in range(300)]   # wild swings
+    w, r = strategy.target_weights(d, name="regime_switcher")
+    assert w == {C.SAFE_ASSET: 1.0}

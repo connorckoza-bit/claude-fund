@@ -261,3 +261,37 @@ TOURNAMENT += ["core_satellite", "dual_momentum", "all_weather", "qqq_hold"]
 # Trimmed Dec 18: cut the bots with little chance of winning (weak backtests or extreme drawdowns)
 CUT = {"trend_etf", "all_weather", "dual_momentum", "low_vol_defensive", "lev_rotation_free"}
 TOURNAMENT = [s for s in TOURNAMENT if s not in CUT]
+
+
+def _blend(*parts):
+    out, reasons = {}, {}
+    for share, (w, r) in parts:
+        for s, x in w.items():
+            out[s] = out.get(s, 0) + share * x
+        reasons.update({k: v for k, v in r.items() if k in w})
+    return out, reasons
+
+
+def regime_switcher(closes, held=(), signals=None):
+    """Hybrid: reads the market's mood each run and hands the money to the style that suits it.
+    Calm uptrend -> breakout + momentum; choppy -> dip buying; downtrend -> strongest sectors + T-bills;
+    panic (very high volatility) -> sit out in T-bills."""
+    spy = closes.get("SPY") or []
+    if len(spy) < 200:
+        return {C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "not enough history"}
+    vol = _vol(spy, 20) or 0
+    above200, above50 = spy[-1] > _sma(spy, 200), spy[-1] > _sma(spy, 50)
+    if vol > 0.35:
+        regime, (w, r) = "panic", ({C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "sitting out"})
+    elif above200 and above50 and vol < 0.20:
+        regime, (w, r) = "calm uptrend", _blend((0.5, breakout(closes, held, signals)), (0.5, aggressive_5(closes, held, signals)))
+    elif above200:
+        regime, (w, r) = "choppy", dip_buyer(closes, held, signals)
+    else:
+        regime, (w, r) = "downtrend", _blend((0.5, sector_rotation(closes, held, signals)), (0.5, ({C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "half in T-bills"})))
+    r = {k: f"[{regime}, SPY vol {vol:.0%}] {v}" for k, v in r.items()}
+    return w, r
+
+
+STRATEGIES["regime_switcher"] = regime_switcher
+TOURNAMENT.append("regime_switcher")
