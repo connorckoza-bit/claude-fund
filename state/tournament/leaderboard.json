@@ -1,10 +1,10 @@
 {
-  "t": "2026-12-18T18:35:41+00:00",
+  "t": "2026-12-18T18:48:24+00:00",
   "rows": [
     {
       "strategy": "pm_momentum",
-      "value": 117.12,
-      "return": 0.17120000000000002,
+      "value": 117.42,
+      "return": 0.1741999999999999,
       "worst_drop": -0.008000000000000007,
       "trades": 8,
       "holding": [
@@ -22,8 +22,8 @@
     },
     {
       "strategy": "day_trader",
-      "value": 100.67,
-      "return": 0.006699999999999928,
+      "value": 100.73,
+      "return": 0.007300000000000084,
       "worst_drop": -0.005837538339764414,
       "trades": 21,
       "holding": [
@@ -35,9 +35,28 @@
       "eliminated": null
     },
     {
+      "strategy": "polymarket",
+      "value": 100.36,
+      "return": 0.0036000000000000476,
+      "worst_drop": -0.0073325406262385595,
+      "trades": 8,
+      "holding": [
+        "No @ 83%: Will Bitcoin reach $48,000 December 14-20?",
+        "Seahawks @ 84%: Seahawks vs. Eagles",
+        "Yes @ 82%: US x Iran effective ceasefire continues through December 22,",
+        "No @ 86%: Will Ethereum reach $1,600 December 14-20?",
+        "No @ 94%: Will Bitcoin dip to $42,000 December 14-20?",
+        "Yes @ 86%: Will FC Barcelona win on 2026-12-19?",
+        "Yes @ 92%: Will the price of Bitcoin be above $44,000 on December 20?",
+        "Yes @ 93%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
+      ],
+      "since": "2026-12-18T17:03:57+00:00",
+      "eliminated": null
+    },
+    {
       "strategy": "sector_rotation",
-      "value": 100.34,
-      "return": 0.0034000000000000696,
+      "value": 100.35,
+      "return": 0.0034999999999998366,
       "worst_drop": -0.0038775104394511706,
       "trades": 1,
       "holding": [
@@ -50,8 +69,8 @@
     },
     {
       "strategy": "qqq_hold",
-      "value": 100.24,
-      "return": 0.0023999999999999577,
+      "value": 100.25,
+      "return": 0.0024999999999999467,
       "worst_drop": -0.003988035892322994,
       "trades": 1,
       "holding": [
@@ -61,28 +80,9 @@
       "eliminated": null
     },
     {
-      "strategy": "polymarket",
-      "value": 100.21,
-      "return": 0.0020999999999999908,
-      "worst_drop": -0.0073325406262385595,
-      "trades": 8,
-      "holding": [
-        "No @ 82%: Will Bitcoin reach $48,000 December 14-20?",
-        "Seahawks @ 84%: Seahawks vs. Eagles",
-        "Yes @ 83%: US x Iran effective ceasefire continues through December 22,",
-        "No @ 85%: Will Ethereum reach $1,600 December 14-20?",
-        "No @ 94%: Will Bitcoin dip to $42,000 December 14-20?",
-        "Yes @ 86%: Will FC Barcelona win on 2026-12-19?",
-        "Yes @ 90%: Will the price of Bitcoin be above $44,000 on December 20?",
-        "Yes @ 94%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be less"
-      ],
-      "since": "2026-12-18T17:03:57+00:00",
-      "eliminated": null
-    },
-    {
       "strategy": "dip_buyer",
-      "value": 100.19,
-      "return": 0.0019000000000000128,
+      "value": 100.23,
+      "return": 0.0022999999999999687,
       "worst_drop": -0.003383084577114448,
       "trades": 2,
       "holding": [
@@ -135,8 +135,8 @@
     },
     {
       "strategy": "core_satellite",
-      "value": 99.97,
-      "return": -0.00029999999999996696,
+      "value": 99.96,
+      "return": -0.00040000000000006697,
       "worst_drop": -0.003495455907320477,
       "trades": 2,
       "holding": [
@@ -180,9 +180,9 @@
     },
     {
       "strategy": "aggressive_5",
-      "value": 99.67,
-      "return": -0.0032999999999999696,
-      "worst_drop": -0.0034000000000000696,
+      "value": 99.65,
+      "return": -0.0034999999999999476,
+      "worst_drop": -0.0034999999999999476,
       "trades": 2,
       "holding": [
         "GE",
@@ -196,40 +196,9 @@
       "eliminated": null
     },
     {
-      "strategy": "pm_objective",
-      "value": 99.56,
-      "return": -0.0043999999999999595,
-      "worst_drop": -0.0043999999999999595,
-      "trades": 3,
-      "holding": [
-        "Yes @ 18%: Will Bitcoin reach $48,000 December 14-20?",
-        "Yes @ 21%: Will Bitcoin reach $47,000 on December 18?",
-        "Yes @ 16%: Will Ethereum reach $1,600 December 14-20?"
-      ],
-      "since": "2026-12-18T18:35:41+00:00",
-      "eliminated": null
-    },
-    {
-      "strategy": "mega_day_trader",
-      "value": 99.11,
-      "return": -0.008900000000000019,
-      "worst_drop": -0.011900000000000022,
-      "trades": 102,
-      "holding": [
-        "IONQ",
-        "PLTR",
-        "RGTI",
-        "RIVN",
-        "TSLL",
-        "UPST"
-      ],
-      "since": "2026-12-18T16:23:05+00:00",
-      "eliminated": null
-    },
-    {
       "strategy": "pm_sure_thing",
-      "value": 98.92,
-      "return": -0.010800000000000032,
+      "value": 99.07,
+      "return": -0.009300000000000086,
       "worst_drop": -0.010800000000000032,
       "trades": 8,
       "holding": [
@@ -239,17 +208,34 @@
         "No @ 96%: Will Bitcoin reach $48,000 on December 18?",
         "No @ 96%: Will the price of Bitcoin be above $48,000 on December 19?",
         "No @ 99%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw",
-        "No @ 97%: Will Ethereum reach $1,600 on December 18?",
+        "No @ 98%: Will Ethereum reach $1,600 on December 18?",
         "No @ 94%: Will the price of Bitcoin be above $48,000 on December 20?"
       ],
       "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
     },
     {
+      "strategy": "mega_day_trader",
+      "value": 98.89,
+      "return": -0.011099999999999999,
+      "worst_drop": -0.011900000000000022,
+      "trades": 114,
+      "holding": [
+        "MARA",
+        "NFLX",
+        "RIOT",
+        "SOFI",
+        "TQQQ",
+        "TSLA"
+      ],
+      "since": "2026-12-18T16:23:05+00:00",
+      "eliminated": null
+    },
+    {
       "strategy": "breakout",
-      "value": 98.82,
-      "return": -0.011800000000000033,
-      "worst_drop": -0.011800000000000033,
+      "value": 98.81,
+      "return": -0.011900000000000022,
+      "worst_drop": -0.011900000000000022,
       "trades": 1,
       "holding": [
         "AFRM",
@@ -262,28 +248,42 @@
     },
     {
       "strategy": "pm_underdog",
-      "value": 97.6,
-      "return": -0.02400000000000002,
+      "value": 97.75,
+      "return": -0.022499999999999964,
       "worst_drop": -0.02400000000000002,
       "trades": 15,
       "holding": [
-        "Yes @ 18%: Will Bitcoin reach $48,000 December 14-20?",
+        "Yes @ 17%: Will Bitcoin reach $48,000 December 14-20?",
         "Santiago Rodriguez Taverna @ 28%: Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
         "Texas Tech @ 30%: Texas Tech vs. Miami (FL)",
         "Eagles @ 16%: Seahawks vs. Eagles",
-        "Yes @ 15%: Will Ethereum reach $1,600 December 14-20?",
-        "No @ 17%: US x Iran effective ceasefire continues through December 22,",
+        "Yes @ 14%: Will Ethereum reach $1,600 December 14-20?",
+        "No @ 18%: US x Iran effective ceasefire continues through December 22,",
         "Raiders @ 26%: Broncos vs. Raiders",
         "Yes @ 20%: Will Elon Musk post 320-339 tweets from December 15 to Decem",
         "Yes @ 20%: Will Elon Musk post 300-319 tweets from December 15 to Decem",
-        "No @ 10%: Will the price of Bitcoin be above $44,000 on December 20?",
+        "No @ 8%: Will the price of Bitcoin be above $44,000 on December 20?",
         "No @ 14%: Will FC Barcelona win on 2026-12-19?",
-        "Lan Mi @ 76%: W35 Lima: Lan Mi vs Allegra Korpanec Davies",
-        "Valentina Mediorreal Arias @ 0%: W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Ar",
+        "Lan Mi @ 86%: W35 Lima: Lan Mi vs Allegra Korpanec Davies",
+        "Valentina Mediorreal Arias @ 1%: W15 Mogi das Cruzes: Miriana Tona vs Valentina Mediorreal Ar",
         "Galatasaray @ 0%: Trabzonspor vs. Galatasaray",
-        "Yes @ 22%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
+        "Yes @ 17%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
       ],
       "since": "2026-12-18T17:56:20+00:00",
+      "eliminated": null
+    },
+    {
+      "strategy": "pm_objective",
+      "value": 94.75,
+      "return": -0.05249999999999999,
+      "worst_drop": -0.05249999999999999,
+      "trades": 3,
+      "holding": [
+        "Yes @ 17%: Will Bitcoin reach $48,000 December 14-20?",
+        "Yes @ 17%: Will Bitcoin reach $47,000 on December 18?",
+        "Yes @ 14%: Will Ethereum reach $1,600 December 14-20?"
+      ],
+      "since": "2026-12-18T18:35:41+00:00",
       "eliminated": null
     }
   ]
