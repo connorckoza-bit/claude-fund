@@ -323,39 +323,39 @@ def test_promotion_rules():
     assert T.promotion(close, "aggressive")["paper_strategy"] == "aggressive"
 
 
-def test_day_trader_targets_stops_and_flat_at_close():
-    from fund import tournament as T
-    d = aggr_closes()
-    for sym in C.VOLATILE:
-        d.setdefault(sym, series(100, 0.0))
-    d["COIN"] = d["COIN"][:-1] + [d["COIN"][-2] * 1.04]     # up 4% today -> candidate
-    d["MARA"] = d["MARA"][:-1] + [d["MARA"][-2] * 1.02]
-    b = T.step(d, {}, "2026-12-18T15:35:00+00:00")             # 10:35 ET: buys
-    dt = b["day_trader"]
-    assert {"COIN", "MARA"} <= set(dt["shares"])
-    d2 = {s: list(px) for s, px in d.items()}
-    d2["COIN"][-1] *= 1.035                                     # +3.5% -> target
-    d2["MARA"][-1] *= 0.98                                      # -2% -> stop
-    b = T.step(d2, b, "2026-12-18T16:35:00+00:00")
-    whys = " ".join(e["why"] for e in b["day_trader"]["log"])
-    assert "profit target" in whys and "stop loss" in whys
-    assert "COIN" not in b["day_trader"]["shares"] and "MARA" not in b["day_trader"]["shares"]
-    b = T.step(d2, b, "2026-12-18T20:35:00+00:00")              # 15:35 ET: flat unless a winner
-    assert all(b["day_trader"]["pos"][s].get("overnight") for s in b["day_trader"]["shares"])
-
-
-def test_day_trader_holds_winner_overnight_and_cuts_flat_ones():
+def test_day_trader_trailing_stop_and_stop_loss():
     from fund import tournament as T
     d = aggr_closes()
     for sym in C.VOLATILE:
         d.setdefault(sym, series(100, 0.0))
     d["COIN"] = d["COIN"][:-1] + [d["COIN"][-2] * 1.04]
-    d["MARA"] = d["MARA"][:-1] + [d["MARA"][-2] * 1.02]
-    b = T.step(d, {}, "2026-12-18T18:35:00+00:00")
+    d["MARA"] = d["MARA"][:-1] + [d["MARA"][-2] * 1.03]
+    b = T.step(d, {}, "2026-12-18T15:35:00+00:00")
+    assert {"COIN", "MARA"} <= set(b["day_trader"]["shares"])
     d2 = {s: list(px) for s, px in d.items()}
-    d2["COIN"][-1] *= 1.015                                      # +1.5%: hold overnight
-    b = T.step(d2, b, "2026-12-18T20:35:00+00:00")
-    assert set(b["day_trader"]["shares"]) == {"COIN"}
+    d2["COIN"][-1] *= 1.05; d2["MARA"][-1] *= 0.985                 # COIN +5% (runs), MARA -1.5% (stopped)
+    b = T.step(d2, b, "2026-12-18T16:35:00+00:00")
+    assert "COIN" in b["day_trader"]["shares"] and "MARA" not in b["day_trader"]["shares"]
+    d3 = {s: list(px) for s, px in d2.items()}
+    d3["COIN"][-1] *= 1.03                                           # new peak ~+8%: still running past the old time limit
+    b = T.step(d3, b, "2026-12-18T17:35:00+00:00")
+    assert "COIN" in b["day_trader"]["shares"]
+    d4 = {s: list(px) for s, px in d3.items()}
+    d4["COIN"][-1] *= 0.985                                          # gives back 1.5% from peak -> trailing stop
+    b = T.step(d4, b, "2026-12-18T18:35:00+00:00")
+    assert "COIN" not in b["day_trader"]["shares"]
+    assert any("trailing stop" in e["why"] for e in b["day_trader"]["log"])
+
+
+def test_day_trader_sits_out_red_market():
+    from fund import tournament as T
+    d = aggr_closes()
+    for sym in C.VOLATILE:
+        d.setdefault(sym, series(100, 0.0))
+    d["COIN"] = d["COIN"][:-1] + [d["COIN"][-2] * 1.04]
+    d["SPY"] = d["SPY"][:-1] + [d["SPY"][-2] * 0.99]
+    b = T.step(d, {}, "2026-12-18T15:35:00+00:00")
+    assert b["day_trader"]["shares"] == {}
 
 
 def test_bots_hold_different_things_in_a_downtrend():
@@ -376,21 +376,6 @@ def test_ghost_never_promoted():
                 "history": [{"t": f"2027-01-{i + 1:02d}T15:00", "value": v} for i, v in enumerate(vals)]}
     books = {"aggressive_5": book([100] * 25), "day_trader": book([100] * 24 + [150], ghost=True)}
     assert T.promotion(books, "aggressive_5")["paper_strategy"] == "aggressive_5"
-
-
-def test_mega_day_trader_trades_heavily():
-    from fund import tournament as T
-    d = aggr_closes()
-    for sym in C.ALLOWLIST:
-        d.setdefault(sym, series(100, 0.0))
-    for sym in ["COIN", "MSTR", "GME", "SOXL", "TSLA", "PLTR", "AMC"]:
-        d[sym] = d[sym][:-1] + [d[sym][-2] * 1.05]
-    b = T.step(d, {}, "2026-12-18T15:05:00+00:00")
-    first = set(b["mega_day_trader"]["shares"])
-    assert len(first) == 6
-    b = T.step(d, b, "2026-12-18T15:35:00+00:00")       # next check: everything exits (max_runs 1), buys fresh names
-    m = b["mega_day_trader"]
-    assert m["trades"] >= 13 and not (set(m["shares"]) & first)
 
 
 def test_new_hands_off_bots():

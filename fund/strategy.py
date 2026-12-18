@@ -145,9 +145,10 @@ def target_weights(closes, held=(), signals=None, name=None):
 # Ghost-only strategies run in the tournament but are never promoted to a real account.
 # Ghost day traders, run by tournament.day_trade with these profiles (fake money only, never promoted)
 GHOSTS = {
-    "day_trader": {},
-    "mega_day_trader": {"max_pos": 6, "target": 0.02, "stop": 0.01, "max_runs": 1, "min_move": 0.02, "max_move": 0.20,
-                        "rebuy": True, "universe": C.VOLATILE + ["SOXS", "SQQQ", "LABU", "NVDL", "TSLL", "CONL", "IONQ", "RGTI", "GME", "AMC"]},
+    # v2 (Dec 18): cut losers faster, let winners run. 2-8% movers only, only when SPY is green today,
+    # -1.2% stop, dead money out after 2 checks, no profit cap: once +2% a trailing stop follows 1% behind the peak.
+    "day_trader": {"min_move": 0.02, "stop": 0.012, "max_runs": 2, "target": None, "trail_start": 0.02, "trail": 0.01,
+                   "need_tailwind": True},
 }
 
 
@@ -295,3 +296,5 @@ def regime_switcher(closes, held=(), signals=None):
 
 STRATEGIES["regime_switcher"] = regime_switcher
 TOURNAMENT.append("regime_switcher")
+
+CUT_REASONS = {"mega_day_trader": "cut by Connor: heavy trading lost money to costs (143 trades, -1.1% on day 1)"}

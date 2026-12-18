@@ -33,7 +33,7 @@ def step(closes: dict, books: dict, now: str, signals=None) -> dict:
         hour_et = 12
     for name in [k for k in books if k not in strategy.TOURNAMENT and k not in strategy.GHOSTS
                  and not k.startswith(("polymarket", "pm_")) and not books[k].get("eliminated")]:
-        books[name]["eliminated"] = {"t": now, "why": "cut by Claude: unlikely to win"}
+        books[name]["eliminated"] = {"t": now, "why": strategy.CUT_REASONS.get(name, "cut by Claude: unlikely to win")}
         books[name]["shares"] = {}
     for gname, prof in strategy.GHOSTS.items():
         if books.get(gname, {}).get("eliminated"):
@@ -76,9 +76,14 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
         p, info = last.get(sym), b["pos"].get(sym, {"entry": last.get(sym), "runs": 0})
         info["runs"] += 1
         chg = p / info["entry"] - 1 if p and info["entry"] else 0
-        why = (f"profit target hit ({chg:+.1%})" if chg >= P["target"] else f"stop loss hit ({chg:+.1%})" if chg <= -P["stop"]
+        info["peak"] = max(info.get("peak", 0.0), chg)
+        trailing = P.get("trail") and info["peak"] >= P["trail_start"]
+        why = (f"profit target hit ({chg:+.1%})" if P.get("target") and chg >= P["target"]
+               else f"trailing stop: gave back from a +{info['peak']:.1%} peak, locked in {chg:+.1%}" if trailing and chg <= info["peak"] - P["trail"]
+               else f"stop loss hit ({chg:+.1%})" if chg <= -P["stop"]
                else "flat before the close (not strong enough to hold overnight)" if closing_time and chg < P["overnight_min_gain"]
                else None if closing_time
+               else None if trailing                                   # let winners run under the trailing stop
                else f"time limit ({chg:+.1%})" if info["runs"] >= P["max_runs"] else None)
         if closing_time and not why and not info.get("overnight"):
             info["overnight"] = True
@@ -92,7 +97,9 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
         else:
             b["pos"][sym] = info
     sold_now = {e["sold"][0] for e in b.get("log", []) if e["t"] == now and e["sold"]}
-    if not closing_time:
+    spy = closes.get("SPY") or []
+    tailwind = len(spy) < 2 or not P.get("need_tailwind") or spy[-1] >= spy[-2]
+    if not closing_time and tailwind:
         today = now[:10]
         traded_today = set() if P["rebuy"] else {s for e in b.get("log", []) if e["t"][:10] == today for s in e["bought"]}
         cands = []
@@ -111,7 +118,8 @@ def day_trade(b, closes, last, now, hour_et, prof=None):
             b["cash"] -= stake
             b["pos"][sym] = {"entry": last[sym], "runs": 0, "t": now}
             b["trades"] += 1
-            _log(b, now, [], [sym], value, f"{sym}: up {move:+.1%} today, target +{P['target']:.0%} / stop -{P['stop']:.1%}")
+            _log(b, now, [], [sym], value, f"{sym}: up {move:+.1%} today, " + (f"target +{P['target']:.0%}" if P.get("target") else
+                 f"no cap, trailing stop once +{P['trail_start']:.0%}") + f" / stop -{P['stop']:.1%}")
     value = b["cash"] + sum(q * last.get(s, 0) for s, q in b["shares"].items())
     b["value"] = round(value, 2)
     b["history"] = (b["history"] + [{"t": now, "value": round(value, 2)}])[-3000:]

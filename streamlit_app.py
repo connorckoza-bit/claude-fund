@@ -38,7 +38,7 @@ DESCRIPTIONS = {
     "aggressive_5": "Momentum, top 5: the 5 strongest large-cap stocks or sector ETFs over 3 months (above their 50-day average), boosted by insider cluster buying, half to T-bills in very volatile markets, all to T-bills when SPY is below its 200-day average.",
     "concentrated": "Concentrated momentum: the single strongest large-cap stock or sector ETF.",
     "lev_rotation": "3x ETF rotation: the strongest of TQQQ, SOXL, UPRO, TECL, FAS, TNA while SPY is above its 200-day average.",
-    "day_trader": "Ghost day trader: buys up to 3 volatile stocks (TSLA, COIN, MSTR, PLTR, SOXL...) that are up 1-8% today. Sells each at +3% profit, -1.5% stop, after ~3 hours, or at the close unless it's up 1%+ and worth holding overnight.",
+    "day_trader": "Ghost day trader v2: buys volatile stocks up 2-8% today, but only when the S&P 500 is green. Cuts losers at -1.2% or after 2 checks; winners have no cap: once +2%, a trailing stop follows 1% behind the peak. Holds strong winners overnight.",
     "polymarket": "Ghost prediction-market bettor: backs strong favorites (priced 80-95%) in liquid Polymarket markets that resolve in 1-7 days, 10% of its bankroll per bet, up to 8 bets. Priced from real Polymarket odds; no real bets.",
     "pm_sure_thing": "Ghost: backs 95-99% favorites that settle within 2-48 hours. Small, steady wins; one upset hurts.",
     "pm_underdog": "Ghost contrarian: backs 10-30% underdogs with small 5% bets (up to 15), testing whether long shots are underpriced.",
