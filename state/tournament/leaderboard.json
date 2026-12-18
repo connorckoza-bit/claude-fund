@@ -1,21 +1,21 @@
 {
-  "t": "2026-12-18T22:37:53+00:00",
+  "t": "2026-12-18T23:06:11+00:00",
   "rows": [
     {
       "strategy": "pm_momentum",
-      "value": 118.42,
-      "return": 0.18419999999999992,
+      "value": 117.71,
+      "return": 0.17710000000000004,
       "worst_drop": -0.025871482570348547,
       "trades": 10,
       "holding": [
         "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
-        "No @ 70%: Will 4 Jensen Huang affairs be reported by December 31?",
+        "No @ 69%: Will 4 Jensen Huang affairs be reported by December 31?",
         "No @ 80%: Will Bitcoin reach $52,500 in December?",
-        "No @ 58%: Will the price of Bitcoin be above $46,000 on December 20?",
+        "No @ 57%: Will the price of Bitcoin be above $46,000 on December 20?",
         "Yes @ 73%: Will OpenAI have the best AI model at the end of December 20",
         "No @ 58%: Will the average Ornn B300 rental price in December 2026 be ",
-        "Texas Tech @ 50%: Spread: Miami (FL) (-7.5)",
-        "No @ 67%: Will Solana dip to $50 by December 31, 2026?"
+        "Texas Tech @ 48%: Spread: Miami (FL) (-7.5)",
+        "No @ 66%: Will Solana dip to $50 by December 31, 2026?"
       ],
       "since": "2026-12-18T17:56:20+00:00",
       "eliminated": null
@@ -216,13 +216,13 @@
     },
     {
       "strategy": "pm_momentum_strict",
-      "value": 99.55,
-      "return": -0.0045000000000000595,
-      "worst_drop": -0.0045000000000000595,
+      "value": 99.46,
+      "return": -0.005400000000000071,
+      "worst_drop": -0.005400000000000071,
       "trades": 3,
       "holding": [
         "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
-        "No @ 70%: Will 4 Jensen Huang affairs be reported by December 31?",
+        "No @ 69%: Will 4 Jensen Huang affairs be reported by December 31?",
         "Yes @ 66%: Will Ethereum reach $1,600 in December?"
       ],
       "since": "2026-12-18T22:03:46+00:00",
@@ -278,39 +278,23 @@
     },
     {
       "strategy": "pm_objective",
-      "value": 95.1,
-      "return": -0.049000000000000044,
+      "value": 96.25,
+      "return": -0.03749999999999998,
       "worst_drop": -0.25129999999999997,
       "trades": 6,
       "holding": [
         "Yes @ 14%: Will Bitcoin reach $48,000 December 14-20?",
-        "Yes @ 8%: Will Bitcoin reach $47,000 on December 18?",
-        "Yes @ 17%: Will Ethereum reach $1,600 December 14-20?",
+        "Yes @ 6%: Will Bitcoin reach $47,000 on December 18?",
+        "Yes @ 22%: Will Ethereum reach $1,600 December 14-20?",
         "Yes @ 36%: Will the price of Bitcoin be above $46,000 on December 19?"
       ],
       "since": "2026-12-18T18:35:41+00:00",
       "eliminated": null
     },
     {
-      "strategy": "pm_momentum_max",
-      "value": 92.99,
-      "return": -0.07010000000000005,
-      "worst_drop": -0.07010000000000005,
-      "trades": 5,
-      "holding": [
-        "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
-        "No @ 70%: Will Bitcoin dip to $40,000 in December?",
-        "No @ 69%: Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "No @ 67%: Will Solana dip to $50 by December 31, 2026?",
-        "Yes @ 42%: Will the price of Bitcoin be above $46,000 on December 20?"
-      ],
-      "since": "2026-12-18T22:03:46+00:00",
-      "eliminated": null
-    },
-    {
       "strategy": "pm_momentum_fast",
-      "value": 92.0,
-      "return": -0.07999999999999996,
+      "value": 94.12,
+      "return": -0.05879999999999996,
       "worst_drop": -0.07999999999999996,
       "trades": 8,
       "holding": [
@@ -319,9 +303,25 @@
         "Yes @ 36%: Will the price of Bitcoin be above $46,000 on December 19?",
         "Yes @ 36%: Will Hornchurch FC vs. Harrogate Town AFC end in a draw?",
         "Yes @ 42%: Will the price of Bitcoin be above $46,000 on December 20?",
-        "Marsborne @ 72%: Counter-Strike: Without a Roof vs Marsborne (BO3) - NSTLGA L",
+        "Marsborne @ 74%: Counter-Strike: Without a Roof vs Marsborne (BO3) - NSTLGA L",
         "Over @ 52%: Bulls vs. Spurs: O/U 223.5",
-        "Yes @ 46%: Will Elon Musk post 115-139 tweets from December 17 to Decem"
+        "Yes @ 52%: Will Elon Musk post 115-139 tweets from December 17 to Decem"
+      ],
+      "since": "2026-12-18T22:03:46+00:00",
+      "eliminated": null
+    },
+    {
+      "strategy": "pm_momentum_max",
+      "value": 93.17,
+      "return": -0.06830000000000003,
+      "worst_drop": -0.07010000000000005,
+      "trades": 5,
+      "holding": [
+        "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
+        "No @ 70%: Will Bitcoin dip to $40,000 in December?",
+        "No @ 70%: Will Bitcoin dip to $40,000 by December 31, 2026?",
+        "No @ 66%: Will Solana dip to $50 by December 31, 2026?",
+        "Yes @ 42%: Will the price of Bitcoin be above $46,000 on December 20?"
       ],
       "since": "2026-12-18T22:03:46+00:00",
       "eliminated": null
