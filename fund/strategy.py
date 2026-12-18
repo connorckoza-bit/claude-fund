@@ -215,3 +215,41 @@ STRATEGIES.update({"dip_buyer": dip_buyer, "low_vol_defensive": low_vol_defensiv
                    "breakout": breakout, "lev_rotation_free": lev_rotation_free})
 # The live tournament roster: each a different style
 TOURNAMENT = ["aggressive_5", "trend_etf", "dip_buyer", "low_vol_defensive", "sector_rotation", "breakout", "lev_rotation_free"]
+
+
+def core_satellite(closes, held=(), signals=None):
+    """70% core in the S&P 500 and Nasdaq (35% each, always held) + 30% in the momentum top-5 sleeve."""
+    w, reasons = aggressive_5(closes, held, signals)
+    out = {"SPY": 0.35, "QQQ": 0.35}
+    for s, x in w.items():
+        out[s] = out.get(s, 0) + 0.30 * x
+    reasons["SPY"] = reasons["QQQ"] = "core: always held"
+    return out, reasons
+
+
+def dual_momentum(closes, held=(), signals=None):
+    """Antonacci-style dual momentum: own US stocks (SPY) or international (EFA), whichever had the better
+    12-month return, but only if it beat T-bills; otherwise hold bonds (AGG)."""
+    r = {s: _ret(closes.get(s) or [], 252) for s in ("SPY", "EFA", "BIL")}
+    if None in (r["SPY"], r["EFA"]):
+        return {C.SAFE_ASSET: 1.0}, {C.SAFE_ASSET: "not enough history"}
+    best = "SPY" if r["SPY"] >= r["EFA"] else "EFA"
+    if r[best] > (r["BIL"] or 0):
+        return {best: 1.0}, {best: f"12-month {r[best]:+.1%}, beats T-bills"}
+    return {"AGG": 1.0}, {"AGG": f"stocks lag T-bills over 12 months ({r[best]:+.1%}), holding bonds"}
+
+
+def all_weather(closes, held=(), signals=None):
+    """Risk-parity style all-weather mix, bought once and left alone: stocks, long and mid bonds, gold, commodities."""
+    w = {"VTI": 0.30, "TLT": 0.40, "IEF": 0.15, "GLD": 0.075, "DBC": 0.075}
+    return w, {s: "all-weather fixed mix" for s in w}
+
+
+def qqq_hold(closes, held=(), signals=None):
+    """Benchmark: just hold the Nasdaq 100."""
+    return {"QQQ": 1.0}, {"QQQ": "buy and hold benchmark"}
+
+
+aggressive_5 = STRATEGIES["aggressive_5"]
+STRATEGIES.update({"core_satellite": core_satellite, "dual_momentum": dual_momentum, "all_weather": all_weather, "qqq_hold": qqq_hold})
+TOURNAMENT += ["core_satellite", "dual_momentum", "all_weather", "qqq_hold"]

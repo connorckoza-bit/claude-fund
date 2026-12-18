@@ -60,7 +60,7 @@ def stats(curve):
 
 
 def main():
-    syms = C.ALLOWLIST | {"BIL", "SPY"}
+    syms = C.ALLOWLIST | {"BIL", "SPY", "EFA", "AGG"}
     px = fetch(syms)
     out = Path(__file__).resolve().parent.parent / "backtests"
     out.mkdir(exist_ok=True)

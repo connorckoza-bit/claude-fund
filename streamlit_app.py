@@ -40,6 +40,10 @@ DESCRIPTIONS = {
     "lev_rotation": "3x ETF rotation: the strongest of TQQQ, SOXL, UPRO, TECL, FAS, TNA while SPY is above its 200-day average.",
     "day_trader": "Ghost day trader: buys up to 3 volatile stocks (TSLA, COIN, MSTR, PLTR, SOXL...) that are up 1-8% today. Sells each at +3% profit, -1.5% stop, after ~3 hours, or before the close. Never holds overnight.",
     "mega_day_trader": "Ghost, maximum aggression: up to 6 of the hottest movers (up 2-20% today, incl. 3x ETFs and meme stocks), +2% target, -1% stop, out by the next check either way, re-buys the same names freely, all money in play. Trades every half hour.",
+    "core_satellite": "70% always in the S&P 500 and Nasdaq, 30% in the momentum top-5 sleeve. The most realistic hands-off setup.",
+    "dual_momentum": "Owns US or international stocks, whichever did better over 12 months, and switches to bonds when stocks lag T-bills. Trades a few times a year.",
+    "all_weather": "Fixed mix built to hold up in any economy: 30% stocks, 55% bonds, 7.5% gold, 7.5% commodities.",
+    "qqq_hold": "Benchmark: just holds the Nasdaq 100. Any bot worth promoting has to beat this.",
     "dip_buyer": "Mean reversion: buys the 5 large caps that fell hardest in the last 5 days and sells once they recover their 10-day average. No market filter.",
     "low_vol_defensive": "Defensive: the 5 calmest names among staples, utilities, health care, gold and bonds. Always invested.",
     "sector_rotation": "Holds the 3 strongest S&P sectors over the last month, whatever the market is doing.",
@@ -48,7 +52,8 @@ DESCRIPTIONS = {
     "lev_trend": "Leveraged Nasdaq trend: 50% TQQQ + 50% QQQ while QQQ is above its 200-day average, otherwise T-bills.",
 }
 NAMES = {"dip_buyer": "Dip buyer", "low_vol_defensive": "Defensive low-volatility", "sector_rotation": "Sector rotation",
-         "breakout": "Breakout hunter", "lev_rotation_free": "3x ETF rotation (no market filter)", "day_trader": "Day trader", "mega_day_trader": "Mega day trader",
+         "breakout": "Breakout hunter", "lev_rotation_free": "3x ETF rotation (no market filter)", "day_trader": "Day trader", "core_satellite": "Core + satellite", "dual_momentum": "Dual momentum",
+         "all_weather": "All-weather", "qqq_hold": "Nasdaq buy & hold (benchmark)", "mega_day_trader": "Mega day trader",
          "trend_etf": "ETF trend", "aggressive": "Aggressive momentum (top 3)", "aggressive_5": "Momentum (top 5)",
          "concentrated": "Concentrated (top 1 stock)", "lev_trend": "Leveraged Nasdaq", "lev_rotation": "3x ETF rotation", "hourly_scalper": "Hourly scalper (max 1h hold)"}
 if account == "Tournament":

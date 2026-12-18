@@ -373,3 +373,16 @@ def test_mega_day_trader_trades_heavily():
     b = T.step(d, b, "2026-12-18T15:35:00+00:00")       # next check: everything exits (max_runs 1), then re-buys
     m = b["mega_day_trader"]
     assert m["trades"] >= 18 and len(m["shares"]) == 6
+
+
+def test_new_hands_off_bots():
+    d = aggr_closes()
+    for sym in C.ALLOWLIST | {"BIL"}:
+        d.setdefault(sym, series(100, 0.0))
+    w, _ = strategy.target_weights(d, name="core_satellite")
+    assert abs(sum(w.values()) - 1) < 1e-9 and w["SPY"] >= 0.35
+    d["EFA"] = series(100, 0.001)
+    assert strategy.target_weights(d, name="dual_momentum")[0] == {"EFA": 1.0}
+    d["EFA"] = series(100, -0.001); d["SPY"] = series(100, -0.001)
+    assert strategy.target_weights(d, name="dual_momentum")[0] == {"AGG": 1.0}
+    assert abs(sum(strategy.target_weights(d, name="all_weather")[0].values()) - 1) < 1e-9
