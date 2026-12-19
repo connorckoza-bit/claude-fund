@@ -30,7 +30,10 @@ CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 1
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 
-MOMENTUM_GHOSTS = ["pm_momentum", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"]
+# Dec 19 (Connor: "be using all the ghosts to optimize the real"): every US ghost that buys YES is a candidate.
+# (pm_fade_spike buys NO, which the live bot doesn't do.)
+MOMENTUM_GHOSTS = ["pm_momentum", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict",
+                   "pm_near_resolution", "pm_us_game_momentum_3h"]
 BOOKS = Path(__file__).resolve().parent.parent / "state" / "us_ghosts" / "books.json"   # Dec 19: ghosts trade Polymarket US only
 
 
@@ -55,7 +58,7 @@ def mirror_best(books=None):
     P = PROFILES[name]
     return name, {"move": max(MOVE, P["move"]), "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
                   "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0)),
-                  "window": P.get("window")}
+                  "window": P.get("window"), "soon_only": bool(P.get("soon_only"))}
 
 
 def _amt(a):
@@ -318,6 +321,8 @@ def run(client, now=None, live=False):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
         if any(x.get("slug") == slug for x in st.get("closed", [])):      # never re-enter a market already settled
+            continue
+        if R.get("soon_only") and slug not in soon:                   # mirrored ghost trades tonight's games only
             continue
         # Executive, Dec 19: never hold two outcomes of the same event (it bought JEF win AND the tie on one match).
         ev = title.split(":")[0].strip()

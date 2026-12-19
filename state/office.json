@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T16:07:34+00:00"
   },
   "executive": {
-   "project": "Real fund active on short windows",
+   "project": "Real fund copies the best ghost",
    "reports": [
+    {
+     "t": "2026-12-19T16:14:51+00:00",
+     "text": "Real bot now chooses among all 6 YES-buying US ghosts (best by value, 3+ settled or 5+ placed), within live caps."
+    },
     {
      "t": "2026-12-19T16:13:06+00:00",
      "text": "Connor: early sells are optional, use them for quick profits or failing positions. Added a 'Real bot capabilities' section to TEAM_NOTES.md; ghosts now use the same exits as the real bot."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T11:11:39+00:00",
      "text": "6:11 AM: no trades or settlements. Live bot now quotes its own holdings first each run (Wembanyama and Panthers hadn't been priced since 7:26 PM ET). Monitoring fix only; caps unchanged."
-    },
-    {
-     "t": "2026-12-19T10:11:22+00:00",
-     "text": "5:11 AM: no new trades or settlements. No changes."
     }
    ],
-   "last_active": "2026-12-19T16:13:06+00:00"
+   "last_active": "2026-12-19T16:14:51+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
@@ -200,6 +200,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T16:14:51+00:00",
+   "from": "executive",
+   "to": "auditor",
+   "text": "Each hour, check which ghost the real bot is copying (summary.mirroring) and that its real fills match that ghost's rules."
+  },
   {
    "t": "2026-12-19T16:13:06+00:00",
    "from": "executive",
