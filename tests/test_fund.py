@@ -727,3 +727,16 @@ def test_pm_live_equity_counts_positions_and_ignores_wild_moves(tmp_path, monkey
     d.settled = {}
     L.run(d, datetime(2026, 12, 20, 12, tzinfo=timezone.utc), live=True)
     assert all(o["marketSlug"] != "wild" or o["quantity"] == 1 for o in d.orders_made)
+
+
+def test_pm_live_mirrors_best_momentum_bot_within_limits():
+    from fund import pm_live as L
+    won = {"why": "WON: x"}
+    books = {"pm_momentum": {"value": 110, "log": [won] * 3},
+             "pm_momentum_strict": {"value": 125, "log": [won] * 3},
+             "pm_momentum_max": {"value": 140, "log": [won] * 2},          # too few settled bets: ignored
+             "pm_objective": {"value": 200, "log": [won] * 9}}             # not a momentum bot: ignored
+    name, R = L.mirror_best(books)
+    assert name == "pm_momentum_strict" and R["move"] == 0.10 and R["min_liq"] == 50_000
+    assert R["max_bets"] <= L.MAX_BETS and R["pmin"] >= L.PMIN and R["pmax"] <= L.PMAX
+    assert L.mirror_best({})[0] == "pm_momentum"

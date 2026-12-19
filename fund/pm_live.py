@@ -23,6 +23,29 @@ CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 1
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 
+MOMENTUM_GHOSTS = ["pm_momentum", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"]
+BOOKS = Path(__file__).resolve().parent.parent / "state" / "tournament" / "books.json"
+
+
+def mirror_best(books=None):
+    """Pick the fake momentum bot with the highest value (needs 3+ settled bets, else pm_momentum) and translate its
+    rules to the live bot, clamped by the live safety limits. Returns (name, settings)."""
+    from .polymarket import PROFILES
+    if books is None:
+        try:
+            books = json.loads(BOOKS.read_text())
+        except (FileNotFoundError, json.JSONDecodeError):
+            books = {}
+    def settled(b):
+        return sum(1 for e in b.get("log", []) if e.get("why", "").startswith(("WON", "LOST")))
+    ok = [(books[n].get("value", 100), n) for n in MOMENTUM_GHOSTS
+          if n in books and not books[n].get("eliminated") and settled(books[n]) >= 3]
+    name = max(ok)[1] if ok else "pm_momentum"
+    P = PROFILES[name]
+    return name, {"move": max(MOVE, P["move"]), "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
+                  "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0))}
+
+
 def _amt(a):
     try:
         return float(a["value"]) if a else None
@@ -52,11 +75,12 @@ def _base(hist, now):
     return None
 
 
-def signal(hist, now, mid):
-    """True if YES moved up MOVE+ over ~24h (or ~12h) and is still rising over ~1h."""
+def signal(hist, now, mid, move=None):
+    """True if YES moved up `move` (default MOVE)+ over ~24h (or ~12h) and is still rising over ~1h."""
+    move = MOVE if move is None else move
     base = _base(hist, now)
     hour = _price_at(hist, now - timedelta(hours=1), timedelta(minutes=40))
-    return base is not None and hour is not None and mid - base >= MOVE and mid >= hour
+    return base is not None and hour is not None and mid - base >= move and mid >= hour
 
 
 def equity(client):
@@ -79,7 +103,9 @@ def run(client, now=None, live=False):
     prices = _load("prices.json", {})
     log = lambda why: st["log"].append({"t": stamp, "live": live, "why": why}) or print(why)
 
-    markets = client.markets.list({"active": True, "closed": False, "liquidityMin": MIN_LIQ, "limit": SCAN,
+    mirror, R = mirror_best()
+    st["mirror"] = {"bot": mirror, **R}
+    markets = client.markets.list({"active": True, "closed": False, "liquidityMin": R["min_liq"], "limit": SCAN,
                                    "orderBy": ["volume"], "orderDirection": "desc"}).get("markets", [])
     quotes = {}
     for m in markets:
@@ -139,10 +165,10 @@ def run(client, now=None, live=False):
     book = st["bets"] if live else {}          # dry runs never touch the real book
     open_cost = sum(b["cost"] for b in book.values())
     for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
-        if len(book) >= MAX_BETS or slug in book or not (PMIN <= ask <= PMAX):
+        if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
         why_sig = None
-        if signal(prices.get(slug, []), now, mid):
+        if signal(prices.get(slug, []), now, mid, R["move"]):
             why_sig = "history"
         elif _base(prices.get(slug, []), now) is None:
             # Warm-up (no 12-24h history yet): use the market's own session low/high from its order book.
@@ -153,7 +179,7 @@ def run(client, now=None, live=False):
             except Exception:
                 lo = hi = None
             # Dec 19 lesson: a 0.15 -> 0.72 "move" was a thin-market print, not momentum. Only moves of 6-20 points count.
-            if lo is not None and hi is not None and MOVE <= mid - lo <= 0.20 and mid >= hi - 0.01:
+            if lo is not None and hi is not None and R["move"] <= mid - lo <= 0.20 and mid >= hi - 0.01:
                 why_sig = f"up {mid - lo:+.0%} from its session low ({lo:.2f}), at its high"
         if not why_sig:
             continue
@@ -177,7 +203,7 @@ def run(client, now=None, live=False):
         buying_power -= cost
         log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} ({why_sig if why_sig != "history" else f"up {mid - _base(prices[slug], now):+.0%} since ~{12 if _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)) is None else 24}h ago"})")
     st["log"] = st["log"][-300:]
-    st["summary"] = {"t": stamp, "live": live, "markets_tracked": len(prices), "quoted_now": len(quotes),
+    st["summary"] = {"t": stamp, "live": live, "mirroring": mirror, "markets_tracked": len(prices), "quoted_now": len(quotes),
                      "open_bets": len(book), "open_cost": round(open_cost, 2), "cap": CAP}
     (DIR / "state.json").write_text(json.dumps(st, indent=1))
     return st

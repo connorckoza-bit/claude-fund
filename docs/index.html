@@ -89,7 +89,7 @@ async function load() {
   const pill = $("pill");
   pill.textContent = halted ? "STOPPED: " + halted.why : live ? "LIVE" : "DRY RUN";
   pill.style.color = pill.style.borderColor = halted ? "var(--down)" : live ? "var(--up)" : "var(--ink2)";
-  $("upd").textContent = sm.t ? "Last check " + et(sm.t) + "." : "";
+  $("upd").textContent = (sm.t ? "Last check " + et(sm.t) + ". " : "") + (sm.mirroring ? "Mirroring the fake bot: " + sm.mirroring + "." : "");
   $("warn").innerHTML = sm.last_error ? `<div class="warn">Last attempt (${et(sm.last_error.t)}) was skipped: ${esc(sm.last_error.why)}. No orders are placed on a skipped run; it retries on the next one.</div>` : "";
   const eqs = s.equity_log || [], closed = s.closed || [], open = Object.values(s.bets || {});
   const now = eqs.length ? eqs[eqs.length - 1][1] : (base || 0);
