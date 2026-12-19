@@ -113,6 +113,7 @@ One roster change at a time: add OR retire one bot per daily run. New bots only 
 Polymarket is the main project. Stocks are a small side project: the stock bots run every 30 minutes in market hours, have their own dashboard tab, and get no team work unless something breaks. All teams spend their runs on Polymarket.
 
 ## Audit
+- Dec 19 2:38 PM ET (Auditor) $29.10 = cash $11.10 + positions $18.00. Realized -$5.18, unrealized -$0.86, fees ~$0.20 so far. Gap $0. Two new buys at 2:29 PM (Georgia, ORL Magic) confirmed on the account.
 - Dec 19 1:38 PM ET (Auditor) $30.72 = cash $15.52 + positions $15.20. Realized -$4.29 (after USC +$1.17), unrealized -$0.27. Gap $0 beyond about $0.13 in trading fees (first fees seen: 5c on the USC sale, 8c on the Iowa buy). Iowa 1:16 PM buy confirmed on the account.
 - Dec 19 12:44 PM ET (Auditor) Account $30.70 (cash $14.00 + positions $16.70; snapshot predates the $2.50 Iowa buy). Realized -$5.46, unrealized +$0.82, unexplained gap $0.00. USC Upstate take-profit at 0.86 did NOT fill (still held, in-game, spread too wide to quote). book_value still idle.
 - Dec 19 11:37 AM ET (Auditor) Real account $29.50 = cash $14.00 + positions $15.50. Realized -$5.46 (duplicate JEF tie buy, untracked SF women's game), unrealized -$0.38. Unexplained gap $0.00. Live bot ran 11:32 AM. 7 of 8 US ghosts bet within 6h; book_value has not (no 3-pt edge yet, expected).

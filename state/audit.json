@@ -1,17 +1,14 @@
 {
- "t": "2026-12-19T18:38:00+00:00",
+ "t": "2026-12-19T19:38:00+00:00",
  "start": 35.34,
- "cash": 15.52,
- "positions_value_api": 15.2,
- "open_cost": 15.47,
- "realized_pnl": -4.29,
- "unrealized_pnl_api": -0.27,
- "account_value": 30.72,
+ "cash": 11.1,
+ "positions_value_api": 18.0,
+ "open_cost": 18.86,
+ "realized_pnl": -5.18,
+ "unrealized_pnl_api": -0.86,
+ "fees_to_date": 0.2,
+ "account_value": 29.1,
  "unexplained_gap": 0.0,
- "fees_estimate": 0.13,
- "notes": "Cash 18.10 after USC sale (14.00+4.15, -0.05 fee), then Iowa buy $2.50 (+0.08 fee) -> 15.52. Iowa (1:16 PM) filled: 4 shares on the account.",
- "idle_ghosts": [
-  "pm_us_book_value"
- ],
- "workflow_last_run": "2026-12-19T18:30:44Z"
+ "notes": "New buys 2:29 PM: Georgia 6 @ 0.50 ($3.00), ORL Magic 7 @ 0.41 ($2.87). Iowa stop 1:50 PM -$0.89.",
+ "workflow_last_run": "2026-12-19T19:35:11Z"
 }
