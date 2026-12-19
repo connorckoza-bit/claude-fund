@@ -18,7 +18,7 @@ from pathlib import Path
 
 GAMMA = "https://gamma-api.polymarket.com"
 CLOB = "https://clob.polymarket.com"
-TAGS = ["nba", "nfl", "nhl", "ncaab", "cfb", "cbb"]
+TAGS = ["nba", "nfl", "nhl", "cfb", "ncaa-basketball", "epl", "soccer", "tennis", "ufc"]
 HALF_SPREAD = 0.01
 PMIN, PMAX = 0.30, 0.80
 OUT = Path("backtests")
@@ -41,10 +41,10 @@ def _get(url, tries=3):
             time.sleep(1 + i * 2)
 
 
-GAME_SLUG = re.compile(r"^(nba|nfl|nhl|cbb|cfb|ncaab|ncaaf)-[a-z0-9]+-[a-z0-9]+-\d{4}-\d{2}-\d{2}$")
+GAME_SLUG = re.compile(r"^[a-z0-9]+-[a-z0-9]+-[a-z0-9]+-\d{4}-\d{2}-\d{2}$")
 
 
-def markets(days=35, now=None, max_pages=60):
+def markets(days=35, now=None, max_pages=80):
     """Settled moneyline game markets whose event ended in the last `days` days. Gamma serves pages of 50."""
     now = now or datetime.now(timezone.utc)
     lo = (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -222,7 +222,33 @@ def summarize(res):
     return sorted(rows, key=lambda r: -r[5])
 
 
+def fetch(days=60, max_markets=2500, path=OUT / "pm_hist.json.gz"):
+    """Download settled game markets and both sides' 5-min price histories once; analysis runs offline on the cache."""
+    import gzip
+    from concurrent.futures import ThreadPoolExecutor
+    ms = sorted(markets(days), key=lambda m: -m["vol"])
+    ms = [m for m in ms if m["vol"] >= 5000][:max_markets]
+    print(f"{len(ms)} markets", file=sys.stderr)
+
+    def one(m):
+        sides = []
+        for tok in m["tokens"]:
+            h = history(tok, m["start"])
+            sides.append([[int(t.timestamp() // 60), round(p, 4)] for t, p in h])
+        return {"slug": m["slug"], "q": m["q"], "tag": m["tag"], "start": m["start"].isoformat(), "won": m["won"],
+                "vol": m["vol"], "h": sides}
+
+    with ThreadPoolExecutor(8) as ex:
+        rows = [r for r in ex.map(one, ms) if r["h"][0] and len(r["h"][0]) >= 40]
+    OUT.mkdir(exist_ok=True)
+    with gzip.open(path, "wt") as f:
+        json.dump(rows, f)
+    print(f"saved {len(rows)} markets with history to {path}", file=sys.stderr)
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "fetch":
+        return fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 60)
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 35
     res, nm, used = run(days)
     rows = summarize(res)
