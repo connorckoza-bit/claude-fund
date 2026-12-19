@@ -102,6 +102,9 @@ Newest entries go at the top of each section. Fake money first, and real money o
   to settlement, max 5; (2) crash bids: resting GTC bid 25c under a calm 1h median, max 2, exits +10/-15; (3) keep the
   6-pt sportsbook-edge buy. Momentum ghost copying is OFF. Caveat: 2/3 of crash fills in the data were one-bucket
   spikes; only live fills prove they're real. Review after 20 underdog bets / 10 crash fills.
+- Dec 19 6:20 PM ET (Connor: exit rules per betting category; backtests/PM_EXITS.md): underdogs hold to the end
+  everywhere except EPL (stop -15c); skip NHL, NFL and tennis underdogs (lost in the backtest). Crash bids: +20c take
+  profit / -15c stop for all sports (beat holding on both halves); skip soccer, EPL and UFC.
 ## Gaps and hires (Hiring)
 - Dec 19 3:48 PM ET (Hiring) Gap: sportsbook lines refreshed only every 30 min, so line chase saw book moves late. Filled: ESPN pulls every 15 min (free API, ~4 extra calls/hour) and line chase compares Polymarket over the matching 12-36 min window.
 - Dec 19 2:48 PM ET (Hiring) Gap: the ghost reset was overwritten once by a concurrent live run. Filled: the reset now lives inside pm_live (any ghost without start_value is re-seeded from the live account in the same run), so it cannot be undone. Teams briefed in "Real bot capabilities".

@@ -1269,3 +1269,11 @@ def test_pm_live_backtest_v1_underdog_and_crash_bid(tmp_path, monkeypatch):
     assert st["bets"]["aec-nba-dog-fav-2026-12-20"]["hold"] is True
     assert [o["marketSlug"] for o in rest] == ["aec-nba-fav-dog-2026-12-20"] and rest[0]["price"]["value"] == "0.45"
     assert "aec-nba-fav-dog-2026-12-20" in st["resting"]
+
+
+
+def test_backtest_v1_sport_rules():
+    from fund import pm_live as L
+    assert L.sport_of("aec-nba-lal-den-2026-12-19") == "nba" and L.sport_of("aec-wcbb-scup-camp-2026-12-19") == "ncaa-basketball"
+    assert L.sport_of("atc-j1-jef-cer-2026-12-18-jef") == "soccer" and L.sport_of("atc-epl-ars-che-2026-12-20-ars") == "epl"
+    assert L.DOG_RULES["nhl"] is None and L.DOG_RULES["epl"] == {"sl": 0.15} and "soccer" in L.CRASH_SKIP

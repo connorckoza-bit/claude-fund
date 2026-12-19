@@ -55,6 +55,29 @@ STRATEGY = "backtest_v1"
 DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 5
 CRASH_GAP, CRASH_CALM, CRASH_MAX = 0.25, 0.06, 2
 GAME_PREFIXES = ("aec-", "atc-")
+# Dec 19 6:15 PM ET (Connor: "test it across everything we will be betting and create rules for each betting category"):
+# exits backtested per sport and per rule on 913 underdog and 164 crash-bid trades. A sport gets its own exit only if it
+# beat holding by 3+ points on BOTH halves with 30+ bets in each; a sport is skipped when it lost on both halves.
+#   Underdogs: hold to the end everywhere, except EPL: stop at -15c (+9.6% vs +3.6%). Skip NHL (-9%/-32%), NFL (-19%
+#   overall, small sample) and tennis (-9%, no test data).
+#   Crash bids: take profit +20c / stop -15c for all sports (+28.5% vs +22.5% holding, better on both halves).
+#   Skip soccer, EPL and UFC (lost on both halves, small samples).
+DOG_RULES = {"epl": {"sl": 0.15}, "nhl": None, "nfl": None, "tennis": None}
+CRASH_EXIT = {"tp": 0.20, "sl": 0.15}
+CRASH_SKIP = {"soccer", "epl", "ufc"}
+
+
+def sport_of(slug):
+    """Map a Polymarket US slug to a backtest category (aec-nba-..., aec-wcbb-..., atc-epl-..., atc-j1-...)."""
+    parts = (slug or "").split("-")
+    lg = parts[1] if len(parts) > 1 else ""
+    if lg in ("cbb", "wcbb", "ncaab", "cwbb"):
+        return "ncaa-basketball"
+    if lg in ("nba", "nfl", "nhl", "cfb", "ufc", "epl"):
+        return lg
+    if lg in ("atp", "wta", "itf"):
+        return "tennis"
+    return "soccer" if parts[0] == "atc" else lg
 BACKTEST_RULES = {"move": 1.0, "pmin": PMIN, "pmax": PMAX, "max_bets": MAX_BETS, "min_liq": MIN_LIQ, "window": None,
                   "soon_only": False, "book_edge": None, "tp": TAKE_PROFIT, "sl": STOP_LOSS}
 
@@ -212,6 +235,10 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
         if (not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in closed
                 or not (DOG_MIN <= ask <= DOG_MAX) or (":" in title and ev in events)):
             continue
+        sp = sport_of(slug)
+        if sp in DOG_RULES and DOG_RULES[sp] is None:          # sport where underdogs lost in the backtest
+            continue
+        dog_exit = DOG_RULES.get(sp) or {}
         if live:
             try:
                 fb = client.markets.bbo(slug).get("marketData", {})
@@ -233,10 +260,10 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
                                              "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"}) or {}).get("id")
             except Exception as e:
                 log(f"ORDER FAILED {title}: {e}"); continue
-        book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid, "hold": True,
-                      "rule": "underdog"}
+        book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid,
+                      "hold": not dog_exit, "rule": "underdog", "sport": sp, **dog_exit}
         open_cost += cost; buying_power -= cost; dogs += 1; events.add(ev)
-        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value, hold to the end)")
+        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value, {'stop at -15c' if dog_exit else 'hold to the end'})")
     # --- 2. crash bids (resting GTC bids) ---
     resting = st.setdefault("resting", {})
     open_ids = None
@@ -251,7 +278,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
             resting.pop(slug)
             log(f"CRASH BID no longer open (filled or expired) @ {r['price']:.2f}: {r['title']}")
             if slug in book:
-                book[slug]["rule"] = "crash bid"
+                book[slug].update({"rule": "crash bid", **CRASH_EXIT})
             continue
         ref = _calm_ref(prices.get(slug, []), now)
         want = round(ref - CRASH_GAP, 2) if ref is not None else None
@@ -267,7 +294,8 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
     for slug, (mid, ask, title) in quotes.items():
         if len(resting) >= CRASH_MAX or len(book) + len(resting) >= MAX_BETS:
             break
-        if not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in resting or slug in closed:
+        if (not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in resting or slug in closed
+                or sport_of(slug) in CRASH_SKIP):
             continue
         ref = _calm_ref(prices.get(slug, []), now)
         if ref is None:
@@ -408,6 +436,8 @@ def run(client, now=None, live=False):
             tp_, sl_ = R.get("tp", TAKE_PROFIT), R.get("sl", STOP_LOSS)    # mirrored ghost's exits (default +10/-15)
             if b.get("hold"):                                   # underdog bets hold to settlement (that's what was tested)
                 tp_, sl_ = 9.0, 9.0
+            elif b.get("rule") in ("underdog", "crash bid"):     # per-category exits from the Dec 19 exit backtest
+                tp_, sl_ = b.get("tp", 9.0), b.get("sl", 9.0)
             why = "take profit" if (bid >= paid + tp_ or bid >= 0.95) else ("stop loss" if bid <= paid - sl_ else None)
             # Dec 19 2:00 PM ET: Iowa was stopped out at a thin 0.40 bid while the market traded ~0.65 (wide spread).
             # A wide-spread quote may only trigger a take-profit (selling into a high bid); stops need a tight market.
