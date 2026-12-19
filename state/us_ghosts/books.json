@@ -264,7 +264,7 @@
     "title": "Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
     "side": "YES",
     "entry": 0.66,
-    "price": 0.66,
+    "price": 0.655,
     "stake": 12.0,
     "shares": 18.1818
    },
@@ -382,13 +382,17 @@
    {
     "t": "2026-12-19T16:24:41+00:00",
     "value": 99.9
+   },
+   {
+    "t": "2026-12-19T16:32:24+00:00",
+    "value": 99.81
    }
   ],
   "trades": 2,
-  "value": 99.9,
+  "value": 99.81,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.001,
+  "worst_drop": -0.0019,
   "holding_text": [
    "YES @ 66%: Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
    "YES @ 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
@@ -524,7 +528,7 @@
  },
  "pm_near_resolution": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 52.0,
+  "cash": 40.03,
   "bets": {
    "aqc-cfb-cfp-2026-12-19-qfq-tx": {
     "t": "2026-12-19T16:01:05+00:00",
@@ -561,6 +565,15 @@
     "price": 0.745,
     "stake": 12.0,
     "shares": 16.0
+   },
+   "aec-wcbb-hamp-morgst-2026-12-19": {
+    "t": "2026-12-19T16:32:24+00:00",
+    "title": "Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W)",
+    "side": "YES",
+    "entry": 0.81,
+    "price": 0.81,
+    "stake": 11.97,
+    "shares": 14.7778
    }
   },
   "log": [
@@ -583,6 +596,11 @@
     "t": "2026-12-19T16:11:48+00:00",
     "value": 99.99,
     "why": "BET $12.00 on YES at 75%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W) (moved +0% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-19T16:32:24+00:00",
+    "value": 99.77,
+    "why": "BET $11.97 on YES at 81%: Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W) (moved +0% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -683,7 +701,7 @@
     "value": 99.77
    }
   ],
-  "trades": 4,
+  "trades": 5,
   "value": 99.77,
   "ghost": true,
   "venue": "Polymarket US",
@@ -692,7 +710,8 @@
    "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas",
    "YES @ 80%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
    "YES @ 80%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
-   "YES @ 74%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)"
+   "YES @ 74%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
+   "YES @ 81%: Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W)"
   ]
  },
  "pm_fade_spike": {
