@@ -19,20 +19,20 @@
    "title": "Georgia",
    "entry": 0.49,
    "mark": 0.475,
-   "t_mark": "2026-12-19T23:09:19+00:00"
+   "t_mark": "2026-12-19T23:15:48+00:00"
   },
   "aec-nba-orl-atl-2026-12-19": {
    "t": "2026-12-19T19:29:16+00:00",
    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "entry": 0.4,
-   "mark": 0.405,
-   "t_mark": "2026-12-19T23:09:19+00:00"
+   "mark": 0.415,
+   "t_mark": "2026-12-19T23:15:48+00:00"
   }
  },
  "summary": {
-  "t": "2026-12-19T23:09:19+00:00",
+  "t": "2026-12-19T23:15:48+00:00",
   "signals": 4,
-  "avg_return": 0.1825,
+  "avg_return": 0.1888,
   "winning": 3
  }
 }
