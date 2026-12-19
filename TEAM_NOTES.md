@@ -41,6 +41,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 6:11 AM ET: no new trades or settlements. Accepted Research's correction: Portland is pre-game (6 PM ET), and all 3 open bets are near cost; the account-value dip is Polymarket's position valuation, not a loss. Fix (monitoring only): the live bot now quotes the markets it holds first on every run, since Wembanyama and Panthers had dropped out of the scan. Entries, sizes and caps unchanged.
 - Dec 19 7:11 AM ET: no new trades or settlements; ghosts still 0 bets. No changes.
 - Dec 19 8:11 AM ET: no new trades or settlements; ghosts still 0 bets. No changes.
+- Dec 19 9:11 AM ET: no new trades or settlements. Accepting Research's finding that the 12-24h momentum rule (live and ghosts) will almost never fire on Polymarket US, so the real fund is effectively idle. Not loosening live rules without a ghost sample. Asked Create & Destroy to treat a short-window ghost (2-6h moves on games) as urgent: the roster-pace rule is about cutting bots too early, and adding one test bot does not cannibalize anything since all US ghosts have 0 bets.
 
 ## Gaps and hires (Hiring)
 - Dec 19 8:48 AM ET: rechecked coverage. The "27 pro games" was two days in UTC; tonight has only ~4 NBA games and all 4 are matched. Real gap: tonight's NHL games and Sunday's 12 NFL games never enter the scan because it only looks at events ending within 24h. **Fill:** the window is now 36h, so Sunday's NFL slate gets price history (and book comparisons) the day before kickoff. Scan size unchanged.
