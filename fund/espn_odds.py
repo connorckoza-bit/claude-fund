@@ -28,6 +28,14 @@ def parse(board, league):
         odds = (comp.get("odds") or [{}])[0] or {}
         hml = (odds.get("homeTeamOdds") or {}).get("moneyLine")
         aml = (odds.get("awayTeamOdds") or {}).get("moneyLine")
+        ml = odds.get("moneyline") or {}                   # newer ESPN shape: moneyline.home.close.odds = "-150"
+        if hml in (None, "") and ml:
+            pick = lambda side: ((ml.get(side) or {}).get("close") or (ml.get(side) or {}).get("open") or {}).get("odds")
+            hml, aml = pick("home"), pick("away")
+        if isinstance(hml, str):
+            hml = hml.replace("+", "").strip() if hml.strip().upper() != "EVEN" else "100"
+        if isinstance(aml, str):
+            aml = aml.replace("+", "").strip() if aml.strip().upper() != "EVEN" else "100"
         if "home" not in teams or "away" not in teams or hml in (None, "") or aml in (None, ""):
             continue
         try:
@@ -55,16 +63,21 @@ def update(now=None, fetch=None, out=OUT):
     # so ask for today and tomorrow (US Eastern dates) explicitly.
     et = now - timedelta(hours=5)
     days = [(et + timedelta(days=k)).strftime("%Y%m%d") for k in (0, 1)]
-    games, errors, seen = [], [], 0
+    games, errors, seen, sample = [], [], 0, None
     for lg, path in LEAGUES.items():
         for day in days:
             try:
                 board = fetch(URL.format(path) + f"?dates={day}")
                 seen += len(board.get("events", []) or [])
                 games += parse(board, lg)
+                if sample is None:                      # keep one raw odds object so an empty feed can be diagnosed
+                    for ev in board.get("events", []) or []:
+                        o = ((ev.get("competitions") or [{}])[0].get("odds") or [None])[0]
+                        if o:
+                            sample = json.dumps(o)[:1500]; break
             except Exception as e:
                 errors.append(f"{lg} {day}: {str(e)[:80]}")
-    data = {"t": now.isoformat(timespec="seconds"), "events_seen": seen, "games": games, "errors": errors}
+    data = {"t": now.isoformat(timespec="seconds"), "events_seen": seen, "odds_sample": sample, "games": games, "errors": errors}
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, indent=1))
     return data

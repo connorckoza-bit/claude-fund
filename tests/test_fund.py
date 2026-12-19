@@ -855,6 +855,12 @@ def test_espn_odds_parse_and_throttle(tmp_path):
                         {"homeAway": "away", "team": {"displayName": "Charlotte Hornets", "abbreviation": "CHA"}}],
         "odds": [{"provider": {"name": "DraftKings"}, "homeTeamOdds": {"moneyLine": -150}, "awayTeamOdds": {"moneyLine": 130}}]}]},
         {"competitions": [{"competitors": [], "odds": []}]}]}
+    new = {"events": [{"competitions": [{
+        "competitors": [{"homeAway": "home", "team": {"displayName": "A", "abbreviation": "A"}},
+                        {"homeAway": "away", "team": {"displayName": "B", "abbreviation": "B"}}],
+        "odds": [{"moneyline": {"home": {"close": {"odds": "+120"}}, "away": {"close": {"odds": "-140"}}}}]}]}]}
+    g2 = E.parse(new, "nba")
+    assert len(g2) == 1 and g2[0]["home_p"] < 0.5 < g2[0]["away_p"]
     g = E.parse(board, "nba")
     assert len(g) == 1 and g[0]["home_abbr"] == "POR"
     assert abs(g[0]["home_p"] + g[0]["away_p"] - 1) < 1e-3 and 0.57 < g[0]["home_p"] < 0.59
