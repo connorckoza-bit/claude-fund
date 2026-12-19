@@ -1,7 +1,7 @@
 {
- "t": "2026-12-19T21:10:43+00:00",
+ "t": "2026-12-19T21:26:15+00:00",
  "events_seen": 66,
- "odds_sample": "{\"provider\": {\"id\": \"100\", \"name\": \"DraftKings\", \"priority\": 1, \"logos\": [{\"href\": \"https://a.espncdn.com/i/betting/Draftkings_Light.svg\", \"rel\": [\"light\"]}, {\"href\": \"https://a.espncdn.com/i/betting/Draftkings_Dark.svg\", \"rel\": [\"dark\"]}], \"displayName\": \"DraftKings\"}, \"details\": \"POR -3.5\", \"overUnder\": 213.5, \"spread\": 3.5, \"awayTeamOdds\": {\"favorite\": true, \"underdog\": false, \"team\": {\"id\": \"22\", \"uid\": \"s:40~l:46~t:22\", \"abbreviation\": \"POR\", \"name\": \"Trail Blazers\", \"displayName\": \"Portland Trail Blazers\", \"logo\": \"https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png\"}, \"favoriteAtOpen\": true}, \"homeTeamOdds\": {\"favorite\": false, \"underdog\": true, \"team\": {\"id\": \"30\", \"uid\": \"s:40~l:46~t:30\", \"abbreviation\": \"CHA\", \"name\": \"Hornets\", \"displayName\": \"Charlotte Hornets\", \"logo\": \"https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png\"}, \"favoriteAtOpen\": false}, \"moneyline\": {\"displayName\": \"Moneyline\", \"shortDisplayName\": \"ML\", \"home\": {\"close\": {\"odds\": \"+136\", \"link\": {\"language\": \"en-US\", \"rel\": [\"home\", \"desktop\", \"bets\", \"draftkings\"], \"href\": \"https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217236%3Foutcomes%3D0ML87739731_1\", \"text\": \"Home Bet\", \"shortText\": \"Home Bet\", \"isExternal\": true, \"isPremium\": false, \"tracking\": {\"campaign\": \"betting-integrations\", \"tags\": {\"league\": \"nba\", \"sport\": \"b",
+ "odds_sample": "{\"provider\": {\"id\": \"100\", \"name\": \"Draft Kings\", \"priority\": 1, \"logos\": [{\"href\": \"https://a.espncdn.com/i/betting/Draftkings_Light.svg\", \"rel\": [\"light\"]}, {\"href\": \"https://a.espncdn.com/i/betting/Draftkings_Dark.svg\", \"rel\": [\"dark\"]}], \"displayName\": \"Draft Kings\"}, \"details\": \"POR -3.5\", \"overUnder\": 213.5, \"spread\": 3.5, \"awayTeamOdds\": {\"favorite\": true, \"underdog\": false, \"team\": {\"id\": \"22\", \"uid\": \"s:40~l:46~t:22\", \"abbreviation\": \"POR\", \"name\": \"Trail Blazers\", \"displayName\": \"Portland Trail Blazers\", \"logo\": \"https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png\"}, \"favoriteAtOpen\": true}, \"homeTeamOdds\": {\"favorite\": false, \"underdog\": true, \"team\": {\"id\": \"30\", \"uid\": \"s:40~l:46~t:30\", \"abbreviation\": \"CHA\", \"name\": \"Hornets\", \"displayName\": \"Charlotte Hornets\", \"logo\": \"https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png\"}, \"favoriteAtOpen\": false}, \"moneyline\": {\"displayName\": \"Moneyline\", \"shortDisplayName\": \"ML\", \"home\": {\"close\": {\"odds\": \"+136\", \"link\": {\"language\": \"en-US\", \"rel\": [\"home\", \"desktop\", \"bets\", \"draft-kings\"], \"href\": \"https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217236%3Foutcomes%3D0ML87739731_1\", \"text\": \"Home Bet\", \"shortText\": \"Home Bet\", \"isExternal\": true, \"isPremium\": false, \"tracking\": {\"campaign\": \"betting-integrations\", \"tags\": {\"league\": \"nba\", \"sport\":",
  "games": [
   {
    "league": "nba",
@@ -13,9 +13,9 @@
    "away_abbr": "POR",
    "home_p": 0.4066,
    "away_p": 0.5934,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4066,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -28,10 +28,10 @@
    "away_abbr": "ORL",
    "home_p": 0.6077,
    "away_p": 0.3923,
-   "book": "DraftKings",
-   "prev_home_p": 0.6082,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": -0.0005
+   "book": "Draft Kings",
+   "prev_home_p": 0.6077,
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0
   },
   {
    "league": "nba",
@@ -41,12 +41,12 @@
    "home_abbr": "DAL",
    "away": "Chicago Bulls",
    "away_abbr": "CHI",
-   "home_p": 0.669,
-   "away_p": 0.331,
-   "book": "DraftKings",
-   "prev_home_p": 0.6758,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": -0.0068
+   "home_p": 0.6765,
+   "away_p": 0.3235,
+   "book": "Draft Kings",
+   "prev_home_p": 0.669,
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0075
   },
   {
    "league": "nba",
@@ -58,9 +58,9 @@
    "away_abbr": "LAL",
    "home_p": 0.6969,
    "away_p": 0.3031,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.6969,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -71,12 +71,12 @@
    "home_abbr": "PHI",
    "away": "Seattle Seahawks",
    "away_abbr": "SEA",
-   "home_p": 0.1502,
-   "away_p": 0.8498,
-   "book": "DraftKings",
-   "prev_home_p": 0.1596,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": -0.0094
+   "home_p": 0.1607,
+   "away_p": 0.8393,
+   "book": "Draft Kings",
+   "prev_home_p": 0.1502,
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0105
   },
   {
    "league": "nfl",
@@ -86,12 +86,12 @@
    "home_abbr": "BUF",
    "away": "Chicago Bears",
    "away_abbr": "CHI",
-   "home_p": 0.6126,
-   "away_p": 0.3874,
-   "book": "DraftKings",
+   "home_p": 0.6092,
+   "away_p": 0.3908,
+   "book": "Draft Kings",
    "prev_home_p": 0.6126,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.0
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": -0.0034
   },
   {
    "league": "nfl",
@@ -101,12 +101,12 @@
    "home_abbr": "GB",
    "away": "Miami Dolphins",
    "away_abbr": "MIA",
-   "home_p": 0.8629,
-   "away_p": 0.1371,
-   "book": "DraftKings",
+   "home_p": 0.8647,
+   "away_p": 0.1353,
+   "book": "Draft Kings",
    "prev_home_p": 0.8629,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.0
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0018
   },
   {
    "league": "nfl",
@@ -118,9 +118,9 @@
    "away_abbr": "IND",
    "home_p": 0.4824,
    "away_p": 0.5176,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4824,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -133,9 +133,9 @@
    "away_abbr": "CLE",
    "home_p": 0.5696,
    "away_p": 0.4304,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.5696,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -148,10 +148,10 @@
    "away_abbr": "BAL",
    "home_p": 0.5617,
    "away_p": 0.4383,
-   "book": "DraftKings",
-   "prev_home_p": 0.5653,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": -0.0036
+   "book": "Draft Kings",
+   "prev_home_p": 0.5617,
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0
   },
   {
    "league": "nfl",
@@ -163,9 +163,9 @@
    "away_abbr": "NO",
    "home_p": 0.7214,
    "away_p": 0.2786,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.7214,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -176,12 +176,12 @@
    "home_abbr": "WSH",
    "away": "Atlanta Falcons",
    "away_abbr": "ATL",
-   "home_p": 0.6859,
-   "away_p": 0.3141,
-   "book": "DraftKings",
-   "prev_home_p": 0.6868,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": -0.0009
+   "home_p": 0.688,
+   "away_p": 0.312,
+   "book": "Draft Kings",
+   "prev_home_p": 0.6859,
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0021
   },
   {
    "league": "nfl",
@@ -193,10 +193,10 @@
    "away_abbr": "CIN",
    "home_p": 0.378,
    "away_p": 0.622,
-   "book": "DraftKings",
-   "prev_home_p": 0.3771,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.0009
+   "book": "Draft Kings",
+   "prev_home_p": 0.378,
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0
   },
   {
    "league": "nfl",
@@ -206,12 +206,12 @@
    "home_abbr": "HOU",
    "away": "Jacksonville Jaguars",
    "away_abbr": "JAX",
-   "home_p": 0.6452,
-   "away_p": 0.3548,
-   "book": "DraftKings",
+   "home_p": 0.6519,
+   "away_p": 0.3481,
+   "book": "Draft Kings",
    "prev_home_p": 0.6452,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.0
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0067
   },
   {
    "league": "nfl",
@@ -221,12 +221,12 @@
    "home_abbr": "ARI",
    "away": "New York Jets",
    "away_abbr": "NYJ",
-   "home_p": 0.3258,
-   "away_p": 0.6742,
-   "book": "DraftKings",
-   "prev_home_p": 0.3248,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.001
+   "home_p": 0.3337,
+   "away_p": 0.6663,
+   "book": "Draft Kings",
+   "prev_home_p": 0.3258,
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0079
   },
   {
    "league": "nfl",
@@ -236,12 +236,12 @@
    "home_abbr": "LV",
    "away": "Denver Broncos",
    "away_abbr": "DEN",
-   "home_p": 0.2803,
-   "away_p": 0.7197,
-   "book": "DraftKings",
+   "home_p": 0.2808,
+   "away_p": 0.7192,
+   "book": "Draft Kings",
    "prev_home_p": 0.2803,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.0
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0005
   },
   {
    "league": "nfl",
@@ -253,9 +253,9 @@
    "away_abbr": "DAL",
    "home_p": 0.6519,
    "away_p": 0.3481,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.6519,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -266,12 +266,12 @@
    "home_abbr": "MIN",
    "away": "Detroit Lions",
    "away_abbr": "DET",
-   "home_p": 0.6386,
-   "away_p": 0.3614,
-   "book": "DraftKings",
+   "home_p": 0.639,
+   "away_p": 0.361,
+   "book": "Draft Kings",
    "prev_home_p": 0.6386,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.0
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0004
   },
   {
    "league": "nhl",
@@ -283,9 +283,9 @@
    "away_abbr": "TB",
    "home_p": 0.4486,
    "away_p": 0.5514,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4486,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -298,9 +298,9 @@
    "away_abbr": "STL",
    "home_p": 0.6164,
    "away_p": 0.3836,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.6164,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -313,9 +313,9 @@
    "away_abbr": "LA",
    "home_p": 0.4957,
    "away_p": 0.5043,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4957,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -328,9 +328,9 @@
    "away_abbr": "MTL",
    "home_p": 0.5996,
    "away_p": 0.4004,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.5996,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -343,9 +343,9 @@
    "away_abbr": "DAL",
    "home_p": 0.417,
    "away_p": 0.583,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.417,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -358,9 +358,9 @@
    "away_abbr": "SJ",
    "home_p": 0.4066,
    "away_p": 0.5934,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4066,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -373,9 +373,9 @@
    "away_abbr": "CHI",
    "home_p": 0.6854,
    "away_p": 0.3146,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.6854,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -388,9 +388,9 @@
    "away_abbr": "PHI",
    "home_p": 0.4892,
    "away_p": 0.5108,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4892,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -403,9 +403,9 @@
    "away_abbr": "TB",
    "home_p": 0.4486,
    "away_p": 0.5514,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4486,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -418,9 +418,9 @@
    "away_abbr": "DAL",
    "home_p": 0.4486,
    "away_p": 0.5514,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4486,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -433,9 +433,9 @@
    "away_abbr": "LA",
    "home_p": 0.5934,
    "away_p": 0.4066,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.5934,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -448,9 +448,9 @@
    "away_abbr": "NSH",
    "home_p": 0.583,
    "away_p": 0.417,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.583,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -463,9 +463,9 @@
    "away_abbr": "NYR",
    "home_p": 0.5427,
    "away_p": 0.4573,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.5427,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -478,9 +478,9 @@
    "away_abbr": "ANA",
    "home_p": 0.5721,
    "away_p": 0.4279,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.5721,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -491,12 +491,12 @@
    "home_abbr": "COL",
    "away": "Seattle Kraken",
    "away_abbr": "SEA",
-   "home_p": 0.7258,
-   "away_p": 0.2742,
-   "book": "DraftKings",
+   "home_p": 0.7335,
+   "away_p": 0.2665,
+   "book": "Draft Kings",
    "prev_home_p": 0.7258,
-   "prev_t": "2026-12-19T20:49:43+00:00",
-   "home_move": 0.0
+   "prev_t": "2026-12-19T21:10:43+00:00",
+   "home_move": 0.0077
   },
   {
    "league": "ncaab",
@@ -508,9 +508,9 @@
    "away_abbr": "JAX",
    "home_p": 0.9754,
    "away_p": 0.0246,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.9754,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -523,9 +523,9 @@
    "away_abbr": "GONZ",
    "home_p": 0.4935,
    "away_p": 0.5065,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.4935,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -538,9 +538,9 @@
    "away_abbr": "ARK",
    "home_p": 0.7221,
    "away_p": 0.2779,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.7221,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -553,9 +553,9 @@
    "away_abbr": "NCSU",
    "home_p": 0.6995,
    "away_p": 0.3005,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.6995,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -568,9 +568,9 @@
    "away_abbr": "DEP",
    "home_p": 0.8435,
    "away_p": 0.1565,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.8435,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -583,9 +583,9 @@
    "away_abbr": "USU",
    "home_p": 0.1414,
    "away_p": 0.8586,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.1414,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -598,9 +598,9 @@
    "away_abbr": "BYU",
    "home_p": 0.3185,
    "away_p": 0.6815,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.3185,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -613,9 +613,9 @@
    "away_abbr": "TTU",
    "home_p": 0.7221,
    "away_p": 0.2779,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.7221,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   },
   {
@@ -628,9 +628,9 @@
    "away_abbr": "SFA",
    "home_p": 0.7138,
    "away_p": 0.2862,
-   "book": "DraftKings",
+   "book": "Draft Kings",
    "prev_home_p": 0.7138,
-   "prev_t": "2026-12-19T20:49:43+00:00",
+   "prev_t": "2026-12-19T21:10:43+00:00",
    "home_move": 0.0
   }
  ],
