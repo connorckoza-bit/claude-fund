@@ -19,3 +19,6 @@ Each review reads this file first, adds what it learned, and applies anything th
 - Dec 19: test data leaked into state/us_ghosts/books.json (fake markets "m0, m1..."). Cause: a module wrote to its real
   state folder while tests only redirected pm_live's folder. Fix: an autouse test fixture redirects every state writer.
   Rule: any new module that writes state must get a test fixture before its first commit.
+
+- Dec 19: the live bot bought two outcomes of the same soccer match (JEF win and the tie). In a 3-way market, both can
+  "rise" as the third falls, so momentum fires on both. Rule: one outcome per event.

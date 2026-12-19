@@ -223,6 +223,10 @@ def run(client, now=None, live=False):
     for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
+        # Executive, Dec 19: never hold two outcomes of the same event (it bought JEF win AND the tie on one match).
+        ev = title.split(":")[0].strip()
+        if ":" in title and any(b.get("title", "").split(":")[0].strip() == ev for b in book.values()):
+            continue
         why_sig = None
         if signal(prices.get(slug, []), now, mid, R["move"]):
             why_sig = "history"

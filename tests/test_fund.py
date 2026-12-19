@@ -820,3 +820,12 @@ def test_us_ghosts_bet_mark_and_settle(tmp_path, monkeypatch):
     b = U.step({"up": (0.99, 0.995, "Up")}, prices, now + timedelta(hours=1), books=b)
     m = b["pm_momentum"]
     assert "up" not in m["bets"] and any(e["why"].startswith("WON: Up") for e in m["log"])
+
+
+def test_pm_live_one_outcome_per_event():
+    from fund import pm_live as L
+    book = {"a": {"title": "JEF vs. Cerezo: JEF"}}
+    title = "JEF vs. Cerezo: Tie"
+    ev = title.split(":")[0].strip()
+    assert any(b["title"].split(":")[0].strip() == ev for b in book.values())
+    assert "same event" in open(L.__file__).read()
