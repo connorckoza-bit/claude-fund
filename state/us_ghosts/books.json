@@ -638,7 +638,7 @@
  "pm_us_book_value": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 11.1,
+  "cash": 8.04,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -689,6 +689,15 @@
     "stake": 2.92,
     "shares": 7,
     "inherited": true
+   },
+   "aec-nba-lal-den-2026-12-19": {
+    "t": "2026-12-19T20:07:15+00:00",
+    "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+    "side": "YES",
+    "entry": 0.3,
+    "price": 0.3,
+    "stake": 3.0,
+    "shares": 10
    }
   },
   "log": [
@@ -696,6 +705,11 @@
     "t": "2026-12-19T19:49:51+00:00",
     "value": 28.95,
     "why": "RESET to the real account: $11.10 cash + 5 real positions"
+   },
+   {
+    "t": "2026-12-19T20:07:15+00:00",
+    "value": 28.79,
+    "why": "BET $3.00 on YES at 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (moved -5% vs ~12-24h ago)"
    }
   ],
   "history": [
@@ -706,19 +720,24 @@
    {
     "t": "2026-12-19T19:53:12+00:00",
     "value": 28.79
+   },
+   {
+    "t": "2026-12-19T20:07:15+00:00",
+    "value": 28.73
    }
   ],
-  "trades": 0,
-  "value": 28.79,
+  "trades": 1,
+  "value": 28.73,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0055,
+  "worst_drop": -0.0076,
   "holding_text": [
    "YES @ 70%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 59%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 48%: Georgia",
-   "YES @ 39%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 39%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  }
 }
