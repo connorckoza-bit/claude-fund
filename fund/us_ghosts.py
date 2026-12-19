@@ -34,6 +34,10 @@ PROFILES = {
 }
 
 
+# Hiring, Dec 19 1:48 PM: the real account pays about 2-3% per trade (Auditor: 5c on a $4.15 sale, 8c on a $2.50 buy).
+# Ghosts paid nothing, so their P&L (and the "copy the top 3" ranking) was flattering. Charge 2% on buys and early sales.
+FEE = 0.02
+
 def short_base(hist, now, lo, hi):
     past = [(datetime.fromisoformat(t), p) for t, p in hist if timedelta(hours=lo) <= now - datetime.fromisoformat(t) <= timedelta(hours=hi)]
     return min(past)[1] if past else None
@@ -75,7 +79,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 x["price"] = round(1 - mid if x["side"] == "NO" else mid, 4)
             # Dec 19 (Connor): ghosts trade like the real bot, including early exits: take profit +10 points, stop loss -15.
             if 0.02 < x["price"] < 0.98 and q and (x["price"] >= x["entry"] + 0.10 or x["price"] <= x["entry"] - 0.15):
-                pay = round(x["shares"] * x["price"], 2)
+                pay = round(x["shares"] * x["price"] * (1 - FEE), 2)   # trading fee on the sale, like the real account
                 b["cash"] += pay
                 b["bets"].pop(slug)
                 log(f"SOLD ({'take profit' if x['price'] > x['entry'] else 'stop loss'}): {x['title']} ({x['side']}) ${pay:.2f} on ${x['stake']:.2f}")
@@ -120,7 +124,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 break
             b["cash"] -= stake
             b["bets"][slug] = {"t": stamp, "title": title, "side": side, "entry": price, "price": price,
-                               "stake": stake, "shares": round(stake / price, 4)}
+                               "stake": stake, "shares": round(stake * (1 - FEE) / price, 4)}   # fee on the buy
             b["trades"] += 1
             w = P.get("window")
             base = short_base(hist, now, *w) if w else _base(hist, now)

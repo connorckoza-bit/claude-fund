@@ -1096,3 +1096,10 @@ def test_pm_live_unfilled_buy_is_not_a_settlement(tmp_path, monkeypatch):
     st = L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
     assert "iowa" not in st["bets"] and not st.get("closed")
     assert any("BUY NOT FILLED" in e["why"] for e in st["log"])
+
+
+def test_us_ghosts_charge_fees():
+    from fund import us_ghosts as U
+    assert 0.01 <= U.FEE <= 0.03
+    src = open(U.__file__).read()
+    assert "(1 - FEE) / price" in src and "* (1 - FEE), 2)" in src
