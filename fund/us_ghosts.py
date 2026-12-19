@@ -10,17 +10,27 @@ from pathlib import Path
 DIR = Path(__file__).resolve().parent.parent / "state" / "us_ghosts"
 START = 100.0
 
+# Dec 19 10:45 AM ET (Connor: "none of the ghosts are trading"): the original 12-24h window never fired on US
+# markets (games don't stay listed 12h, futures barely move). Every ghost now uses a short window that can fire.
 PROFILES = {
-    "pm_momentum":        {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 12},
-    "pm_momentum_max":    {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.20, "max_bets": 10},
-    "pm_momentum_fast":   {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.12, "max_bets": 8, "soon_only": True},
-    "pm_momentum_strict": {"move": 0.10, "pmin": 0.35, "pmax": 0.75, "stake": 0.15, "max_bets": 6},
-    "pm_near_resolution": {"move": 0.03, "pmin": 0.75, "pmax": 0.90, "stake": 0.12, "max_bets": 8, "soon_only": True},
-    "pm_fade_spike":      {"move": 0.15, "pmin": 0.30, "pmax": 0.85, "stake": 0.10, "max_bets": 8, "fade": True},
+    "pm_momentum":        {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 12, "window": (2, 6)},
+    "pm_momentum_max":    {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.20, "max_bets": 10, "window": (2, 6)},
+    "pm_momentum_fast":   {"move": 0.04, "pmin": 0.30, "pmax": 0.80, "stake": 0.12, "max_bets": 8, "soon_only": True,
+                           "window": (1, 3)},
+    "pm_momentum_strict": {"move": 0.08, "pmin": 0.35, "pmax": 0.75, "stake": 0.15, "max_bets": 6, "window": (3, 8)},
+    "pm_near_resolution": {"move": 0.03, "pmin": 0.75, "pmax": 0.90, "stake": 0.12, "max_bets": 8, "soon_only": True,
+                           "window": (1, 4)},
+    "pm_fade_spike":      {"move": 0.10, "pmin": 0.30, "pmax": 0.85, "stake": 0.10, "max_bets": 8, "fade": True,
+                           "window": (1, 4)},
     # Hired Dec 19 9:48 AM ET (Research: 12-24h windows never fire on US games). 4+ point rise vs 2-6h ago, still rising.
     "pm_us_game_momentum_3h": {"move": 0.04, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
                                "window": (2, 6)},
 }
+
+
+def short_base(hist, now, lo, hi):
+    past = [(datetime.fromisoformat(t), p) for t, p in hist if timedelta(hours=lo) <= now - datetime.fromisoformat(t) <= timedelta(hours=hi)]
+    return min(past)[1] if past else None
 
 
 def short_signal(hist, now, mid, move, lo, hi):
@@ -75,7 +85,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 continue
             hist = prices.get(slug, [])
             if P.get("fade"):
-                base = _base(hist, now)
+                base = short_base(hist, now, *P["window"]) if P.get("window") else _base(hist, now)
                 if base is None or mid - base < P["move"]:
                     continue
                 side, price = "NO", round(1 - mid + (ask - mid), 4)
@@ -93,8 +103,10 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
             b["bets"][slug] = {"t": stamp, "title": title, "side": side, "entry": price, "price": price,
                                "stake": stake, "shares": round(stake / price, 4)}
             b["trades"] += 1
-            base = _base(hist, now)
-            log(f"BET ${stake:.2f} on {side} at {price:.0%}: {title}" + (f" (moved {mid - base:+.0%} since ~12-24h ago)" if base is not None else ""), value)
+            w = P.get("window")
+            base = short_base(hist, now, *w) if w else _base(hist, now)
+            ago = f"{w[0]}-{w[1]}h" if w else "12-24h"
+            log(f"BET ${stake:.2f} on {side} at {price:.0%}: {title}" + (f" (moved {mid - base:+.0%} vs ~{ago} ago)" if base is not None else ""), value)
         b["value"] = round(b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values()), 2)
         if not b["history"] or b["history"][-1]["value"] != b["value"] or \
                 now - datetime.fromisoformat(b["history"][-1]["t"]) >= timedelta(minutes=30):

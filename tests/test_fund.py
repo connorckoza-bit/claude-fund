@@ -748,7 +748,7 @@ def test_pm_live_mirrors_best_momentum_bot_within_limits():
              "pm_momentum_max": {"value": 140, "log": [won] * 2},          # too few settled bets: ignored
              "pm_objective": {"value": 200, "log": [won] * 9}}             # not a momentum bot: ignored
     name, R = L.mirror_best(books)
-    assert name == "pm_momentum_strict" and R["move"] == 0.10 and R["min_liq"] >= 10_000
+    assert name == "pm_momentum_strict" and R["move"] == 0.08 and R["min_liq"] >= 10_000
     assert R["max_bets"] <= L.MAX_BETS and R["pmin"] >= L.PMIN and R["pmax"] <= L.PMAX
     assert L.mirror_best({})[0] == "pm_momentum"
 
@@ -811,7 +811,7 @@ def test_us_ghosts_bet_mark_and_settle(tmp_path, monkeypatch):
     monkeypatch.setattr(U, "DIR", tmp_path)
     now = datetime(2026, 12, 19, 12, tzinfo=timezone.utc)
     iso = lambda h: (now - timedelta(hours=h)).isoformat()
-    prices = {"up": [[iso(24), 0.40], [iso(1), 0.52]], "spike": [[iso(24), 0.30], [iso(1), 0.50]]}
+    prices = {"up": [[iso(4), 0.40], [iso(2), 0.45], [iso(1), 0.52]], "spike": [[iso(4), 0.30], [iso(2), 0.30], [iso(1), 0.50]]}
     q = {"up": (0.55, 0.56, "Up"), "spike": (0.52, 0.53, "Spike")}
     b = U.step(q, prices, now, soon={"up"})
     assert "up" in b["pm_momentum"]["bets"] and b["pm_momentum"]["bets"]["up"]["side"] == "YES"
@@ -836,7 +836,7 @@ def test_us_ghosts_one_outcome_per_event():
     from fund import us_ghosts as U
     now = datetime(2026, 12, 19, 12, tzinfo=timezone.utc)
     iso = lambda h: (now - timedelta(hours=h)).isoformat()
-    prices = {s: [[iso(24), 0.30], [iso(1), 0.42]] for s in ("w", "t")}
+    prices = {s: [[iso(4), 0.30], [iso(1), 0.42]] for s in ("w", "t")}
     q = {"w": (0.45, 0.46, "A vs B: A"), "t": (0.44, 0.45, "A vs B: Tie")}
     b = U.step(q, prices, now, save=False, books={})
     assert len(b["pm_momentum"]["bets"]) == 1
