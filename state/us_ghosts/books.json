@@ -1,18 +1,8 @@
 {
  "pm_momentum": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 94.5,
-  "bets": {
-   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "t": "2026-12-19T17:41:28+00:00",
-    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
-    "side": "YES",
-    "entry": 0.625,
-    "price": 0.6495,
-    "stake": 10.5,
-    "shares": 16.8
-   }
-  },
+  "cash": 108.42,
+  "bets": {},
   "log": [
    {
     "t": "2026-12-19T15:54:06+00:00",
@@ -28,6 +18,11 @@
     "t": "2026-12-19T17:41:28+00:00",
     "value": 105.0,
     "why": "BET $10.50 on YES at 62%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 105.41,
+    "why": "SOLD (take profit): College Football Playoff Quarterfinal Qualifiers: Iowa (YES) $13.92 on $10.50"
    }
   ],
   "history": [
@@ -142,31 +137,23 @@
    {
     "t": "2026-12-19T17:48:25+00:00",
     "value": 105.41
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 108.42
    }
   ],
   "trades": 2,
-  "value": 105.41,
+  "value": 108.42,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
-  ]
+  "holding_text": []
  },
  "pm_momentum_max": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 88.0,
-  "bets": {
-   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "t": "2026-12-19T17:41:28+00:00",
-    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
-    "side": "YES",
-    "entry": 0.625,
-    "price": 0.6495,
-    "stake": 22.0,
-    "shares": 35.2
-   }
-  },
+  "cash": 117.16,
+  "bets": {},
   "log": [
    {
     "t": "2026-12-19T15:54:06+00:00",
@@ -182,6 +169,11 @@
     "t": "2026-12-19T17:41:28+00:00",
     "value": 110.0,
     "why": "BET $22.00 on YES at 62%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 110.86,
+    "why": "SOLD (take profit): College Football Playoff Quarterfinal Qualifiers: Iowa (YES) $29.16 on $22.00"
    }
   ],
   "history": [
@@ -296,20 +288,22 @@
    {
     "t": "2026-12-19T17:48:25+00:00",
     "value": 110.86
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 117.16
    }
   ],
   "trades": 2,
-  "value": 110.86,
+  "value": 117.16,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
-  ]
+  "holding_text": []
  },
  "pm_momentum_fast": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 80.76,
+  "cash": 84.39000000000001,
   "bets": {
    "aec-wcbb-pur-day-2026-12-19": {
     "t": "2026-12-19T16:11:48+00:00",
@@ -320,14 +314,14 @@
     "stake": 12.0,
     "shares": 18.1818
    },
-   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "t": "2026-12-19T17:41:28+00:00",
-    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
+   "aec-wcbb-coast-loulaf-2026-12-19": {
+    "t": "2026-12-19T18:09:02+00:00",
+    "title": "Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
     "side": "YES",
-    "entry": 0.625,
-    "price": 0.6495,
-    "stake": 12.64,
-    "shares": 20.224
+    "entry": 0.77,
+    "price": 0.77,
+    "stake": 13.13,
+    "shares": 17.0519
    }
   },
   "log": [
@@ -350,6 +344,16 @@
     "t": "2026-12-19T17:41:28+00:00",
     "value": 105.31,
     "why": "BET $12.64 on YES at 62%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~1-3h ago)"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 105.8,
+    "why": "SOLD (take profit): College Football Playoff Quarterfinal Qualifiers: Iowa (YES) $16.76 on $12.64"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 109.43,
+    "why": "BET $13.13 on YES at 77%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W) (moved +2% vs ~1-3h ago)"
    }
   ],
   "history": [
@@ -464,32 +468,26 @@
    {
     "t": "2026-12-19T17:48:25+00:00",
     "value": 105.8
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 109.43
    }
   ],
-  "trades": 3,
-  "value": 105.8,
+  "trades": 4,
+  "value": 109.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0019,
   "holding_text": [
    "YES @ 66%: Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "YES @ 77%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)"
   ]
  },
  "pm_momentum_strict": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 91.38,
-  "bets": {
-   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "t": "2026-12-19T17:41:28+00:00",
-    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
-    "side": "YES",
-    "entry": 0.625,
-    "price": 0.6495,
-    "stake": 16.12,
-    "shares": 25.792
-   }
-  },
+  "cash": 112.75,
+  "bets": {},
   "log": [
    {
     "t": "2026-12-19T15:54:06+00:00",
@@ -505,6 +503,11 @@
     "t": "2026-12-19T17:41:28+00:00",
     "value": 107.5,
     "why": "BET $16.12 on YES at 62%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~3-8h ago)"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 108.13,
+    "why": "SOLD (take profit): College Football Playoff Quarterfinal Qualifiers: Iowa (YES) $21.37 on $16.12"
    }
   ],
   "history": [
@@ -619,16 +622,18 @@
    {
     "t": "2026-12-19T17:48:25+00:00",
     "value": 108.13
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 112.75
    }
   ],
   "trades": 2,
-  "value": 108.13,
+  "value": 112.75,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
-  ]
+  "holding_text": []
  },
  "pm_near_resolution": {
   "started": "2026-12-19T04:05:15+00:00",
@@ -666,7 +671,7 @@
     "title": "Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
     "side": "YES",
     "entry": 0.75,
-    "price": 0.745,
+    "price": 0.765,
     "stake": 12.0,
     "shares": 16.0
    },
@@ -837,10 +842,14 @@
    {
     "t": "2026-12-19T17:55:32+00:00",
     "value": 99.37
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 99.69
    }
   ],
   "trades": 6,
-  "value": 99.37,
+  "value": 99.69,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0069,
@@ -848,14 +857,14 @@
    "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas",
    "YES @ 81%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
    "YES @ 81%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
-   "YES @ 74%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
+   "YES @ 76%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
    "YES @ 81%: Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W)",
    "YES @ 84%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_fade_spike": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 74.47999999999999,
+  "cash": 69.78999999999999,
   "bets": {
    "aec-wcbb-scup-camp-2026-12-19": {
     "t": "2026-12-19T17:29:41+00:00",
@@ -867,13 +876,13 @@
     "shares": 66.5
    },
    "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "t": "2026-12-19T17:41:28+00:00",
+    "t": "2026-12-19T18:09:02+00:00",
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "NO",
-    "entry": 0.376,
-    "price": 0.3505,
-    "stake": 9.31,
-    "shares": 24.7606
+    "entry": 0.172,
+    "price": 0.172,
+    "stake": 8.94,
+    "shares": 51.9767
    }
   },
   "log": [
@@ -896,6 +905,16 @@
     "t": "2026-12-19T17:41:28+00:00",
     "value": 93.1,
     "why": "BET $9.31 on NO at 38%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 93.8,
+    "why": "SOLD (stop loss): College Football Playoff Quarterfinal Qualifiers: Iowa (NO) $4.25 on $9.31"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 89.37,
+    "why": "BET $8.94 on NO at 17%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +47% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -1010,32 +1029,26 @@
    {
     "t": "2026-12-19T17:55:32+00:00",
     "value": 93.8
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 89.37
    }
   ],
-  "trades": 3,
-  "value": 93.8,
+  "trades": 4,
+  "value": 89.37,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0753,
+  "worst_drop": -0.1063,
   "holding_text": [
    "NO @ 16%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
-   "NO @ 35%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "NO @ 17%: College Football Playoff Quarterfinal Qualifiers: Iowa"
   ]
  },
  "pm_us_game_momentum_3h": {
   "started": "2026-12-19T14:50:32+00:00",
-  "cash": 95.5,
-  "bets": {
-   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "t": "2026-12-19T17:41:28+00:00",
-    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
-    "side": "YES",
-    "entry": 0.625,
-    "price": 0.6495,
-    "stake": 10.61,
-    "shares": 16.976
-   }
-  },
+  "cash": 109.56,
+  "bets": {},
   "log": [
    {
     "t": "2026-12-19T14:50:32+00:00",
@@ -1051,6 +1064,11 @@
     "t": "2026-12-19T17:41:28+00:00",
     "value": 106.11,
     "why": "BET $10.61 on YES at 62%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 106.53,
+    "why": "SOLD (take profit): College Football Playoff Quarterfinal Qualifiers: Iowa (YES) $14.06 on $10.61"
    }
   ],
   "history": [
@@ -1097,16 +1115,18 @@
    {
     "t": "2026-12-19T17:48:25+00:00",
     "value": 106.53
+   },
+   {
+    "t": "2026-12-19T18:09:02+00:00",
+    "value": 109.56
    }
   ],
   "trades": 2,
-  "value": 106.53,
+  "value": 109.56,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0009,
-  "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
-  ]
+  "holding_text": []
  },
  "pm_us_book_value": {
   "started": "2026-12-19T16:18:47+00:00",
