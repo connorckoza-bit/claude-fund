@@ -3542,7 +3542,7 @@
     "q": "Will 4 Jensen Huang affairs be reported by December 31?",
     "outcome": "No",
     "entry": 0.635,
-    "price": 0.695,
+    "price": 0.705,
     "stake": 10.0,
     "shares": 15.590551181102363,
     "t": "2026-12-18T17:56:20+00:00"
@@ -3551,7 +3551,7 @@
     "q": "Will Bitcoin reach $52,500 in December?",
     "outcome": "No",
     "entry": 0.785,
-    "price": 0.795,
+    "price": 0.765,
     "stake": 10.0,
     "shares": 12.611464968152866,
     "t": "2026-12-18T17:56:20+00:00"
@@ -3560,7 +3560,7 @@
     "q": "Will the price of Bitcoin be above $46,000 on December 20?",
     "outcome": "No",
     "entry": 0.565,
-    "price": 0.565,
+    "price": 0.41,
     "stake": 10.0,
     "shares": 17.52212389380531,
     "t": "2026-12-18T17:56:20+00:00"
@@ -3569,7 +3569,7 @@
     "q": "Will OpenAI have the best AI model at the end of December 2026?",
     "outcome": "Yes",
     "entry": 0.7195,
-    "price": 0.7015,
+    "price": 0.708,
     "stake": 10.0,
     "shares": 13.759555246699097,
     "t": "2026-12-18T17:56:20+00:00"
@@ -3596,7 +3596,7 @@
     "q": "Will Solana dip to $50 by December 31, 2026?",
     "outcome": "No",
     "entry": 0.69,
-    "price": 0.6815,
+    "price": 0.7355,
     "stake": 11.77,
     "shares": 16.893689449502467,
     "t": "2026-12-18T19:21:49+00:00"
@@ -3605,7 +3605,7 @@
     "q": "Will Bitcoin dip to $40,000 in December?",
     "outcome": "No",
     "entry": 0.704,
-    "price": 0.7125,
+    "price": 0.737,
     "stake": 11.74,
     "shares": 16.516176468773654,
     "t": "2026-12-19T00:06:52+00:00"
@@ -3614,7 +3614,7 @@
     "q": "Will Bitcoin dip to $42,500 in December?",
     "outcome": "No",
     "entry": 0.457,
-    "price": 0.459,
+    "price": 0.5105,
     "stake": 11.74,
     "shares": 25.442862656491577,
     "t": "2026-12-19T00:06:52+00:00"
@@ -3623,7 +3623,7 @@
     "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
     "outcome": "No",
     "entry": 0.6965,
-    "price": 0.7045,
+    "price": 0.736,
     "stake": 1.69,
     "shares": 2.397538018617748,
     "t": "2026-12-19T00:06:52+00:00"
@@ -3722,6 +3722,10 @@
    {
     "t": "2026-12-19T00:26:03+00:00",
     "value": 105.94
+   },
+   {
+    "t": "2026-12-19T00:53:33+00:00",
+    "value": 105.79
    }
   ],
   "trades": 14,
@@ -3827,19 +3831,19 @@
     "why": "BET $1.69 on 'No' at 70%: Will Bitcoin dip to $40,000 by December 31, 2026? (following its 24h price move)"
    }
   ],
-  "value": 105.94,
+  "value": 105.79,
   "holding_text": [
    "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
    "No @ 70%: Will 4 Jensen Huang affairs be reported by December 31?",
-   "No @ 80%: Will Bitcoin reach $52,500 in December?",
-   "No @ 56%: Will the price of Bitcoin be above $46,000 on December 20?",
-   "Yes @ 70%: Will OpenAI have the best AI model at the end of December 20",
+   "No @ 76%: Will Bitcoin reach $52,500 in December?",
+   "No @ 41%: Will the price of Bitcoin be above $46,000 on December 20?",
+   "Yes @ 71%: Will OpenAI have the best AI model at the end of December 20",
    "No @ 59%: Will the average Ornn B300 rental price in December 2026 be ",
    "Texas Tech @ 50%: Spread: Miami (FL) (-7.5)",
-   "No @ 68%: Will Solana dip to $50 by December 31, 2026?",
-   "No @ 71%: Will Bitcoin dip to $40,000 in December?",
-   "No @ 46%: Will Bitcoin dip to $42,500 in December?",
-   "No @ 70%: Will Bitcoin dip to $40,000 by December 31, 2026?"
+   "No @ 74%: Will Solana dip to $50 by December 31, 2026?",
+   "No @ 74%: Will Bitcoin dip to $40,000 in December?",
+   "No @ 51%: Will Bitcoin dip to $42,500 in December?",
+   "No @ 74%: Will Bitcoin dip to $40,000 by December 31, 2026?"
   ]
  },
  "pm_objective": {
@@ -3849,7 +3853,7 @@
     "q": "Will Bitcoin reach $48,000 December 14-20?",
     "outcome": "Yes",
     "entry": 0.18,
-    "price": 0.165,
+    "price": 0.255,
     "stake": 20.64,
     "shares": 113.50303471412906,
     "t": "2026-12-18T18:35:41+00:00"
@@ -3858,7 +3862,7 @@
     "q": "Will Bitcoin reach $47,000 on December 18?",
     "outcome": "Yes",
     "entry": 0.209,
-    "price": 0.05,
+    "price": 0.1985,
     "stake": 12.97,
     "shares": 61.45960814093967,
     "t": "2026-12-18T18:35:41+00:00"
@@ -3867,7 +3871,7 @@
     "q": "Will Ethereum reach $1,600 December 14-20?",
     "outcome": "Yes",
     "entry": 0.1635,
-    "price": 0.2455,
+    "price": 0.444,
     "stake": 10.75,
     "shares": 65.11746222865659,
     "t": "2026-12-18T18:35:41+00:00"
@@ -3876,7 +3880,7 @@
     "q": "Will the price of Bitcoin be above $46,000 on December 19?",
     "outcome": "Yes",
     "entry": 0.37,
-    "price": 0.37,
+    "price": 0.615,
     "stake": 4.22,
     "shares": 11.29904664863568,
     "t": "2026-12-18T19:45:17+00:00"
@@ -3967,6 +3971,10 @@
    {
     "t": "2026-12-19T00:26:03+00:00",
     "value": 101.1
+   },
+   {
+    "t": "2026-12-19T00:53:33+00:00",
+    "value": 136.14
    }
   ],
   "trades": 6,
@@ -4016,12 +4024,12 @@
     "why": "WON: Will Bitcoin reach $46,000 on December 18? (Yes) paid $23.85 on $16.13"
    }
   ],
-  "value": 101.1,
+  "value": 136.14,
   "holding_text": [
-   "Yes @ 16%: Will Bitcoin reach $48,000 December 14-20?",
-   "Yes @ 5%: Will Bitcoin reach $47,000 on December 18?",
-   "Yes @ 25%: Will Ethereum reach $1,600 December 14-20?",
-   "Yes @ 37%: Will the price of Bitcoin be above $46,000 on December 19?"
+   "Yes @ 26%: Will Bitcoin reach $48,000 December 14-20?",
+   "Yes @ 20%: Will Bitcoin reach $47,000 on December 18?",
+   "Yes @ 44%: Will Ethereum reach $1,600 December 14-20?",
+   "Yes @ 62%: Will the price of Bitcoin be above $46,000 on December 19?"
   ]
  },
  "regime_switcher": {
@@ -4126,7 +4134,7 @@
     "q": "Will Bitcoin dip to $40,000 in December?",
     "outcome": "No",
     "entry": 0.7295,
-    "price": 0.7125,
+    "price": 0.737,
     "stake": 20.0,
     "shares": 27.141877998629198,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4135,7 +4143,7 @@
     "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
     "outcome": "No",
     "entry": 0.721,
-    "price": 0.7045,
+    "price": 0.736,
     "stake": 20.0,
     "shares": 27.461858529819697,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4144,7 +4152,7 @@
     "q": "Will Solana dip to $50 by December 31, 2026?",
     "outcome": "No",
     "entry": 0.6815,
-    "price": 0.6815,
+    "price": 0.7355,
     "stake": 20.0,
     "shares": 29.05355832721937,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4153,7 +4161,7 @@
     "q": "Will the price of Bitcoin be above $46,000 on December 20?",
     "outcome": "Yes",
     "entry": 0.525,
-    "price": 0.435,
+    "price": 0.59,
     "stake": 20.0,
     "shares": 37.714285714285715,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4212,6 +4220,10 @@
    {
     "t": "2026-12-19T00:26:03+00:00",
     "value": 94.69
+   },
+   {
+    "t": "2026-12-19T00:53:33+00:00",
+    "value": 103.64
    }
   ],
   "trades": 5,
@@ -4254,13 +4266,13 @@
     "why": "BET $20.00 on 'Yes' at 52%: Will the price of Bitcoin be above $46,000 on December 20? (following its 24h price move)"
    }
   ],
-  "value": 94.69,
+  "value": 103.64,
   "holding_text": [
    "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
-   "No @ 71%: Will Bitcoin dip to $40,000 in December?",
-   "No @ 70%: Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "No @ 68%: Will Solana dip to $50 by December 31, 2026?",
-   "Yes @ 44%: Will the price of Bitcoin be above $46,000 on December 20?"
+   "No @ 74%: Will Bitcoin dip to $40,000 in December?",
+   "No @ 74%: Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "No @ 74%: Will Solana dip to $50 by December 31, 2026?",
+   "Yes @ 59%: Will the price of Bitcoin be above $46,000 on December 20?"
   ]
  },
  "pm_momentum_fast": {
@@ -4279,7 +4291,7 @@
     "q": "Rockets vs. Grizzlies",
     "outcome": "Rockets",
     "entry": 0.665,
-    "price": 0.665,
+    "price": 0.655,
     "stake": 12.0,
     "shares": 17.864661654135336,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4288,7 +4300,7 @@
     "q": "Will the price of Bitcoin be above $46,000 on December 19?",
     "outcome": "Yes",
     "entry": 0.515,
-    "price": 0.37,
+    "price": 0.615,
     "stake": 12.0,
     "shares": 23.06796116504854,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4306,7 +4318,7 @@
     "q": "Will the price of Bitcoin be above $46,000 on December 20?",
     "outcome": "Yes",
     "entry": 0.525,
-    "price": 0.435,
+    "price": 0.59,
     "stake": 12.0,
     "shares": 22.628571428571426,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4315,7 +4327,7 @@
     "q": "Counter-Strike: Without a Roof vs Marsborne (BO3) - NSTLGA League Black Pearl Cup Playoffs",
     "outcome": "Marsborne",
     "entry": 0.755,
-    "price": 0.59,
+    "price": 0.435,
     "stake": 12.0,
     "shares": 15.735099337748343,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4333,7 +4345,7 @@
     "q": "Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026?",
     "outcome": "Yes",
     "entry": 0.48,
-    "price": 0.5,
+    "price": 0.51,
     "stake": 12.0,
     "shares": 24.75,
     "t": "2026-12-18T22:03:46+00:00"
@@ -4392,6 +4404,10 @@
    {
     "t": "2026-12-19T00:26:03+00:00",
     "value": 91.6
+   },
+   {
+    "t": "2026-12-19T00:53:33+00:00",
+    "value": 98.38
    }
   ],
   "trades": 8,
@@ -4455,16 +4471,16 @@
     "why": "BET $12.00 on 'Yes' at 48%: Will Elon Musk post 115-139 tweets from December 17 to December 19, 2026? (following its 24h price move)"
    }
   ],
-  "value": 91.6,
+  "value": 98.38,
   "holding_text": [
    "Timberwolves @ 52%: Lakers vs. Timberwolves",
    "Rockets @ 66%: Rockets vs. Grizzlies",
-   "Yes @ 37%: Will the price of Bitcoin be above $46,000 on December 19?",
+   "Yes @ 62%: Will the price of Bitcoin be above $46,000 on December 19?",
    "Yes @ 36%: Will Hornchurch FC vs. Harrogate Town AFC end in a draw?",
-   "Yes @ 44%: Will the price of Bitcoin be above $46,000 on December 20?",
-   "Marsborne @ 59%: Counter-Strike: Without a Roof vs Marsborne (BO3) - NSTLGA L",
+   "Yes @ 59%: Will the price of Bitcoin be above $46,000 on December 20?",
+   "Marsborne @ 44%: Counter-Strike: Without a Roof vs Marsborne (BO3) - NSTLGA L",
    "Over @ 55%: Bulls vs. Spurs: O/U 223.5",
-   "Yes @ 50%: Will Elon Musk post 115-139 tweets from December 17 to Decem"
+   "Yes @ 51%: Will Elon Musk post 115-139 tweets from December 17 to Decem"
   ]
  },
  "pm_momentum_strict": {
@@ -4483,7 +4499,7 @@
     "q": "Will 4 Jensen Huang affairs be reported by December 31?",
     "outcome": "No",
     "entry": 0.705,
-    "price": 0.695,
+    "price": 0.705,
     "stake": 14.98,
     "shares": 21.032234042553192,
     "t": "2026-12-18T22:25:15+00:00"
@@ -4492,7 +4508,7 @@
     "q": "Will Ethereum reach $1,600 in December?",
     "outcome": "Yes",
     "entry": 0.655,
-    "price": 0.685,
+    "price": 0.785,
     "stake": 14.96,
     "shares": 22.603791469465648,
     "t": "2026-12-18T22:32:35+00:00"
@@ -4501,7 +4517,7 @@
     "q": "Will Bitcoin dip to $40,000 in December?",
     "outcome": "No",
     "entry": 0.7045,
-    "price": 0.7125,
+    "price": 0.737,
     "stake": 14.84,
     "shares": 20.851066834239425,
     "t": "2026-12-19T00:01:57+00:00"
@@ -4510,7 +4526,7 @@
     "q": "Will Bitcoin dip to $42,500 in December?",
     "outcome": "No",
     "entry": 0.458,
-    "price": 0.459,
+    "price": 0.5105,
     "stake": 14.84,
     "shares": 32.07331132035301,
     "t": "2026-12-19T00:01:57+00:00"
@@ -4519,7 +4535,7 @@
     "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
     "outcome": "No",
     "entry": 0.6965,
-    "price": 0.7045,
+    "price": 0.736,
     "stake": 14.84,
     "shares": 21.090562217834425,
     "t": "2026-12-19T00:01:57+00:00"
@@ -4578,6 +4594,10 @@
    {
     "t": "2026-12-19T00:26:03+00:00",
     "value": 99.94
+   },
+   {
+    "t": "2026-12-19T00:53:33+00:00",
+    "value": 105.24
    }
   ],
   "trades": 6,
@@ -4627,14 +4647,14 @@
     "why": "BET $14.84 on 'No' at 70%: Will Bitcoin dip to $40,000 by December 31, 2026? (following its 24h price move)"
    }
   ],
-  "value": 99.94,
+  "value": 105.24,
   "holding_text": [
    "New Zealand Breakers @ 50%: New Zealand Breakers vs. Tasmania JackJumpers",
    "No @ 70%: Will 4 Jensen Huang affairs be reported by December 31?",
-   "Yes @ 68%: Will Ethereum reach $1,600 in December?",
-   "No @ 71%: Will Bitcoin dip to $40,000 in December?",
-   "No @ 46%: Will Bitcoin dip to $42,500 in December?",
-   "No @ 70%: Will Bitcoin dip to $40,000 by December 31, 2026?"
+   "Yes @ 78%: Will Ethereum reach $1,600 in December?",
+   "No @ 74%: Will Bitcoin dip to $40,000 in December?",
+   "No @ 51%: Will Bitcoin dip to $42,500 in December?",
+   "No @ 74%: Will Bitcoin dip to $40,000 by December 31, 2026?"
   ]
  }
 }
