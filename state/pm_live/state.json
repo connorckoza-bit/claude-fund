@@ -105,11 +105,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T17:55:32+00:00",
+  "t": "2026-12-19T18:01:56+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 127,
-  "quoted_now": 34,
+  "quoted_now": 30,
   "open_bets": 3,
   "open_cost": 12.9,
   "cap": 36.0,
@@ -324,6 +324,10 @@
   [
    "2026-12-19T17:55:32+00:00",
    34.82
+  ],
+  [
+   "2026-12-19T18:01:56+00:00",
+   30.52
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -403,8 +407,7 @@
    "displayedAvailableSoon": 0,
    "displayedCash": 16.216,
    "availableToWithdraw": 16.21,
-   "bonusHold": 1.88,
-   "bonusPositions": null
+   "bonusHold": 1.88
   },
   "positions": {
    "aec-nba-por-cha-2026-12-19": {
@@ -457,6 +460,545 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE1515GG172W",
+     "aggressorExecution": {
+      "id": "EE1515GG172X",
+      "order": {
+       "id": "EE1515G016TP",
+       "marketSlug": "aec-wcbb-scup-camp-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.82",
+        "currency": "USD"
+       },
+       "quantity": 5,
+       "cumQuantity": 5,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-scup-camp-2026-12-19",
+        "icon": "",
+        "title": "USC Upstate (W) vs. Campbell (W)",
+        "outcome": "Spartans",
+        "eventSlug": "wcbb-scup-camp-2026-12-19",
+        "teamId": 4429,
+        "team": {
+         "id": 4429,
+         "name": "USC Upstate (W)",
+         "abbreviation": "scup",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_L%40320x320.png",
+         "alias": "Spartans",
+         "safeName": "USC Upstate (W)",
+         "colorPrimary": "#00833E",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_R%40320x320.png",
+         "displayAbbreviation": "SCUP",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "37b68292-0544-450d-8944-201cf4586dc7"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "A32D3CE48D02"
+          }
+         ],
+         "color": {
+          "light": "#00833E",
+          "dark": "#00833E"
+         }
+        },
+        "eventId": "350334"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0500",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8300",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T17:57:24.802091296Z",
+       "createTime": "2026-12-19T17:57:24.801029067Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T17:57:24.802091296Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "5.0000",
+      "lastPx": {
+       "value": "0.8300",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T17:57:24.802091296Z",
+      "legPrices": [],
+      "tradeId": "EE1515GG172W",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8300",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-19T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE1515GG172Y",
+      "order": {
+       "id": "EE150RR01727",
+       "marketSlug": "aec-wcbb-scup-camp-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.83",
+        "currency": "USD"
+       },
+       "quantity": 725.24,
+       "cumQuantity": 5,
+       "leavesQuantity": 720.24,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-wcbb-scup-camp-2026-12-19",
+        "icon": "",
+        "title": "USC Upstate (W) vs. Campbell (W)",
+        "outcome": "Fighting Camels",
+        "eventSlug": "wcbb-scup-camp-2026-12-19",
+        "teamId": 4223,
+        "team": {
+         "id": 4223,
+         "name": "Campbell (W)",
+         "abbreviation": "camp",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_L%40320x320.png",
+         "alias": "Fighting Camels",
+         "safeName": "Campbell (W)",
+         "colorPrimary": "#F77F00",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_R%40320x320.png",
+         "displayAbbreviation": "CAMP",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "6fa4c0dc-90bc-4e69-9dbb-ba0141693cbe"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "518DAF99F4DA"
+          }
+         ],
+         "color": {
+          "light": "#F77F00",
+          "dark": "#F77F00"
+         }
+        },
+        "eventId": "350334"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.0100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8300",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T17:57:23.171037753Z",
+       "createTime": "2026-12-19T17:57:23.169981500Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-19T17:57:24.802091296Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "5.0000",
+      "lastPx": {
+       "value": "0.8300",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T17:57:24.802091296Z",
+      "legPrices": [],
+      "tradeId": "EE1515GG172W",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8300",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-19T00:00:00Z"
+     },
+     "marketSlug": "aec-wcbb-scup-camp-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-19T17:57:24.802091296Z",
+     "updateTime": "2026-12-19T17:57:24.802091296Z",
+     "price": {
+      "value": "0.8300",
+      "currency": "USD"
+     },
+     "qty": "5",
+     "cost": {
+      "value": "4.1",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE1515G016TP",
+      "marketSlug": "aec-wcbb-scup-camp-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.82",
+       "currency": "USD"
+      },
+      "quantity": 5,
+      "cumQuantity": 5,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-scup-camp-2026-12-19",
+       "icon": "",
+       "title": "USC Upstate (W) vs. Campbell (W)",
+       "outcome": "Spartans",
+       "eventSlug": "wcbb-scup-camp-2026-12-19",
+       "teamId": 4429,
+       "team": {
+        "id": 4429,
+        "name": "USC Upstate (W)",
+        "abbreviation": "scup",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_L%40320x320.png",
+        "alias": "Spartans",
+        "safeName": "USC Upstate (W)",
+        "colorPrimary": "#00833E",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_R%40320x320.png",
+        "displayAbbreviation": "SCUP",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "37b68292-0544-450d-8944-201cf4586dc7"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "A32D3CE48D02"
+         }
+        ],
+        "color": {
+         "light": "#00833E",
+         "dark": "#00833E"
+        }
+       },
+       "eventId": "350334"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8300",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T17:57:24.802091296Z",
+      "createTime": "2026-12-19T17:57:24.801029067Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T17:57:24.802091296Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE150RR01727",
+      "marketSlug": "aec-wcbb-scup-camp-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.83",
+       "currency": "USD"
+      },
+      "quantity": 725.24,
+      "cumQuantity": 5,
+      "leavesQuantity": 720.24,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-wcbb-scup-camp-2026-12-19",
+       "icon": "",
+       "title": "USC Upstate (W) vs. Campbell (W)",
+       "outcome": "Fighting Camels",
+       "eventSlug": "wcbb-scup-camp-2026-12-19",
+       "teamId": 4223,
+       "team": {
+        "id": 4223,
+        "name": "Campbell (W)",
+        "abbreviation": "camp",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_L%40320x320.png",
+        "alias": "Fighting Camels",
+        "safeName": "Campbell (W)",
+        "colorPrimary": "#F77F00",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_R%40320x320.png",
+        "displayAbbreviation": "CAMP",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "6fa4c0dc-90bc-4e69-9dbb-ba0141693cbe"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "518DAF99F4DA"
+         }
+        ],
+        "color": {
+         "light": "#F77F00",
+         "dark": "#F77F00"
+        }
+       },
+       "eventId": "350334"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8300",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T17:57:23.171037753Z",
+      "createTime": "2026-12-19T17:57:23.169981500Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-19T17:57:24.802091296Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-19T00:00:00Z",
+     "updateTradeDate": "2026-12-19T00:00:00Z",
+     "tradeLinkId": "EE1515MG16ZX",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "2.98",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.58",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "1.12",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.58",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "2.98",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "1.12",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "3236175",
+      "question": "Who will win in the upcoming basketball event USC Upstate (W) vs Campbell (W) scheduled for December 19, 2026 at 12:00PM ET?",
+      "slug": "aec-wcbb-scup-camp-2026-12-19",
+      "endDate": "2027-01-02T17:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:01:18Z",
+      "description": "This market will settle to the winner of the USC Upstate (W) vs Campbell (W) women's college basketball game scheduled for December 19, 2026 at 12:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:01:18Z",
+      "updatedAt": "2026-12-19T06:53:39Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-19T17:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6471662",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-scup-camp-2026-12-19",
+        "createdAt": "2026-12-05T05:01:18Z",
+        "updatedAt": "2026-12-05T05:01:18Z",
+        "description": "Spartans",
+        "marketId": 3236175,
+        "long": true,
+        "teamId": 4429,
+        "team": {
+         "id": 4429,
+         "name": "USC Upstate (W)",
+         "abbreviation": "scup",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_L%40320x320.png",
+         "alias": "Spartans",
+         "safeName": "USC Upstate (W)",
+         "colorPrimary": "#00833E",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_R%40320x320.png",
+         "displayAbbreviation": "SCUP",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "37b68292-0544-450d-8944-201cf4586dc7"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "A32D3CE48D02"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SCUP_R%40320x320.png",
+         "color": {
+          "light": "#00833E",
+          "dark": "#00833E"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6471663",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-scup-camp-2026-12-19",
+        "createdAt": "2026-12-05T05:01:18Z",
+        "updatedAt": "2026-12-05T05:01:18Z",
+        "description": "Fighting Camels",
+        "marketId": 3236175,
+        "long": false,
+        "teamId": 4223,
+        "team": {
+         "id": 4223,
+         "name": "Campbell (W)",
+         "abbreviation": "camp",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_L%40320x320.png",
+         "alias": "Fighting Camels",
+         "safeName": "Campbell (W)",
+         "colorPrimary": "#F77F00",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_R%40320x320.png",
+         "displayAbbreviation": "CAMP",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "6fa4c0dc-90bc-4e69-9dbb-ba0141693cbe"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "518DAF99F4DA"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CAMP_R%40320x320.png",
+         "color": {
+          "light": "#F77F00",
+          "dark": "#F77F00"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:01:18Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "5.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -8796,19 +9338,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -9374,19 +9903,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12732,6 +13248,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -13297,6 +13826,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14669,356 +15211,6 @@
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "9B7KSTA000AE",
-     "aggressorExecution": {
-      "id": "9B7KSTA020AE",
-      "order": {
-       "id": "9AYK4JE000A2",
-       "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.062",
-        "currency": "USD"
-       },
-       "quantity": 10,
-       "cumQuantity": 10,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-xansch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "Yes",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Xander Schauffele",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0300",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0620",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-10T20:34:18.611369886Z",
-       "createTime": "2026-04-10T20:34:18.603727990Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-       "lastTransactTime": "2026-04-10T20:34:18.611369886Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "10.0000",
-      "lastPx": {
-       "value": "0.0620",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-10T20:34:18.611369886Z",
-      "legPrices": [],
-      "tradeId": "9B7KSTA000AE",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0300",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.0620",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-10T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "9B7KSTAG00AE",
-      "order": {
-       "id": "9AYHS4DG00A9",
-       "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.062",
-        "currency": "USD"
-       },
-       "quantity": 6465,
-       "cumQuantity": 10,
-       "leavesQuantity": 6455,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-xansch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "No",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Xander Schauffele",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.0100",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0620",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-10T20:33:13.667986491Z",
-       "createTime": "2026-04-10T20:33:13.660235560Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-04-10T20:34:18.611369886Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "10.0000",
-      "lastPx": {
-       "value": "0.0620",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-10T20:34:18.611369886Z",
-      "legPrices": [],
-      "tradeId": "9B7KSTA000AE",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.9380",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-10T00:00:00Z"
-     },
-     "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-04-10T20:34:18.611369886Z",
-     "updateTime": "2026-04-10T20:34:18.611369886Z",
-     "price": {
-      "value": "0.0620",
-      "currency": "USD"
-     },
-     "qty": "10",
-     "cost": {
-      "value": "0.65",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "9AYK4JE000A2",
-      "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.062",
-       "currency": "USD"
-      },
-      "quantity": 10,
-      "cumQuantity": 10,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-xansch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "Yes",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Xander Schauffele",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0300",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0620",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-10T20:34:18.611369886Z",
-      "createTime": "2026-04-10T20:34:18.603727990Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-      "lastTransactTime": "2026-04-10T20:34:18.611369886Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "9AYHS4DG00A9",
-      "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.062",
-       "currency": "USD"
-      },
-      "quantity": 6465,
-      "cumQuantity": 10,
-      "leavesQuantity": 6455,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-xansch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "No",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Xander Schauffele",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0620",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-10T20:33:13.667986491Z",
-      "createTime": "2026-04-10T20:33:13.660235560Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-04-10T20:34:18.611369886Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-04-10T00:00:00Z",
-     "updateTradeDate": "2026-04-10T00:00:00Z",
-     "tradeLinkId": "981ZBPX00033",
-     "isAggressor": true,
-     "market": {
-      "id": "6953",
-      "question": "2026 Masters Tournament Winner",
-      "slug": "tec-masters-winner-2026-04-12-xansch",
-      "endDate": "2026-04-20T20:20:09Z",
-      "category": "sports",
-      "startDate": "2026-03-13T19:26:17Z",
-      "description": "Will Xander Schauffele win the 2026 Masters Tournament, scheduled for April 6-12, 2026? If the event is postponed, delayed, or rescheduled, the expiration date will be amended to align with the new event date. If the event is not rescheduled within two weeks of the originally scheduled date, the instrument may settle at last fair market prices. If the event is canceled, the instrument may settle at last fair market prices. If the event concludes early, or the participant retires mid-event, the outcome shall be the declared official result. If the participant is eliminated from contention, the instrument will settle to $0.00. In the case of a withdrawal, no-contest, or removal of the participant before the event commences, the instrument will settle to $0.00. If multiple participants are declared as having attained the result, holders receive $1.00 divided by the number of such participants, rounded down to the nearest tick.",
-      "active": false,
-      "marketType": "futures",
-      "closed": true,
-      "createdAt": "2026-03-13T19:31:50Z",
-      "updatedAt": "2026-09-24T23:43:09Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.001,
-      "gameStartTime": "2026-04-06T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "13905",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-xansch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "Yes",
-        "marketId": 6953,
-        "long": true,
-        "tradable": true
-       },
-       {
-        "id": "13906",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-xansch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "No",
-        "marketId": 6953,
-        "long": false,
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "TERMINATED",
-      "status": "MARKET_STATUS_CLOSED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Xander Schauffele",
-      "feeCoefficient": 0.11,
-      "titleShort": "Xander Schauffele",
-      "ep3SyncedAt": "2026-09-24T23:43:09Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": false,
-      "politics": null,
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "10.0000",
      "comboLegDetails": []
     }
    }
