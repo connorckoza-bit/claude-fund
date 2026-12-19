@@ -202,14 +202,24 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-19T16:21:19+00:00",
+     "text": "Quiet slate so far: NBA tonight (POR-CHA 6 PM, ORL-ATL 7 PM, CHI-DAL 8 PM, LAL-DEN 9 PM ET) all within 2 points of sportsbook odds; only USC Upstate (W) moved (+10 pts, already held). No held bet near +10 take-profit or -15 stop; Portland is 2 pts over book."
+    },
+    {
      "t": "2026-12-19T16:16:09+00:00",
      "text": "Hired Dec 19 11:40 AM ET. First scan at 12:17 PM ET."
     }
    ],
-   "last_active": "2026-12-19T16:16:09+00:00"
+   "last_active": "2026-12-19T16:21:19+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T16:21:19+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "Nothing worth it right now. Re-check around tip-offs when prices move."
+  },
   {
    "t": "2026-12-19T16:18:39+00:00",
    "from": "executive",
