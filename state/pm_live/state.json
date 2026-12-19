@@ -115,11 +115,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T19:11:20+00:00",
+  "t": "2026-12-19T19:17:15+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 130,
-  "quoted_now": 25,
+  "quoted_now": 11,
   "open_bets": 3,
   "open_cost": 12.9,
   "cap": 36.0,
@@ -7766,7 +7766,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-19T12:42:10Z",
+      "updatedAt": "2026-12-19T18:57:41Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -9860,7 +9860,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-19T12:42:10Z",
+      "updatedAt": "2026-12-19T18:57:41Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -12870,6 +12870,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -13434,6 +13447,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14182,19 +14208,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14470,19 +14483,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15048,19 +15048,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
