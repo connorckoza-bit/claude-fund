@@ -17,7 +17,6 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 GAMMA = "https://gamma-api.polymarket.com"
-CLOB = "https://clob.polymarket.com"
 TAGS = ["nba", "nfl", "nhl", "cfb", "ncaa-basketball", "epl", "soccer", "tennis", "ufc"]
 HALF_SPREAD = 0.01
 PMIN, PMAX = 0.30, 0.80
@@ -77,12 +76,18 @@ def markets(days=35, now=None, max_pages=80):
     return out
 
 
+DATA = "https://data-api.polymarket.com"
+
+
 def history(token, start):
+    """5-minute price history from 24h before start to 4h after (data-api v2; the old CLOB route returns 410)."""
     a = int((start - timedelta(hours=24)).timestamp())
     b = int((start + timedelta(hours=4)).timestamp())
-    d = _get(f"{CLOB}/prices-history?" + urllib.parse.urlencode({"market": token, "startTs": a, "endTs": b, "fidelity": 5}))
-    pts = (d or {}).get("history") or []
-    return [(datetime.fromtimestamp(p["t"], timezone.utc), float(p["p"])) for p in pts]
+    d = _get(f"{DATA}/v2/prices-history?" + urllib.parse.urlencode({"token_id": token, "start": a, "end": b,
+                                                                     "bucket_seconds": 300}))
+    pts = (d or {}).get("data") or []
+    return [(datetime.fromtimestamp(p["timestamp"], timezone.utc), float(p["price"])) for p in pts
+            if 0 < float(p["price"]) < 1]
 
 
 def _at(h, t):
