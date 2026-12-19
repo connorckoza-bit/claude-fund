@@ -1116,3 +1116,19 @@ def test_pm_live_no_stop_loss_on_thin_bid(tmp_path, monkeypatch):
     c.portfolio.positions = lambda *a: {"positions": {"iowa": {"netPosition": "4", "cost": {"value": "2.50"}}}}
     L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
     assert not any(o["intent"] == "ORDER_INTENT_SELL_LONG" for o in c.orders_made)
+
+
+def test_pm_live_reenters_after_take_profit_only(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    from fund import pm_live as L, game_match as G
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    monkeypatch.setattr(G, "load", lambda *a: [
+        {"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR", "home_p": 0.30, "away_p": 0.70},
+        {"league": "nba", "status": "pre", "home_abbr": "DEN", "away_abbr": "LAL", "home_p": 0.30, "away_p": 0.70}])
+    (tmp_path / "state.json").write_text(json.dumps({"bets": {}, "halted": None, "baseline": 30.0, "log": [], "closed": [
+        {"slug": "aec-nba-por-cha-2026-12-19", "exit": "take profit"},
+        {"slug": "aec-nba-lal-den-2026-12-19", "exit": "stop loss"}]}))
+    c = _FakePMUS({"aec-nba-por-cha-2026-12-19": (0.61, 0.62), "aec-nba-lal-den-2026-12-19": (0.61, 0.62)}, balance=30.0)
+    L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
+    assert [o["marketSlug"] for o in c.orders_made] == ["aec-nba-por-cha-2026-12-19"]

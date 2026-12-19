@@ -355,7 +355,9 @@ def run(client, now=None, live=False):
     for slug, (mid, ask, title) in sorted(quotes_to_scan.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
-        if any(x.get("slug") == slug for x in st.get("closed", [])):      # never re-enter a market already settled
+        # Never re-enter a market that settled or was stopped out. Dec 19 2:11 PM ET (Executive, from Research):
+        # re-entry IS allowed after a take-profit sale, as the leading ghosts do (MAX: Iowa 62c -> sold 82c -> re-bought).
+        if any(x.get("slug") == slug and x.get("exit") != "take profit" for x in st.get("closed", [])):
             continue
         if R.get("soon_only") and slug not in soon:                   # mirrored ghost trades tonight's games only
             continue
