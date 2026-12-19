@@ -87,7 +87,7 @@
    "title": "Duke (W) vs. Texas (W): Duke (W) vs Texas (W)",
    "qty": 2,
    "price": 0.24,
-   "cost": 0.48,
+   "cost": 0.44,
    "order": "EE5XQ7EG16TG",
    "hold": true,
    "rule": "underdog",
@@ -239,15 +239,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T23:27:58+00:00",
+  "t": "2026-12-19T23:35:31+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 186,
-  "quoted_now": 38,
+  "markets_tracked": 193,
+  "quoted_now": 43,
   "open_bets": 10,
-  "open_cost": 28.66,
+  "open_cost": 28.62,
   "cap": 36.0,
-  "keys": "OK: account value $29.22, buying power $1.34",
+  "keys": "OK: account value $29.64, buying power $1.34",
   "switch": "on"
  },
  "equity_log": [
@@ -534,6 +534,10 @@
   [
    "2026-12-19T23:27:58+00:00",
    29.24
+  ],
+  [
+   "2026-12-19T23:35:31+00:00",
+   29.64
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -606,7 +610,7 @@
  ],
  "breakdown": {
   "cash": 1.34,
-  "positions_value": 27.88,
+  "positions_value": 28.3,
   "buying_power": 1.34,
   "balance_fields": {
    "currentBalance": 1.34,
@@ -626,8 +630,7 @@
    "displayedAvailableSoon": 0,
    "displayedCash": 0.356,
    "availableToWithdraw": 0.35,
-   "bonusHold": 0.984,
-   "bonusPositions": null
+   "bonusHold": 0.984
   },
   "positions": {
    "aec-nba-chi-dal-2026-12-19": {
@@ -697,7 +700,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.0400",
+     "value": "5.4400",
      "currency": "USD"
     },
     "cost": {
@@ -729,7 +732,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.4200",
+     "value": "0.4400",
      "currency": "USD"
     },
     "cost": {
@@ -792,6 +795,534 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE5XQ7F0H72Y",
+     "aggressorExecution": {
+      "id": "EE5XQ7F0K72V",
+      "order": {
+       "id": "EE5XQ7EG16TG",
+       "marketSlug": "aec-wcbb-duke-tx-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.24",
+        "currency": "USD"
+       },
+       "quantity": 2,
+       "cumQuantity": 2,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-duke-tx-2026-12-19",
+        "icon": "",
+        "title": "Duke (W) vs. Texas (W)",
+        "outcome": "Blue Devils",
+        "eventSlug": "wcbb-duke-tx-2026-12-19",
+        "teamId": 4261,
+        "team": {
+         "id": 4261,
+         "name": "Duke (W)",
+         "abbreviation": "duke",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "alias": "Blue Devils",
+         "safeName": "Duke (W)",
+         "colorPrimary": "#003087",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "displayAbbreviation": "DUKE",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "160DB264C829"
+          }
+         ],
+         "color": {
+          "light": "#003087",
+          "dark": "#003087"
+         }
+        },
+        "eventId": "350438"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0200",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2100",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T23:30:58.108966356Z",
+       "createTime": "2026-12-19T23:30:58.107578459Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T23:30:58.108966356Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "2.0000",
+      "lastPx": {
+       "value": "0.2100",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T23:30:58.108966356Z",
+      "legPrices": [],
+      "tradeId": "EE5XQ7F0H72Y",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0200",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2100",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE5XQ7F0K72W",
+      "order": {
+       "id": "EE5XP7T0175X",
+       "marketSlug": "aec-wcbb-duke-tx-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.21",
+        "currency": "USD"
+       },
+       "quantity": 10,
+       "cumQuantity": 2,
+       "leavesQuantity": 8,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-wcbb-duke-tx-2026-12-19",
+        "icon": "",
+        "title": "Duke (W) vs. Texas (W)",
+        "outcome": "Longhorns",
+        "eventSlug": "wcbb-duke-tx-2026-12-19",
+        "teamId": 4461,
+        "team": {
+         "id": 4461,
+         "name": "Texas (W)",
+         "abbreviation": "tx",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "alias": "Longhorns",
+         "safeName": "Texas (W)",
+         "colorPrimary": "#BF5700",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
+         "displayAbbreviation": "TX",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "b2ebc67e-bd54-4eb3-b0eb-eb2b769999dc"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "4C320F8239A2"
+          }
+         ],
+         "color": {
+          "light": "#BF5700",
+          "dark": "#BF5700"
+         }
+        },
+        "eventId": "350438"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2100",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T23:30:54.058259007Z",
+       "createTime": "2026-12-19T23:30:54.056421456Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-19T23:30:58.108966356Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "2.0000",
+      "lastPx": {
+       "value": "0.2100",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T23:30:58.108966356Z",
+      "legPrices": [],
+      "tradeId": "EE5XQ7F0H72Y",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2100",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-wcbb-duke-tx-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-19T23:30:58.108966356Z",
+     "updateTime": "2026-12-19T23:30:58.108966356Z",
+     "price": {
+      "value": "0.2100",
+      "currency": "USD"
+     },
+     "qty": "2",
+     "cost": {
+      "value": "0.44",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE5XQ7EG16TG",
+      "marketSlug": "aec-wcbb-duke-tx-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.24",
+       "currency": "USD"
+      },
+      "quantity": 2,
+      "cumQuantity": 2,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-duke-tx-2026-12-19",
+       "icon": "",
+       "title": "Duke (W) vs. Texas (W)",
+       "outcome": "Blue Devils",
+       "eventSlug": "wcbb-duke-tx-2026-12-19",
+       "teamId": 4261,
+       "team": {
+        "id": 4261,
+        "name": "Duke (W)",
+        "abbreviation": "duke",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+        "alias": "Blue Devils",
+        "safeName": "Duke (W)",
+        "colorPrimary": "#003087",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+        "displayAbbreviation": "DUKE",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "160DB264C829"
+         }
+        ],
+        "color": {
+         "light": "#003087",
+         "dark": "#003087"
+        }
+       },
+       "eventId": "350438"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0200",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2100",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T23:30:58.108966356Z",
+      "createTime": "2026-12-19T23:30:58.107578459Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T23:30:58.108966356Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE5XP7T0175X",
+      "marketSlug": "aec-wcbb-duke-tx-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.21",
+       "currency": "USD"
+      },
+      "quantity": 10,
+      "cumQuantity": 2,
+      "leavesQuantity": 8,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-wcbb-duke-tx-2026-12-19",
+       "icon": "",
+       "title": "Duke (W) vs. Texas (W)",
+       "outcome": "Longhorns",
+       "eventSlug": "wcbb-duke-tx-2026-12-19",
+       "teamId": 4461,
+       "team": {
+        "id": 4461,
+        "name": "Texas (W)",
+        "abbreviation": "tx",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+        "alias": "Longhorns",
+        "safeName": "Texas (W)",
+        "colorPrimary": "#BF5700",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
+        "displayAbbreviation": "TX",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "b2ebc67e-bd54-4eb3-b0eb-eb2b769999dc"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "4C320F8239A2"
+         }
+        ],
+        "color": {
+         "light": "#BF5700",
+         "dark": "#BF5700"
+        }
+       },
+       "eventId": "350438"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2100",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T23:30:54.058259007Z",
+      "createTime": "2026-12-19T23:30:54.056421456Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-19T23:30:58.108966356Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE5XQ7K01705",
+     "isAggressor": true,
+     "market": {
+      "id": "3236434",
+      "question": "Who will win in the upcoming basketball event Duke (W) vs Texas (W) scheduled for December 19, 2026 at 6:00PM ET?",
+      "slug": "aec-wcbb-duke-tx-2026-12-19",
+      "endDate": "2027-01-02T23:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:02:16Z",
+      "description": "This market will settle to the winner of the Duke (W) vs Texas (W) women's college basketball game scheduled for December 19, 2026 at 6:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:02:16Z",
+      "updatedAt": "2026-12-19T23:09:14Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-19T23:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6472180",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-duke-tx-2026-12-19",
+        "createdAt": "2026-12-05T05:02:16Z",
+        "updatedAt": "2026-12-05T05:02:16Z",
+        "description": "Blue Devils",
+        "marketId": 3236434,
+        "long": true,
+        "teamId": 4261,
+        "team": {
+         "id": 4261,
+         "name": "Duke (W)",
+         "abbreviation": "duke",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "alias": "Blue Devils",
+         "safeName": "Duke (W)",
+         "colorPrimary": "#003087",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "displayAbbreviation": "DUKE",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "160DB264C829"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "color": {
+          "light": "#003087",
+          "dark": "#003087"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6472181",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-duke-tx-2026-12-19",
+        "createdAt": "2026-12-05T05:02:16Z",
+        "updatedAt": "2026-12-05T05:02:16Z",
+        "description": "Longhorns",
+        "marketId": 3236434,
+        "long": false,
+        "teamId": 4461,
+        "team": {
+         "id": 4461,
+         "name": "Texas (W)",
+         "abbreviation": "tx",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "alias": "Longhorns",
+         "safeName": "Texas (W)",
+         "colorPrimary": "#BF5700",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
+         "displayAbbreviation": "TX",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "b2ebc67e-bd54-4eb3-b0eb-eb2b769999dc"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "4C320F8239A2"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
+         "color": {
+          "light": "#BF5700",
+          "dark": "#BF5700"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Blue Devils\",\"Longhorns\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:02:16Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "2.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -5814,6 +6345,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
+        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -5858,6 +6390,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
+        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -5897,9 +6430,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -6329,6 +6862,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
+        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -6373,6 +6907,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
+        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -6412,9 +6947,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -15931,594 +16466,6 @@
      "promoCode": "",
      "checkMessage": null,
      "parentTransactionId": ""
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "9CJN0PTG20AE",
-     "aggressorExecution": {
-      "id": "9CJN0PV000AE",
-      "order": {
-       "id": "9C7SCYW000AK",
-       "marketSlug": "aec-nba-chi-dal-2026-04-12",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.31",
-        "currency": "USD"
-       },
-       "quantity": 1,
-       "cumQuantity": 1,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_SELL_SHORT",
-       "marketMetadata": {
-        "slug": "aec-nba-chi-dal-2026-04-12",
-        "icon": "",
-        "title": "Chicago vs. Dallas 2026-04-12",
-        "outcome": "Mavericks",
-        "eventSlug": "nba-chi-dal-2026-04-12",
-        "teamId": 39,
-        "team": {
-         "id": 39,
-         "name": "Dallas Mavericks",
-         "abbreviation": "dal",
-         "league": "nba",
-         "record": "15-11",
-         "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "alias": "Dallas Mavericks",
-         "safeName": "Mavericks",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "colorPrimary": "#0b6dda",
-         "providerId": 25,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "displayAbbreviation": "DAL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "25"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7165DAB9CAE4"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "color": {
-          "light": "#0b6dda",
-          "dark": "#497BBC"
-         }
-        },
-        "eventId": "8046"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0100",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3100",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T22:40:01.230322558Z",
-       "createTime": "2026-04-12T22:40:01.223476024Z",
-       "outcomeSide": "OUTCOME_SIDE_NO",
-       "action": "ORDER_ACTION_SELL",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-       "lastTransactTime": "2026-04-12T22:40:01.230322558Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "1.0000",
-      "lastPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T22:40:01.230322558Z",
-      "legPrices": [],
-      "tradeId": "9CJN0PTG20AE",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-13T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "9CJN0PV020AE",
-      "order": {
-       "id": "9C14VRM000AC",
-       "marketSlug": "aec-nba-chi-dal-2026-04-12",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.31",
-        "currency": "USD"
-       },
-       "quantity": 3000,
-       "cumQuantity": 366,
-       "leavesQuantity": 2634,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "aec-nba-chi-dal-2026-04-12",
-        "icon": "",
-        "title": "Chicago vs. Dallas 2026-04-12",
-        "outcome": "Mavericks",
-        "eventSlug": "nba-chi-dal-2026-04-12",
-        "teamId": 39,
-        "team": {
-         "id": 39,
-         "name": "Dallas Mavericks",
-         "abbreviation": "dal",
-         "league": "nba",
-         "record": "15-11",
-         "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "alias": "Dallas Mavericks",
-         "safeName": "Mavericks",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "colorPrimary": "#0b6dda",
-         "providerId": 25,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "displayAbbreviation": "DAL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "25"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7165DAB9CAE4"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "color": {
-          "light": "#0b6dda",
-          "dark": "#497BBC"
-         }
-        },
-        "eventId": "8046"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.9800",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3100",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T16:14:02.771336600Z",
-       "createTime": "2026-04-12T16:14:02.753193071Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-04-12T22:40:01.230322558Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "1.0000",
-      "lastPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T22:40:01.230322558Z",
-      "legPrices": [],
-      "tradeId": "9CJN0PTG20AE",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.6900",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-13T00:00:00Z"
-     },
-     "marketSlug": "aec-nba-chi-dal-2026-04-12",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-04-12T22:40:01.230322558Z",
-     "updateTime": "2026-04-12T22:40:01.230322558Z",
-     "price": {
-      "value": "0.3100",
-      "currency": "USD"
-     },
-     "qty": "1",
-     "cost": {
-      "value": "0.68",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "9C7SCYW000AK",
-      "marketSlug": "aec-nba-chi-dal-2026-04-12",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.31",
-       "currency": "USD"
-      },
-      "quantity": 1,
-      "cumQuantity": 1,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_SELL_SHORT",
-      "marketMetadata": {
-       "slug": "aec-nba-chi-dal-2026-04-12",
-       "icon": "",
-       "title": "Chicago vs. Dallas 2026-04-12",
-       "outcome": "Mavericks",
-       "eventSlug": "nba-chi-dal-2026-04-12",
-       "teamId": 39,
-       "team": {
-        "id": 39,
-        "name": "Dallas Mavericks",
-        "abbreviation": "dal",
-        "league": "nba",
-        "record": "15-11",
-        "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "alias": "Dallas Mavericks",
-        "safeName": "Mavericks",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "colorPrimary": "#0b6dda",
-        "providerId": 25,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "displayAbbreviation": "DAL",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "25"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "7165DAB9CAE4"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-        "color": {
-         "light": "#0b6dda",
-         "dark": "#497BBC"
-        }
-       },
-       "eventId": "8046"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0100",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T22:40:01.230322558Z",
-      "createTime": "2026-04-12T22:40:01.223476024Z",
-      "outcomeSide": "OUTCOME_SIDE_NO",
-      "action": "ORDER_ACTION_SELL",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-      "lastTransactTime": "2026-04-12T22:40:01.230322558Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "9C14VRM000AC",
-      "marketSlug": "aec-nba-chi-dal-2026-04-12",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.31",
-       "currency": "USD"
-      },
-      "quantity": 3000,
-      "cumQuantity": 366,
-      "leavesQuantity": 2634,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "aec-nba-chi-dal-2026-04-12",
-       "icon": "",
-       "title": "Chicago vs. Dallas 2026-04-12",
-       "outcome": "Mavericks",
-       "eventSlug": "nba-chi-dal-2026-04-12",
-       "teamId": 39,
-       "team": {
-        "id": 39,
-        "name": "Dallas Mavericks",
-        "abbreviation": "dal",
-        "league": "nba",
-        "record": "15-11",
-        "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "alias": "Dallas Mavericks",
-        "safeName": "Mavericks",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "colorPrimary": "#0b6dda",
-        "providerId": 25,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "displayAbbreviation": "DAL",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "25"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "7165DAB9CAE4"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-        "color": {
-         "light": "#0b6dda",
-         "dark": "#497BBC"
-        }
-       },
-       "eventId": "8046"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.9800",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T16:14:02.771336600Z",
-      "createTime": "2026-04-12T16:14:02.753193071Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-04-12T22:40:01.230322558Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-04-13T00:00:00Z",
-     "updateTradeDate": "2026-04-13T00:00:00Z",
-     "tradeLinkId": "99Y3YX00002Z",
-     "isAggressor": true,
-     "costBasis": {
-      "value": "0.71",
-      "currency": "USD"
-     },
-     "originalPrice": {
-      "value": "0.70",
-      "currency": "USD"
-     },
-     "realizedPnl": {
-      "value": "-0.03",
-      "currency": "USD"
-     },
-     "effectiveOriginalPrice": {
-      "value": "0.70",
-      "currency": "USD"
-     },
-     "effectiveCostBasis": {
-      "value": "0.71",
-      "currency": "USD"
-     },
-     "effectiveRealizedPnl": {
-      "value": "-0.03",
-      "currency": "USD"
-     },
-     "market": {
-      "id": "10939",
-      "question": "Chicago vs. Dallas",
-      "slug": "aec-nba-chi-dal-2026-04-12",
-      "endDate": "2026-04-27T00:30:00Z",
-      "category": "sports",
-      "startDate": "2026-04-05T00:30:04Z",
-      "description": "Who will win the upcoming basketball event, scheduled for April 12 at 8:30PM ET, Chicago or Dallas?\nIn the case of a tie or draw, the instrument will settle at $0.50 per instrument. If the event is postponed, delayed, or rescheduled, the settlement date will be amended to the rescheduled date.\nIf the rescheduled date is not within two weeks of the originally scheduled date, the instrument will settle at last-traded prices.\nIf the event is rescheduled to an earlier date than originally scheduled, the settlement date will be the rescheduled date.\nIf the event is canceled, the instrument will settle at last-traded prices.\nIf the event concludes early, or is shortened or truncated, the outcome shall be the declared official result.\nIf a participant retires after the event has commenced, the outcome shall be the declared official result.\nIn the case of a withdrawal, walkover, forfeit, no-contest, or the removal of a participant before the event commences, the instrument will settle at last-traded prices.",
-      "active": false,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-04-05T00:42:56Z",
-      "updatedAt": "2026-09-25T18:43:01Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-04-13T00:30:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "moneyline",
-      "marketSides": [
-       {
-        "id": "21877",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-chi-dal-2026-04-12",
-        "createdAt": "2026-04-05T00:42:56Z",
-        "updatedAt": "2026-04-05T00:42:56Z",
-        "description": "Bulls",
-        "marketId": 10939,
-        "long": true,
-        "teamId": 37,
-        "team": {
-         "id": 37,
-         "name": "Chicago Bulls",
-         "abbreviation": "chi",
-         "league": "nba",
-         "record": "12-15",
-         "logo": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "alias": "Chicago Bulls",
-         "safeName": "Bulls",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "colorPrimary": "#d5021f",
-         "providerId": 11,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "displayAbbreviation": "CHI",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "11"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ec5fd-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "CA98E3A931AE"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-         "color": {
-          "light": "#d5021f",
-          "dark": "#d5021f"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "21878",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-chi-dal-2026-04-12",
-        "createdAt": "2026-04-05T00:42:56Z",
-        "updatedAt": "2026-04-05T00:42:56Z",
-        "description": "Mavericks",
-        "marketId": 10939,
-        "long": false,
-        "teamId": 39,
-        "team": {
-         "id": 39,
-         "name": "Dallas Mavericks",
-         "abbreviation": "dal",
-         "league": "nba",
-         "record": "15-11",
-         "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "alias": "Dallas Mavericks",
-         "safeName": "Mavericks",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "colorPrimary": "#0b6dda",
-         "providerId": 25,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "displayAbbreviation": "DAL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "25"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7165DAB9CAE4"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "color": {
-          "light": "#0b6dda",
-          "dark": "#0b6dda"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Bulls\",\"Mavericks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "TERMINATED",
-      "status": "MARKET_STATUS_CLOSED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-09-25T18:43:01Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": true,
-      "politics": null,
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "1.0000",
-     "comboLegDetails": []
     }
    }
   ]
