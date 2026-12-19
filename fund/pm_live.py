@@ -162,6 +162,11 @@ def run(client, now=None, live=False):
     # Hiring, Dec 19: price histories were thin (median 3 readings per market) because the scan list kept changing.
     # Re-check markets we already have history for first, so their 12-24h histories fill in and signals can fire.
     markets.sort(key=lambda m: -len(prices.get(m.get("slug"), [])))
+    # Executive, Dec 19 6:11 AM (Research): long-dated holdings fell out of the scan, so the bot stopped quoting its
+    # own bets. Always quote what we hold first. Monitoring only; entries and caps are unchanged.
+    held = [{"slug": k, "title": v.get("title", k)} for k, v in st.get("bets", {}).items()]
+    hs = {h["slug"] for h in held}
+    markets = held + [m for m in markets if m.get("slug") not in hs]
     quotes = {}
     for m in markets:
         slug = m.get("slug")

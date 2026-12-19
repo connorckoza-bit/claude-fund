@@ -884,3 +884,20 @@ def test_game_match_fair_yes():
     assert G.fair_yes("aec-nhl-ana-min-2026-12-18", games) is None         # game already started
     assert G.fair_yes("aec-cbb-iona-stmry-2026-12-18", games) is None      # college not matched
     assert G.fair_yes("tec-nba-mvp-2027-05-17-w-vicwem", games) is None
+
+
+def test_pm_live_quotes_held_bets_first(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    (tmp_path / "state.json").write_text(json.dumps({"bets": {"held-future": {"title": "Future", "qty": 1, "price": 0.7, "cost": 0.7}},
+                                                    "halted": None, "baseline": 10.0, "log": []}))
+    quotes = {f"m{i}": (0.40, 0.42) for i in range(L.SCAN + 5)}
+    quotes["held-future"] = (0.70, 0.72)
+    c = _FakePMUS(quotes)
+    order = []
+    real = c.markets.bbo
+    c.markets.bbo = lambda slug: order.append(slug) or real(slug)
+    L.run(c, now=datetime(2026, 12, 19, 12, tzinfo=timezone.utc), live=False)
+    assert order and order[0] == "held-future"
