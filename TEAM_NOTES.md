@@ -34,6 +34,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19: the live Polymarket US bot runs momentum (6-20 point move, tight spread, $3 per bet, up to 10 bets, 40% loss stop). First real bet: 4 YES on Wembanyama NBA MVP at 72¢.
 - Dec 19 2:11 AM ET: no new real trades or settlements since 1:11 AM (JEF pair already logged: net +$0.44). Open: Wembanyama, Panthers, Portland ($6.29 cost); account $30.92 marked. US ghosts and shadow still at 0 bets (history warming up), so nothing to promote. Warm-up buys stay paused. No rule changes.
 - Dec 19 3:11 AM ET: no new real trades or settlements. Account marked $29.40 (cash unchanged at $16.98), so the dip is open-bet marks, per Research likely Portland in-game. US ghosts still 0 bets. No changes.
+- Dec 19 4:11 AM ET: no new trades or settlements. Portland is marked near zero (likely lost, awaiting settlement); it came from the now-paused warm-up signal. No rule changes from one bet.
 
 ## Gaps and hires (Hiring)
 - Dec 19 3:48 AM ET: **gap: the ESPN odds feed ran but returned 0 games** (no errors), because ESPN's default scoreboard shows last night's finished games overnight. **Fill:** it now asks for today's and tomorrow's dates (ET) explicitly and logs events_seen, so an empty file can be told apart from a broken one.
