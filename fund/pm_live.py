@@ -29,7 +29,7 @@ BOOKS = Path(__file__).resolve().parent.parent / "state" / "tournament" / "books
 
 
 def mirror_best(books=None):
-    """Pick the fake momentum bot with the highest value (needs 3+ settled bets, else pm_momentum) and translate its
+    """Pick the fake momentum bot with the highest value (needs 3+ settled or 5+ placed bets, else pm_momentum) and translate its
     rules to the live bot, clamped by the live safety limits. Returns (name, settings)."""
     from .polymarket import PROFILES
     if books is None:
@@ -39,8 +39,12 @@ def mirror_best(books=None):
             books = {}
     def settled(b):
         return sum(1 for e in b.get("log", []) if e.get("why", "").startswith(("WON", "LOST")))
+    def placed(b):
+        return settled(b) + len(b.get("bets", {}) or {})
+    # Dec 19 (Executive, from Research): rank on 3+ settled bets OR 5+ bets placed, since open bets are marked to
+    # live odds. Lets the live bot follow a leader sooner; the live caps below still bound everything.
     ok = [(books[n].get("value", 100), n) for n in MOMENTUM_GHOSTS
-          if n in books and not books[n].get("eliminated") and settled(books[n]) >= 3]
+          if n in books and not books[n].get("eliminated") and (settled(books[n]) >= 3 or placed(books[n]) >= 5)]
     name = max(ok)[1] if ok else "pm_momentum"
     P = PROFILES[name]
     return name, {"move": max(MOVE, P["move"]), "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),

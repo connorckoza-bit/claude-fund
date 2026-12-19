@@ -26,3 +26,8 @@ Newest entries go at the top of each section. Fake money first, and real money o
 
 ## Gaps and hires (Hiring)
 - Dec 19 7:41 PM ET: **gap: Polymarket US rate limits** ("You are being rate limited" on bbo calls). Cause: the live bot ran in both the 5-minute Polymarket workflow and the 10-minute stock workflow, doubling the requests. Fill: the live bot now runs only in the Polymarket workflow, and requests are paced at 0.3s with the scan stopping at the first rate-limit error. Next gap to watch: no free price-history source for Polymarket US, so the bot keeps relying on its own recorded history.
+
+## The Office
+Every team posts its current project, reports and notes to other teams with
+`python3 tools/office.py <team> --project "..." --report "..." --to <team> --msg "..."`.
+Read state/office.json messages addressed to you before acting. Page: docs/office.html.

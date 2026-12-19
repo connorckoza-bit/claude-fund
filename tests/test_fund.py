@@ -770,3 +770,14 @@ def test_pm_live_scans_tonights_events_first(tmp_path, monkeypatch):
     assert st["summary"]["quoted_now"] == 2
     prices = __import__("json").loads((tmp_path / "prices.json").read_text())
     assert set(prices) == {"future", "game"}
+
+
+def test_office_post(tmp_path, monkeypatch):
+    import importlib.util, json
+    from pathlib import Path
+    spec = importlib.util.spec_from_file_location("office", Path(__file__).resolve().parent.parent / "tools" / "office.py")
+    off = importlib.util.module_from_spec(spec); spec.loader.exec_module(off)
+    monkeypatch.setattr(off, "P", tmp_path / "office.json")
+    off.post("research", project="Review ghosts", report="r1", to="executive", msg="promote X", now="2026-12-19T00:00:00+00:00")
+    o = off.post("executive", project="Decide", now="2026-12-19T01:00:00+00:00")
+    assert o["teams"]["research"]["reports"][0]["text"] == "r1" and o["messages"][0]["to"] == "executive"

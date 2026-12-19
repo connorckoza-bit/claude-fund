@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Fund · The Office</title>
+<style>
+:root{--plane:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--ring:rgba(255,255,255,.10)}
+*{box-sizing:border-box}body{margin:0;background:var(--plane);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 20px 48px}h1{font-size:28px;margin:0 0 4px}h2{font-size:16px;margin:0 0 10px}
+a{color:#7fb6f5}.sub{color:var(--ink2);font-size:14px}.nav{margin:10px 0 22px;font-size:14px}
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:18px}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:16px}
+.team{border-top:3px solid var(--c)}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px}
+.role{color:var(--ink2);font-size:13px;margin:-4px 0 10px}.proj{font-size:14px;margin-bottom:10px}.lbl{color:var(--ink2);font-size:12px;text-transform:uppercase;letter-spacing:.04em;margin:8px 0 4px}
+.rep{font-size:13.5px;border-left:2px solid var(--grid);padding:2px 0 2px 9px;margin:0 0 7px}.t{color:var(--ink2);font-size:12px}
+.status{float:right;font-size:12px;color:var(--ink2)}.live{color:#53c556}
+.msg{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--grid);font-size:14px}
+.route{font-weight:600}.empty{color:var(--ink2);font-size:14px}
+</style></head><body><div class="wrap">
+<h1>Claude Fund · The Office</h1>
+<div class="sub">Every team's current project, latest reports and the notes they pass each other. Refreshes every minute. <span id="upd"></span></div>
+<div class="nav"><a href="./">← Live Polymarket account</a></div>
+<div class="teams" id="teams"></div>
+<div class="card"><h2>Messages between teams</h2><div id="msgs"></div></div>
+</div>
+<script>
+const SRC="https://raw.githubusercontent.com/connorckoza-bit/claude-fund/main/state/office.json";
+const TEAMS={
+ executive:{name:"Executive",c:"#338ced",role:"Decides what the real-money bot does, based on the fake bots and research. Hourly at :07."},
+ research:{name:"Research",c:"#53c556",role:"Studies the fake bots' wins and losses over the last 24 hours. Hourly at :57."},
+ create_destroy:{name:"Create & Destroy",c:"#f18a59",role:"Builds new fake bots and retires losers. Hourly at :27."},
+ brainstorm:{name:"Brainstorm",c:"#b07fe0",role:"Comes up with new strategy ideas. Hourly at :47."},
+ hiring:{name:"Hiring",c:"#fbb315",role:"Finds gaps in the team (data, tools, roles) and fills them. Twice a day."}};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=t=>t?new Date(t).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" ET":"";
+function ago(t){if(!t)return"not yet";const m=(Date.now()-new Date(t))/6e4;return m<60?Math.round(m)+" min ago":Math.round(m/60)+" h ago"}
+async function load(){
+ let o;try{o=await (await fetch(SRC+"?t="+Date.now(),{cache:"no-store"})).json()}catch(e){document.getElementById("upd").textContent="Couldn't load the office data.";return}
+ const T=o.teams||{};
+ document.getElementById("teams").innerHTML=Object.entries(TEAMS).map(([k,m])=>{const t=T[k]||{};const fresh=t.last_active&&(Date.now()-new Date(t.last_active))<75*6e4;
+  return `<div class="card team" style="--c:${m.c}"><span class="status ${fresh?"live":""}">${fresh?"● active":"○"} ${ago(t.last_active)}</span>
+  <h2><span class="dot"></span>${m.name}</h2><div class="role">${m.role}</div>
+  <div class="lbl">Current project</div><div class="proj">${esc(t.project)||'<span class="empty">None yet</span>'}</div>
+  <div class="lbl">Latest reports</div>${(t.reports||[]).slice(0,3).map(r=>`<div class="rep">${esc(r.text)}<div class="t">${fmt(r.t)}</div></div>`).join("")||'<div class="empty">No reports yet</div>'}</div>`}).join("");
+ const nm=k=>(TEAMS[k]||{name:k}).name;
+ document.getElementById("msgs").innerHTML=(o.messages||[]).slice(0,40).map(x=>`<div class="msg"><div class="t">${fmt(x.t)}</div><div><span class="route" style="color:${(TEAMS[x.from]||{}).c||"#efefef"}">${esc(nm(x.from))}</span> → <span class="route" style="color:${(TEAMS[x.to]||{}).c||"#efefef"}">${esc(nm(x.to))}</span>: ${esc(x.text)}</div></div>`).join("")||'<div class="empty">No messages yet</div>';
+ document.getElementById("upd").textContent="Last updated "+new Date().toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"})+" ET.";
+}
+load();setInterval(load,60000);
+</script></body></html>
