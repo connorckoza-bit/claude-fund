@@ -1,6 +1,14 @@
 {
- "t": "2026-12-19T18:22:00+00:00",
+ "t": "2026-12-19T19:21:56+00:00",
  "candidates": [
+  {
+   "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+   "price": 0.7115,
+   "move_2_6h": 0.35,
+   "fair": null,
+   "gap": null,
+   "held": false
+  },
   {
    "slug": "aec-wcbb-scup-camp-2026-12-19",
    "price": 0.84,
@@ -10,19 +18,11 @@
    "held": false
   },
   {
-   "slug": "aec-wcbb-niagra-mstm-2026-12-19",
-   "price": 0.235,
-   "move_2_6h": 0.05,
+   "slug": "aec-wcbb-verm-bostu-2026-12-19",
+   "price": 0.9,
+   "move_2_6h": 0.095,
    "fair": null,
    "gap": null,
-   "held": false
-  },
-  {
-   "slug": "aec-nba-orl-atl-2026-12-19",
-   "price": 0.385,
-   "move_2_6h": 0.02,
-   "fair": 0.378,
-   "gap": -0.007,
    "held": false
   },
   {
@@ -45,7 +45,7 @@
  "held": {
   "tec-nba-mvp-2027-05-17-w-vicwem": {
    "paid": 0.743,
-   "now": 0.695
+   "now": 0.705
   },
   "tec-nfl-nfcsouth-2027-01-10-w-car": {
    "paid": 0.9,
@@ -53,11 +53,7 @@
   },
   "aec-nba-por-cha-2026-12-19": {
    "paid": 0.645,
-   "now": 0.635
-  },
-  "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-   "paid": 0.625,
-   "now": 0.6255
+   "now": 0.595
   }
  }
 }
