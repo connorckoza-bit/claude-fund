@@ -8,7 +8,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.58,
+    "price": 0.59,
     "stake": 10.0,
     "shares": 17.2414
    }
@@ -108,15 +108,19 @@
    {
     "t": "2026-12-19T16:06:57+00:00",
     "value": 100.0
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 100.17
    }
   ],
   "trades": 1,
-  "value": 100.0,
+  "value": 100.17,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_momentum_max": {
@@ -128,7 +132,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.58,
+    "price": 0.59,
     "stake": 20.0,
     "shares": 34.4828
    }
@@ -228,22 +232,56 @@
    {
     "t": "2026-12-19T16:06:57+00:00",
     "value": 100.0
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 100.34
    }
   ],
   "trades": 1,
-  "value": 100.0,
+  "value": 100.34,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_momentum_fast": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 100.0,
-  "bets": {},
-  "log": [],
+  "cash": 76.0,
+  "bets": {
+   "aec-wcbb-pur-day-2026-12-19": {
+    "t": "2026-12-19T16:11:48+00:00",
+    "title": "Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
+    "side": "YES",
+    "entry": 0.66,
+    "price": 0.66,
+    "stake": 12.0,
+    "shares": 18.1818
+   },
+   "aec-wcbb-scup-camp-2026-12-19": {
+    "t": "2026-12-19T16:11:48+00:00",
+    "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
+    "side": "YES",
+    "entry": 0.6,
+    "price": 0.6,
+    "stake": 12.0,
+    "shares": 20.0
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 100.0,
+    "why": "BET $12.00 on YES at 66%: Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W) (moved +2% vs ~1-3h ago)"
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 100.0,
+    "why": "BET $12.00 on YES at 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (moved +5% vs ~1-3h ago)"
+   }
+  ],
   "history": [
    {
     "t": "2026-12-19T04:05:15+00:00",
@@ -334,12 +372,15 @@
     "value": 100.0
    }
   ],
-  "trades": 0,
+  "trades": 2,
   "value": 100.0,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": []
+  "holding_text": [
+   "YES @ 66%: Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
+   "YES @ 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+  ]
  },
  "pm_momentum_strict": {
   "started": "2026-12-19T04:05:15+00:00",
@@ -350,7 +391,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.58,
+    "price": 0.59,
     "stake": 15.0,
     "shares": 25.8621
    }
@@ -450,29 +491,60 @@
    {
     "t": "2026-12-19T16:06:57+00:00",
     "value": 100.0
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 100.26
    }
   ],
   "trades": 1,
-  "value": 100.0,
+  "value": 100.26,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_near_resolution": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 88.0,
+  "cash": 52.0,
   "bets": {
    "aqc-cfb-cfp-2026-12-19-qfq-tx": {
     "t": "2026-12-19T16:01:05+00:00",
     "title": "College Football Playoff Quarterfinal Qualifiers: Texas",
     "side": "YES",
     "entry": 0.896,
-    "price": 0.896,
+    "price": 0.8955,
     "stake": 12.0,
     "shares": 13.3929
+   },
+   "aec-wcbb-verm-bostu-2026-12-19": {
+    "t": "2026-12-19T16:11:48+00:00",
+    "title": "Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
+    "side": "YES",
+    "entry": 0.81,
+    "price": 0.81,
+    "stake": 12.0,
+    "shares": 14.8148
+   },
+   "aec-wcbb-uwg-wfla-2026-12-19": {
+    "t": "2026-12-19T16:11:48+00:00",
+    "title": "West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
+    "side": "YES",
+    "entry": 0.81,
+    "price": 0.81,
+    "stake": 12.0,
+    "shares": 14.8148
+   },
+   "aec-wcbb-coast-loulaf-2026-12-19": {
+    "t": "2026-12-19T16:11:48+00:00",
+    "title": "Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
+    "side": "YES",
+    "entry": 0.75,
+    "price": 0.75,
+    "stake": 12.0,
+    "shares": 16.0
    }
   },
   "log": [
@@ -480,6 +552,148 @@
     "t": "2026-12-19T16:01:05+00:00",
     "value": 100.0,
     "why": "BET $12.00 on YES at 90%: College Football Playoff Quarterfinal Qualifiers: Texas (moved +0% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 99.99,
+    "why": "BET $12.00 on YES at 81%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W) (moved +0% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 99.99,
+    "why": "BET $12.00 on YES at 81%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W) (moved +0% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 99.99,
+    "why": "BET $12.00 on YES at 75%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W) (moved +0% vs ~1-4h ago)"
+   }
+  ],
+  "history": [
+   {
+    "t": "2026-12-19T04:05:15+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T04:57:50+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T05:28:35+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T05:59:43+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T06:35:13+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T07:11:11+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T07:45:24+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T08:19:23+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T08:51:04+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T09:26:27+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T09:58:21+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T10:31:09+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T11:06:27+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T11:39:32+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T12:14:53+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T12:47:51+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T13:18:57+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T13:54:48+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T14:29:32+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T15:00:12+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T15:31:26+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T16:06:57+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 99.99
+   }
+  ],
+  "trades": 4,
+  "value": 99.99,
+  "ghost": true,
+  "venue": "Polymarket US",
+  "worst_drop": -0.0001,
+  "holding_text": [
+   "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas",
+   "YES @ 81%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
+   "YES @ 81%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
+   "YES @ 75%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)"
+  ]
+ },
+ "pm_fade_spike": {
+  "started": "2026-12-19T04:05:15+00:00",
+  "cash": 90.0,
+  "bets": {
+   "aec-wcbb-scup-camp-2026-12-19": {
+    "t": "2026-12-19T16:11:48+00:00",
+    "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
+    "side": "NO",
+    "entry": 0.42,
+    "price": 0.42,
+    "stake": 10.0,
+    "shares": 23.8095
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 100.0,
+    "why": "BET $10.00 on NO at 42%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (moved +5% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -578,110 +792,8 @@
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas"
+   "NO @ 42%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
- },
- "pm_fade_spike": {
-  "started": "2026-12-19T04:05:15+00:00",
-  "cash": 100.0,
-  "bets": {},
-  "log": [],
-  "history": [
-   {
-    "t": "2026-12-19T04:05:15+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T04:57:50+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T05:28:35+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T05:59:43+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T06:35:13+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T07:11:11+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T07:45:24+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T08:19:23+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T08:51:04+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T09:26:27+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T09:58:21+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T10:31:09+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T11:06:27+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T11:39:32+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T12:14:53+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T12:47:51+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T13:18:57+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T13:54:48+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T14:29:32+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T15:00:12+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T15:31:26+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T16:06:57+00:00",
-    "value": 100.0
-   }
-  ],
-  "trades": 0,
-  "value": 100.0,
-  "ghost": true,
-  "venue": "Polymarket US",
-  "worst_drop": 0.0,
-  "holding_text": []
  },
  "pm_us_game_momentum_3h": {
   "started": "2026-12-19T14:50:32+00:00",
@@ -692,7 +804,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.54,
-    "price": 0.57,
+    "price": 0.59,
     "stake": 10.0,
     "shares": 18.5185
    }
@@ -724,15 +836,19 @@
    {
     "t": "2026-12-19T15:54:06+00:00",
     "value": 100.56
+   },
+   {
+    "t": "2026-12-19T16:11:48+00:00",
+    "value": 100.93
    }
   ],
   "trades": 1,
-  "value": 100.56,
+  "value": 100.93,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0009,
   "holding_text": [
-   "YES @ 57%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  }
 }
