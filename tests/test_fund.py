@@ -1266,8 +1266,9 @@ def test_pm_live_backtest_v1_underdog_and_crash_bid(tmp_path, monkeypatch):
     buys = [o for o in c.orders_made if o["tif"].endswith("IMMEDIATE_OR_CANCEL")]
     rest = [o for o in c.orders_made if o["tif"].endswith("GOOD_TILL_CANCEL")]
     assert [o["marketSlug"] for o in buys] == ["aec-nba-dog-fav-2026-12-20"]          # game underdog, not the MVP future
+    assert buys[0]["quantity"] == 1                                                   # 2% of a $10 account = 1 share
     assert st["bets"]["aec-nba-dog-fav-2026-12-20"]["hold"] is True
-    assert [o["marketSlug"] for o in rest] == ["aec-nba-fav-dog-2026-12-20"] and rest[0]["price"]["value"] == "0.45"
+    assert [o["marketSlug"] for o in rest] == ["aec-nba-fav-dog-2026-12-20"] and rest[0]["price"]["value"] == "0.45" and rest[0]["quantity"] == 1
     assert "aec-nba-fav-dog-2026-12-20" in st["resting"]
 
 

@@ -105,6 +105,10 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 6:20 PM ET (Connor: exit rules per betting category; backtests/PM_EXITS.md): underdogs hold to the end
   everywhere except EPL (stop -15c); skip NHL, NFL and tennis underdogs (lost in the backtest). Crash bids: +20c take
   profit / -15c stop for all sports (beat holding on both halves); skip soccer, EPL and UFC.
+- Dec 19 6:40 PM ET ($100 compounding sim, backtests/PM_SIM.md): underdogs flat-bet +16%/bet, but at ~10% of the account
+  per bet (5 at once) they hit the 40% stop; at 2% per bet, 60 days ran $100 -> $127 (worst dip 36%). Live bets are now
+  2% of account value (min 1 share, max $3). Crash bids: 98 of 109 backtest fills reversed within 10 min with a 94%
+  win rate, almost certainly brief price glitches that can't really be traded; kept only as a tiny live test.
 ## Gaps and hires (Hiring)
 - Dec 19 3:48 PM ET (Hiring) Gap: sportsbook lines refreshed only every 30 min, so line chase saw book moves late. Filled: ESPN pulls every 15 min (free API, ~4 extra calls/hour) and line chase compares Polymarket over the matching 12-36 min window.
 - Dec 19 2:48 PM ET (Hiring) Gap: the ghost reset was overwritten once by a concurrent live run. Filled: the reset now lives inside pm_live (any ghost without start_value is re-seeded from the live account in the same run), so it cannot be undone. Teams briefed in "Real bot capabilities".

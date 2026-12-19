@@ -222,7 +222,17 @@ def _calm_ref(hist, now):
     return sorted(pts)[len(pts) // 2]
 
 
-def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp, log, live, open_cost, buying_power):
+BET_FRAC = 0.02   # Dec 19 6:40 PM ET: compounding sim of the backtest (Connor: "what would I have made"): underdogs win ~1 in 3,
+                  # so $3 bets (~10% of the account, up to 5 at once) hit the 40% stop within weeks even though the
+                  # average bet made +16%. At 2% of account value per bet the same 60 days ran $100 -> $127 (worst dip 36%).
+
+
+def _stake(eq, price):
+    """Dollars to bet: 2% of account value, at least one share, never above the $3 cap."""
+    return min(STAKE, max(price, BET_FRAC * (eq or 0)))
+
+
+def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp, log, live, open_cost, buying_power, eq=None):
     """Backtest rules 1 and 2 (see STRATEGY). Same $3 stake, CAP, MAX_BETS and one-outcome-per-event limits."""
     events = {b.get("title", "").split(":")[0].strip() for b in book.values() if ":" in b.get("title", "")}
     closed = {x.get("slug") for x in st.get("closed", [])}
@@ -248,7 +258,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
                 ask = round(fask + 0.01, 2)
             except Exception:
                 continue
-        qty = int(STAKE // ask)
+        qty = int(_stake(eq, ask) // ask)
         cost = qty * ask
         if qty < 1 or open_cost + cost > CAP or cost > buying_power:
             continue
@@ -303,7 +313,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
         bid = round(ref - CRASH_GAP, 2)
         if not (PMIN <= bid <= PMAX) or bid >= ask - 0.05:
             continue
-        qty = int(STAKE // bid)
+        qty = int(_stake(eq, bid) // bid)
         cost = qty * bid
         if qty < 1 or open_cost + reserved + cost > CAP or reserved + cost > buying_power:
             continue
@@ -534,7 +544,7 @@ def run(client, now=None, live=False):
         quotes_to_scan = quotes
     if STRATEGY == "backtest_v1":
         open_cost, buying_power = _underdogs_and_crash_bids(client, st, book, quotes_to_scan, prices, soon, now, stamp,
-                                                            log, live, open_cost, buying_power)
+                                                            log, live, open_cost, buying_power, eq)
     for slug, (mid, ask, title) in sorted(quotes_to_scan.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
