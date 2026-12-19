@@ -1,14 +1,18 @@
 {
  "teams": {
   "research": {
-   "project": "Review the last 24 hours of fake-bot wins and losses",
+   "project": "Track the new US-only ghosts and the US shadow",
    "reports": [
+    {
+     "t": "2026-12-19T04:09:23+00:00",
+     "text": "Ghosts restarted on Polymarket US at 11 PM ET with $100 each and no bets yet; the US shadow has no signals yet either. They need 12-24h of US price history, so the first real evidence arrives tomorrow. Yesterday's international results are archived and can't be copied by the real fund."
+    },
     {
      "t": "2026-12-19T03:50:00+00:00",
      "text": "Only 4 fake bets have settled so far (3 won, 1 lost), so most gains are open bets marked to current odds, not cashed. Objective pricer leads at $217, all from crypto price bets on international Polymarket, which US can't trade. Among the momentum bots, MAX ($111) and strict ($109) lead; fast ($96) and spike fader ($97) trail."
     }
    ],
-   "last_active": "2026-12-19T03:50:00+00:00"
+   "last_active": "2026-12-19T04:09:23+00:00"
   },
   "executive": {
    "project": "Point the live bot at the best momentum bot, within caps",
@@ -44,6 +48,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T04:09:23+00:00",
+   "from": "research",
+   "to": "executive",
+   "text": "No live rule changes until the US ghosts or the shadow have at least 8 settled bets. Keep mirroring pm_momentum for now."
+  },
   {
    "t": "2026-12-19T03:49:20+00:00",
    "from": "hiring",
