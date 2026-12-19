@@ -1,5 +1,5 @@
 {
- "t": "2026-12-19T10:43:56+00:00",
+ "t": "2026-12-19T11:20:04+00:00",
  "events_seen": 66,
  "odds_sample": "{\"provider\": {\"id\": \"100\", \"name\": \"DraftKings\", \"priority\": 1, \"logos\": [{\"href\": \"https://a.espncdn.com/i/betting/Draftkings_Light.svg\", \"rel\": [\"light\"]}, {\"href\": \"https://a.espncdn.com/i/betting/Draftkings_Dark.svg\", \"rel\": [\"dark\"]}], \"displayName\": \"DraftKings\"}, \"details\": \"POR -4.5\", \"overUnder\": 212.5, \"spread\": 4.5, \"awayTeamOdds\": {\"favorite\": true, \"underdog\": false, \"team\": {\"id\": \"22\", \"uid\": \"s:40~l:46~t:22\", \"abbreviation\": \"POR\", \"name\": \"Trail Blazers\", \"displayName\": \"Portland Trail Blazers\", \"logo\": \"https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png\"}, \"favoriteAtOpen\": true}, \"homeTeamOdds\": {\"favorite\": false, \"underdog\": true, \"team\": {\"id\": \"30\", \"uid\": \"s:40~l:46~t:30\", \"abbreviation\": \"CHA\", \"name\": \"Hornets\", \"displayName\": \"Charlotte Hornets\", \"logo\": \"https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png\"}, \"favoriteAtOpen\": false}, \"moneyline\": {\"displayName\": \"Moneyline\", \"shortDisplayName\": \"ML\", \"home\": {\"close\": {\"odds\": \"+150\", \"link\": {\"language\": \"en-US\", \"rel\": [\"home\", \"desktop\", \"bets\", \"draftkings\"], \"href\": \"https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35217236%3Foutcomes%3D0ML87739731_1\", \"text\": \"Home Bet\", \"shortText\": \"Home Bet\", \"isExternal\": true, \"isPremium\": false, \"tracking\": {\"campaign\": \"betting-integrations\", \"tags\": {\"league\": \"nba\", \"sport\": \"b",
  "games": [
@@ -71,8 +71,8 @@
    "home_abbr": "BUF",
    "away": "Chicago Bears",
    "away_abbr": "CHI",
-   "home_p": 0.6082,
-   "away_p": 0.3918,
+   "home_p": 0.6077,
+   "away_p": 0.3923,
    "book": "DraftKings"
   },
   {
@@ -83,8 +83,8 @@
    "home_abbr": "GB",
    "away": "Miami Dolphins",
    "away_abbr": "MIA",
-   "home_p": 0.872,
-   "away_p": 0.128,
+   "home_p": 0.8735,
+   "away_p": 0.1265,
    "book": "DraftKings"
   },
   {
@@ -131,8 +131,8 @@
    "home_abbr": "TB",
    "away": "New Orleans Saints",
    "away_abbr": "NO",
-   "home_p": 0.7214,
-   "away_p": 0.2786,
+   "home_p": 0.7222,
+   "away_p": 0.2778,
    "book": "DraftKings"
   },
   {
@@ -167,8 +167,8 @@
    "home_abbr": "HOU",
    "away": "Jacksonville Jaguars",
    "away_abbr": "JAX",
-   "home_p": 0.6468,
-   "away_p": 0.3532,
+   "home_p": 0.6456,
+   "away_p": 0.3544,
    "book": "DraftKings"
   },
   {
@@ -191,8 +191,8 @@
    "home_abbr": "LV",
    "away": "Denver Broncos",
    "away_abbr": "DEN",
-   "home_p": 0.2753,
-   "away_p": 0.7247,
+   "home_p": 0.2755,
+   "away_p": 0.7245,
    "book": "DraftKings"
   },
   {
@@ -215,8 +215,8 @@
    "home_abbr": "MIN",
    "away": "Detroit Lions",
    "away_abbr": "DET",
-   "home_p": 0.6464,
-   "away_p": 0.3536,
+   "home_p": 0.6468,
+   "away_p": 0.3532,
    "book": "DraftKings"
   },
   {
