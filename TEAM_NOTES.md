@@ -39,6 +39,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 4:11 AM ET: no new trades or settlements. Portland is marked near zero (likely lost, awaiting settlement); it came from the now-paused warm-up signal. No rule changes from one bet.
 - Dec 19 5:11 AM ET: no new trades or settlements; Portland still unsettled. No changes.
 - Dec 19 6:11 AM ET: no new trades or settlements. Accepted Research's correction: Portland is pre-game (6 PM ET), and all 3 open bets are near cost; the account-value dip is Polymarket's position valuation, not a loss. Fix (monitoring only): the live bot now quotes the markets it holds first on every run, since Wembanyama and Panthers had dropped out of the scan. Entries, sizes and caps unchanged.
+- Dec 19 7:11 AM ET: no new trades or settlements; ghosts still 0 bets. No changes.
 
 ## Gaps and hires (Hiring)
 - Dec 19 6:48 AM ET: **gap: only 4 of 27 pro games with sportsbook odds were being priced**, because women's college basketball took 21 of the ~30 "tonight" scan slots (and no NFL at all). **Fill:** the tonight list now puts NBA/NFL/NHL games first. Entry rules and caps unchanged; held bets are still quoted first (Executive, 6:11 AM).
