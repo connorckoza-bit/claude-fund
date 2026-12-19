@@ -17,7 +17,7 @@ from pathlib import Path
 # Dec 18 (Connor): $25.33 to play with; "be extremely careful, high degree of confidence".
 # So the live bar is stricter than the ghost: an 8+ point move, $20k+ liquidity, a tight 3-cent spread.
 # Dec 18 later (Connor): "use the full money". Cap = the full ~$35 balance; per-bet size and the bar stay strict.
-SOON = 30          # up to 30 of the 50 scanned markets come from events ending within 24h
+SOON = 45          # Dec 19 (Connor approved "cover more games"): up to 45 of the scanned markets are tonight's games
 # Executive, Dec 19: warm-up buys (session low/high, no 12-24h history) are paused. No ghost tests that signal, and
 # it produced the thin-print Wembanyama buy and the JEF win+tie hedge. Real bets resume on the history signal,
 # which the ghosts and the US shadow test, once 12h of history exists (the 5-minute loop builds it).
@@ -28,7 +28,7 @@ COPY_SLIP = 0.03   # copy a mirrored ghost's open pick only within 3 points of i
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.06, 0.30, 0.80, 10_000, 50, 0.03
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.06, 0.30, 0.80, 10_000, 60, 0.03
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 
@@ -270,8 +270,13 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
                                              "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"}) or {}).get("id")
             except Exception as e:
                 log(f"ORDER FAILED {title}: {e}"); continue
+        try:   # record the sportsbook view (NBA only for now) to test "only dogs the books also like" once 30+ bets settle
+            from .game_match import fair_yes, load as _lg, fresh as _fr
+            book_fair = fair_yes(slug, _lg() if _fr(now) else [])
+        except Exception:
+            book_fair = None
         book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid,
-                      "hold": not dog_exit, "rule": "underdog", "sport": sp, **dog_exit}
+                      "hold": not dog_exit, "rule": "underdog", "sport": sp, "book_fair": book_fair, **dog_exit}
         open_cost += cost; buying_power -= cost; dogs += 1; events.add(ev)
         log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value, {'stop at -15c' if dog_exit else 'hold to the end'})")
     # --- 2. crash bids (resting GTC bids) ---
@@ -361,7 +366,9 @@ def run(client, now=None, live=False):
         print(f"events scan failed (ignored): {str(e)[:120]}")
     # Hiring, Dec 19 6:48 AM: women's college basketball filled 21 of the ~30 "tonight" slots, crowding out NBA/NFL/NHL,
     # the only games with sportsbook odds to compare against. Put pro-league games first (stable sort).
-    pro = lambda m: 0 if (m.get("slug") or "").split("-")[1:2] in (["nba"], ["nfl"], ["nhl"]) else 1
+    # Dec 19 6:55 PM ET: put the games the underdog rule bets on first (NBA, college, soccer); NHL/NFL/tennis underdogs
+    # lost in the backtest, so their games go last.
+    pro = lambda m: 1 if sport_of(m.get("slug") or "") in ("nhl", "nfl", "tennis") else 0
     markets.sort(key=pro)
     markets = markets[:SOON]
     soon = {m["slug"] for m in markets}

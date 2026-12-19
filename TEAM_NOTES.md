@@ -109,6 +109,11 @@ Newest entries go at the top of each section. Fake money first, and real money o
   per bet (5 at once) they hit the 40% stop; at 2% per bet, 60 days ran $100 -> $127 (worst dip 36%). Live bets are now
   2% of account value (min 1 share, max $3). Crash bids: 98 of 109 backtest fills reversed within 10 min with a 94%
   win rate, almost certainly brief price glitches that can't really be traded; kept only as a tiny live test.
+- Dec 19 7:00 PM ET (Connor approved 4 profit ideas): (1) maker bids for underdogs NOT adopted: a bid at the best bid
+  filled only 9% and lost (adverse selection); 1c above filled 30% at +18%, but with a buy-at-tip-off fallback it's
+  +16.4% vs +16.2% taking now, which is noise (backtests/PM_MAKER.md). (2) API fee rebate confirmed: 8 rebate credits are
+  in the account. (3) Sportsbook filter can't be backtested (no historical odds); underdog bets now record book_fair, so
+  test it after 30+ settle. (4) More coverage: tonight's-games slots 30 -> 45 (scan 60) and the underdog sports go first.
 ## Gaps and hires (Hiring)
 - Dec 19 3:48 PM ET (Hiring) Gap: sportsbook lines refreshed only every 30 min, so line chase saw book moves late. Filled: ESPN pulls every 15 min (free API, ~4 extra calls/hour) and line chase compares Polymarket over the matching 12-36 min window.
 - Dec 19 2:48 PM ET (Hiring) Gap: the ghost reset was overwritten once by a concurrent live run. Filled: the reset now lives inside pm_live (any ghost without start_value is re-seeded from the live account in the same run), so it cannot be undone. Teams briefed in "Real bot capabilities".

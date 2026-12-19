@@ -907,21 +907,20 @@ def test_pm_live_quotes_held_bets_first(tmp_path, monkeypatch):
     assert order and order[0] == "held-future"
 
 
-def test_pm_live_soon_list_puts_pro_games_first(tmp_path, monkeypatch):
+def test_pm_live_soon_list_puts_underdog_sports_first(tmp_path, monkeypatch):
     from datetime import datetime, timezone
     from fund import pm_live as L
     monkeypatch.setattr(L, "DIR", tmp_path)
-    college = [f"aec-wcbb-t{i}-u{i}-2026-12-19" for i in range(L.SOON + 5)]
-    quotes = {s: (0.40, 0.42) for s in college + ["aec-nba-por-cha-2026-12-19"]}
-    c = _FakePMUS(quotes)
-    evs = [{"title": s, "markets": [{"slug": s, "title": s}]} for s in college + ["aec-nba-por-cha-2026-12-19"]]
-    c.events.list = lambda params: {"events": evs}
-    c.markets.list = lambda params: {"markets": []}                 # only the "tonight" list matters here
+    nhl = [f"aec-nhl-t{i}-u{i}-2026-12-19" for i in range(L.SOON + 5)]
+    games = nhl + ["aec-nba-por-cha-2026-12-19", "aec-wcbb-a-b-2026-12-19"]
+    c = _FakePMUS({s: (0.40, 0.42) for s in games})
+    c.events.list = lambda params: {"events": [{"title": s, "markets": [{"slug": s, "title": s}]} for s in games]}
+    c.markets.list = lambda params: {"markets": []}
     seen = []
     real = c.markets.bbo
     c.markets.bbo = lambda slug: seen.append(slug) or real(slug)
     L.run(c, now=datetime(2026, 12, 19, 12, tzinfo=timezone.utc), live=False)
-    assert "aec-nba-por-cha-2026-12-19" in seen
+    assert "aec-nba-por-cha-2026-12-19" in seen and "aec-wcbb-a-b-2026-12-19" in seen      # NHL fills the overflow instead
 
 
 def test_us_ghost_short_window_momentum():
