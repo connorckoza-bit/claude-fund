@@ -127,6 +127,23 @@ def run(client, now=None, live=False):
         (DIR / "state.json").write_text(json.dumps(st, indent=1)); return st
 
     book = st["bets"] if live else {}          # dry runs never touch the real book
+    # One-time ~$1 test bet Connor asked for (Dec 19) so he can see a real fill: the strongest liquid favorite
+    # (YES ask 85-95 cents, tight spread). Runs once, ever; it counts toward the caps like any other bet.
+    if live and not st.get("test_bet_done"):
+        favs = sorted(((a, sl, t) for sl, (m_, a, t) in quotes.items() if 0.85 <= a <= 0.95 and sl not in book), reverse=True)
+        for ask_, slug_, title_ in favs[:3]:
+            qty_ = max(1, int(1.0 // ask_))
+            try:
+                res_ = client.orders.create({"marketSlug": slug_, "intent": "ORDER_INTENT_BUY_LONG", "type": "ORDER_TYPE_LIMIT",
+                                             "price": {"value": f"{ask_:.2f}", "currency": "USD"}, "quantity": qty_,
+                                             "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"})
+            except Exception as e:
+                log(f"TEST BET FAILED {title_}: {e}"); continue
+            book[slug_] = {"t": stamp, "title": title_, "qty": qty_, "price": ask_, "cost": round(qty_ * ask_, 2),
+                           "order": (res_ or {}).get("id"), "test": True}
+            log(f"BUY (test bet) {qty_} YES @ {ask_:.2f} (${qty_ * ask_:.2f}): {title_}; order {(res_ or {}).get('id')}")
+            st["test_bet_done"] = stamp
+            break
     open_cost = sum(b["cost"] for b in book.values())
     for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= MAX_BETS or slug in book or not (PMIN <= ask <= PMAX):
