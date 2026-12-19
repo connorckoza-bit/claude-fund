@@ -447,9 +447,25 @@
  },
  "pm_near_resolution": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 100.0,
-  "bets": {},
-  "log": [],
+  "cash": 88.0,
+  "bets": {
+   "aqc-cfb-cfp-2026-12-19-qfq-tx": {
+    "t": "2026-12-19T16:01:05+00:00",
+    "title": "College Football Playoff Quarterfinal Qualifiers: Texas",
+    "side": "YES",
+    "entry": 0.896,
+    "price": 0.896,
+    "stake": 12.0,
+    "shares": 13.3929
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-19T16:01:05+00:00",
+    "value": 100.0,
+    "why": "BET $12.00 on YES at 90%: College Football Playoff Quarterfinal Qualifiers: Texas (moved +0% vs ~1-4h ago)"
+   }
+  ],
   "history": [
    {
     "t": "2026-12-19T04:05:15+00:00",
@@ -536,12 +552,14 @@
     "value": 100.0
    }
   ],
-  "trades": 0,
+  "trades": 1,
   "value": 100.0,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": []
+  "holding_text": [
+   "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas"
+  ]
  },
  "pm_fade_spike": {
   "started": "2026-12-19T04:05:15+00:00",
