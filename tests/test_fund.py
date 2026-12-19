@@ -1103,3 +1103,16 @@ def test_us_ghosts_charge_fees():
     assert 0.01 <= U.FEE <= 0.03
     src = open(U.__file__).read()
     assert "(1 - FEE) / price" in src and "* (1 - FEE), 2)" in src
+
+
+def test_pm_live_no_stop_loss_on_thin_bid(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    (tmp_path / "state.json").write_text(json.dumps({"bets": {
+        "iowa": {"title": "Iowa", "qty": 4, "price": 0.63, "cost": 2.5}}, "halted": None, "baseline": 30.0, "log": []}))
+    c = _FakePMUS({"iowa": (0.40, 0.90)}, balance=30.0)                 # thin book: bid 0.40, ask 0.90
+    c.portfolio.positions = lambda *a: {"positions": {"iowa": {"netPosition": "4", "cost": {"value": "2.50"}}}}
+    L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
+    assert not any(o["intent"] == "ORDER_INTENT_SELL_LONG" for o in c.orders_made)

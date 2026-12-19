@@ -69,6 +69,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 12:40 PM ET (Connor: "mirroring the best momentum bots picks") Real bot now also buys the exact markets the mirrored ghost holds (YES side), if the ask is within 3 points of the ghost's entry. Same caps. Also: first take-profit sell (USC Upstate 5 @ 0.86) did not fill at the exact bid; sells now go 1 cent under the bid.
 - Dec 19 1:00 PM ET (Executive, from Research) Real trades: USC Upstate SOLD at take profit 5 @ 0.83 ($4.15, +$1.17) after Hiring's wide-spread exit fix. Iowa CFP buy (logged 12:41) never filled; record corrected. Live bot now logs "BUY NOT FILLED" instead of a fake settlement. Account $30.52.
 - Dec 19 1:11 PM ET (Executive) No new real trades since the 12:55 USC take-profit. $30.52, 3 open bets (Portland tips 6 PM ET). Copying pm_momentum_max ($110.86). Research's fill-check recommendation already shipped. No promotion: ghost leads rest on one shared market (USC).
+- Dec 19 2:00 PM ET Real: Iowa CFP stopped out 4 @ 0.40 ($1.61, -$0.89) on a thin bid while the market was ~0.65. Fix shipped: stop-loss only on tight-spread quotes. Account $29.32.
 
 ## Gaps and hires (Hiring)
 - Dec 19 1:48 PM ET (Hiring) Gap: ghosts traded fee-free while the real account pays ~2-3% per trade (Auditor), so ghost P&L and the top-3 copy ranking were flattering, worst for fast traders. Filled: US ghosts now pay 2% on each buy and early sale (FEE in us_ghosts.py). Settlement payouts stay fee-free. Applies to new trades only.

@@ -271,6 +271,10 @@ def run(client, now=None, live=False):
             bid = round(2 * mid - ask, 4)
             paid = b["cost"] / b["qty"]
             why = "take profit" if (bid >= paid + TAKE_PROFIT or bid >= 0.95) else ("stop loss" if bid <= paid - STOP_LOSS else None)
+            # Dec 19 2:00 PM ET: Iowa was stopped out at a thin 0.40 bid while the market traded ~0.65 (wide spread).
+            # A wide-spread quote may only trigger a take-profit (selling into a high bid); stops need a tight market.
+            if why == "stop loss" and slug not in quotes:
+                why = None
             if not why or bid <= 0.01:
                 continue
             order = {"marketSlug": slug, "intent": "ORDER_INTENT_SELL_LONG", "type": "ORDER_TYPE_LIMIT",
