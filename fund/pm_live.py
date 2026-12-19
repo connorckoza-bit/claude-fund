@@ -142,7 +142,7 @@ def run(client, now=None, live=False):
     # events first (ending within 24h: games, nightly markets), then fill the rest with the busiest futures.
     markets, seen = [], set()
     try:
-        evs = client.events.list({"active": True, "closed": False, "ended": False, "limit": 40,
+        evs = client.events.list({"active": True, "closed": False, "ended": False, "limit": 100,   # Hiring: 40 was mostly college games
                                   "endDateMin": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
                                   "endDateMax": (now + timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")}).get("events", [])
         for ev in evs:

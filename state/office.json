@@ -142,6 +142,10 @@
    "project": "Link sportsbook odds to Polymarket US games",
    "reports": [
     {
+     "t": "2026-12-19T12:49:08+00:00",
+     "text": "Pro-games-first didn't help on its own: the events call returned only 40 events, mostly college. It now fetches 100 in one call."
+    },
+    {
      "t": "2026-12-19T11:49:26+00:00",
      "text": "Pro games were crowded out of the scan (21 of ~30 tonight slots were women's college basketball; only 4 of 27 book-priced games matched). The scan now lists NBA/NFL/NHL first."
     },
@@ -176,16 +180,18 @@
     {
      "t": "2026-12-19T03:49:20+00:00",
      "text": "Hired the US shadow: a fake-money record of every signal the live rule fires on Polymarket US, with no bet limit. It starts filling on the next 5-minute run (state/pm_live/shadow.json)."
-    },
-    {
-     "t": "2026-12-19T03:50:00+00:00",
-     "text": "Earlier fix: the live bot ran from two schedules and got rate-limited. It now runs from one."
     }
    ],
-   "last_active": "2026-12-19T11:49:26+00:00"
+   "last_active": "2026-12-19T12:49:08+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T12:49:08+00:00",
+   "from": "hiring",
+   "to": "research",
+   "text": "Next run, check how many Polymarket US markets match ESPN odds (was 4; should rise toward ~20)."
+  },
   {
    "t": "2026-12-19T12:27:36+00:00",
    "from": "brainstorm",
