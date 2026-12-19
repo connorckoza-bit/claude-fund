@@ -115,11 +115,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T18:50:45+00:00",
+  "t": "2026-12-19T18:57:41+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 129,
-  "quoted_now": 31,
+  "quoted_now": 21,
   "open_bets": 3,
   "open_cost": 12.9,
   "cap": 36.0,
@@ -448,15 +448,14 @@
    "openOrders": 0,
    "unsettledFunds": 0,
    "marginRequirement": 0,
-   "balanceReservation": 1.88,
+   "balanceReservation": 0.984,
    "depositReservation": 0,
-   "bonusReservation": 1.88,
-   "displayedBonus": 1.88,
+   "bonusReservation": 0.984,
+   "displayedBonus": 0.984,
    "displayedAvailableSoon": 0,
-   "displayedCash": 15.18,
-   "availableToWithdraw": 15.18,
-   "bonusHold": 1.88,
-   "bonusPositions": null
+   "displayedCash": 16.076,
+   "availableToWithdraw": 16.07,
+   "bonusHold": 0.984
   },
   "positions": {
    "aec-nba-por-cha-2026-12-19": {
@@ -509,6 +508,605 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE1YHV90N72X",
+     "aggressorExecution": {
+      "id": "EE1YHV90N72Y",
+      "order": {
+       "id": "EE1YHV8G16TE",
+       "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.39",
+        "currency": "USD"
+       },
+       "quantity": 4,
+       "cumQuantity": 4,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+        "title": "College Football Playoff Quarterfinal Qualifiers",
+        "outcome": "Yes",
+        "eventSlug": "cfb-cfp-2026-12-19-qfq",
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         }
+        },
+        "eventId": "308562"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0700",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4020",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T18:53:09.925171921Z",
+       "createTime": "2026-12-19T18:53:09.923345753Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T18:53:09.925171921Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "4.0000",
+      "lastPx": {
+       "value": "0.4020",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T18:53:09.925171921Z",
+      "legPrices": [],
+      "tradeId": "EE1YHV90N72X",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0700",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4020",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-19T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE1YHV90Q72V",
+      "order": {
+       "id": "EE1TQ0JG16TC",
+       "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.402",
+        "currency": "USD"
+       },
+       "quantity": 15000,
+       "cumQuantity": 4,
+       "leavesQuantity": 14996,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+        "title": "College Football Playoff Quarterfinal Qualifiers",
+        "outcome": "Yes",
+        "eventSlug": "cfb-cfp-2026-12-19-qfq",
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         }
+        },
+        "eventId": "308562"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4020",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T18:50:27.987768360Z",
+       "createTime": "2026-12-19T18:44:46.795552463Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T18:53:09.925171921Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "4.0000",
+      "lastPx": {
+       "value": "0.4020",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T18:53:09.925171921Z",
+      "legPrices": [],
+      "tradeId": "EE1YHV90N72X",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4020",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-19T00:00:00Z"
+     },
+     "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-19T18:53:09.925171921Z",
+     "updateTime": "2026-12-19T18:53:09.925171921Z",
+     "price": {
+      "value": "0.4020",
+      "currency": "USD"
+     },
+     "qty": "4",
+     "cost": {
+      "value": "1.538",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE1YHV8G16TE",
+      "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.39",
+       "currency": "USD"
+      },
+      "quantity": 4,
+      "cumQuantity": 4,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+       "title": "College Football Playoff Quarterfinal Qualifiers",
+       "outcome": "Yes",
+       "eventSlug": "cfb-cfp-2026-12-19-qfq",
+       "teamId": 1122,
+       "team": {
+        "id": 1122,
+        "name": "Iowa",
+        "abbreviation": "iowa",
+        "league": "cfb",
+        "record": "10-2",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+        "alias": "Hawkeyes",
+        "safeName": "Iowa",
+        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+        "colorPrimary": "#FFCD00",
+        "providerId": 91,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+        "displayAbbreviation": "IOWA",
+        "ranking": "11",
+        "conference": "Big Ten",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "91"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "9F321A1DA403"
+         }
+        ],
+        "color": {
+         "light": "#FFCD00",
+         "dark": "#FFCD00"
+        }
+       },
+       "eventId": "308562"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0700",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4020",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T18:53:09.925171921Z",
+      "createTime": "2026-12-19T18:53:09.923345753Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T18:53:09.925171921Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE1TQ0JG16TC",
+      "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.402",
+       "currency": "USD"
+      },
+      "quantity": 15000,
+      "cumQuantity": 4,
+      "leavesQuantity": 14996,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+       "title": "College Football Playoff Quarterfinal Qualifiers",
+       "outcome": "Yes",
+       "eventSlug": "cfb-cfp-2026-12-19-qfq",
+       "teamId": 1122,
+       "team": {
+        "id": 1122,
+        "name": "Iowa",
+        "abbreviation": "iowa",
+        "league": "cfb",
+        "record": "10-2",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+        "alias": "Hawkeyes",
+        "safeName": "Iowa",
+        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+        "colorPrimary": "#FFCD00",
+        "providerId": 91,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+        "displayAbbreviation": "IOWA",
+        "ranking": "11",
+        "conference": "Big Ten",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "91"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "9F321A1DA403"
+         }
+        ],
+        "color": {
+         "light": "#FFCD00",
+         "dark": "#FFCD00"
+        }
+       },
+       "eventId": "308562"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4020",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T18:50:27.987768360Z",
+      "createTime": "2026-12-19T18:44:46.795552463Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T18:53:09.925171921Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-19T00:00:00Z",
+     "updateTradeDate": "2026-12-19T00:00:00Z",
+     "tradeLinkId": "EE1YHVJ01703",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "2.57",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.63",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "-1.04",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.63",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "2.57",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "-1.04",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "2886867",
+      "question": "College Football Playoff Quarterfinal Qualifiers",
+      "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+      "endDate": "2027-01-03T04:00:00Z",
+      "category": "sports",
+      "startDate": "2026-11-24T15:41:56Z",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO",
+      "description": "This market will settle to Yes if Iowa advances to the quarterfinals of the 2026-27 College Football Playoff, including by receiving a first-round bye. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "futures",
+      "closed": false,
+      "createdAt": "2026-11-24T15:41:56Z",
+      "updatedAt": "2026-12-19T11:53:52Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.001,
+      "gameStartTime": "2026-11-21T00:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "futures",
+      "marketSides": [
+       {
+        "id": "5773092",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "createdAt": "2026-11-24T15:41:56Z",
+        "updatedAt": "2026-11-24T15:41:56Z",
+        "description": "Yes",
+        "marketId": 2886867,
+        "long": true,
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "5773093",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "createdAt": "2026-11-24T15:41:56Z",
+        "updatedAt": "2026-11-24T15:41:56Z",
+        "description": "No",
+        "marketId": 2886867,
+        "long": false,
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Yes\",\"No\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
+      "hidden": false,
+      "tags": [],
+      "title": "Iowa",
+      "subtitle": "10-2",
+      "color": "#FFCD00",
+      "feeCoefficient": 0.11,
+      "titleShort": "Iowa",
+      "ep3SyncedAt": "2026-12-12T06:31:27Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": false,
+      "politics": null,
+      "eventSubcategory": "FOOTBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "4.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -1520,7 +2118,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
-        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -1565,7 +2162,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
-        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -1605,9 +2201,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -2037,7 +2633,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
-        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -2082,7 +2677,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
-        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -2122,9 +2716,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -9311,7 +9905,7 @@
       "value": "10",
       "currency": "USD"
      },
-     "updateTime": "2026-12-19T07:49:49.798432282Z",
+     "updateTime": "2026-12-19T18:53:11.312760544Z",
      "paymentMethod": null,
      "createTime": "2026-12-18T22:06:20.866125994Z",
      "transactions": [
@@ -9322,7 +9916,7 @@
         "value": "10",
         "currency": "USD"
        },
-       "updateTime": "2026-12-19T07:49:49.798432282Z",
+       "updateTime": "2026-12-19T18:53:11.312760544Z",
        "paymentMethod": null,
        "createTime": "2026-12-18T22:06:20.866125994Z",
        "externalId": "",
@@ -12250,19 +12844,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12827,19 +13408,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15065,600 +15633,6 @@
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "3.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "9BAQHT0000AE",
-     "aggressorExecution": {
-      "id": "9BAQHT0040AE",
-      "order": {
-       "id": "9B14QBW000AK",
-       "marketSlug": "aec-mlb-laa-cin-2026-04-10",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.78",
-        "currency": "USD"
-       },
-       "quantity": 5,
-       "cumQuantity": 2,
-       "leavesQuantity": 3,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_SELL_SHORT",
-       "marketMetadata": {
-        "slug": "aec-mlb-laa-cin-2026-04-10",
-        "icon": "",
-        "title": "Los Angeles Angels vs. Cincinnati Reds 2026-04-10",
-        "outcome": "Cincinnati Reds",
-        "eventSlug": "mlb-laa-cin-2026-04-10",
-        "teamId": 3006,
-        "team": {
-         "id": 3006,
-         "name": "Cincinnati Reds",
-         "abbreviation": "cin",
-         "league": "mlb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "alias": "Cincinnati Reds",
-         "safeName": "Reds",
-         "homeIcon": "",
-         "awayIcon": "",
-         "colorPrimary": "#C6011F",
-         "providerId": 2,
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "displayAbbreviation": "CIN",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "c874a065-c115-4e7d-b0f0-235584fb0e6f"
-          },
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "2"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "F30D0B9894E1"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-         "color": {
-          "light": "#C6011F",
-          "dark": "#C6011F"
-         }
-        },
-        "eventId": "8432"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0200",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.7800",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-11T00:08:01.693542744Z",
-       "createTime": "2026-04-11T00:08:01.686614653Z",
-       "outcomeSide": "OUTCOME_SIDE_NO",
-       "action": "ORDER_ACTION_SELL",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-       "lastTransactTime": "2026-04-11T00:08:01.693542744Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "2.0000",
-      "lastPx": {
-       "value": "0.7800",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-11T00:08:01.693542744Z",
-      "legPrices": [],
-      "tradeId": "9BAQHT0000AE",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0200",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.7800",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-11T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "9BAQHT1000AE",
-      "order": {
-       "id": "9B14SBD020A9",
-       "marketSlug": "aec-mlb-laa-cin-2026-04-10",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.78",
-        "currency": "USD"
-       },
-       "quantity": 100,
-       "cumQuantity": 100,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_SHORT",
-       "marketMetadata": {
-        "slug": "aec-mlb-laa-cin-2026-04-10",
-        "icon": "",
-        "title": "Los Angeles Angels vs. Cincinnati Reds 2026-04-10",
-        "outcome": "Cincinnati Reds",
-        "eventSlug": "mlb-laa-cin-2026-04-10",
-        "teamId": 3006,
-        "team": {
-         "id": 3006,
-         "name": "Cincinnati Reds",
-         "abbreviation": "cin",
-         "league": "mlb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "alias": "Cincinnati Reds",
-         "safeName": "Reds",
-         "homeIcon": "",
-         "awayIcon": "",
-         "colorPrimary": "#C6011F",
-         "providerId": 2,
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "displayAbbreviation": "CIN",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "c874a065-c115-4e7d-b0f0-235584fb0e6f"
-          },
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "2"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "F30D0B9894E1"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-         "color": {
-          "light": "#C6011F",
-          "dark": "#C6011F"
-         }
-        },
-        "eventId": "8432"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.8400",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.7800",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-11T00:07:40.436457830Z",
-       "createTime": "2026-04-11T00:07:40.421953938Z",
-       "outcomeSide": "OUTCOME_SIDE_NO",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-       "lastTransactTime": "2026-04-11T00:08:01.693542744Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "2.0000",
-      "lastPx": {
-       "value": "0.7800",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-11T00:08:01.693542744Z",
-      "legPrices": [],
-      "tradeId": "9BAQHT0000AE",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.2200",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-11T00:00:00Z"
-     },
-     "marketSlug": "aec-mlb-laa-cin-2026-04-10",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-04-11T00:08:01.693542744Z",
-     "updateTime": "2026-04-11T00:08:01.693542744Z",
-     "price": {
-      "value": "0.7800",
-      "currency": "USD"
-     },
-     "qty": "2",
-     "cost": {
-      "value": "0.42",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "9B14QBW000AK",
-      "marketSlug": "aec-mlb-laa-cin-2026-04-10",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.78",
-       "currency": "USD"
-      },
-      "quantity": 5,
-      "cumQuantity": 2,
-      "leavesQuantity": 3,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_SELL_SHORT",
-      "marketMetadata": {
-       "slug": "aec-mlb-laa-cin-2026-04-10",
-       "icon": "",
-       "title": "Los Angeles Angels vs. Cincinnati Reds 2026-04-10",
-       "outcome": "Cincinnati Reds",
-       "eventSlug": "mlb-laa-cin-2026-04-10",
-       "teamId": 3006,
-       "team": {
-        "id": 3006,
-        "name": "Cincinnati Reds",
-        "abbreviation": "cin",
-        "league": "mlb",
-        "record": "",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-        "alias": "Cincinnati Reds",
-        "safeName": "Reds",
-        "homeIcon": "",
-        "awayIcon": "",
-        "colorPrimary": "#C6011F",
-        "providerId": 2,
-        "ordering": "away",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-        "displayAbbreviation": "CIN",
-        "conference": "",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "c874a065-c115-4e7d-b0f0-235584fb0e6f"
-         },
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "2"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "F30D0B9894E1"
-         }
-        ],
-        "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-        "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-        "color": {
-         "light": "#C6011F",
-         "dark": "#C6011F"
-        }
-       },
-       "eventId": "8432"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0200",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.7800",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-11T00:08:01.693542744Z",
-      "createTime": "2026-04-11T00:08:01.686614653Z",
-      "outcomeSide": "OUTCOME_SIDE_NO",
-      "action": "ORDER_ACTION_SELL",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-      "lastTransactTime": "2026-04-11T00:08:01.693542744Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "9B14SBD020A9",
-      "marketSlug": "aec-mlb-laa-cin-2026-04-10",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.78",
-       "currency": "USD"
-      },
-      "quantity": 100,
-      "cumQuantity": 100,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_SHORT",
-      "marketMetadata": {
-       "slug": "aec-mlb-laa-cin-2026-04-10",
-       "icon": "",
-       "title": "Los Angeles Angels vs. Cincinnati Reds 2026-04-10",
-       "outcome": "Cincinnati Reds",
-       "eventSlug": "mlb-laa-cin-2026-04-10",
-       "teamId": 3006,
-       "team": {
-        "id": 3006,
-        "name": "Cincinnati Reds",
-        "abbreviation": "cin",
-        "league": "mlb",
-        "record": "",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-        "alias": "Cincinnati Reds",
-        "safeName": "Reds",
-        "homeIcon": "",
-        "awayIcon": "",
-        "colorPrimary": "#C6011F",
-        "providerId": 2,
-        "ordering": "away",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-        "displayAbbreviation": "CIN",
-        "conference": "",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "c874a065-c115-4e7d-b0f0-235584fb0e6f"
-         },
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "2"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "F30D0B9894E1"
-         }
-        ],
-        "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-        "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-        "color": {
-         "light": "#C6011F",
-         "dark": "#C6011F"
-        }
-       },
-       "eventId": "8432"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.8400",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.7800",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-11T00:07:40.436457830Z",
-      "createTime": "2026-04-11T00:07:40.421953938Z",
-      "outcomeSide": "OUTCOME_SIDE_NO",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-      "lastTransactTime": "2026-04-11T00:08:01.693542744Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-04-11T00:00:00Z",
-     "updateTradeDate": "2026-04-11T00:00:00Z",
-     "tradeLinkId": "982S0SFG0032",
-     "isAggressor": true,
-     "costBasis": {
-      "value": "1.28",
-      "currency": "USD"
-     },
-     "originalPrice": {
-      "value": "0.63",
-      "currency": "USD"
-     },
-     "realizedPnl": {
-      "value": "-0.86",
-      "currency": "USD"
-     },
-     "effectiveOriginalPrice": {
-      "value": "0.63",
-      "currency": "USD"
-     },
-     "effectiveCostBasis": {
-      "value": "1.28",
-      "currency": "USD"
-     },
-     "effectiveRealizedPnl": {
-      "value": "-0.86",
-      "currency": "USD"
-     },
-     "market": {
-      "id": "11617",
-      "question": "Los Angeles Angels vs. Cincinnati Reds",
-      "slug": "aec-mlb-laa-cin-2026-04-10",
-      "endDate": "2026-04-25T02:45:00Z",
-      "category": "sports",
-      "startDate": "2026-04-08T22:45:01Z",
-      "description": "Who will win the upcoming baseball event, scheduled for April 10 at 6:45PM ET, Los Angeles Angels or Cincinnati Reds?\nIn the case of a tie or draw, the instrument will settle at $0.50 per instrument. If the event is postponed, delayed, or rescheduled, the settlement date will be amended to the rescheduled date.\nIf the rescheduled date is not within two weeks of the originally scheduled date, the instrument will settle at last-traded prices.\nIf the event is rescheduled to an earlier date than originally scheduled, the settlement date will be the rescheduled date.\nIf the event is canceled, the instrument will settle at last-traded prices.\nIf the event concludes early, or is shortened or truncated, the outcome shall be the declared official result.\nIf a participant retires after the event has commenced, the outcome shall be the declared official result.\nIn the case of a withdrawal, walkover, forfeit, no-contest, or the removal of a participant before the event commences, the instrument will settle at last-traded prices.",
-      "active": false,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-04-08T22:52:58Z",
-      "updatedAt": "2026-09-25T18:37:10Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-04-10T22:45:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "moneyline",
-      "marketSides": [
-       {
-        "id": "23233",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-mlb-laa-cin-2026-04-10",
-        "createdAt": "2026-04-08T22:52:58Z",
-        "updatedAt": "2026-04-08T22:52:58Z",
-        "description": "Los Angeles Angels",
-        "marketId": 11617,
-        "long": true,
-        "teamId": 3013,
-        "team": {
-         "id": 3013,
-         "name": "Los Angeles Angels",
-         "abbreviation": "laa",
-         "league": "mlb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/los-angeles-angels-light-b1c4a5ea3d.png",
-         "alias": "Los Angeles Angels",
-         "safeName": "Angels",
-         "homeIcon": "",
-         "awayIcon": "",
-         "colorPrimary": "#BA0021",
-         "providerId": 21,
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/los-angeles-angels-light-b1c4a5ea3d.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/los-angeles-angels-light-b1c4a5ea3d.png",
-         "displayAbbreviation": "LAA",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "4f735188-37c8-473d-ae32-1f7e34ccf892"
-          },
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "21"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7BB3C6DB321C"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/los-angeles-angels-dark-3c85a2f926.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/los-angeles-angels-dark-3c85a2f926.png",
-         "color": {
-          "light": "#BA0021",
-          "dark": "#BA0021"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "23234",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-mlb-laa-cin-2026-04-10",
-        "createdAt": "2026-04-08T22:52:58Z",
-        "updatedAt": "2026-04-08T22:52:58Z",
-        "description": "Cincinnati Reds",
-        "marketId": 11617,
-        "long": false,
-        "teamId": 3006,
-        "team": {
-         "id": 3006,
-         "name": "Cincinnati Reds",
-         "abbreviation": "cin",
-         "league": "mlb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "alias": "Cincinnati Reds",
-         "safeName": "Reds",
-         "homeIcon": "",
-         "awayIcon": "",
-         "colorPrimary": "#C6011F",
-         "providerId": 2,
-         "ordering": "home",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-light-1557ae4033.png",
-         "displayAbbreviation": "CIN",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "c874a065-c115-4e7d-b0f0-235584fb0e6f"
-          },
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "2"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "F30D0B9894E1"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cincinnati-dark-0b0cef8c63.png",
-         "color": {
-          "light": "#C6011F",
-          "dark": "#C6011F"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Cincinnati Reds\",\"Los Angeles Angels\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "TERMINATED",
-      "status": "MARKET_STATUS_CLOSED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-09-25T18:37:10Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": true,
-      "politics": null,
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "2.0000",
      "comboLegDetails": []
     }
    }
