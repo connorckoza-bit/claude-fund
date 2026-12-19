@@ -8,7 +8,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.59,
+    "price": 0.595,
     "stake": 10.0,
     "shares": 17.2414
    }
@@ -112,15 +112,19 @@
    {
     "t": "2026-12-19T16:11:48+00:00",
     "value": 100.17
+   },
+   {
+    "t": "2026-12-19T16:24:41+00:00",
+    "value": 100.26
    }
   ],
   "trades": 1,
-  "value": 100.17,
+  "value": 100.26,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_momentum_max": {
@@ -132,7 +136,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.59,
+    "price": 0.595,
     "stake": 20.0,
     "shares": 34.4828
    }
@@ -236,15 +240,19 @@
    {
     "t": "2026-12-19T16:11:48+00:00",
     "value": 100.34
+   },
+   {
+    "t": "2026-12-19T16:24:41+00:00",
+    "value": 100.52
    }
   ],
   "trades": 1,
-  "value": 100.34,
+  "value": 100.52,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_momentum_fast": {
@@ -265,7 +273,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.6,
-    "price": 0.6,
+    "price": 0.595,
     "stake": 12.0,
     "shares": 20.0
    }
@@ -370,13 +378,17 @@
    {
     "t": "2026-12-19T16:06:57+00:00",
     "value": 100.0
+   },
+   {
+    "t": "2026-12-19T16:24:41+00:00",
+    "value": 99.9
    }
   ],
   "trades": 2,
-  "value": 100.0,
+  "value": 99.9,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": 0.0,
+  "worst_drop": -0.001,
   "holding_text": [
    "YES @ 66%: Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
    "YES @ 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
@@ -391,7 +403,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.59,
+    "price": 0.595,
     "stake": 15.0,
     "shares": 25.8621
    }
@@ -495,15 +507,19 @@
    {
     "t": "2026-12-19T16:11:48+00:00",
     "value": 100.26
+   },
+   {
+    "t": "2026-12-19T16:24:41+00:00",
+    "value": 100.39
    }
   ],
   "trades": 1,
-  "value": 100.26,
+  "value": 100.39,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_near_resolution": {
@@ -524,7 +540,7 @@
     "title": "Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
     "side": "YES",
     "entry": 0.81,
-    "price": 0.81,
+    "price": 0.805,
     "stake": 12.0,
     "shares": 14.8148
    },
@@ -533,7 +549,7 @@
     "title": "West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
     "side": "YES",
     "entry": 0.81,
-    "price": 0.81,
+    "price": 0.805,
     "stake": 12.0,
     "shares": 14.8148
    },
@@ -542,7 +558,7 @@
     "title": "Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
     "side": "YES",
     "entry": 0.75,
-    "price": 0.75,
+    "price": 0.745,
     "stake": 12.0,
     "shares": 16.0
    }
@@ -661,18 +677,22 @@
    {
     "t": "2026-12-19T16:11:48+00:00",
     "value": 99.99
+   },
+   {
+    "t": "2026-12-19T16:24:41+00:00",
+    "value": 99.77
    }
   ],
   "trades": 4,
-  "value": 99.99,
+  "value": 99.77,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0001,
+  "worst_drop": -0.0023,
   "holding_text": [
    "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas",
-   "YES @ 81%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
-   "YES @ 81%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
-   "YES @ 75%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)"
+   "YES @ 80%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
+   "YES @ 80%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
+   "YES @ 74%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)"
   ]
  },
  "pm_fade_spike": {
@@ -684,7 +704,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "NO",
     "entry": 0.42,
-    "price": 0.42,
+    "price": 0.405,
     "stake": 10.0,
     "shares": 23.8095
    }
@@ -784,15 +804,19 @@
    {
     "t": "2026-12-19T16:06:57+00:00",
     "value": 100.0
+   },
+   {
+    "t": "2026-12-19T16:24:41+00:00",
+    "value": 99.64
    }
   ],
   "trades": 1,
-  "value": 100.0,
+  "value": 99.64,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": 0.0,
+  "worst_drop": -0.0036,
   "holding_text": [
-   "NO @ 42%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "NO @ 40%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_us_game_momentum_3h": {
@@ -804,7 +828,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.54,
-    "price": 0.59,
+    "price": 0.595,
     "stake": 10.0,
     "shares": 18.5185
    }
@@ -840,15 +864,19 @@
    {
     "t": "2026-12-19T16:11:48+00:00",
     "value": 100.93
+   },
+   {
+    "t": "2026-12-19T16:24:41+00:00",
+    "value": 101.02
    }
   ],
   "trades": 1,
-  "value": 100.93,
+  "value": 101.02,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0009,
   "holding_text": [
-   "YES @ 59%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 60%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  },
  "pm_us_book_value": {
