@@ -1036,3 +1036,18 @@ def test_mirror_never_copies_losing_ghost():
     books["pm_momentum_max"]["value"] = 99.9
     name, R = L.mirror_best(books)
     assert name.startswith("none") and R["move"] == 1.0
+
+
+def test_espn_keeps_previous_line(tmp_path):
+    from datetime import datetime, timezone, timedelta
+    from fund import espn_odds as E
+    def board(hml):
+        return {"events": [{"date": "2026-12-19T23:00Z", "status": {"type": {"state": "pre"}}, "competitions": [{
+            "competitors": [{"homeAway": "home", "team": {"displayName": "H", "abbreviation": "H"}},
+                            {"homeAway": "away", "team": {"displayName": "A", "abbreviation": "A"}}],
+            "odds": [{"homeTeamOdds": {"moneyLine": hml}, "awayTeamOdds": {"moneyLine": 120}}]}]}]}
+    out = tmp_path / "o.json"; t0 = datetime(2026, 12, 19, 15, tzinfo=timezone.utc)
+    E.update(now=t0, fetch=lambda u: board(-140) if "nba" in u else {"events": []}, out=out)
+    d = E.update(now=t0 + timedelta(hours=1), fetch=lambda u: board(-200) if "nba" in u else {"events": []}, out=out)
+    g = [x for x in d["games"] if x["league"] == "nba"][0]
+    assert g["home_move"] > 0.02 and "prev_home_p" in g

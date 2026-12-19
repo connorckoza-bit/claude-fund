@@ -77,6 +77,18 @@ def update(now=None, fetch=None, out=OUT):
                             sample = json.dumps(o)[:1500]; break
             except Exception as e:
                 errors.append(f"{lg} {day}: {str(e)[:80]}")
+    # Hiring, Dec 19 11:48 AM: keep each game's previous line so a line-move signal (Brainstorm's pm_us_line_chase)
+    # can see how far the book moved between pulls. key = league|home|away|start.
+    try:
+        prior = {f"{g['league']}|{g['home']}|{g['away']}|{g['start']}": g for g in json.loads(out.read_text()).get("games", [])}
+        prior_t = json.loads(out.read_text()).get("t")
+    except Exception:
+        prior, prior_t = {}, None
+    for g in games:
+        p0 = prior.get(f"{g['league']}|{g['home']}|{g['away']}|{g['start']}")
+        if p0:
+            g["prev_home_p"], g["prev_t"] = p0["home_p"], prior_t
+            g["home_move"] = round(g["home_p"] - p0["home_p"], 4)
     data = {"t": now.isoformat(timespec="seconds"), "events_seen": seen, "odds_sample": sample, "games": games, "errors": errors}
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, indent=1))
