@@ -141,11 +141,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T19:48:05+00:00",
+  "t": "2026-12-19T19:53:12+00:00",
   "live": true,
-  "mirroring": "none (no profitable ghost)",
-  "markets_tracked": 132,
-  "quoted_now": 11,
+  "mirroring": "own rules (until 4 PM ET)",
+  "markets_tracked": 134,
+  "quoted_now": 31,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
@@ -396,13 +396,16 @@
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
  "mirror": {
-  "bot": "none (no profitable ghost)",
-  "move": 1.0,
+  "bot": "own rules (until 4 PM ET)",
+  "move": 0.06,
   "pmin": 0.3,
   "pmax": 0.8,
   "max_bets": 10,
   "min_liq": 10000,
-  "window": null,
+  "window": [
+   2,
+   6
+  ],
   "soon_only": false,
   "book_edge": null
  },
@@ -3320,15 +3323,15 @@
       "id": "3236175",
       "question": "Who will win in the upcoming basketball event USC Upstate (W) vs Campbell (W) scheduled for December 19, 2026 at 12:00PM ET?",
       "slug": "aec-wcbb-scup-camp-2026-12-19",
-      "endDate": "2027-01-02T17:00:00Z",
+      "endDate": "2026-12-19T18:50:26Z",
       "category": "sports",
       "startDate": "2026-12-05T05:01:18Z",
       "description": "This market will settle to the winner of the USC Upstate (W) vs Campbell (W) women's college basketball game scheduled for December 19, 2026 at 12:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
       "active": true,
       "marketType": "moneyline",
-      "closed": false,
+      "closed": true,
       "createdAt": "2026-12-05T05:01:18Z",
-      "updatedAt": "2026-12-19T06:53:39Z",
+      "updatedAt": "2026-12-19T19:09:03Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T17:00:00Z",
@@ -3426,14 +3429,14 @@
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
       "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "ep3Status": "EXPIRED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
       "tags": [],
       "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-05T05:01:18Z",
+      "ep3SyncedAt": "2026-12-19T18:50:27Z",
       "minimumTradeQty": 0.01,
       "comboEnabled": true,
       "politics": null,
@@ -3835,15 +3838,15 @@
       "id": "3236175",
       "question": "Who will win in the upcoming basketball event USC Upstate (W) vs Campbell (W) scheduled for December 19, 2026 at 12:00PM ET?",
       "slug": "aec-wcbb-scup-camp-2026-12-19",
-      "endDate": "2027-01-02T17:00:00Z",
+      "endDate": "2026-12-19T18:50:26Z",
       "category": "sports",
       "startDate": "2026-12-05T05:01:18Z",
       "description": "This market will settle to the winner of the USC Upstate (W) vs Campbell (W) women's college basketball game scheduled for December 19, 2026 at 12:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
       "active": true,
       "marketType": "moneyline",
-      "closed": false,
+      "closed": true,
       "createdAt": "2026-12-05T05:01:18Z",
-      "updatedAt": "2026-12-19T06:53:39Z",
+      "updatedAt": "2026-12-19T19:09:03Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T17:00:00Z",
@@ -3941,14 +3944,14 @@
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
       "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "ep3Status": "EXPIRED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
       "tags": [],
       "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-05T05:01:18Z",
+      "ep3SyncedAt": "2026-12-19T18:50:27Z",
       "minimumTradeQty": 0.01,
       "comboEnabled": true,
       "politics": null,
@@ -13024,19 +13027,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -13439,19 +13429,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15055,19 +15032,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15717,6 +15681,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
