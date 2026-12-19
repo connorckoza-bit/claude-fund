@@ -1,111 +1,197 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Claude Fund · Live Polymarket</title>
+<title>Claude Fund · Office</title>
 <style>
-:root{--plane:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--line:#338ced;--up:#53c556;--down:#eb6263;--ring:rgba(255,255,255,.10)}
-*{box-sizing:border-box}body{margin:0;background:var(--plane);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:900px;margin:0 auto;padding:32px 20px 48px}h1{font-size:28px;margin:0 0 4px}h2{font-size:16px;margin:0 0 12px}
-.sub{color:var(--ink2);font-size:14px}.pill{display:inline-block;border:1px solid var(--ink2);color:var(--ink2);border-radius:999px;padding:3px 12px;font-weight:600;font-size:13px;margin:12px 0 18px}
-.card{background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:18px;margin:0 0 16px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
-.kpi{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px 14px}.kpi .l{color:var(--ink2);font-size:13px}.kpi .v{font-size:24px;margin-top:2px}
-.up{color:var(--up)}.down{color:var(--down)}table{width:100%;border-collapse:collapse;font-size:14px}th{color:var(--ink2);font-weight:500;text-align:left;padding:6px 8px;border-bottom:1px solid var(--grid)}
-td{padding:7px 8px;border-bottom:1px solid var(--grid);vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}.empty{color:var(--ink2);font-size:14px}
+:root{--plane:#0b0b0b;--surface:#151515;--raise:#1d1d1d;--ink:#efefef;--ink2:#9c9c9c;--grid:#2a2a2a;--axis:#474747;--line:#338ced;--up:#53c556;--down:#eb6263;--ring:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 500px at 50% -200px,#16233a 0%,var(--plane) 60%);background-color:var(--plane);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:1150px;margin:0 auto;padding:26px 20px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+h1{font-size:26px;margin:0;letter-spacing:-.01em}h1 small{color:var(--ink2);font-weight:400;font-size:14px;margin-left:8px}
+h2{font-size:16px;margin:0 0 12px}h3{font-size:15px;margin:0}
+nav{display:flex;gap:6px;background:var(--surface);border:1px solid var(--ring);border-radius:999px;padding:4px;flex-wrap:wrap}
+nav a{color:var(--ink2);text-decoration:none;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:500;cursor:pointer}
+nav a.on{background:#2a3a55;color:#fff}nav a:hover:not(.on){color:var(--ink)}
+.sub{color:var(--ink2);font-size:13.5px}.up{color:var(--up)}.down{color:var(--down)}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:16px;padding:18px;margin:0 0 16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--surface);border:1px solid var(--ring);border-radius:14px;padding:13px 15px;cursor:default}
+.kpi.link{cursor:pointer;transition:border-color .15s}.kpi.link:hover{border-color:#3d5a85}
+.kpi .l{color:var(--ink2);font-size:12.5px}.kpi .v{font-size:23px;margin-top:2px;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;border:1px solid var(--ink2);color:var(--ink2);border-radius:999px;padding:3px 12px;font-weight:600;font-size:12.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-bottom:16px}
+.tile{background:var(--surface);border:1px solid var(--ring);border-top:3px solid var(--c);border-radius:16px;padding:16px;cursor:pointer;transition:transform .12s,border-color .12s}
+.tile:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.18);border-top-color:var(--c)}
+.tile.open{grid-column:1/-1;cursor:default;transform:none}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:8px;vertical-align:1px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.lbl{color:var(--ink2);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;margin:12px 0 5px}
+.rep{font-size:13.5px;border-left:2px solid var(--grid);padding:2px 0 2px 10px;margin:0 0 8px}
+.t{color:var(--ink2);font-size:12px}.status{font-size:12px;color:var(--ink2)}.live{color:var(--up)}
+.msg{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--grid);font-size:14px}
+.route{font-weight:600}.empty{color:var(--ink2);font-size:14px}
+.stats{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;margin-top:6px}.stats b{font-weight:600;font-variant-numeric:tabular-nums}
+.big{font-size:22px;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th{color:var(--ink2);font-weight:500;text-align:left;padding:6px 8px;border-bottom:1px solid var(--axis)}
+td{padding:7px 8px;border-bottom:1px solid var(--grid);vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}
 .warn{border:1px solid #fbb315;color:#fbb315;border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:16px}
-#tip{position:fixed;pointer-events:none;background:#262626;border:1px solid var(--ring);border-radius:8px;padding:6px 10px;font-size:13px;display:none}
+.hint{color:var(--ink2);font-size:12px;margin-top:8px}
+#tip{position:fixed;pointer-events:none;background:#262626;border:1px solid var(--ring);border-radius:8px;padding:6px 10px;font-size:13px;display:none;z-index:10}
 svg text{fill:var(--ink2);font-size:11px}
+.lead{display:flex;justify-content:space-between;padding:8px 4px;border-bottom:1px solid var(--grid);cursor:pointer}.lead:hover{background:var(--raise)}
+section{display:none}section.on{display:block}
 </style></head><body><div class="wrap">
-<h1>Claude Fund · Live Polymarket</h1>
-<div class="sub">Real money on Polymarket US. Updates every 5 minutes. <span id="upd"></span> · <a href="office.html" style="color:#7fb6f5">The Office →</a></div>
-<div id="pill" class="pill">Loading…</div>
-<div id="warn"></div>
-<div class="kpis" id="kpis"></div>
-<div class="card"><h2>Account value</h2><div id="chart"></div></div>
-<div class="card"><h2>Open bets</h2><div id="open"></div></div>
-<div class="card"><h2>Settled bets</h2><div id="closed"></div></div>
-<div class="card"><h2>Activity</h2><div id="log"></div></div>
-<div class="sub">Strategy: buys YES when a liquid market's odds rose 6+ points in 12 to 24 hours (or above its session low while at its high) and are still rising. $3 max per bet, 10 bets at most, and it stops for good if the account falls 40% below its starting value. Past results don't guarantee future returns.</div>
+<header>
+  <div><h1>Claude Fund<small id="upd">Loading…</small></h1></div>
+  <nav id="nav">
+    <a data-tab="office">🏢 Office</a><a data-tab="real">💵 Real money</a><a data-tab="poly">🎯 Polymarket bots</a><a data-tab="stocks">📈 Stocks</a>
+  </nav>
+</header>
+
+<section id="office">
+  <div class="kpis" id="okpis"></div>
+  <div class="grid" id="teams"></div>
+  <div class="card"><h2>Messages between teams</h2><div id="msgs"></div></div>
+</section>
+
+<section id="real">
+  <div style="margin-bottom:12px"><span id="pill" class="pill">Loading…</span> <span class="sub" id="rupd"></span></div>
+  <div id="warn"></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="card"><h2>Account value</h2><div id="chart"></div></div>
+  <div class="card"><h2>Open bets</h2><div id="open"></div></div>
+  <div class="card"><h2>Settled bets</h2><div id="closed"></div></div>
+  <div class="card"><h2>US shadow: every signal the live rule fired (fake money, no limits)</h2><div id="shadow"></div></div>
+  <div class="card"><h2>Activity</h2><div id="log"></div></div>
+  <div class="sub">Real money on Polymarket US, checked every 5 minutes. Buys YES when a liquid market's odds rose 6+ points in 12 to 24 hours and are still rising, copying the best fake momentum bot's settings. Limits: $3 a bet, 10 bets at once, never more than the balance, and it stops for good if the account falls 40% below its start.</div>
+</section>
+
+<section id="poly">
+  <div class="card"><h2>Standings</h2><div id="plead"></div><div class="hint">Each bot started with its own fake $100, priced with real Polymarket odds every 5 minutes. Click any bot for its chart, open bets and trade log.</div></div>
+  <div class="grid" id="pbots"></div>
+</section>
+
+<section id="stocks">
+  <div class="card"><h2>Standings</h2><div id="slead"></div><div class="hint">Side project. Each bot started with a fake $100 and checks every 30 minutes in market hours. Click any bot for details.</div></div>
+  <div class="grid" id="sbots"></div>
+</section>
 </div><div id="tip"></div>
 <script>
-const SRC = "https://raw.githubusercontent.com/connorckoza-bit/claude-fund/main/state/pm_live/state.json";
-const $ = id => document.getElementById(id);
-const usd = v => (v < 0 ? "−$" : "$") + Math.abs(v).toFixed(2);
-const et = t => new Date(t).toLocaleString("en-US", {timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) + " ET";
-const sgn = v => `<span class="${v > 0.004 ? "up" : v < -0.004 ? "down" : ""}">${v > 0.004 ? "+" : v < -0.004 ? "−" : ""}$${Math.abs(v).toFixed(2)}</span>`;
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const RAW="https://raw.githubusercontent.com/connorckoza-bit/claude-fund/main/state/";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const usd=v=>(v<0?"−$":"$")+Math.abs(v).toFixed(2);
+const pct=v=>(v>0.0005?"+":v<-0.0005?"−":"")+Math.abs(v*100).toFixed(1)+"%";
+const cls=v=>v>0.0005?"up":v<-0.0005?"down":"";
+const et=t=>t?new Date(t).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" ET":"";
+const sgn=v=>`<span class="${v>0.004?"up":v<-0.004?"down":""}">${v>0.004?"+":v<-0.004?"−":""}$${Math.abs(v).toFixed(2)}</span>`;
+function ago(t){if(!t)return"not yet";const m=Math.max(0,(Date.now()-new Date(t))/6e4);return m<1?"just now":m<60?Math.round(m)+" min ago":Math.round(m/60)+" h ago"}
+async function get(p){try{return await (await fetch(RAW+p+"?t="+Date.now(),{cache:"no-store"})).json()}catch(e){return null}}
+function table(rows,cols){if(!rows.length)return'<div class="empty">None yet.</div>';
+ return`<table><tr>${cols.map(c=>`<th class="${c[2]||""}">${c[0]}</th>`).join("")}</tr>${rows.map(r=>`<tr>${cols.map(c=>`<td class="${c[2]||""}">${c[1](r)}</td>`).join("")}</tr>`).join("")}</table>`}
 
-function table(rows, cols) {
-  if (!rows.length) return '<div class="empty">None yet.</div>';
-  const head = cols.map(c => `<th class="${c[2] || ""}">${c[0]}</th>`).join("");
-  const body = rows.map(r => `<tr>${cols.map(c => `<td class="${c[2] || ""}">${c[1](r)}</td>`).join("")}</tr>`).join("");
-  return `<table><tr>${head}</tr>${body}</table>`;
-}
+const TEAMS={
+ executive:{name:"Executive",c:"#338ced",icon:"👔",role:"Decides what the real-money bot does, based on the fake bots and Research. Hourly at :07."},
+ research:{name:"Research",c:"#53c556",icon:"🔬",role:"Studies the fake bots' and the US shadow's wins and losses. Hourly at :57."},
+ brainstorm:{name:"Brainstorm",c:"#b07fe0",icon:"💡",role:"Comes up with new strategy ideas. Hourly at :27."},
+ hiring:{name:"Hiring",c:"#fbb315",icon:"🧲",role:"Finds gaps (data, tools, roles) and fills them. Hourly at :47."},
+ create_destroy:{name:"Create & Destroy",c:"#f18a59",icon:"🛠️",role:"Adds or retires one fake bot at a time, once a day at 9:27 PM."}};
+const BOTS={"pm_momentum":["Polymarket momentum","#338ced","Follows Polymarket markets whose odds moved 5+ points in the last day, once the last hour confirms the move is still going."],"day_trader":["Day trader","#e76624","Buys volatile stocks up 2-8% today while the S&P 500 is green and the stock is still rising. Cuts losers at -1.2%; winners ride a trailing stop 1% behind the peak. Skips stocks with earnings due."],"regime_switcher":["Hybrid regime switcher","#00a888","Reads the market's mood. Calm uptrend: breakout + momentum. Choppy: dip buying. Downtrend: strongest sectors + half T-bills. Panic: sits out."],"aggressive_5":["Momentum top 5","#d28e05","Holds the 5 strongest large-cap stocks or sector ETFs, boosted by insider buying. Keeps half in the market during downtrends."],"pm_momentum_max":["Polymarket momentum MAX","#e24d8b","Same signal as Polymarket momentum, dialed up: 20% of its bankroll per bet and up to 10 bets open."],"pm_momentum_fast":["Polymarket momentum fast","#0aac23","Same signal, but only markets that settle within 2 days, so it gets feedback (and compounds) faster."],"pm_momentum_strict":["Polymarket momentum strict","#eb6263","Only big moves (10+ points in a day) in very liquid markets ($50k+), 15% per bet, up to 6 bets."],"pm_near_resolution":["Polymarket near resolution","#f18a59","Markets settling in 2-12 hours where the leader (75-90¢) gained 3+ points today and is still rising. Fast feedback."],"pm_fade_spike":["Polymarket spike fader","#fbb315","Control for momentum: when a thin market (under $50k) jumps 15+ points in a day, it bets the jump reverses."],"pm_objective":["Polymarket objective pricer","#9887ef","Works out its own odds (crypto from live prices and volatility, sports from sportsbook consensus) and bets only when the crowd is off by 8+ points. One bet per coin, quarter-Kelly sizing."]};
+const botName=k=>(BOTS[k]||[k])[0];
 
-function chart(pts, base) {
-  const el = $("chart");
-  if (pts.length < 2) { el.innerHTML = '<div class="empty">The chart starts once there are two balance readings.</div>'; return; }
-  const W = el.clientWidth || 820, H = 220, L = 52, R = 10, T = 12, B = 26;
-  const xs = pts.map(p => +new Date(p[0]));
-  const ys = pts.map(p => p[1]).concat(base ? [base] : []);
-  let y0 = Math.min(...ys), y1 = Math.max(...ys);
-  if (y1 - y0 < 1) { y0 -= 0.5; y1 += 0.5; }
-  const pad = (y1 - y0) * 0.1; y0 -= pad; y1 += pad;
-  const x = v => L + (v - xs[0]) / ((xs[xs.length - 1] - xs[0]) || 1) * (W - L - R);
-  const y = v => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
-  let g = "";
-  for (let i = 0; i < 4; i++) {
-    const v = y0 + (y1 - y0) * i / 3;
-    g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#303030"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">$${v.toFixed(2)}</text>`;
-  }
-  for (let i = 0; i < 4; i++) {
-    const v = xs[0] + (xs[xs.length - 1] - xs[0]) * i / 3;
-    const lab = new Date(v).toLocaleString("en-US", {timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric"});
-    g += `<text x="${x(v)}" y="${H - 6}" text-anchor="${i === 0 ? "start" : i === 3 ? "end" : "middle"}">${lab}</text>`;
-  }
-  if (base) g += `<line x1="${L}" x2="${W - R}" y1="${y(base)}" y2="${y(base)}" stroke="#9c9c9c" stroke-dasharray="4 4"/><text x="${W - R}" y="${y(base) - 6}" text-anchor="end">start ${usd(base)}</text>`;
-  const d = pts.map((p, i) => `${i ? "L" : "M"}${x(xs[i]).toFixed(1)},${y(p[1]).toFixed(1)}`).join("");
-  el.innerHTML = `<svg width="100%" viewBox="0 0 ${W} ${H}">${g}<path d="${d}" fill="none" stroke="#338ced" stroke-width="2"/>` +
-    `<line id="xh" stroke="#474747" y1="${T}" y2="${H - B}" visibility="hidden"/>` +
-    `<circle id="dot" r="4" fill="#338ced" stroke="#191919" stroke-width="2" visibility="hidden"/>` +
-    `<rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent" id="hit"/></svg>`;
-  const svg = el.querySelector("svg"), tip = $("tip"), xh = svg.querySelector("#xh"), dot = svg.querySelector("#dot"), hit = svg.querySelector("#hit");
-  hit.addEventListener("mousemove", e => {
-    const r = svg.getBoundingClientRect(), mx = (e.clientX - r.left) * W / r.width;
-    let i = 0;
-    xs.forEach((v, j) => { if (Math.abs(x(v) - mx) < Math.abs(x(xs[i]) - mx)) i = j; });
-    xh.setAttribute("x1", x(xs[i])); xh.setAttribute("x2", x(xs[i])); xh.setAttribute("visibility", "visible");
-    dot.setAttribute("cx", x(xs[i])); dot.setAttribute("cy", y(pts[i][1])); dot.setAttribute("visibility", "visible");
-    tip.style.display = "block"; tip.style.left = (e.clientX + 12) + "px"; tip.style.top = (e.clientY - 10) + "px";
-    tip.innerHTML = `${et(pts[i][0])}<br><b>${usd(pts[i][1])}</b>`;
-  });
-  hit.addEventListener("mouseleave", () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); });
-}
+function chart(el,pts,base,color){
+ if(pts.length<2){el.innerHTML='<div class="empty">The chart starts once there are two readings.</div>';return}
+ const W=el.clientWidth||820,H=210,L=54,R=10,T=12,B=26,xs=pts.map(p=>+new Date(p[0])),ys=pts.map(p=>p[1]).concat(base?[base]:[]);
+ let y0=Math.min(...ys),y1=Math.max(...ys);if(y1-y0<1){y0-=.5;y1+=.5}const pad=(y1-y0)*.1;y0-=pad;y1+=pad;
+ const x=v=>L+(v-xs[0])/((xs[xs.length-1]-xs[0])||1)*(W-L-R),y=v=>T+(1-(v-y0)/(y1-y0))*(H-T-B);let g="";
+ for(let i=0;i<4;i++){const v=y0+(y1-y0)*i/3;g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#2a2a2a"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">$${v.toFixed(2)}</text>`}
+ for(let i=0;i<4;i++){const v=xs[0]+(xs[xs.length-1]-xs[0])*i/3;g+=`<text x="${x(v)}" y="${H-6}" text-anchor="${i===0?"start":i===3?"end":"middle"}">${new Date(v).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric"})}</text>`}
+ if(base)g+=`<line x1="${L}" x2="${W-R}" y1="${y(base)}" y2="${y(base)}" stroke="#9c9c9c" stroke-dasharray="4 4"/><text x="${W-R}" y="${y(base)-6}" text-anchor="end">start ${usd(base)}</text>`;
+ const d=pts.map((p,i)=>`${i?"L":"M"}${x(xs[i]).toFixed(1)},${y(p[1]).toFixed(1)}`).join("");
+ el.innerHTML=`<svg width="100%" viewBox="0 0 ${W} ${H}">${g}<path d="${d}" fill="none" stroke="${color}" stroke-width="2"/><line class="xh" stroke="#474747" y1="${T}" y2="${H-B}" visibility="hidden"/><circle class="dt" r="4" fill="${color}" stroke="#151515" stroke-width="2" visibility="hidden"/><rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" class="hit"/></svg>`;
+ const svg=el.querySelector("svg"),tip=$("tip"),xh=svg.querySelector(".xh"),dt=svg.querySelector(".dt"),hit=svg.querySelector(".hit");
+ hit.addEventListener("mousemove",e=>{const r=svg.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width;let i=0;xs.forEach((v,j)=>{if(Math.abs(x(v)-mx)<Math.abs(x(xs[i])-mx))i=j});
+  xh.setAttribute("x1",x(xs[i]));xh.setAttribute("x2",x(xs[i]));xh.setAttribute("visibility","visible");dt.setAttribute("cx",x(xs[i]));dt.setAttribute("cy",y(pts[i][1]));dt.setAttribute("visibility","visible");
+  tip.style.display="block";tip.style.left=(e.clientX+12)+"px";tip.style.top=(e.clientY-10)+"px";tip.innerHTML=`${et(pts[i][0])}<br><b>${usd(pts[i][1])}</b>`});
+ hit.addEventListener("mouseleave",()=>{tip.style.display="none";xh.setAttribute("visibility","hidden");dt.setAttribute("visibility","hidden")})}
 
-async function load() {
-  let s;
-  try { s = await (await fetch(SRC + "?t=" + Date.now(), {cache: "no-store"})).json(); }
-  catch (e) { $("pill").textContent = "Couldn't load data"; return; }
-  const sm = s.summary || {}, live = sm.live || sm.switch === "on", halted = s.halted, base = s.baseline;
-  const pill = $("pill");
-  pill.textContent = halted ? "STOPPED: " + halted.why : live ? "LIVE" : "DRY RUN";
-  pill.style.color = pill.style.borderColor = halted ? "var(--down)" : live ? "var(--up)" : "var(--ink2)";
-  $("upd").textContent = (sm.t ? "Last check " + et(sm.t) + ". " : "") + (sm.mirroring ? "Mirroring the fake bot: " + sm.mirroring + "." : "");
-  $("warn").innerHTML = sm.last_error ? `<div class="warn">Last attempt (${et(sm.last_error.t)}) was skipped: ${esc(sm.last_error.why)}. No orders are placed on a skipped run; it retries on the next one.</div>` : "";
-  const eqs = s.equity_log || [], closed = s.closed || [], open = Object.values(s.bets || {});
-  const now = eqs.length ? eqs[eqs.length - 1][1] : (base || 0);
-  const realized = closed.reduce((a, c) => a + (c.pnl || 0), 0), wins = closed.filter(c => (c.pnl || 0) > 0).length;
-  const inBets = open.reduce((a, b) => a + b.cost, 0);
-  const k = [["Account value", usd(now)], ["Profit / loss", base ? sgn(now - base) : "—"],
-             ["In open bets", usd(inBets) + ` <span class="sub">(${open.length})</span>`],
-             ["Settled bets", closed.length ? `${wins}/${closed.length} won` : "0"], ["Realized P&amp;L", sgn(realized)]];
-  $("kpis").innerHTML = k.map(([l, v]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`).join("");
-  chart(eqs, base);
-  $("open").innerHTML = table(open.slice().reverse(), [["Placed", b => et(b.t)], ["Market", b => esc(b.title)], ["Shares", b => b.qty, "n"],
-    ["Price", b => b.price.toFixed(2), "n"], ["Cost", b => usd(b.cost), "n"], ["Pays if YES", b => usd(b.qty), "n"]]);
-  $("closed").innerHTML = table(closed.slice().reverse(), [["Settled", c => et(c.closed_t)], ["Market", c => esc(c.title)], ["Cost", c => usd(c.cost), "n"],
-    ["Paid", c => c.payout == null ? "—" : usd(c.payout), "n"], ["P&amp;L", c => c.pnl == null ? "—" : sgn(c.pnl), "n"]]);
-  $("log").innerHTML = table((s.log || []).slice(-40).reverse(), [["When", e => et(e.t)], ["Mode", e => e.live ? "live" : "dry run"], ["What", e => esc(e.why)]]);
-}
-load();
-setInterval(load, 60000);
+// ---------- tabs ----------
+function show(tab){tab=["office","real","poly","stocks"].includes(tab)?tab:"office";
+ document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===tab));
+ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.tab===tab));
+ if(location.hash!=="#"+tab)history.replaceState(null,"","#"+tab);if(DATA)render()}
+$("nav").addEventListener("click",e=>{const a=e.target.closest("a");if(a)show(a.dataset.tab)});
+window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
+const OPEN=new Set();
+document.addEventListener("click",e=>{const t=e.target.closest("[data-open]");if(!t)return;const k=t.dataset.open;
+ if(e.target.closest("table,svg"))return;OPEN.has(k)?OPEN.delete(k):OPEN.add(k);render();
+ const el=document.querySelector(`[data-open="${k}"]`);if(el&&OPEN.has(k))el.scrollIntoView({block:"nearest"})});
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){const[tab,k]=g.dataset.go.split(":");if(k)OPEN.add(k);show(tab)}});
+
+let DATA=null;
+async function load(){
+ const [live,shadow,office,books,lb]=await Promise.all([get("pm_live/state.json"),get("pm_live/shadow.json"),get("office.json"),get("tournament/books.json"),get("tournament/leaderboard.json")]);
+ DATA={live:live||{},shadow:shadow||{},office:office||{},books:books||{},lb:lb||{}};
+ $("upd").textContent="Updated "+new Date().toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"})+" ET · refreshes every minute";
+ render()}
+
+function render(){
+ const tab=(location.hash.slice(1)||"office");
+ if(tab==="office")renderOffice();if(tab==="real")renderReal();if(tab==="poly")renderBots("poly");if(tab==="stocks")renderBots("stocks")}
+
+function liveNums(){const s=DATA.live,sm=s.summary||{},eqs=s.equity_log||[],base=s.baseline;const now=eqs.length?eqs[eqs.length-1][1]:(base||0);return{s,sm,eqs,base,now}}
+function rows(kind){return (DATA.lb.rows||[]).filter(r=>BOTS[r.strategy]&&!r.eliminated&&(r.strategy.startsWith("pm_")===(kind==="poly")))
+ .sort((a,b)=>b.value-a.value)}
+
+function renderOffice(){
+ const {sm,base,now}=liveNums(),p=rows("poly"),st=rows("stocks"),sh=(DATA.shadow.summary||{});
+ const k=[["💵 Real account",usd(now)+(base?` <span class="${cls((now-base)/base)}" style="font-size:14px">${pct((now-base)/base)}</span>`:""),"real"],
+  ["Real open bets",`${sm.open_bets??0} <span class="sub" style="font-size:14px">${usd(sm.open_cost||0)} in</span>`,"real"],
+  ["🎯 Best Polymarket bot",p[0]?`${usd(p[0].value)} <span class="sub" style="font-size:13px">${esc(botName(p[0].strategy))}</span>`:"—","poly:"+(p[0]||{}).strategy],
+  ["Live bot is copying",`<span style="font-size:16px">${esc(botName(sm.mirroring||"—"))}</span>`,"poly:"+(sm.mirroring||"")],
+  ["US shadow signals",sh.signals?`${sh.winning}/${sh.signals} up <span class="sub" style="font-size:13px">${sh.avg_return!=null?pct(sh.avg_return)+" avg":""}</span>`:"0","real"],
+  ["📈 Best stock bot",st[0]?`${usd(st[0].value)} <span class="sub" style="font-size:13px">${esc(botName(st[0].strategy))}</span>`:"—","stocks:"+(st[0]||{}).strategy]];
+ $("okpis").innerHTML=k.map(([l,v,go])=>`<div class="kpi link" data-go="${go}"><div class="l">${l}</div><div class="v">${v}</div></div>`).join("");
+ const T=DATA.office.teams||{},M=DATA.office.messages||[];
+ $("teams").innerHTML=Object.entries(TEAMS).map(([key,m])=>{const t=T[key]||{},open=OPEN.has("team:"+key),fresh=t.last_active&&(Date.now()-new Date(t.last_active))<75*6e4;
+  const reps=(t.reports||[]).slice(0,open?10:2),mine=M.filter(x=>x.from===key||x.to===key).slice(0,8);
+  return`<div class="tile ${open?"open":""}" style="--c:${m.c}" data-open="team:${key}"><div class="row"><h3><span class="dot"></span>${m.icon} ${m.name}</h3><span class="status ${fresh?"live":""}">${fresh?"● working":"○"} ${ago(t.last_active)}</span></div>
+  <div class="sub" style="margin-top:4px">${m.role}</div><div class="lbl">Current project</div><div>${esc(t.project)||'<span class="empty">None yet</span>'}</div>
+  <div class="lbl">${open?"Reports":"Latest reports"}</div>${reps.map(r=>`<div class="rep">${esc(r.text)}<div class="t">${et(r.t)}</div></div>`).join("")||'<div class="empty">No reports yet</div>'}
+  ${open?`<div class="lbl">Messages</div>${mine.map(msgRow).join("")||'<div class="empty">None yet</div>'}`:'<div class="hint">Click for all reports and messages</div>'}</div>`}).join("");
+ $("msgs").innerHTML=M.slice(0,40).map(msgRow).join("")||'<div class="empty">No messages yet</div>'}
+function msgRow(x){const c=k=>(TEAMS[k]||{}).c||"#efefef",n=k=>(TEAMS[k]||{name:k}).name;
+ return`<div class="msg"><div class="t">${et(x.t)}</div><div><span class="route" style="color:${c(x.from)}">${esc(n(x.from))}</span> → <span class="route" style="color:${c(x.to)}">${esc(n(x.to))}</span>: ${esc(x.text)}</div></div>`}
+
+function renderReal(){
+ const {s,sm,eqs,base,now}=liveNums(),live=sm.live||sm.switch==="on",halted=s.halted,pill=$("pill");
+ pill.textContent=halted?"STOPPED: "+halted.why:live?"● LIVE":"DRY RUN";pill.style.color=pill.style.borderColor=halted?"var(--down)":live?"var(--up)":"var(--ink2)";
+ $("rupd").textContent=(sm.t?"Last check "+et(sm.t)+". ":"")+(sm.mirroring?"Copying the fake bot: "+botName(sm.mirroring)+".":"");
+ $("warn").innerHTML=sm.last_error?`<div class="warn">Last attempt (${et(sm.last_error.t)}) was skipped: ${esc(sm.last_error.why)}. No orders are placed on a skipped run; it retries on the next one.</div>`:"";
+ const closed=s.closed||[],open=Object.values(s.bets||{}),realized=closed.reduce((a,c)=>a+(c.pnl||0),0),wins=closed.filter(c=>(c.pnl||0)>0).length,inBets=open.reduce((a,b)=>a+b.cost,0);
+ const k=[["Account value",usd(now)],["Profit / loss",base?sgn(now-base):"—"],["In open bets",usd(inBets)+` <span class="sub">(${open.length})</span>`],["Settled bets",closed.length?`${wins}/${closed.length} won`:"0"],["Realized P&amp;L",sgn(realized)]];
+ $("kpis").innerHTML=k.map(([l,v])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`).join("");
+ chart($("chart"),eqs,base,"#338ced");
+ $("open").innerHTML=table(open.slice().reverse(),[["Placed",b=>et(b.t)],["Market",b=>esc(b.title)],["Shares",b=>b.qty,"n"],["Price",b=>b.price.toFixed(2),"n"],["Cost",b=>usd(b.cost),"n"],["Pays if YES",b=>usd(b.qty),"n"]]);
+ $("closed").innerHTML=table(closed.slice().reverse(),[["Settled",c=>et(c.closed_t)],["Market",c=>esc(c.title)],["Cost",c=>usd(c.cost),"n"],["Paid",c=>c.payout==null?"—":usd(c.payout),"n"],["P&amp;L",c=>c.pnl==null?"—":sgn(c.pnl),"n"]]);
+ const sb=Object.values(DATA.shadow.bets||{}).sort((a,b)=>new Date(b.t)-new Date(a.t));
+ $("shadow").innerHTML=table(sb.slice(0,25),[["Signal",b=>et(b.t)],["Market",b=>esc(b.title)],["Entry",b=>b.entry.toFixed(2),"n"],["Now",b=>b.mark.toFixed(2),"n"],["Change",b=>`<span class="${cls(b.mark/b.entry-1)}">${pct(b.mark/b.entry-1)}</span>`,"n"]]);
+ $("log").innerHTML=table((s.log||[]).slice(-40).reverse(),[["When",e=>et(e.t)],["Mode",e=>e.live?"live":"dry run"],["What",e=>esc(e.why)]])}
+
+function renderBots(kind){
+ const R=rows(kind),B=DATA.books;
+ $(kind==="poly"?"plead":"slead").innerHTML=R.map((r,i)=>{const [n,c]=BOTS[r.strategy];return`<div class="lead" data-go="${kind}:${r.strategy}"><span><span class="sub">#${i+1}</span>&nbsp;&nbsp;<span class="dot" style="--c:${c}"></span>${esc(n)}</span><span>${usd(r.value)}&nbsp;&nbsp;<span class="${cls(r.return)}">${pct(r.return)}</span></span></div>`}).join("")||'<div class="empty">Waiting for the first run.</div>';
+ const el=$(kind==="poly"?"pbots":"sbots");
+ el.innerHTML=R.map((r,i)=>{const [n,c,d]=BOTS[r.strategy],b=B[r.strategy]||{},open=OPEN.has(r.strategy);
+  const hold=(r.holding||[]);
+  return`<div class="tile ${open?"open":""}" style="--c:${c}" data-open="${r.strategy}"><div class="row"><h3><span class="dot"></span>#${i+1} ${esc(n)}</h3><span class="big">${usd(r.value)}</span></div>
+  <div class="stats"><span>Return <b class="${cls(r.return)}">${pct(r.return)}</b></span><span>Worst drop <b class="${cls(r.worst_drop)}">${pct(r.worst_drop||0)}</b></span><span>Trades <b>${r.trades||0}</b></span>${b.ghost?'<span class="sub">fake money</span>':""}${kind==="poly"?(r.strategy==="pm_objective"||r.strategy==="pm_fade_spike"?'<span class="sub">· not copyable to the real account</span>':(DATA.live.summary||{}).mirroring===r.strategy?'<span class="up">· real account copies this bot</span>':'<span class="sub">· copyable to the real account</span>'):""}</div>
+  <div class="sub" style="margin-top:8px">${esc(d)}</div>
+  ${open?`<div class="lbl">Value over time</div><div class="ch" id="ch-${r.strategy}"></div>
+   <div class="lbl">Holding now</div>${hold.length?hold.map(h=>`<div class="rep">${esc(h)}</div>`).join(""):'<div class="empty">Nothing (cash or T-bills).</div>'}
+   <div class="lbl">Trade log</div>${table((b.log||[]).slice(-40).reverse(),[["When",e=>et(e.t)],["Value",e=>e.value?usd(e.value):"—","n"],["What",e=>esc(e.why)]])}`
+  :`<div class="lbl">Holding</div><div class="sub">${hold.length?esc(hold.slice(0,3).join(" · "))+(hold.length>3?` +${hold.length-3} more`:""):"Nothing (cash or T-bills)."}</div><div class="hint">Click for chart and trade log</div>`}</div>`}).join("");
+ R.filter(r=>OPEN.has(r.strategy)).forEach(r=>{const h=(B[r.strategy]||{}).history||[];chart($("ch-"+r.strategy),h.map(p=>[p.t,p.value]),100,BOTS[r.strategy][1])})}
+
+show(location.hash.slice(1)||"office");load();setInterval(load,60000);
 </script></body></html>
