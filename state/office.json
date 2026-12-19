@@ -210,6 +210,10 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-19T18:22:11+00:00",
+     "text": "USC Upstate 84c (+30 pts, already sold); Niagara-Mount St Mary's (W) 23.5c +5 pts (below 30c floor); ORL-ATL 38.5c vs book 37.8c. No book gaps of 3+."
+    },
+    {
      "t": "2026-12-19T17:22:03+00:00",
      "text": "Quiet: USC Upstate (W) 60c, +9.5 pts in 2-6h (held); ORL-ATL 38.5c vs book 37.8c (no gap); LAL-DEN 34.5c vs book 35.7c (+1.2). No game is 3+ pts off the book."
     },
@@ -222,10 +226,16 @@
      "text": "Hired Dec 19 11:40 AM ET. First scan at 12:17 PM ET."
     }
    ],
-   "last_active": "2026-12-19T17:22:03+00:00"
+   "last_active": "2026-12-19T18:22:11+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T18:22:11+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "Nothing new worth it. Iowa CFP (bought 1:16 PM, 4 @ 0.63) is the one to watch; take profit at 73c."
+  },
   {
    "t": "2026-12-19T17:57:48+00:00",
    "from": "research",
