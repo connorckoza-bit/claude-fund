@@ -60,8 +60,15 @@ def signal(hist, now, mid):
 
 
 def equity(client):
+    """(cash + market value of open positions, buying power). Positions are valued at their cashValue."""
     b = (client.account.balances().get("balances") or [{}])[0]
-    return float(b.get("currentBalance") or 0) + float(b.get("assetNotional") or 0), float(b.get("buyingPower") or 0)
+    cash, bp = float(b.get("currentBalance") or 0), float(b.get("buyingPower") or 0)
+    try:
+        pos = client.portfolio.positions().get("positions", {}) or {}
+        held = sum(_amt(p.get("cashValue")) or 0.0 for p in pos.values() if not p.get("expired"))
+    except Exception:
+        held = float(b.get("assetNotional") or 0)
+    return cash + held, bp
 
 
 def run(client, now=None, live=False):
@@ -159,7 +166,8 @@ def run(client, now=None, live=False):
                 lo, hi = _amt(stats.get("lowPx")), _amt(stats.get("highPx"))
             except Exception:
                 lo = hi = None
-            if lo is not None and hi is not None and mid - lo >= MOVE and mid >= hi - 0.01:
+            # Dec 19 lesson: a 0.15 -> 0.72 "move" was a thin-market print, not momentum. Only moves of 6-20 points count.
+            if lo is not None and hi is not None and MOVE <= mid - lo <= 0.20 and mid >= hi - 0.01:
                 why_sig = f"up {mid - lo:+.0%} from its session low ({lo:.2f}), at its high"
         if not why_sig:
             continue

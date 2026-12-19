@@ -615,7 +615,7 @@ class _FakePMUS:
             def balances(self): return {"balances": [{"currentBalance": fake.bal, "assetNotional": 0, "buyingPower": fake.bal}]}
 
         class P:
-            def positions(self): return {"positions": {o["marketSlug"]: {"netPosition": "1"} for o in fake.orders_made
+            def positions(self): return {"positions": {o["marketSlug"]: {"netPosition": "1", "cashValue": {"value": "0"}} for o in fake.orders_made
                                                        if o["marketSlug"] not in fake.settled}}
         self.markets, self.orders, self.account, self.portfolio = M(), O(), A(), P()
 
@@ -718,3 +718,17 @@ def test_pm_live_one_time_test_bet(tmp_path, monkeypatch):
     d = _FakePMUS({"fav": (0.90, 0.91)}); monkeypatch.setattr(L, "DIR", tmp_path / "dry")
     L.run(d, t)
     assert d.orders_made == []                                       # never in dry run
+
+
+def test_pm_live_equity_counts_positions_and_ignores_wild_moves(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    c = _FakePMUS({"x": (0.55, 0.57)}, balance=10.0)
+    c.portfolio.positions = lambda: {"positions": {"x": {"netPosition": "4", "cashValue": {"value": "2.8"}}}}
+    assert abs(L.equity(c)[0] - 12.8) < 1e-9
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    d = _FakePMUS({"wild": (0.71, 0.72)}, balance=30.0)
+    d.stats = {"wild": (0.15, 0.72)}
+    d.settled = {}
+    L.run(d, datetime(2026, 12, 20, 12, tzinfo=timezone.utc), live=True)
+    assert all(o["marketSlug"] != "wild" or o["quantity"] == 1 for o in d.orders_made)

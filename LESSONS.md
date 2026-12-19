@@ -1,0 +1,17 @@
+# Shared lessons (every bot, fake and real)
+
+Each review reads this file first, adds what it learned, and applies anything that is relevant to the other bots.
+
+## Real money (Polymarket US)
+- **Dec 19: the first live bet came from a thin-market price swing.** It bought 4 YES on Victor Wembanyama (NBA MVP, settles May 2027) at 72¢ because the market "rose" from a 15¢ session low. A 57-point jump in one session is almost always a stale or thin print, not momentum. Fix: warm-up moves only count between 6 and 20 points.
+- **Dec 19: the account value left out open positions.** Cash fell when bets were placed, so the 40% loss stop could have tripped with no real loss. Fix: account value = cash + the market value of positions.
+- The Polymarket US API has no price history, so a new bot needs to record its own history before history-based signals work.
+
+## Fake money (Polymarket ghosts)
+- **Dec 18: Polymarket momentum +19% on day 1, but almost all of it came from one 34% underdog that won.** Don't treat one hit as an edge; judge it after dozens of settled bets.
+- **Dec 18: the objective pricer lost 25% on day 1 by placing 5 correlated "Bitcoin goes up" bets.** Fix: one bet per underlying, quarter-Kelly sizing. The same rule applies to the live bot: don't stack bets that win or lose on the same event.
+
+## Fake money (stocks)
+- **Dec 18: the mega day trader made 143 trades and lost 1.1%, mostly to costs.** Heavy churn on small accounts loses money. Cut.
+- **Dec 18: "Cut losses at -12%" lowered the worst drop but cost returns on momentum stocks.** It stays off. The volatility brake (half to T-bills in wild markets) is kept.
+- Sitting 100% in T-bills in downtrends missed rebounds. Now 50% stays invested.
