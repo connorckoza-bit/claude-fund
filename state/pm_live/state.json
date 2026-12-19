@@ -46,11 +46,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T03:41:36+00:00",
+  "t": "2026-12-19T03:58:03+00:00",
   "live": true,
-  "mirroring": "pm_momentum_max",
+  "mirroring": "pm_momentum_strict",
   "markets_tracked": 97,
-  "quoted_now": 31,
+  "quoted_now": 6,
   "open_bets": 3,
   "open_cost": 6.53,
   "cap": 36.0,
@@ -85,11 +85,11 @@
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
  "mirror": {
-  "bot": "pm_momentum_max",
-  "move": 0.06,
-  "pmin": 0.3,
-  "pmax": 0.8,
-  "max_bets": 10,
+  "bot": "pm_momentum_strict",
+  "move": 0.1,
+  "pmin": 0.35,
+  "pmax": 0.75,
+  "max_bets": 6,
   "min_liq": 10000
  }
 }

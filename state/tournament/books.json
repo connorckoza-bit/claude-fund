@@ -3864,7 +3864,11 @@
    "No @ 76%: Will Bitcoin dip to $40,000 in December?",
    "No @ 57%: Will Bitcoin dip to $42,500 in December?",
    "No @ 77%: Will Bitcoin dip to $40,000 by December 31, 2026?"
-  ]
+  ],
+  "eliminated": {
+   "t": "2026-12-19T03:58:03+00:00",
+   "why": "archived: moved to Polymarket US only (Dec 19)"
+  }
  },
  "pm_objective": {
   "started": "2026-12-18T18:35:41+00:00",
@@ -4067,7 +4071,11 @@
    "Yes @ 51%: Will Bitcoin reach $48,000 December 14-20?",
    "Yes @ 57%: Will Ethereum reach $1,600 December 14-20?",
    "Yes @ 86%: Will the price of Bitcoin be above $46,000 on December 19?"
-  ]
+  ],
+  "eliminated": {
+   "t": "2026-12-19T03:58:03+00:00",
+   "why": "archived: moved to Polymarket US only (Dec 19)"
+  }
  },
  "regime_switcher": {
   "cash": 1.4210854715202004e-14,
@@ -4330,7 +4338,11 @@
    "No @ 77%: Will Bitcoin dip to $40,000 by December 31, 2026?",
    "No @ 75%: Will Solana dip to $50 by December 31, 2026?",
    "Yes @ 77%: Will the price of Bitcoin be above $46,000 on December 20?"
-  ]
+  ],
+  "eliminated": {
+   "t": "2026-12-19T03:58:03+00:00",
+   "why": "archived: moved to Polymarket US only (Dec 19)"
+  }
  },
  "pm_momentum_fast": {
   "started": "2026-12-18T22:03:46+00:00",
@@ -4572,7 +4584,11 @@
    "Over @ 0%: Bulls vs. Spurs: O/U 223.5",
    "Yes @ 60%: Will Elon Musk post 115-139 tweets from December 17 to Decem",
    "Yes @ 73%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
-  ]
+  ],
+  "eliminated": {
+   "t": "2026-12-19T03:58:03+00:00",
+   "why": "archived: moved to Polymarket US only (Dec 19)"
+  }
  },
  "pm_momentum_strict": {
   "started": "2026-12-18T22:03:46+00:00",
@@ -4766,7 +4782,11 @@
    "No @ 76%: Will Bitcoin dip to $40,000 in December?",
    "No @ 57%: Will Bitcoin dip to $42,500 in December?",
    "No @ 77%: Will Bitcoin dip to $40,000 by December 31, 2026?"
-  ]
+  ],
+  "eliminated": {
+   "t": "2026-12-19T03:58:03+00:00",
+   "why": "archived: moved to Polymarket US only (Dec 19)"
+  }
  },
  "pm_near_resolution": {
   "started": "2026-12-19T01:42:45+00:00",
@@ -4798,7 +4818,11 @@
   "ghost": true,
   "shares": {},
   "value": 100.0,
-  "holding_text": []
+  "holding_text": [],
+  "eliminated": {
+   "t": "2026-12-19T03:58:03+00:00",
+   "why": "archived: moved to Polymarket US only (Dec 19)"
+  }
  },
  "pm_fade_spike": {
   "started": "2026-12-19T03:03:16+00:00",
@@ -4962,6 +4986,10 @@
    "Yes @ 25%: Will Solana dip to $50 by December 31, 2026?",
    "Nice Try @ 34%: Counter-Strike: GenOne vs Nice Try (BO3) - European Pro Leag",
    "No @ 24%: Will the price of Bitcoin be between $46,000 and $48,000 on "
-  ]
+  ],
+  "eliminated": {
+   "t": "2026-12-19T03:58:03+00:00",
+   "why": "archived: moved to Polymarket US only (Dec 19)"
+  }
  }
 }

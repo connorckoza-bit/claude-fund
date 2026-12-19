@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-19T03:41:26+00:00",
+  "t": "2026-12-19T03:58:03+00:00",
   "rows": [
     {
       "strategy": "pm_objective",
@@ -13,7 +13,10 @@
         "Yes @ 86%: Will the price of Bitcoin be above $46,000 on December 19?"
       ],
       "since": "2026-12-18T18:35:41+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-19T03:58:03+00:00",
+        "why": "archived: moved to Polymarket US only (Dec 19)"
+      }
     },
     {
       "strategy": "pm_momentum_max",
@@ -29,7 +32,10 @@
         "Yes @ 77%: Will the price of Bitcoin be above $46,000 on December 20?"
       ],
       "since": "2026-12-18T22:03:46+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-19T03:58:03+00:00",
+        "why": "archived: moved to Polymarket US only (Dec 19)"
+      }
     },
     {
       "strategy": "pm_momentum_strict",
@@ -46,7 +52,10 @@
         "No @ 77%: Will Bitcoin dip to $40,000 by December 31, 2026?"
       ],
       "since": "2026-12-18T22:03:46+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-19T03:58:03+00:00",
+        "why": "archived: moved to Polymarket US only (Dec 19)"
+      }
     },
     {
       "strategy": "pm_momentum",
@@ -68,7 +77,10 @@
         "No @ 77%: Will Bitcoin dip to $40,000 by December 31, 2026?"
       ],
       "since": "2026-12-18T17:56:20+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-19T03:58:03+00:00",
+        "why": "archived: moved to Polymarket US only (Dec 19)"
+      }
     },
     {
       "strategy": "polymarket",
@@ -214,7 +226,10 @@
       "trades": 0,
       "holding": [],
       "since": "2026-12-19T01:42:45+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-19T03:58:03+00:00",
+        "why": "archived: moved to Polymarket US only (Dec 19)"
+      }
     },
     {
       "strategy": "lev_rotation_free",
@@ -339,7 +354,10 @@
         "No @ 24%: Will the price of Bitcoin be between $46,000 and $48,000 on "
       ],
       "since": "2026-12-19T03:03:16+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-19T03:58:03+00:00",
+        "why": "archived: moved to Polymarket US only (Dec 19)"
+      }
     },
     {
       "strategy": "pm_underdog",
@@ -387,7 +405,10 @@
         "Yes @ 73%: Will \"Avengers: Doomsday\" Opening Weekend Box Office be betw"
       ],
       "since": "2026-12-18T22:03:46+00:00",
-      "eliminated": null
+      "eliminated": {
+        "t": "2026-12-19T03:58:03+00:00",
+        "why": "archived: moved to Polymarket US only (Dec 19)"
+      }
     }
   ]
 }
