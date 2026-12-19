@@ -146,11 +146,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T20:42:47+00:00",
+  "t": "2026-12-19T20:49:43+00:00",
   "live": true,
   "mirroring": "own rules (until 4 PM ET)",
-  "markets_tracked": 139,
-  "quoted_now": 27,
+  "markets_tracked": 140,
+  "quoted_now": 26,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
