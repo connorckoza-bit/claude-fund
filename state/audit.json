@@ -1,17 +1,17 @@
 {
- "t": "2026-12-19T16:37:00+00:00",
+ "t": "2026-12-19T17:44:00+00:00",
  "start": 35.34,
  "cash": 14.0,
- "positions_value_api": 15.5,
- "open_cost": 15.88,
- "positions_marked_prices_json": 15.39,
+ "cash_after_iowa_buy_expected": 11.5,
+ "positions_value_api": 16.7,
+ "open_cost_excl_iowa": 15.88,
  "realized_pnl": -5.46,
- "unrealized_pnl_api": -0.38,
- "account_value": 29.5,
+ "unrealized_pnl_api": 0.82,
+ "account_value": 30.7,
  "unexplained_gap": 0.0,
- "notes": "Cash reconciles exactly: 35.34 - buys + JEF payout 6.00 = 14.00 (last reconciled 16.98 before the USC Upstate buy of 2.98). Marked value from prices.json within $0.12 of API.",
+ "notes": "Balance snapshot predates the 12:41 PM Iowa buy ($2.50); positions marked from prices.json $16.76 vs API $16.70. USC Upstate take-profit (12:29) did not fill and is still held.",
  "idle_ghosts": [
-  "pm_us_book_value (no bet yet: tonight's NBA lines within 2 pts of book, below its 3-pt edge)"
+  "pm_us_book_value (no 3-pt book gap yet)"
  ],
- "workflow_last_run": "2026-12-19T16:32:24Z"
+ "workflow_last_run": "2026-12-19T17:41:28Z"
 }
