@@ -829,3 +829,14 @@ def test_pm_live_one_outcome_per_event():
     ev = title.split(":")[0].strip()
     assert any(b["title"].split(":")[0].strip() == ev for b in book.values())
     assert "same event" in open(L.__file__).read()
+
+
+def test_us_ghosts_one_outcome_per_event():
+    from datetime import datetime, timedelta, timezone
+    from fund import us_ghosts as U
+    now = datetime(2026, 12, 19, 12, tzinfo=timezone.utc)
+    iso = lambda h: (now - timedelta(hours=h)).isoformat()
+    prices = {s: [[iso(24), 0.30], [iso(1), 0.42]] for s in ("w", "t")}
+    q = {"w": (0.45, 0.46, "A vs B: A"), "t": (0.44, 0.45, "A vs B: Tie")}
+    b = U.step(q, prices, now, save=False, books={})
+    assert len(b["pm_momentum"]["bets"]) == 1

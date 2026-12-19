@@ -55,8 +55,12 @@
    ]
   },
   "hiring": {
-   "project": "Thicken US price history so signals can fire",
+   "project": "Keep ghosts and the real fund on identical rules",
    "reports": [
+    {
+     "t": "2026-12-19T05:48:59+00:00",
+     "text": "Ghosts now also hold one outcome per event, matching the live bot."
+    },
     {
      "t": "2026-12-19T04:49:04+00:00",
      "text": "Price histories were too thin for 12-24h signals. The scan now re-checks known markets first."
@@ -70,10 +74,16 @@
      "text": "Earlier fix: the live bot ran from two schedules and got rate-limited. It now runs from one."
     }
    ],
-   "last_active": "2026-12-19T04:49:04+00:00"
+   "last_active": "2026-12-19T05:48:59+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T05:48:59+00:00",
+   "from": "hiring",
+   "to": "executive",
+   "text": "Ghost results are now directly comparable to the live rule."
+  },
   {
    "t": "2026-12-19T05:27:39+00:00",
    "from": "brainstorm",

@@ -57,6 +57,9 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 continue
             if P.get("soon_only") and slug not in soon:
                 continue
+            ev = title.split(":")[0].strip()      # one outcome per event (same rule as the live bot)
+            if ":" in title and any(x["title"].split(":")[0].strip() == ev for x in b["bets"].values()):
+                continue
             hist = prices.get(slug, [])
             if P.get("fade"):
                 base = _base(hist, now)
