@@ -605,9 +605,11 @@ def _isolate_us_ghosts(tmp_path_factory, monkeypatch):
 
 
 @_pytest.fixture(autouse=True)
-def autouse_nosleep(monkeypatch):
+def autouse_nosleep(monkeypatch, request):
     import fund.pm_live as _L
     monkeypatch.setattr(_L.time, "sleep", lambda s: None)
+    if "backtest_v1" not in request.node.name:     # older tests cover the momentum-mirroring mode
+        monkeypatch.setattr(_L, "STRATEGY", "momentum")
 
 
 class _FakePMUS:
@@ -628,6 +630,9 @@ class _FakePMUS:
 
         class O:
             def create(self, o): fake.orders_made.append(o); return {"id": f"o{len(fake.orders_made)}"}
+            def list(self, params=None): return {"orders": [{"id": f"o{i+1}"} for i, o in enumerate(fake.orders_made)
+                                                            if o.get("tif", "").endswith("GOOD_TILL_CANCEL")]}
+            def cancel(self, oid, params): fake.cancelled = getattr(fake, "cancelled", []) + [oid]
 
         class A:
             def balances(self): return {"balances": [{"currentBalance": fake.bal, "assetNotional": 0, "buyingPower": fake.bal}]}
@@ -1240,3 +1245,27 @@ def test_edge_maker_posts_fills_and_cancels(monkeypatch):
               for n in U.PROFILES}
     b = U.step({slug: (0.62, 0.64, "POR vs CHA: POR")}, {}, now, soon={slug}, books=books2, save=False)["pm_us_edge_maker"]
     assert not b.get("orders")
+
+
+
+def test_pm_live_backtest_v1_underdog_and_crash_bid(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone, timedelta
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    assert L.STRATEGY == "backtest_v1"
+    now = datetime(2026, 12, 20, 0, tzinfo=timezone.utc)
+    iso = lambda m: (now - timedelta(minutes=m)).isoformat()
+    calm = [[iso(m), 0.70 + (0.01 if m % 10 == 0 else 0)] for m in range(60, 0, -5)]
+    (tmp_path / "prices.json").write_text(json.dumps({"aec-nba-fav-dog-2026-12-20": calm}))
+    c = _FakePMUS({"aec-nba-dog-fav-2026-12-20": (0.27, 0.29), "aec-nba-fav-dog-2026-12-20": (0.70, 0.71),
+                "tec-nba-mvp-x": (0.25, 0.26)})
+    c.events.list = lambda params: {"events": [{"title": "Dog vs Fav", "markets": [{"slug": "aec-nba-dog-fav-2026-12-20", "title": "Dog"}]},
+                                               {"title": "Fav vs Dog", "markets": [{"slug": "aec-nba-fav-dog-2026-12-20", "title": "Fav"}]}]}
+    st = L.run(c, now=now, live=True)
+    buys = [o for o in c.orders_made if o["tif"].endswith("IMMEDIATE_OR_CANCEL")]
+    rest = [o for o in c.orders_made if o["tif"].endswith("GOOD_TILL_CANCEL")]
+    assert [o["marketSlug"] for o in buys] == ["aec-nba-dog-fav-2026-12-20"]          # game underdog, not the MVP future
+    assert st["bets"]["aec-nba-dog-fav-2026-12-20"]["hold"] is True
+    assert [o["marketSlug"] for o in rest] == ["aec-nba-fav-dog-2026-12-20"] and rest[0]["price"]["value"] == "0.45"
+    assert "aec-nba-fav-dog-2026-12-20" in st["resting"]

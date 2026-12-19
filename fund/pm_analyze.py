@@ -112,6 +112,29 @@ def snapshot_entry(s, mins_before, lo, hi):
     return i if lo <= a < hi else None
 
 
+def stink_bid(s, d, phase, tp, sl):
+    """Maker 'stink bid': keep a resting bid d below the last hour's median price; fills (no fee) if a print reaches it.
+    Returns pnl or None. Only fills at prices inside 30-80c, one fill per side."""
+    T, P = s["T"], s["P"]
+    pm = phase_mask(s, phase)
+    for i in range(12, len(P) - 1):
+        ref = float(np.median(P[i - 12:i]))
+        bid = round(ref - d, 2)
+        if not pm[i] or not (PMIN <= bid <= PMAX) or np.ptp(P[i - 12:i]) > 0.06:
+            continue
+        if P[i] <= bid:
+            q = int(STAKE // bid)
+            cost = bid * q
+            if tp < 1:
+                b = np.round(P[i + 1:] - HALF, 2)
+                hit = np.nonzero((b >= bid + tp) | (b >= 0.95) | (b <= bid - sl))[0]
+                if len(hit):
+                    x = max(float(b[hit[0]]), 0.0)
+                    return x * q - fee(x, q) - cost, i
+            return s["won"] * q - cost, i
+    return None
+
+
 def stats(pnls):
     n = len(pnls)
     if n < 2:
@@ -186,6 +209,36 @@ def main():
             L.append("")
             L.append("Worst on train: " + "; ".join(f"{k[0]} {k[1]} avg {st['ret']}% (t {t})" for t, k, st in worst))
         L.append("")
+
+    # maker stink bids
+    L += ["## Resting 'stink' bids below a calm price (maker, no fee on the buy)", "",
+          "| Bid below calm price | Phase | Exit | Train n | Train avg | Train t | Test n | Test avg | Test t | Fills by sport | Fills by month |",
+          "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for d, ph, ex in product([0.10, 0.15, 0.20, 0.25], ["pre", "in", "any"], [(0.10, 0.15), (9, 9)]):
+        res = {"tr": [], "te": []}
+        by_tag, by_mon = {}, {}
+        for part, ser in (("tr", train), ("te", test)):
+            for s_ in ser:
+                r = stink_bid(s_, d, ph, *ex)
+                if r:
+                    res[part].append(r[0])
+                    by_tag[s_["tag"]] = by_tag.get(s_["tag"], 0) + 1
+                    m = datetime.fromtimestamp(s_["T"][r[1]] * 60, timezone.utc).strftime("%b")
+                    by_mon[m] = by_mon.get(m, 0) + 1
+        a, b = stats(res["tr"]), stats(res["te"])
+        L.append(f"| {d} | {ph} | {'hold' if ex[0] > 1 else ex} | {a['n']} | {a['ret']}% | {a['t']} | {b['n']} | {b['ret']}% | {b['t']} | {by_tag} | {by_mon} |")
+    L.append("")
+
+    # per-sport view of the simplest bets
+    L += ["## By sport: momentum (5pt, 2-6h, any phase, tp10/sl15) and favorite 30m pre-game (hold), all dates", "",
+          "| Sport | Momentum n | Momentum avg | Momentum t | Favorite n | Favorite avg | Favorite t |", "|---|---|---|---|---|---|---|"]
+    for tag in sorted({s_["tag"] for s_ in series}):
+        ss = [s_ for s_ in series if s_["tag"] == tag]
+        mo = [r for r in (trade(s_, i, 0.10, 0.15) for s_ in ss for i in [momentum_entry(s_, 0.05, 2, 6, "any")] if i is not None) if r is not None]
+        fa = [r for r in (trade(s_, i, 9, 9) for s_ in ss for i in [snapshot_entry(s_, 30, 0.5, 0.8)] if i is not None) if r is not None]
+        a, b = stats(mo), stats(fa)
+        L.append(f"| {tag} | {a['n']} | {a['ret']}% | {a['t']} | {b['n']} | {b['ret']}% | {b['t']} |")
+    L.append("")
 
     # calibration: is the price 30 min before start a fair probability?
     L += ["## Calibration 30 min before start (all prices, no fees)", "", "| Price bucket | Sides | Avg price | Won % |", "|---|---|---|---|"]

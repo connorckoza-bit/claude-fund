@@ -45,7 +45,27 @@ INDEPENDENT = {"move": 0.06, "pmin": PMIN, "pmax": PMAX, "max_bets": MAX_BETS, "
                "window": (2, 6), "soon_only": False, "book_edge": None}
 
 
+# Dec 19 5:30 PM ET (backtest of 2,705 settled games, 9 sports, Oct-Dec, real fees; Connor: "if you believe in it employ it
+# right away on the real money"): momentum LOSES after fees in every sport and both halves of the data (-4% to -17% per
+# bet), so the real bot stops copying momentum ghosts. It now runs the two rules that held up in BOTH halves:
+#   1. Underdog value: buy the YES side of a game priced 20-35c and hold to settlement (+9-15%/bet in both halves).
+#   2. Crash bids: a resting GTC bid 25c below a calm price (last hour's median, range <= 6c); filled only if the price
+#      crashes into it (maker, no fee); exits +10/-15 (+23% train, +25% test per bet).
+STRATEGY = "backtest_v1"
+DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 5
+CRASH_GAP, CRASH_CALM, CRASH_MAX = 0.25, 0.06, 2
+GAME_PREFIXES = ("aec-", "atc-")
+BACKTEST_RULES = {"move": 1.0, "pmin": PMIN, "pmax": PMAX, "max_bets": MAX_BETS, "min_liq": MIN_LIQ, "window": None,
+                  "soon_only": False, "book_edge": None, "tp": TAKE_PROFIT, "sl": STOP_LOSS}
+
+
 def mirror_best(books=None, now=None):
+    if STRATEGY == "backtest_v1" and books is None:
+        return "backtest rules (underdogs + crash bids)", dict(BACKTEST_RULES)
+    return _mirror_best(books, now)
+
+
+def _mirror_best(books=None, now=None):
     """Pick the fake momentum bot with the highest value (needs 3+ settled or 5+ placed bets, else pm_momentum) and translate its
     rules to the live bot, clamped by the live safety limits. Returns (name, settings)."""
     from .us_ghosts import PROFILES
@@ -171,6 +191,108 @@ def shadow_update(quotes, prices, now, stamp, R):
     return sh
 
 
+def _calm_ref(hist, now):
+    """Median of the last hour's recorded mids if they stayed within CRASH_CALM, else None."""
+    pts = [p for t, p in hist if now - datetime.fromisoformat(t) <= timedelta(minutes=65)]
+    if len(pts) < 6 or max(pts) - min(pts) > CRASH_CALM:
+        return None
+    return sorted(pts)[len(pts) // 2]
+
+
+def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp, log, live, open_cost, buying_power):
+    """Backtest rules 1 and 2 (see STRATEGY). Same $3 stake, CAP, MAX_BETS and one-outcome-per-event limits."""
+    events = {b.get("title", "").split(":")[0].strip() for b in book.values() if ":" in b.get("title", "")}
+    closed = {x.get("slug") for x in st.get("closed", [])}
+    # --- 1. underdog value ---
+    dogs = sum(1 for b in book.values() if b.get("hold"))
+    for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: kv[1][1]):
+        if dogs >= DOG_MAX_BETS or len(book) >= MAX_BETS:
+            break
+        ev = title.split(":")[0].strip()
+        if (not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in closed
+                or not (DOG_MIN <= ask <= DOG_MAX) or (":" in title and ev in events)):
+            continue
+        if live:
+            try:
+                fb = client.markets.bbo(slug).get("marketData", {})
+                fbid, fask = _amt(fb.get("bestBid")), _amt(fb.get("bestAsk"))
+                if fask is None or fbid is None or fask - fbid > MAX_SPREAD or not (DOG_MIN <= fask <= DOG_MAX):
+                    continue
+                ask = round(fask + 0.01, 2)
+            except Exception:
+                continue
+        qty = int(STAKE // ask)
+        cost = qty * ask
+        if qty < 1 or open_cost + cost > CAP or cost > buying_power:
+            continue
+        oid = "dry-run"
+        if live:
+            try:
+                oid = (client.orders.create({"marketSlug": slug, "intent": "ORDER_INTENT_BUY_LONG", "type": "ORDER_TYPE_LIMIT",
+                                             "price": {"value": f"{ask:.2f}", "currency": "USD"}, "quantity": qty,
+                                             "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"}) or {}).get("id")
+            except Exception as e:
+                log(f"ORDER FAILED {title}: {e}"); continue
+        book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid, "hold": True,
+                      "rule": "underdog"}
+        open_cost += cost; buying_power -= cost; dogs += 1; events.add(ev)
+        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value, hold to the end)")
+    # --- 2. crash bids (resting GTC bids) ---
+    resting = st.setdefault("resting", {})
+    open_ids = None
+    if live and resting:
+        try:
+            open_ids = {o.get("id") for o in (client.orders.list() or {}).get("orders", [])}
+        except Exception as e:
+            print(f"open orders check failed (kept): {str(e)[:120]}")
+    for slug in list(resting):
+        r = resting[slug]
+        if open_ids is not None and r.get("id") not in open_ids:
+            resting.pop(slug)
+            log(f"CRASH BID no longer open (filled or expired) @ {r['price']:.2f}: {r['title']}")
+            if slug in book:
+                book[slug]["rule"] = "crash bid"
+            continue
+        ref = _calm_ref(prices.get(slug, []), now)
+        want = round(ref - CRASH_GAP, 2) if ref is not None else None
+        if slug not in soon or slug in book or want is None or abs(want - r["price"]) >= 0.03 or not (PMIN <= want <= PMAX):
+            if live:
+                try:
+                    client.orders.cancel(r["id"], {"marketSlug": slug})
+                except Exception as e:
+                    print(f"cancel failed {slug}: {str(e)[:100]}"); continue
+            resting.pop(slug)
+            log(f"CRASH BID cancelled @ {r['price']:.2f}: {r['title']}")
+    reserved = sum(r["price"] * r["qty"] for r in resting.values())
+    for slug, (mid, ask, title) in quotes.items():
+        if len(resting) >= CRASH_MAX or len(book) + len(resting) >= MAX_BETS:
+            break
+        if not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in resting or slug in closed:
+            continue
+        ref = _calm_ref(prices.get(slug, []), now)
+        if ref is None:
+            continue
+        bid = round(ref - CRASH_GAP, 2)
+        if not (PMIN <= bid <= PMAX) or bid >= ask - 0.05:
+            continue
+        qty = int(STAKE // bid)
+        cost = qty * bid
+        if qty < 1 or open_cost + reserved + cost > CAP or reserved + cost > buying_power:
+            continue
+        oid = "dry-run"
+        if live:
+            try:
+                oid = (client.orders.create({"marketSlug": slug, "intent": "ORDER_INTENT_BUY_LONG", "type": "ORDER_TYPE_LIMIT",
+                                             "price": {"value": f"{bid:.2f}", "currency": "USD"}, "quantity": qty,
+                                             "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL"}) or {}).get("id")
+            except Exception as e:
+                log(f"CRASH BID FAILED {title}: {e}"); continue
+        resting[slug] = {"t": stamp, "title": title, "price": bid, "qty": qty, "id": oid, "ref": ref}
+        reserved += cost
+        log(f"CRASH BID posted: {qty} YES @ {bid:.2f} (calm price {ref:.2f}): {title}")
+    return open_cost, buying_power
+
+
 def run(client, now=None, live=False):
     now = now or datetime.now(timezone.utc)
     stamp = now.isoformat(timespec="seconds")
@@ -284,6 +406,8 @@ def run(client, now=None, live=False):
             bid = round(2 * mid - ask, 4)
             paid = b["cost"] / b["qty"]
             tp_, sl_ = R.get("tp", TAKE_PROFIT), R.get("sl", STOP_LOSS)    # mirrored ghost's exits (default +10/-15)
+            if b.get("hold"):                                   # underdog bets hold to settlement (that's what was tested)
+                tp_, sl_ = 9.0, 9.0
             why = "take profit" if (bid >= paid + tp_ or bid >= 0.95) else ("stop loss" if bid <= paid - sl_ else None)
             # Dec 19 2:00 PM ET: Iowa was stopped out at a thin 0.40 bid while the market traded ~0.65 (wide spread).
             # A wide-spread quote may only trigger a take-profit (selling into a high bid); stops need a tight market.
@@ -378,6 +502,9 @@ def run(client, now=None, live=False):
             open_cost = sum(b["cost"] for b in book.values())
     else:
         quotes_to_scan = quotes
+    if STRATEGY == "backtest_v1":
+        open_cost, buying_power = _underdogs_and_crash_bids(client, st, book, quotes_to_scan, prices, soon, now, stamp,
+                                                            log, live, open_cost, buying_power)
     for slug, (mid, ask, title) in sorted(quotes_to_scan.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
@@ -403,7 +530,12 @@ def run(client, now=None, live=False):
         # NBA/NFL/NHL side that sportsbooks price 6+ points above our ask is bought whatever ghost is mirrored
         # (3+ points when the book-value ghost itself is the one mirrored). Same caps.
         gp = ghost_picks.get(slug)
-        if gp is not None and ask <= gp + COPY_SLIP:
+        if STRATEGY == "backtest_v1":
+            if fair is not None and fair - ask >= BIG_EDGE and R["pmin"] <= ask <= R["pmax"]:
+                why_sig = f"sportsbooks say {fair:.0%}, market asks {ask:.0%}"
+            if not why_sig:
+                continue
+        elif gp is not None and ask <= gp + COPY_SLIP:
             # Dec 19 12:36 PM ET (Connor: "make sure its picking and mirroring the best momentum bots picks"): buy the
             # same market the mirrored ghost holds, if we can still get in within 3 points of its entry. Same caps.
             why_sig = f"copying {mirror}'s pick (it bought at {gp:.2f})"

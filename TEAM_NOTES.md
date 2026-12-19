@@ -96,6 +96,12 @@ Newest entries go at the top of each section. Fake money first, and real money o
   propose adding resting limit orders to pm_live. 15c floor already covered (real/ghost floor is 30c).
   Rebate: fees charged match the API rate (0.0695), so trades go through the API; no Dec rebate credits posted yet
   (Auditor: watch for ACTIVITY_TYPE_TAKER_FEE_REBATE).
+- Dec 19 5:30 PM ET BACKTEST (2,705 settled games, 9 sports, Oct-Dec; backtests/PM_ANALYSIS.md): momentum loses after
+  fees everywhere (-4% to -17%/bet, t -4 to -10). Prices 30 min before start are well calibrated, except underdogs at
+  20-35c win ~4 pts more often than priced. Real bot STRATEGY = backtest_v1: (1) underdog value 20-35c game sides, hold
+  to settlement, max 5; (2) crash bids: resting GTC bid 25c under a calm 1h median, max 2, exits +10/-15; (3) keep the
+  6-pt sportsbook-edge buy. Momentum ghost copying is OFF. Caveat: 2/3 of crash fills in the data were one-bucket
+  spikes; only live fills prove they're real. Review after 20 underdog bets / 10 crash fills.
 ## Gaps and hires (Hiring)
 - Dec 19 3:48 PM ET (Hiring) Gap: sportsbook lines refreshed only every 30 min, so line chase saw book moves late. Filled: ESPN pulls every 15 min (free API, ~4 extra calls/hour) and line chase compares Polymarket over the matching 12-36 min window.
 - Dec 19 2:48 PM ET (Hiring) Gap: the ghost reset was overwritten once by a concurrent live run. Filled: the reset now lives inside pm_live (any ghost without start_value is re-seeded from the live account in the same run), so it cannot be undone. Teams briefed in "Real bot capabilities".
