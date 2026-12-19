@@ -807,7 +807,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.3,
-    "price": 0.29,
+    "price": 0.3,
     "stake": 3.0,
     "shares": 10
    }
@@ -852,10 +852,14 @@
    {
     "t": "2026-12-19T21:19:15+00:00",
     "value": 28.79
+   },
+   {
+    "t": "2026-12-19T21:43:32+00:00",
+    "value": 28.89
    }
   ],
   "trades": 1,
-  "value": 28.79,
+  "value": 28.89,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0111,
@@ -865,7 +869,7 @@
    "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 48%: Georgia",
    "YES @ 39%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-   "YES @ 29%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
+   "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  },
  "pm_us_quick_tp": {
@@ -1153,7 +1157,7 @@
  "pm_us_edge_maker": {
   "started": "2026-12-19T21:03:38+00:00",
   "start_value": 29.02,
-  "cash": 8.219999999999999,
+  "cash": 11.099999999999998,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1216,6 +1220,11 @@
     "t": "2026-12-19T21:36:32+00:00",
     "value": 28.95,
     "why": "POSTED bid 8 YES @ 0.36 (sportsbooks say 39%): CHI Bears vs. BUF Bills: CHI Bears vs BUF Bills"
+   },
+   {
+    "t": "2026-12-19T21:43:32+00:00",
+    "value": 28.95,
+    "why": "CANCELLED bid @ 0.36: CHI Bears vs. BUF Bills: CHI Bears vs BUF Bills"
    }
   ],
   "history": [
@@ -1236,14 +1245,7 @@
   "value": 28.95,
   "ghost": true,
   "venue": "Polymarket US",
-  "orders": {
-   "aec-nfl-chi-buf-2026-12-19": {
-    "t": "2026-12-19T21:36:32+00:00",
-    "title": "CHI Bears vs. BUF Bills: CHI Bears vs BUF Bills",
-    "limit": 0.36,
-    "qty": 8
-   }
-  },
+  "orders": {},
   "worst_drop": -0.0052,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
