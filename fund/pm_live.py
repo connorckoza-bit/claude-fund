@@ -48,14 +48,17 @@ def mirror_best(books=None):
         except (FileNotFoundError, json.JSONDecodeError):
             books = {}
     def settled(b):
-        return sum(1 for e in b.get("log", []) if e.get("why", "").startswith(("WON", "LOST")))
+        return sum(1 for e in b.get("log", []) if e.get("why", "").startswith(("WON", "LOST", "SOLD")))
     def placed(b):
         return settled(b) + len(b.get("bets", {}) or {})
     # Dec 19 (Executive, from Research): rank on 3+ settled bets OR 5+ bets placed, since open bets are marked to
     # live odds. Lets the live bot follow a leader sooner; the live caps below still bound everything.
-    ok = [(books[n].get("value", 100), n) for n in MOMENTUM_GHOSTS
-          if n in books and not books[n].get("eliminated") and (settled(books[n]) >= 3 or placed(books[n]) >= 5)]
-    name = max(ok)[1] if ok else "pm_momentum"
+    # Dec 19 (Connor): "only copy top three earners". Rank every active candidate by value, keep the top 3,
+    # copy the best of those with a real sample (3+ settled or 5+ placed); if none has one yet, copy #1.
+    live = sorted(((books[n].get("value", 100), n) for n in MOMENTUM_GHOSTS
+                   if n in books and not books[n].get("eliminated")), reverse=True)[:3]
+    ok = [(v, n) for v, n in live if settled(books[n]) >= 3 or placed(books[n]) >= 5]
+    name = max(ok)[1] if ok else (live[0][1] if live else "pm_momentum")
     P = PROFILES[name]
     return name, {"move": max(MOVE, P["move"]), "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
                   "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0)),

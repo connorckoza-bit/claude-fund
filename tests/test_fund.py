@@ -1008,3 +1008,21 @@ def test_pm_live_buys_big_sportsbook_edge(tmp_path, monkeypatch):
     c = _FakePMUS({"aec-nba-por-cha-2026-12-19": (0.61, 0.62), "aec-nba-lal-den-2026-12-19": (0.40, 0.41)}, balance=30.0)
     L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
     assert [o["marketSlug"] for o in c.orders_made] == ["aec-nba-por-cha-2026-12-19"]   # 70% vs 62% ask: +8 pts
+
+
+def test_mirror_best_only_top_three():
+    from fund import pm_live as L
+    bets5 = {str(i): {} for i in range(5)}
+    books = {"pm_momentum": {"value": 90, "bets": bets5},               # qualified but bottom of the list
+             "pm_momentum_max": {"value": 101}, "pm_momentum_strict": {"value": 100.5},
+             "pm_us_game_momentum_3h": {"value": 102}}
+    assert L.mirror_best(books)[0] == "pm_us_game_momentum_3h"
+    books["pm_momentum_max"]["bets"] = bets5
+    assert L.mirror_best(books)[0] == "pm_momentum_max"
+
+
+@pytest.fixture(autouse=True)
+def _no_repo_ghost_books(tmp_path, monkeypatch):
+    # Live-bot tests must not depend on the repo's current ghost standings.
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "BOOKS", tmp_path / "no_books.json")
