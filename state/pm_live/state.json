@@ -16,6 +16,14 @@
    "cost": 0.89,
    "order": "EDJ5TPSG16TP",
    "test": true
+  },
+  "atc-j1-jef-cer-2026-12-18-jef": {
+   "t": "2026-12-19T03:27:55+00:00",
+   "title": "JEF United Chiba vs. Cerezo Osaka: JEF United Chiba (Reg. Time)",
+   "qty": 6,
+   "price": 0.46,
+   "cost": 2.76,
+   "order": "EDMR3SD016TG"
   }
  },
  "halted": null,
@@ -30,18 +38,23 @@
    "t": "2026-12-19T00:26:09+00:00",
    "live": true,
    "why": "BUY (test bet) 1 YES @ 0.89 ($0.89): Panthers; order EDJ5TPSG16TP"
+  },
+  {
+   "t": "2026-12-19T03:27:55+00:00",
+   "live": true,
+   "why": "BUY 6 YES @ 0.46 ($2.76): JEF United Chiba vs. Cerezo Osaka: JEF United Chiba (Reg. Time) (up +9% from its session low (0.37), at its high)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T03:03:24+00:00",
+  "t": "2026-12-19T03:27:55+00:00",
   "live": true,
   "mirroring": "pm_momentum",
-  "markets_tracked": 76,
-  "quoted_now": 21,
-  "open_bets": 2,
-  "open_cost": 3.77,
+  "markets_tracked": 94,
+  "quoted_now": 33,
+  "open_bets": 3,
+  "open_cost": 6.53,
   "cap": 36.0,
-  "keys": "OK: account value $35.14, buying power $27.60",
+  "keys": "OK: account value $34.98, buying power $24.68",
   "switch": "on"
  },
  "equity_log": [
@@ -59,6 +72,10 @@
   ],
   [
    "2026-12-19T02:23:44+00:00",
+   35.14
+  ],
+  [
+   "2026-12-19T03:27:55+00:00",
    35.14
   ]
  ],
