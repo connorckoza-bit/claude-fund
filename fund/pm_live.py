@@ -9,7 +9,8 @@ Safety (all enforced here, on every run):
 - Hard cap: never more than CAP (the full ~$35 balance) in open positions, STAKE ($3) per bet, at most MAX_BETS (10) open.
 - Loss stop: if account equity falls 40% below where it started, it stops buying for good (sticky halt).
 - Any error: no orders this run."""
-import json, os, time
+import json
+import os, os, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -222,6 +223,12 @@ def run(client, now=None, live=False):
         us_ghosts.step(quotes, prices, now, soon)
     except Exception as e:
         print(f"US ghosts step failed (ignored): {str(e)[:160]}")
+    if os.environ.get("GITHUB_ACTIONS"):          # Hiring, Dec 19: free sportsbook odds for a US objective pricer
+        try:
+            from . import espn_odds
+            espn_odds.update(now)
+        except Exception as e:
+            print(f"ESPN odds failed (ignored): {str(e)[:160]}")
     book = st["bets"] if live else {}          # dry runs never touch the real book
     open_cost = sum(b["cost"] for b in book.values())
     for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):

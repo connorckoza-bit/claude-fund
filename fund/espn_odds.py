@@ -1,0 +1,63 @@
+"""Free sportsbook fair odds from ESPN's public scoreboard (no key). Hiring, Dec 19.
+
+ESPN's scoreboard JSON embeds a sportsbook moneyline for most upcoming NBA/NFL/NHL/college games.
+We convert each pair of moneylines into no-vig win probabilities and save them to state/espn_odds.json,
+so a US objective-pricer ghost can compare Polymarket US game prices with bookmaker consensus.
+Runs inside the Polymarket job at most every 30 minutes; any failure is ignored."""
+import json
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parent.parent / "state" / "espn_odds.json"
+LEAGUES = {"nba": "basketball/nba", "nfl": "football/nfl", "nhl": "hockey/nhl",
+           "ncaab": "basketball/mens-college-basketball", "ncaaf": "football/college-football"}
+URL = "https://site.api.espn.com/apis/site/v2/sports/{}/scoreboard"
+
+
+def implied(ml):
+    ml = float(ml)
+    return 100 / (ml + 100) if ml > 0 else -ml / (-ml + 100)
+
+
+def parse(board, league):
+    games = []
+    for ev in board.get("events", []) or []:
+        comp = (ev.get("competitions") or [{}])[0]
+        teams = {c.get("homeAway"): (c.get("team") or {}) for c in comp.get("competitors", []) or []}
+        odds = (comp.get("odds") or [{}])[0] or {}
+        hml = (odds.get("homeTeamOdds") or {}).get("moneyLine")
+        aml = (odds.get("awayTeamOdds") or {}).get("moneyLine")
+        if "home" not in teams or "away" not in teams or hml in (None, "") or aml in (None, ""):
+            continue
+        try:
+            ph, pa = implied(hml), implied(aml)
+        except (TypeError, ValueError):
+            continue
+        tot = ph + pa
+        games.append({"league": league, "start": ev.get("date"), "status": ((ev.get("status") or {}).get("type") or {}).get("state"),
+                      "home": teams["home"].get("displayName"), "home_abbr": teams["home"].get("abbreviation"),
+                      "away": teams["away"].get("displayName"), "away_abbr": teams["away"].get("abbreviation"),
+                      "home_p": round(ph / tot, 4), "away_p": round(pa / tot, 4), "book": (odds.get("provider") or {}).get("name")})
+    return games
+
+
+def update(now=None, fetch=None, out=OUT):
+    now = now or datetime.now(timezone.utc)
+    try:
+        old = json.loads(out.read_text())
+        if now - datetime.fromisoformat(old["t"]) < timedelta(minutes=30):
+            return old
+    except Exception:
+        pass
+    fetch = fetch or (lambda u: json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "claude-fund"}), timeout=15).read()))
+    games, errors = [], []
+    for lg, path in LEAGUES.items():
+        try:
+            games += parse(fetch(URL.format(path)), lg)
+        except Exception as e:
+            errors.append(f"{lg}: {str(e)[:80]}")
+    data = {"t": now.isoformat(timespec="seconds"), "games": games, "errors": errors}
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(data, indent=1))
+    return data

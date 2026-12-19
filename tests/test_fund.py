@@ -845,3 +845,25 @@ def test_us_ghosts_one_outcome_per_event():
 def test_pm_live_warmup_paused_by_default():
     from fund import pm_live as L
     assert L.WARMUP is False
+
+
+def test_espn_odds_parse_and_throttle(tmp_path):
+    from datetime import datetime, timedelta, timezone
+    from fund import espn_odds as E
+    board = {"events": [{"date": "2026-12-19T00:00Z", "status": {"type": {"state": "pre"}}, "competitions": [{
+        "competitors": [{"homeAway": "home", "team": {"displayName": "Portland Trail Blazers", "abbreviation": "POR"}},
+                        {"homeAway": "away", "team": {"displayName": "Charlotte Hornets", "abbreviation": "CHA"}}],
+        "odds": [{"provider": {"name": "DraftKings"}, "homeTeamOdds": {"moneyLine": -150}, "awayTeamOdds": {"moneyLine": 130}}]}]},
+        {"competitions": [{"competitors": [], "odds": []}]}]}
+    g = E.parse(board, "nba")
+    assert len(g) == 1 and g[0]["home_abbr"] == "POR"
+    assert abs(g[0]["home_p"] + g[0]["away_p"] - 1) < 1e-3 and 0.57 < g[0]["home_p"] < 0.59
+    calls = []
+    out = tmp_path / "o.json"
+    d = E.update(fetch=lambda u: calls.append(u) or board, out=out)
+    assert len(d["games"]) == len(E.LEAGUES) and d["errors"] == []
+    n = len(calls)
+    E.update(fetch=lambda u: calls.append(u) or board, out=out)       # within 30 min: no refetch
+    assert len(calls) == n
+    d = E.update(now=datetime.now(timezone.utc) + timedelta(hours=1), fetch=lambda u: 1 / 0, out=out)
+    assert d["games"] == [] and len(d["errors"]) == len(E.LEAGUES)    # failures never raise
