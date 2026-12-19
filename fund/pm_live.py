@@ -25,13 +25,13 @@ DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 
 MOMENTUM_GHOSTS = ["pm_momentum", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"]
-BOOKS = Path(__file__).resolve().parent.parent / "state" / "tournament" / "books.json"
+BOOKS = Path(__file__).resolve().parent.parent / "state" / "us_ghosts" / "books.json"   # Dec 19: ghosts trade Polymarket US only
 
 
 def mirror_best(books=None):
     """Pick the fake momentum bot with the highest value (needs 3+ settled or 5+ placed bets, else pm_momentum) and translate its
     rules to the live bot, clamped by the live safety limits. Returns (name, settings)."""
-    from .polymarket import PROFILES
+    from .us_ghosts import PROFILES
     if books is None:
         try:
             books = json.loads(BOOKS.read_text())
@@ -147,6 +147,7 @@ def run(client, now=None, live=False):
     except Exception as e:
         print(f"events scan failed (ignored): {str(e)[:120]}")
     markets = markets[:SOON]
+    soon = {m["slug"] for m in markets}
     for mk in client.markets.list({"active": True, "closed": False, "liquidityMin": R["min_liq"], "limit": SCAN,
                                    "orderBy": ["volume"], "orderDirection": "desc"}).get("markets", []):
         if len(markets) >= SCAN:
@@ -209,6 +210,11 @@ def run(client, now=None, live=False):
         (DIR / "state.json").write_text(json.dumps(st, indent=1)); return st
 
     shadow_update(quotes, prices, now, stamp, R)
+    try:
+        from . import us_ghosts
+        us_ghosts.step(quotes, prices, now, soon)
+    except Exception as e:
+        print(f"US ghosts step failed (ignored): {str(e)[:160]}")
     book = st["bets"] if live else {}          # dry runs never touch the real book
     open_cost = sum(b["cost"] for b in book.values())
     for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):

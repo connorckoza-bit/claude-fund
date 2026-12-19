@@ -231,10 +231,11 @@ def main():
     else:
         print("Stock market closed (or Polymarket-only run): stock bots unchanged.")
     from . import polymarket, fairvalue
-    polymarket.PROFILES["pm_objective"]["ctx"] = {"now": datetime.now(timezone.utc), "crypto": fairvalue.crypto_context(),
+    if polymarket.ACTIVE:
+      polymarket.PROFILES["pm_objective"]["ctx"] = {"now": datetime.now(timezone.utc), "crypto": fairvalue.crypto_context(),
                                                   "sports": fairvalue.sports_context(), "kalshi": kalshi.kalshi_context()}
     for pm in [k for k in books if k.startswith(("polymarket", "pm_")) and k not in polymarket.ACTIVE and not books[k].get("eliminated")]:
-        books[pm]["eliminated"] = {"t": now, "why": strategy.CUT_REASONS.get(pm, "retired")}
+        books[pm]["eliminated"] = {"t": now, "why": "archived: moved to Polymarket US only (Dec 19)"}
     for pm in polymarket.ACTIVE:
         if not books.get(pm, {}).get("eliminated"):
             books[pm] = polymarket.step(books.get(pm, {"started": now}), now, profile=pm)

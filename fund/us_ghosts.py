@@ -1,0 +1,94 @@
+"""US ghost bots (Dec 19, Connor: "make sure the ghosts are all trading US only").
+Fake-money bots that trade ONLY Polymarket US markets, so the real account can copy any of them. They reuse the
+quotes and price history the live bot already fetches every 5 minutes (no extra API calls).
+Each bot starts with a fake $100. YES bets are bought at the ask and marked to the mid; NO bets (spike fader) are
+bought at 1 - bid and marked to 1 - mid. A market at 98c+ or 2c- counts as settled (WON / LOST)."""
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+DIR = Path(__file__).resolve().parent.parent / "state" / "us_ghosts"
+START = 100.0
+
+PROFILES = {
+    "pm_momentum":        {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 12},
+    "pm_momentum_max":    {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.20, "max_bets": 10},
+    "pm_momentum_fast":   {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.12, "max_bets": 8, "soon_only": True},
+    "pm_momentum_strict": {"move": 0.10, "pmin": 0.35, "pmax": 0.75, "stake": 0.15, "max_bets": 6},
+    "pm_near_resolution": {"move": 0.03, "pmin": 0.75, "pmax": 0.90, "stake": 0.12, "max_bets": 8, "soon_only": True},
+    "pm_fade_spike":      {"move": 0.15, "pmin": 0.30, "pmax": 0.85, "stake": 0.10, "max_bets": 8, "fade": True},
+}
+
+
+def _load():
+    try:
+        return json.loads((DIR / "books.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def step(quotes, prices, now, soon=(), books=None, save=True):
+    """quotes: slug -> (mid, ask, title). prices: slug -> [[iso, mid], ...]. soon: slugs settling within 24h."""
+    from .pm_live import signal, _base
+    stamp = now.isoformat(timespec="seconds")
+    books = _load() if books is None else books
+    soon = set(soon)
+    for name, P in PROFILES.items():
+        b = books.setdefault(name, {"started": stamp, "cash": START, "bets": {}, "log": [], "history": [], "trades": 0,
+                                    "value": START, "ghost": True, "venue": "Polymarket US"})
+        log = lambda why, v=None: b["log"].append({"t": stamp, "value": round(v if v is not None else b["value"], 2), "why": why})
+        # 1) mark and settle open bets
+        for slug in list(b["bets"]):
+            x = b["bets"][slug]
+            q = quotes.get(slug)
+            if q:
+                mid = q[0]
+                x["price"] = round(1 - mid if x["side"] == "NO" else mid, 4)
+            if x["price"] >= 0.98 or x["price"] <= 0.02:
+                won = x["price"] >= 0.98
+                pay = x["shares"] * (1.0 if won else 0.0)
+                b["cash"] += pay
+                b["bets"].pop(slug)
+                log(f"{'WON' if won else 'LOST'}: {x['title']} ({x['side']}) paid ${pay:.2f} on ${x['stake']:.2f}")
+        value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
+        # 2) new bets
+        for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
+            if len(b["bets"]) >= P["max_bets"] or slug in b["bets"]:
+                continue
+            if P.get("soon_only") and slug not in soon:
+                continue
+            hist = prices.get(slug, [])
+            if P.get("fade"):
+                base = _base(hist, now)
+                if base is None or mid - base < P["move"]:
+                    continue
+                side, price = "NO", round(1 - mid + (ask - mid), 4)
+            else:
+                if not (P["pmin"] <= ask <= P["pmax"]) or not signal(hist, now, mid, P["move"]):
+                    continue
+                side, price = "YES", ask
+            if not (0.02 < price < 0.98):
+                continue
+            stake = round(min(b["cash"], value * P["stake"]), 2)
+            if stake < 1:
+                break
+            b["cash"] -= stake
+            b["bets"][slug] = {"t": stamp, "title": title, "side": side, "entry": price, "price": price,
+                               "stake": stake, "shares": round(stake / price, 4)}
+            b["trades"] += 1
+            base = _base(hist, now)
+            log(f"BET ${stake:.2f} on {side} at {price:.0%}: {title}" + (f" (moved {mid - base:+.0%} since ~12-24h ago)" if base is not None else ""), value)
+        b["value"] = round(b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values()), 2)
+        if not b["history"] or b["history"][-1]["value"] != b["value"] or \
+                now - datetime.fromisoformat(b["history"][-1]["t"]) >= timedelta(minutes=30):
+            b["history"].append({"t": stamp, "value": b["value"]})
+        b["history"], b["log"] = b["history"][-2000:], b["log"][-300:]
+        peak, dd = START, 0.0
+        for h in b["history"]:
+            peak = max(peak, h["value"]); dd = min(dd, h["value"] / peak - 1)
+        b["worst_drop"] = round(dd, 4)
+        b["holding_text"] = [f"{x['side']} @ {x['price']:.0%}: {x['title']}" for x in b["bets"].values()]
+    if save:
+        DIR.mkdir(parents=True, exist_ok=True)
+        (DIR / "books.json").write_text(json.dumps(books, indent=1))
+    return books

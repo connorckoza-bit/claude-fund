@@ -492,8 +492,8 @@ def test_regime_switcher_changes_style():
 
 def test_roster():
     from fund import polymarket as PM
-    assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(PM.ACTIVE) == \
-        {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum", "pm_objective",
+    assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(__import__("fund.us_ghosts", fromlist=["x"]).PROFILES) == \
+        {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum",
          "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike"}
 
 
@@ -587,7 +587,8 @@ def test_daytrader_sweep_runs_on_synthetic_bars():
 def test_momentum_variants_registered():
     from fund import polymarket as PM
     for v in ["pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"]:
-        assert v in PM.ACTIVE and PM.PROFILES[v]["pick"] == "momentum"
+        from fund import us_ghosts as U
+        assert v in U.PROFILES and PM.PROFILES[v]["pick"] == "momentum"
     assert PM.PROFILES["pm_momentum_strict"]["min_liq"] > 10_000
     assert PM.PROFILES["pm_momentum_fast"]["hmax"] <= 48
 
@@ -740,7 +741,7 @@ def test_pm_live_mirrors_best_momentum_bot_within_limits():
              "pm_momentum_max": {"value": 140, "log": [won] * 2},          # too few settled bets: ignored
              "pm_objective": {"value": 200, "log": [won] * 9}}             # not a momentum bot: ignored
     name, R = L.mirror_best(books)
-    assert name == "pm_momentum_strict" and R["move"] == 0.10 and R["min_liq"] == 50_000
+    assert name == "pm_momentum_strict" and R["move"] == 0.10 and R["min_liq"] >= 10_000
     assert R["max_bets"] <= L.MAX_BETS and R["pmin"] >= L.PMIN and R["pmax"] <= L.PMAX
     assert L.mirror_best({})[0] == "pm_momentum"
 
@@ -748,7 +749,7 @@ def test_pm_live_mirrors_best_momentum_bot_within_limits():
 def test_near_resolution_profile():
     from fund import polymarket as PM
     P = PM.PROFILES["pm_near_resolution"]
-    assert "pm_near_resolution" in PM.ACTIVE and P["hmax"] <= 12 and P["pmin"] >= 0.75
+    assert "pm_near_resolution" in __import__("fund.us_ghosts", fromlist=["x"]).PROFILES and P["hmax"] <= 12 and P["pmin"] >= 0.75
 
 
 def test_fade_spike_takes_the_other_side_only_in_thin_markets():
@@ -795,3 +796,20 @@ def test_us_shadow_records_signals(tmp_path, monkeypatch):
     assert list(sh["bets"]) == ["up"]
     sh = L.shadow_update({"up": (0.70, 0.71, "Up")}, prices, now, now.isoformat(), R)
     assert sh["bets"]["up"]["mark"] == 0.70 and sh["summary"]["winning"] == 1
+
+
+def test_us_ghosts_bet_mark_and_settle(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from fund import us_ghosts as U
+    monkeypatch.setattr(U, "DIR", tmp_path)
+    now = datetime(2026, 12, 19, 12, tzinfo=timezone.utc)
+    iso = lambda h: (now - timedelta(hours=h)).isoformat()
+    prices = {"up": [[iso(24), 0.40], [iso(1), 0.52]], "spike": [[iso(24), 0.30], [iso(1), 0.50]]}
+    q = {"up": (0.55, 0.56, "Up"), "spike": (0.52, 0.53, "Spike")}
+    b = U.step(q, prices, now, soon={"up"})
+    assert "up" in b["pm_momentum"]["bets"] and b["pm_momentum"]["bets"]["up"]["side"] == "YES"
+    assert b["pm_fade_spike"]["bets"]["spike"]["side"] == "NO"
+    assert "up" in b["pm_momentum_fast"]["bets"] and "spike" not in b["pm_momentum_fast"]["bets"]   # soon only
+    b = U.step({"up": (0.99, 0.995, "Up")}, prices, now + timedelta(hours=1), books=b)
+    m = b["pm_momentum"]
+    assert "up" not in m["bets"] and any(e["why"].startswith("WON: Up") for e in m["log"])

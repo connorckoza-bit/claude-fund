@@ -8,7 +8,8 @@ from datetime import datetime, timedelta, timezone
 API = "https://gamma-api.polymarket.com"
 START, ENTRY_COST, MIN_LIQ = 100.0, 0.01, 10_000
 
-ACTIVE = ["pm_momentum", "pm_objective", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike"]
+# Dec 19 (Connor): all ghosts now trade Polymarket US only (fund/us_ghosts.py). International runs archived.
+ACTIVE = []
 
 # Each Polymarket bot is a profile: which outcomes it backs, in which time window, and how big.
 PROFILES = {
