@@ -136,7 +136,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                     from .game_match import line_move, load
                     games = games if "games" in locals() else load()
                     lm = line_move(slug, games)
-                    pm_base = short_base(hist, now, 0.4, 1.0)       # Polymarket ~25-60 min ago, the book's pull spacing
+                    pm_base = short_base(hist, now, 0.2, 0.6)       # Polymarket ~12-36 min ago, the book pull spacing (15 min)
                     ok = lm is not None and lm >= P["line_chase"] and pm_base is not None and mid - pm_base < 0.01
                 elif P.get("tipoff"):
                     from .game_match import fair_yes, start_of, load

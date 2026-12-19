@@ -1199,7 +1199,7 @@ def test_new_aggressive_ghosts(monkeypatch):
     monkeypatch.setattr(G, "load", lambda *a: games)
     assert G.line_move(slug, games) == 0.04 and G.start_of(slug, games)
     t = lambda m: (now - timedelta(minutes=m)).isoformat()
-    prices = {slug: [[t(80), 0.60], [t(40), 0.625], [t(6), 0.625]]}
+    prices = {slug: [[t(80), 0.60], [t(25), 0.625], [t(6), 0.625]]}
     books = {n: {"started": "x", "start_value": 30.0, "cash": 30.0, "bets": {}, "log": [], "history": [], "trades": 0, "value": 30.0}
              for n in U.PROFILES}
     b = U.step({slug: (0.63, 0.64, "POR vs CHA: POR")}, prices, now, soon={slug}, books=books, save=False)

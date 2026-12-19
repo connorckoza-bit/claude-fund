@@ -54,7 +54,7 @@ def update(now=None, fetch=None, out=OUT):
     now = now or datetime.now(timezone.utc)
     try:
         old = json.loads(out.read_text())
-        if now - datetime.fromisoformat(old["t"]) < timedelta(minutes=30):
+        if now - datetime.fromisoformat(old["t"]) < timedelta(minutes=15):   # Hiring Dec 19 3:48 PM: 15 min so line chase sees moves sooner
             return old
     except Exception:
         pass
