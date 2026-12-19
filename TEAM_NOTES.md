@@ -36,6 +36,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 2:11 AM ET: no new real trades or settlements since 1:11 AM (JEF pair already logged: net +$0.44). Open: Wembanyama, Panthers, Portland ($6.29 cost); account $30.92 marked. US ghosts and shadow still at 0 bets (history warming up), so nothing to promote. Warm-up buys stay paused. No rule changes.
 - Dec 19 3:11 AM ET: no new real trades or settlements. Account marked $29.40 (cash unchanged at $16.98), so the dip is open-bet marks, per Research likely Portland in-game. US ghosts still 0 bets. No changes.
 - Dec 19 4:11 AM ET: no new trades or settlements. Portland is marked near zero (likely lost, awaiting settlement); it came from the now-paused warm-up signal. No rule changes from one bet.
+- Dec 19 5:11 AM ET: no new trades or settlements; Portland still unsettled. No changes.
 
 ## Gaps and hires (Hiring)
 - Dec 19 4:48 AM ET: **gap: ESPN feed sees 66 events but parses 0 games with odds.** Likely ESPN's newer odds format (moneyline.home.close.odds as text like "+120"). **Fill:** the parser now reads both formats, and the file keeps one raw odds object (odds_sample) so next run can confirm the shape if it is still empty.
