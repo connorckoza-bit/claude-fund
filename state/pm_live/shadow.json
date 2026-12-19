@@ -11,14 +11,14 @@
    "t": "2026-12-19T17:41:28+00:00",
    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
    "entry": 0.625,
-   "mark": 0.7044999999999999,
-   "t_mark": "2026-12-19T19:04:19+00:00"
+   "mark": 0.7115,
+   "t_mark": "2026-12-19T19:11:20+00:00"
   }
  },
  "summary": {
-  "t": "2026-12-19T19:04:19+00:00",
+  "t": "2026-12-19T19:11:20+00:00",
   "signals": 2,
-  "avg_return": 0.2877,
+  "avg_return": 0.2933,
   "winning": 2
  }
 }
