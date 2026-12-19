@@ -154,6 +154,9 @@ def run(client, now=None, live=False):
             break
         if mk.get("slug") not in seen:
             seen.add(mk.get("slug")); markets.append(mk)
+    # Hiring, Dec 19: price histories were thin (median 3 readings per market) because the scan list kept changing.
+    # Re-check markets we already have history for first, so their 12-24h histories fill in and signals can fire.
+    markets.sort(key=lambda m: -len(prices.get(m.get("slug"), [])))
     quotes = {}
     for m in markets:
         slug = m.get("slug")
