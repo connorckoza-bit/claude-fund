@@ -66,7 +66,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T15:44:13+00:00",
+  "t": "2026-12-19T15:47:07+00:00",
   "live": true,
   "mirroring": "pm_momentum",
   "markets_tracked": 126,
@@ -265,5 +265,80 @@
    "payout": 0.0,
    "pnl": -2.8
   }
- ]
+ ],
+ "breakdown": {
+  "cash": 16.98,
+  "positions_value": 12.5,
+  "buying_power": 16.98,
+  "balance_fields": {
+   "currentBalance": 16.976,
+   "currency": "USD",
+   "lastUpdated": null,
+   "buyingPower": 16.976,
+   "assetNotional": 0,
+   "assetAvailable": 0,
+   "pendingCredit": 0,
+   "openOrders": 0,
+   "unsettledFunds": 0,
+   "marginRequirement": 0,
+   "balanceReservation": 1.88,
+   "depositReservation": 0,
+   "bonusReservation": 1.88,
+   "displayedBonus": 1.88,
+   "displayedAvailableSoon": 0,
+   "displayedCash": 15.096,
+   "availableToWithdraw": 15.09,
+   "bonusHold": 1.88
+  },
+  "positions": {
+   "aec-nba-por-cha-2026-12-19": {
+    "netPosition": "8",
+    "cashValue": {
+     "value": "5.1200",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "5.1600",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.6450",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "tec-nba-mvp-2027-05-17-w-vicwem": {
+    "netPosition": "8",
+    "cashValue": {
+     "value": "5.6000",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "5.9400",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.7430",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "tec-nfl-nfcsouth-2027-01-10-w-car": {
+    "netPosition": "2",
+    "cashValue": {
+     "value": "1.7800",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "1.8000",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.9000",
+     "currency": "USD"
+    },
+    "expired": false
+   }
+  }
+ }
 }
