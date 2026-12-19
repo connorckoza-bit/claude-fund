@@ -26,12 +26,12 @@
    "order": "EDPEW9T016TE"
   },
   "aec-wcbb-scup-camp-2026-12-19": {
-   "t": "2026-12-19T15:54:06+00:00",
+   "t": "2026-12-19T17:29:41+00:00",
    "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
    "qty": 5,
-   "price": 0.58,
+   "price": 0.596,
    "cost": 2.98,
-   "order": "EDZDPTNG36TC"
+   "order": "adopted from account"
   }
  },
  "halted": null,
@@ -76,18 +76,33 @@
    "t": "2026-12-19T15:54:06+00:00",
    "live": true,
    "why": "BUY 5 YES @ 0.58 ($2.90): USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (up +10% since ~12h ago)"
+  },
+  {
+   "t": "2026-12-19T17:29:41+00:00",
+   "live": true,
+   "why": "SOLD (take profit) 5 YES @ 0.86 ($4.30): USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) P&L +1.32"
+  },
+  {
+   "t": "2026-12-19T17:29:41+00:00",
+   "live": true,
+   "why": "SELL DID NOT FILL, still holding aec-wcbb-scup-camp-2026-12-19"
+  },
+  {
+   "t": "2026-12-19T17:29:41+00:00",
+   "live": true,
+   "why": "ADOPTED untracked position: 5 YES aec-wcbb-scup-camp-2026-12-19 (cost $2.98)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T17:22:44+00:00",
+  "t": "2026-12-19T17:29:41+00:00",
   "live": true,
   "mirroring": "pm_us_game_momentum_3h",
   "markets_tracked": 127,
-  "quoted_now": 37,
+  "quoted_now": 5,
   "open_bets": 4,
   "open_cost": 15.88,
   "cap": 36.0,
-  "keys": "OK: account value $30.25, buying power $14.00",
+  "keys": "OK: account value $30.75, buying power $14.00",
   "switch": "on"
  },
  "equity_log": [
@@ -278,6 +293,10 @@
   [
    "2026-12-19T17:22:44+00:00",
    30.25
+  ],
+  [
+   "2026-12-19T17:29:41+00:00",
+   30.75
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -323,7 +342,7 @@
  ],
  "breakdown": {
   "cash": 14.0,
-  "positions_value": 16.25,
+  "positions_value": 16.75,
   "buying_power": 14.0,
   "balance_fields": {
    "currentBalance": 13.996,
@@ -365,7 +384,7 @@
    "aec-wcbb-scup-camp-2026-12-19": {
     "netPosition": "5",
     "cashValue": {
-     "value": "3.7500",
+     "value": "4.2500",
      "currency": "USD"
     },
     "cost": {
@@ -14582,19 +14601,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
