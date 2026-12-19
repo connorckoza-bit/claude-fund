@@ -239,15 +239,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T23:44:10+00:00",
+  "t": "2026-12-19T23:49:47+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 193,
-  "quoted_now": 20,
+  "quoted_now": 39,
   "open_bets": 10,
   "open_cost": 28.62,
   "cap": 36.0,
-  "keys": "OK: account value $29.42, buying power $1.34",
+  "keys": "OK: account value $28.34, buying power $1.34",
   "switch": "on"
  },
  "equity_log": [
@@ -546,6 +546,10 @@
   [
    "2026-12-19T23:44:10+00:00",
    29.42
+  ],
+  [
+   "2026-12-19T23:49:47+00:00",
+   28.34
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -618,7 +622,7 @@
  ],
  "breakdown": {
   "cash": 1.34,
-  "positions_value": 28.08,
+  "positions_value": 27.0,
   "buying_power": 1.34,
   "balance_fields": {
    "currentBalance": 1.34,
@@ -708,7 +712,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.2800",
+     "value": "4.1600",
      "currency": "USD"
     },
     "cost": {
@@ -740,7 +744,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.3800",
+     "value": "0.4200",
      "currency": "USD"
     },
     "cost": {
@@ -16038,6 +16042,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -16440,6 +16457,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
