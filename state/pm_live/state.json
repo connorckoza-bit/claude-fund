@@ -46,7 +46,7 @@
    "title": "UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers",
    "qty": 10,
    "price": 0.3,
-   "cost": 3.0,
+   "cost": 3.04,
    "order": "EE54DCY016TC",
    "hold": true,
    "rule": "underdog"
@@ -56,7 +56,7 @@
    "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "qty": 9,
    "price": 0.32,
-   "cost": 2.88,
+   "cost": 2.92,
    "order": "EE54DE4016T7",
    "hold": true,
    "rule": "underdog"
@@ -66,7 +66,7 @@
    "title": "CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
    "qty": 9,
    "price": 0.33,
-   "cost": 2.97,
+   "cost": 3.02,
    "order": "EE54DFNG16TP",
    "hold": true,
    "rule": "underdog"
@@ -196,13 +196,13 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T22:33:12+00:00",
+  "t": "2026-12-19T22:40:24+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 166,
-  "quoted_now": 38,
+  "quoted_now": 6,
   "open_bets": 8,
-  "open_cost": 27.71,
+  "open_cost": 27.84,
   "cap": 36.0,
   "keys": "OK: account value $28.77, buying power $2.12",
   "switch": "on"
@@ -463,6 +463,10 @@
   [
    "2026-12-19T22:19:30+00:00",
    29.28
+  ],
+  [
+   "2026-12-19T22:40:24+00:00",
+   28.77
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",

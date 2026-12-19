@@ -1264,7 +1264,7 @@
  "pm_us_edge_maker": {
   "started": "2026-12-19T21:03:38+00:00",
   "start_value": 29.02,
-  "cash": 8.219999999999999,
+  "cash": 11.099999999999998,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1357,6 +1357,11 @@
     "t": "2026-12-19T22:26:14+00:00",
     "value": 28.97,
     "why": "POSTED bid 8 YES @ 0.36 (sportsbooks say 39%): CHI Bears vs. BUF Bills: CHI Bears vs BUF Bills"
+   },
+   {
+    "t": "2026-12-19T22:40:24+00:00",
+    "value": 28.97,
+    "why": "CANCELLED bid @ 0.36: CHI Bears vs. BUF Bills: CHI Bears vs BUF Bills"
    }
   ],
   "history": [
@@ -1385,14 +1390,7 @@
   "value": 28.97,
   "ghost": true,
   "venue": "Polymarket US",
-  "orders": {
-   "aec-nfl-chi-buf-2026-12-19": {
-    "t": "2026-12-19T22:26:14+00:00",
-    "title": "CHI Bears vs. BUF Bills: CHI Bears vs BUF Bills",
-    "limit": 0.36,
-    "qty": 8
-   }
-  },
+  "orders": {},
   "worst_drop": -0.0052,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
