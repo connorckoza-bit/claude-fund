@@ -445,7 +445,7 @@
  "pm_near_resolution": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 11.1,
+  "cash": 8.753,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -496,6 +496,15 @@
     "stake": 2.92,
     "shares": 7,
     "inherited": true
+   },
+   "aqc-cfb-cfp-2026-12-19-qfq-mia": {
+    "t": "2026-12-19T22:02:27+00:00",
+    "title": "College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
+    "side": "YES",
+    "entry": 0.769,
+    "price": 0.769,
+    "stake": 2.31,
+    "shares": 3
    }
   },
   "log": [
@@ -503,6 +512,11 @@
     "t": "2026-12-19T19:49:51+00:00",
     "value": 28.95,
     "why": "RESET to the real account: $11.10 cash + 5 real positions"
+   },
+   {
+    "t": "2026-12-19T22:02:27+00:00",
+    "value": 28.95,
+    "why": "BET $2.31 on YES at 77%: College Football Playoff Quarterfinal Qualifiers: Miami (FL) (moved +1% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -533,10 +547,14 @@
    {
     "t": "2026-12-19T21:50:34+00:00",
     "value": 28.95
+   },
+   {
+    "t": "2026-12-19T22:02:27+00:00",
+    "value": 28.91
    }
   ],
-  "trades": 0,
-  "value": 28.95,
+  "trades": 1,
+  "value": 28.91,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0055,
@@ -545,7 +563,8 @@
    "YES @ 88%: Panthers",
    "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 48%: Georgia",
-   "YES @ 39%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 39%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "YES @ 77%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
   ]
  },
  "pm_fade_spike": {
