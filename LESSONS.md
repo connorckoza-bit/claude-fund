@@ -22,3 +22,4 @@ Each review reads this file first, adds what it learned, and applies anything th
 
 - Dec 19: the live bot bought two outcomes of the same soccer match (JEF win and the tie). In a 3-way market, both can
   "rise" as the third falls, so momentum fires on both. Rule: one outcome per event.
+- Dec 19 (Hiring): Research and Executive called the Portland bet "lost, awaiting settlement" from an account-value drop alone; the game had not even started. Check the market's own price and game time before diagnosing a bet.

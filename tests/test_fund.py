@@ -873,3 +873,14 @@ def test_espn_odds_parse_and_throttle(tmp_path):
     assert len(calls) == n
     d = E.update(now=datetime.now(timezone.utc) + timedelta(hours=1), fetch=lambda u: 1 / 0, out=out)
     assert d["games"] == [] and len(d["errors"]) == 2 * len(E.LEAGUES)    # failures never raise
+
+
+def test_game_match_fair_yes():
+    from fund import game_match as G
+    games = [{"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR", "home_p": 0.384, "away_p": 0.616},
+             {"league": "nhl", "status": "in", "home_abbr": "MIN", "away_abbr": "ANA", "home_p": 0.6, "away_p": 0.4}]
+    assert G.fair_yes("aec-nba-por-cha-2026-12-19", games) == 0.616       # YES = first team in the slug
+    assert G.fair_yes("aec-nba-cha-por-2026-12-19", games) == 0.384
+    assert G.fair_yes("aec-nhl-ana-min-2026-12-18", games) is None         # game already started
+    assert G.fair_yes("aec-cbb-iona-stmry-2026-12-18", games) is None      # college not matched
+    assert G.fair_yes("tec-nba-mvp-2027-05-17-w-vicwem", games) is None
