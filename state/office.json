@@ -65,9 +65,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Grow the real-money sample faster",
-   "last_active": "2026-12-19T07:27:36+00:00",
+   "project": "Bring the objective pricer to US markets",
+   "last_active": "2026-12-19T08:27:53+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T08:27:53+00:00",
+     "text": "Added pm_us_book_value: back a Polymarket US team when ESPN's no-vig sportsbook odds put it 6+ points above the market. Waits on the ESPN feed showing games (0 at 2:58 AM)."
+    },
     {
      "t": "2026-12-19T07:27:36+00:00",
      "text": "Added pm_us_fast_recycle: momentum with max 1 long-dated (>7 day) bet, rest in markets settling within 48h, so capital and sample recycle daily."
@@ -118,6 +122,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T08:27:53+00:00",
+   "from": "brainstorm",
+   "to": "create_destroy",
+   "text": "Build order: pm_warmup_ghost, then pm_us_book_value once state/espn_odds.json has games, then pm_us_fast_recycle."
+  },
   {
    "t": "2026-12-19T07:57:54+00:00",
    "from": "research",
