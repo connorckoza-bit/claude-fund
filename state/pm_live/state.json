@@ -146,11 +146,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T20:49:43+00:00",
+  "t": "2026-12-19T20:56:41+00:00",
   "live": true,
   "mirroring": "own rules (until 4 PM ET)",
   "markets_tracked": 140,
-  "quoted_now": 26,
+  "quoted_now": 24,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
@@ -1764,7 +1764,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -1877,7 +1877,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -2001,7 +2001,7 @@
         "name": "Iowa",
         "abbreviation": "iowa",
         "league": "cfb",
-        "record": "10-2",
+        "record": "11-2",
         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
         "alias": "Hawkeyes",
         "safeName": "Iowa",
@@ -2088,7 +2088,7 @@
         "name": "Iowa",
         "abbreviation": "iowa",
         "league": "cfb",
-        "record": "10-2",
+        "record": "11-2",
         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
         "alias": "Hawkeyes",
         "safeName": "Iowa",
@@ -2191,7 +2191,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T19:24:36Z",
+      "updatedAt": "2026-12-19T20:54:29Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -2213,7 +2213,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -2266,7 +2266,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -2314,7 +2314,7 @@
       "hidden": false,
       "tags": [],
       "title": "Iowa",
-      "subtitle": "10-2",
+      "subtitle": "11-2",
       "color": "#FFCD00",
       "feeCoefficient": 0.11,
       "titleShort": "Iowa",
@@ -2363,7 +2363,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -2476,7 +2476,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -2600,7 +2600,7 @@
         "name": "Iowa",
         "abbreviation": "iowa",
         "league": "cfb",
-        "record": "10-2",
+        "record": "11-2",
         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
         "alias": "Hawkeyes",
         "safeName": "Iowa",
@@ -2687,7 +2687,7 @@
         "name": "Iowa",
         "abbreviation": "iowa",
         "league": "cfb",
-        "record": "10-2",
+        "record": "11-2",
         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
         "alias": "Hawkeyes",
         "safeName": "Iowa",
@@ -2766,7 +2766,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T19:24:36Z",
+      "updatedAt": "2026-12-19T20:54:29Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -2788,7 +2788,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -2841,7 +2841,7 @@
          "name": "Iowa",
          "abbreviation": "iowa",
          "league": "cfb",
-         "record": "10-2",
+         "record": "11-2",
          "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
          "alias": "Hawkeyes",
          "safeName": "Iowa",
@@ -2889,7 +2889,7 @@
       "hidden": false,
       "tags": [],
       "title": "Iowa",
-      "subtitle": "10-2",
+      "subtitle": "11-2",
       "color": "#FFCD00",
       "feeCoefficient": 0.11,
       "titleShort": "Iowa",
@@ -11757,6 +11757,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12322,6 +12335,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -13013,7 +13039,6 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
      "comboLegDetails": []
@@ -13428,7 +13453,6 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "9.0000",
@@ -15044,7 +15068,6 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "47.0000",
@@ -15418,6 +15441,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15693,6 +15729,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
