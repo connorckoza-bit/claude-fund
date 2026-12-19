@@ -949,3 +949,17 @@ def test_pm_live_never_rebuys_a_position_the_account_already_holds(tmp_path, mon
     st = L.run(c, now=now, live=True)
     assert c.orders_made == []                                  # already held: no second buy
     assert st["bets"]["up"]["order"] == "adopted from account" and st["bets"]["up"]["cost"] == 2.52
+
+
+def test_pm_live_uses_mirrored_short_window_within_caps(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timedelta, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    monkeypatch.setattr(L, "BOOKS", tmp_path / "none.json")
+    now = datetime(2026, 12, 19, 16, tzinfo=timezone.utc)
+    iso = lambda h: (now - timedelta(hours=h)).isoformat()
+    (tmp_path / "prices.json").write_text(json.dumps({"up": [[iso(4), 0.45], [iso(1), 0.50]]}))   # +7 over 4h, no 12h base
+    c = _FakePMUS({"up": (0.52, 0.53)}, balance=30.0)
+    st = L.run(c, now=now, live=True)
+    assert len(c.orders_made) == 1 and c.orders_made[0]["quantity"] * 0.53 <= L.STAKE

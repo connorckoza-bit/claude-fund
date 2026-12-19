@@ -53,7 +53,8 @@ def mirror_best(books=None):
     name = max(ok)[1] if ok else "pm_momentum"
     P = PROFILES[name]
     return name, {"move": max(MOVE, P["move"]), "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
-                  "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0))}
+                  "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0)),
+                  "window": P.get("window")}
 
 
 def _amt(a):
@@ -284,12 +285,19 @@ def run(client, now=None, live=False):
     for slug, (mid, ask, title) in sorted(quotes_to_scan.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
+        if any(x.get("slug") == slug for x in st.get("closed", [])):      # never re-enter a market already settled
+            continue
         # Executive, Dec 19: never hold two outcomes of the same event (it bought JEF win AND the tie on one match).
         ev = title.split(":")[0].strip()
         if ":" in title and any(b.get("title", "").split(":")[0].strip() == ev for b in book.values()):
             continue
         why_sig = None
-        if signal(prices.get(slug, []), now, mid, R["move"]):
+        # Dec 19 11:10 AM ET (Connor: "lock in for the real one today"): the 12-24h window almost never fires on US
+        # markets, so the live bot uses the mirrored ghost's short window (e.g. 2-6h). All caps are unchanged.
+        from .us_ghosts import short_signal, short_base
+        if R.get("window") and short_signal(prices.get(slug, []), now, mid, R["move"], *R["window"]):
+            why_sig = f"up {mid - short_base(prices[slug], now, *R['window']):+.0%} vs ~{R['window'][0]}-{R['window'][1]}h ago"
+        elif signal(prices.get(slug, []), now, mid, R["move"]):
             why_sig = "history"
         elif WARMUP and _base(prices.get(slug, []), now) is None:
             # Warm-up (no 12-24h history yet): use the market's own session low/high from its order book.

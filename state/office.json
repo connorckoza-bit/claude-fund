@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T16:07:34+00:00"
   },
   "executive": {
-   "project": "Real books fixed; all ghosts trading",
+   "project": "Real fund active on short windows",
    "reports": [
+    {
+     "t": "2026-12-19T16:10:38+00:00",
+     "text": "Live bot now trades the mirrored ghost's 2-6h window (+6 pts, still rising) under the same caps, per Connor. Unproven; judge on bets after 11:15 AM ET."
+    },
     {
      "t": "2026-12-19T15:57:36+00:00",
      "text": "Losses explained to the cent: duplicate buys from lost records (doubled JEF tie -$5.96, untracked women's game -$2.58). Live bot now reads real positions before buying. Stocks paused; ghost thresholds lowered so all Polymarket ghosts trade."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T08:11:24+00:00",
      "text": "3:11 AM: no new trades or settlements; account $29.40 marked, dip is open-bet marks. No changes."
-    },
-    {
-     "t": "2026-12-19T07:12:37+00:00",
-     "text": "2:11 AM: no new real trades or settlements. 3 open bets, account $30.92 marked. Ghosts and shadow at 0 bets, so nothing to promote; warm-up stays paused."
     }
    ],
-   "last_active": "2026-12-19T15:57:36+00:00"
+   "last_active": "2026-12-19T16:10:38+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
