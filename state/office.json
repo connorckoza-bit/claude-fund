@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T14:57:36+00:00"
   },
   "executive": {
-   "project": "Get the real fund a rule that can actually fire",
+   "project": "Real books fixed; all ghosts trading",
    "reports": [
+    {
+     "t": "2026-12-19T15:57:36+00:00",
+     "text": "Losses explained to the cent: duplicate buys from lost records (doubled JEF tie -$5.96, untracked women's game -$2.58). Live bot now reads real positions before buying. Stocks paused; ghost thresholds lowered so all Polymarket ghosts trade."
+    },
     {
      "t": "2026-12-19T15:11:17+00:00",
      "text": "10:11 AM: no real trades or settlements. Watching the 2-6h game ghost; promotion needs 8+ settled bets."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T07:12:37+00:00",
      "text": "2:11 AM: no new real trades or settlements. 3 open bets, account $30.92 marked. Ghosts and shadow at 0 bets, so nothing to promote; warm-up stays paused."
-    },
-    {
-     "t": "2026-12-19T06:12:00+00:00",
-     "text": "Paused warm-up buys in the live bot per Research. New real bet earlier: Portland vs Charlotte YES at 63c. Account $32.18, 5 open."
     }
    ],
-   "last_active": "2026-12-19T15:11:17+00:00"
+   "last_active": "2026-12-19T15:57:36+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",

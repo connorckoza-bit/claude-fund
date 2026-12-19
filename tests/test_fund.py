@@ -748,7 +748,7 @@ def test_pm_live_mirrors_best_momentum_bot_within_limits():
              "pm_momentum_max": {"value": 140, "log": [won] * 2},          # too few settled bets: ignored
              "pm_objective": {"value": 200, "log": [won] * 9}}             # not a momentum bot: ignored
     name, R = L.mirror_best(books)
-    assert name == "pm_momentum_strict" and R["move"] == 0.08 and R["min_liq"] >= 10_000
+    assert name == "pm_momentum_strict" and R["move"] == 0.06 and R["min_liq"] >= 10_000
     assert R["max_bets"] <= L.MAX_BETS and R["pmin"] >= L.PMIN and R["pmax"] <= L.PMAX
     assert L.mirror_best({})[0] == "pm_momentum"
 
@@ -932,7 +932,6 @@ def test_us_ghost_short_window_momentum():
     b = U.step(quotes, prices, now, soon={"aec-nba-a-b-2026-12-19", "aec-nba-c-d-2026-12-19"}, books={}, save=False)
     g = b["pm_us_game_momentum_3h"]["bets"]
     assert list(g) == ["aec-nba-a-b-2026-12-19"]          # +5 points over ~4h; C only +2; future isn't a tonight market
-    assert b["pm_momentum"]["bets"] == {}                   # 12-24h bots need a 12h base
 
 
 def test_pm_live_never_rebuys_a_position_the_account_already_holds(tmp_path, monkeypatch):

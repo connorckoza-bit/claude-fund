@@ -12,18 +12,20 @@ START = 100.0
 
 # Dec 19 10:45 AM ET (Connor: "none of the ghosts are trading"): the original 12-24h window never fired on US
 # markets (games don't stay listed 12h, futures barely move). Every ghost now uses a short window that can fire.
+# 11 AM ET (Connor: "they should all be reading market and making calls right now"): thresholds lowered so each
+# ghost acts on a quiet market; near_resolution now backs steady favorites (75-90c) in games within 36h.
 PROFILES = {
-    "pm_momentum":        {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 12, "window": (2, 6)},
-    "pm_momentum_max":    {"move": 0.05, "pmin": 0.30, "pmax": 0.80, "stake": 0.20, "max_bets": 10, "window": (2, 6)},
-    "pm_momentum_fast":   {"move": 0.04, "pmin": 0.30, "pmax": 0.80, "stake": 0.12, "max_bets": 8, "soon_only": True,
+    "pm_momentum":        {"move": 0.03, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 12, "window": (2, 6)},
+    "pm_momentum_max":    {"move": 0.03, "pmin": 0.30, "pmax": 0.80, "stake": 0.20, "max_bets": 10, "window": (2, 6)},
+    "pm_momentum_fast":   {"move": 0.02, "pmin": 0.30, "pmax": 0.80, "stake": 0.12, "max_bets": 8, "soon_only": True,
                            "window": (1, 3)},
-    "pm_momentum_strict": {"move": 0.08, "pmin": 0.35, "pmax": 0.75, "stake": 0.15, "max_bets": 6, "window": (3, 8)},
-    "pm_near_resolution": {"move": 0.03, "pmin": 0.75, "pmax": 0.90, "stake": 0.12, "max_bets": 8, "soon_only": True,
+    "pm_momentum_strict": {"move": 0.05, "pmin": 0.35, "pmax": 0.75, "stake": 0.15, "max_bets": 6, "window": (3, 8)},
+    "pm_near_resolution": {"move": 0.0, "pmin": 0.75, "pmax": 0.90, "stake": 0.12, "max_bets": 8, "soon_only": True,
                            "window": (1, 4)},
-    "pm_fade_spike":      {"move": 0.10, "pmin": 0.30, "pmax": 0.85, "stake": 0.10, "max_bets": 8, "fade": True,
+    "pm_fade_spike":      {"move": 0.05, "pmin": 0.30, "pmax": 0.85, "stake": 0.10, "max_bets": 8, "fade": True,
                            "window": (1, 4)},
     # Hired Dec 19 9:48 AM ET (Research: 12-24h windows never fire on US games). 4+ point rise vs 2-6h ago, still rising.
-    "pm_us_game_momentum_3h": {"move": 0.04, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
+    "pm_us_game_momentum_3h": {"move": 0.03, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
                                "window": (2, 6)},
 }
 

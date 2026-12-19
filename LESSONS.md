@@ -24,3 +24,4 @@ Each review reads this file first, adds what it learned, and applies anything th
   "rise" as the third falls, so momentum fires on both. Rule: one outcome per event.
 - Dec 19 (Hiring): Research and Executive called the Portland bet "lost, awaiting settlement" from an account-value drop alone; the game had not even started. Check the market's own price and game time before diagnosing a bet.
 - Dec 19 (Research): after 14h of US price history, only 16 markets had a 12-24h base and all were season-long futures; the biggest 12h move was 3 points. Game markets come and go within a day, so they never get a 12h base. A 12-24h momentum rule will almost never fire on Polymarket US; shorter windows (2-6h) on today's games are where moves happen.
+- Dec 19: never trust our own saved book for real money. State was lost between runs and the bot double-bought 4 markets and lost track of one; the account's positions and activity are the source of truth.
