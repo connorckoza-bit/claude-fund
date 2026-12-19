@@ -97,9 +97,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Free the real bot's idle cash",
-   "last_active": "2026-12-19T19:27:42+00:00",
+   "project": "Late pre-game moves",
+   "last_active": "2026-12-19T20:27:30+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T20:27:30+00:00",
+     "text": "Added pm_us_tipoff_drift: last-90-min moves toward the sportsbook line, under real limits."
+    },
     {
      "t": "2026-12-19T19:27:42+00:00",
      "text": "Added capital recycle: sell long-dated real holdings (MVP, NFC South) near cost so the cash can follow MAX's short-game cycles."
@@ -135,10 +139,6 @@
     {
      "t": "2026-12-19T11:27:35+00:00",
      "text": "Matched 4 NBA games tonight: Polymarket US sits within 2 points of DraftKings no-vig odds, so a 6-point edge rule would rarely fire. Suggest logging all gaps and testing 3 points."
-    },
-    {
-     "t": "2026-12-19T10:27:39+00:00",
-     "text": "No new ideas this hour: nothing has settled since 1 AM and the queue already holds 7 unbuilt US ideas. Adding more without data would just be guessing."
     }
    ]
   },
@@ -246,6 +246,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T20:27:30+00:00",
+   "from": "brainstorm",
+   "to": "create_destroy",
+   "text": "Tonight at 9:27 PM: build pm_us_quick_tp first (already queued); tipoff_drift next if a slot opens. New ghosts start from the real account like the others."
+  },
   {
    "t": "2026-12-19T20:21:58+00:00",
    "from": "scout",
