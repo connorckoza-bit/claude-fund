@@ -22,6 +22,7 @@ SOON = 30          # up to 30 of the 50 scanned markets come from events ending 
 # it produced the thin-print Wembanyama buy and the JEF win+tie hedge. Real bets resume on the history signal,
 # which the ghosts and the US shadow test, once 12h of history exists (the 5-minute loop builds it).
 WARMUP = False
+TAKE_PROFIT, STOP_LOSS = 0.15, 0.15   # per-bet early exits (points of price)
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
@@ -227,6 +228,33 @@ def run(client, now=None, live=False):
     except Exception as e:
         print(f"positions check failed (ignored): {e}")
 
+    # Dec 19 11:20 AM ET (Connor: "you can bet and take out of things that are not settled"): sell open bets early.
+    # Take profit when the bid is 15+ points above what we paid (or 95c+); cut the loss when it is 15+ points below.
+    if live:
+        for slug in list(st["bets"]):
+            q = quotes.get(slug)
+            b = st["bets"][slug]
+            if not q or not b.get("qty"):
+                continue
+            mid, ask = q[0], q[1]
+            bid = round(2 * mid - ask, 4)
+            paid = b["cost"] / b["qty"]
+            why = "take profit" if (bid >= paid + TAKE_PROFIT or bid >= 0.95) else ("stop loss" if bid <= paid - STOP_LOSS else None)
+            if not why or bid <= 0.01:
+                continue
+            order = {"marketSlug": slug, "intent": "ORDER_INTENT_SELL_LONG", "type": "ORDER_TYPE_LIMIT",
+                     "price": {"value": f"{bid:.2f}", "currency": "USD"}, "quantity": int(b["qty"]),
+                     "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"}
+            try:
+                res = client.orders.create(order)
+            except Exception as e:
+                log(f"SELL FAILED {b['title']}: {str(e)[:120]}"); continue
+            proceeds = round(int(b["qty"]) * bid, 2)
+            st["bets"].pop(slug)
+            st.setdefault("closed", []).append({**b, "slug": slug, "closed_t": stamp, "payout": proceeds,
+                                                "pnl": round(proceeds - b["cost"], 2), "exit": why, "order_sell": (res or {}).get("id")})
+            log(f"SOLD ({why}) {int(b['qty'])} YES @ {bid:.2f} (${proceeds:.2f}): {b['title']} P&L {proceeds - b['cost']:+.2f}")
+
     eq, buying_power = equity(client) if live else (CAP, CAP)
     if live:
         hist = st.setdefault("equity_log", [])
@@ -274,6 +302,10 @@ def run(client, now=None, live=False):
                     continue
                 real_cost = _amt(hp.get("cost")) or 0.0
                 if hs not in book:
+                    cl = st.get("closed", [])
+                    if cl and any(x.get("slug") == hs and x.get("exit") for x in cl):   # an early sale that didn't fill
+                        st["closed"] = [x for x in cl if not (x.get("slug") == hs and x.get("exit"))]
+                        log(f"SELL DID NOT FILL, still holding {hs}")
                     book[hs] = {"t": stamp, "title": quotes.get(hs, (0, 0, hs))[2], "qty": int(float(hp["netPosition"])),
                                 "price": _amt(hp.get("avgPx")), "cost": round(real_cost, 2), "order": "adopted from account"}
                     log(f"ADOPTED untracked position: {book[hs]['qty']} YES {hs} (cost ${real_cost:.2f})")

@@ -963,3 +963,25 @@ def test_pm_live_uses_mirrored_short_window_within_caps(tmp_path, monkeypatch):
     c = _FakePMUS({"up": (0.52, 0.53)}, balance=30.0)
     st = L.run(c, now=now, live=True)
     assert len(c.orders_made) == 1 and c.orders_made[0]["quantity"] * 0.53 <= L.STAKE
+
+
+def test_pm_live_sells_early_on_take_profit_and_stop(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    (tmp_path / "state.json").write_text(json.dumps({"bets": {
+        "win": {"title": "Win", "qty": 4, "price": 0.50, "cost": 2.00},
+        "lose": {"title": "Lose", "qty": 4, "price": 0.60, "cost": 2.40},
+        "hold": {"title": "Hold", "qty": 4, "price": 0.50, "cost": 2.00}}, "halted": None, "baseline": 30.0, "log": []}))
+    c = _FakePMUS({"win": (0.70, 0.71), "lose": (0.40, 0.41), "hold": (0.55, 0.56)}, balance=30.0)
+    pos = {s: {"netPosition": "4", "cost": {"value": v}} for s, v in (("win", "2.00"), ("lose", "2.40"), ("hold", "2.00"))}
+    c.portfolio.positions = lambda *a: {"positions": pos}
+    st = L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
+    sells = {o["marketSlug"] for o in c.orders_made if o["intent"] == "ORDER_INTENT_SELL_LONG"}
+    assert sells == {"win", "lose"}
+    # the fake account still shows the positions after the sells (as if the IOC sells didn't fill): they are kept, not lost
+    assert {"win", "lose", "hold"} <= set(st["bets"]) and not any(x.get("exit") for x in st.get("closed", []))
+    pos.pop("win"); pos.pop("lose")                                     # now they filled
+    st = L.run(c, now=datetime(2026, 12, 19, 16, 10, tzinfo=timezone.utc), live=True)
+    assert "win" not in st["bets"] and "lose" not in st["bets"]

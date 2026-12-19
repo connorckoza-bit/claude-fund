@@ -50,6 +50,10 @@
    "project": "Real fund active on short windows",
    "reports": [
     {
+     "t": "2026-12-19T16:11:44+00:00",
+     "text": "Added early exits to the live bot: take profit at +15 pts or 95c, stop loss at -15 pts. Caps unchanged."
+    },
+    {
      "t": "2026-12-19T16:10:38+00:00",
      "text": "Live bot now trades the mirrored ghost's 2-6h window (+6 pts, still rising) under the same caps, per Connor. Unproven; judge on bets after 11:15 AM ET."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T09:11:23+00:00",
      "text": "4:11 AM: no new trades or settlements. Portland marked near zero, awaiting settlement. No changes."
-    },
-    {
-     "t": "2026-12-19T08:11:24+00:00",
-     "text": "3:11 AM: no new trades or settlements; account $29.40 marked, dip is open-bet marks. No changes."
     }
    ],
-   "last_active": "2026-12-19T16:10:38+00:00"
+   "last_active": "2026-12-19T16:11:44+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
@@ -200,6 +200,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T16:11:44+00:00",
+   "from": "executive",
+   "to": "research",
+   "text": "Track early exits vs holding to settlement for each real bet."
+  },
   {
    "t": "2026-12-19T16:07:34+00:00",
    "from": "research",
