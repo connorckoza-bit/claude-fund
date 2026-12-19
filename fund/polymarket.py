@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 API = "https://gamma-api.polymarket.com"
 START, ENTRY_COST, MIN_LIQ = 100.0, 0.01, 10_000
 
-ACTIVE = ["pm_momentum", "pm_objective", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution"]
+ACTIVE = ["pm_momentum", "pm_objective", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike"]
 
 # Each Polymarket bot is a profile: which outcomes it backs, in which time window, and how big.
 PROFILES = {
@@ -25,6 +25,7 @@ PROFILES = {
     "pm_momentum_fast":   {"pmin": 0.30, "pmax": 0.80, "hmin": 1, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "momentum", "move": 0.05, "confirm_hour": True},
     # Dec 19 (Create & Destroy, from Brainstorm): late moves near settlement often carry real information.
     "pm_near_resolution": {"pmin": 0.75, "pmax": 0.90, "hmin": 2, "hmax": 12, "stake": 0.12, "max_bets": 8, "pick": "momentum", "move": 0.03, "confirm_hour": True},
+    "pm_fade_spike":   {"pmin": 0.20, "pmax": 0.80, "hmin": 6, "hmax": 24 * 14, "stake": 0.08, "max_bets": 8, "pick": "momentum", "move": 0.15, "fade": True, "max_liq": 50_000},
     "pm_momentum_strict": {"pmin": 0.35, "pmax": 0.75, "hmin": 6, "hmax": 24 * 14, "stake": 0.15, "max_bets": 6, "pick": "momentum", "move": 0.10, "confirm_hour": True, "min_liq": 50_000},
 }
 
@@ -76,6 +77,10 @@ def _candidates(m, P):
         if len(outs) != 2 or abs(chg) < P["move"]:
             return []
         side = outs[0] if chg > 0 else outs[1]          # follow the 24h move
+        if P.get("fade"):                               # control: bet the thin-market spike reverts
+            if float(m.get("liquidityNum") or 0) >= P.get("max_liq", 50_000):
+                return []
+            side = outs[1] if chg > 0 else outs[0]
         hr = float(m.get("oneHourPriceChange") or 0)
         if P.get("confirm_hour") and hr * chg < 0:      # move reversing in the last hour: skip
             return []
@@ -152,7 +157,7 @@ def step(b: dict, now: str, get=_get, profile: str = "polymarket") -> dict:
             b["trades"] += 1
             _log(b, now, f"BET ${stake:.2f} on '{outcome}' at {p:.0%}: {q[:120]}", value)
             if P["pick"] == "momentum":
-                b["log"][-1]["why"] += " (following its 24h price move)"
+                b["log"][-1]["why"] += " (fading a thin-market spike)" if P.get("fade") else " (following its 24h price move)"
             if note:
                 b["log"][-1]["why"] += f" | {note}"
     value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())

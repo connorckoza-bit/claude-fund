@@ -29,6 +29,8 @@ BOTS = {
                            "Only big moves (10+ points in a day) in very liquid markets ($50k+), 15% per bet, up to 6 bets."),
     "pm_near_resolution": ("Polymarket near resolution", "#f18a59",
                            "Markets settling in 2-12 hours where the leader (75-90¢) gained 3+ points today and is still rising. Fast feedback."),
+    "pm_fade_spike": ("Polymarket spike fader", "#fbb315",
+                      "Control for momentum: when a thin market (under $50k) jumps 15+ points in a day, it bets the jump reverses."),
     "pm_objective": ("Polymarket objective pricer", "#9887ef",
                      "Works out its own odds (crypto from live prices and volatility, sports from sportsbook consensus) and bets only when the crowd is off by 8+ points. One bet per coin, quarter-Kelly sizing."),
 }

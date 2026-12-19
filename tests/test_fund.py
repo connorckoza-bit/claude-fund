@@ -494,7 +494,7 @@ def test_roster():
     from fund import polymarket as PM
     assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(PM.ACTIVE) == \
         {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum", "pm_objective",
-         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution"}
+         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike"}
 
 
 def test_day_trader_time_limit_is_clock_based():
@@ -746,3 +746,12 @@ def test_near_resolution_profile():
     from fund import polymarket as PM
     P = PM.PROFILES["pm_near_resolution"]
     assert "pm_near_resolution" in PM.ACTIVE and P["hmax"] <= 12 and P["pmin"] >= 0.75
+
+
+def test_fade_spike_takes_the_other_side_only_in_thin_markets():
+    from fund import polymarket as PM
+    P = PM.PROFILES["pm_fade_spike"]
+    m = {"outcomes": '["Yes", "No"]', "outcomePrices": '["0.70", "0.30"]', "oneDayPriceChange": 0.20, "liquidityNum": 20_000}
+    assert PM._candidates(m, P) == [("No", 0.30)]
+    m["liquidityNum"] = 80_000
+    assert PM._candidates(m, P) == []
