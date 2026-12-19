@@ -151,11 +151,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T21:50:34+00:00",
+  "t": "2026-12-19T21:57:35+00:00",
   "live": true,
   "mirroring": "own rules (no ghost ahead yet)",
   "markets_tracked": 160,
-  "quoted_now": 35,
+  "quoted_now": 6,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
@@ -2214,6 +2214,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -2267,6 +2268,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -2315,9 +2317,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -2789,6 +2791,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -2842,6 +2845,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -2890,9 +2894,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -4468,19 +4472,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -8098,19 +8089,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11792,6 +11770,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12357,6 +12348,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15009,7 +15013,6 @@
         "createdAt": "2026-03-13T19:31:50Z",
         "updatedAt": "2026-03-13T19:31:50Z",
         "description": "Yes",
-        "price": "0",
         "marketId": 6948,
         "long": true,
         "tradable": true
@@ -15021,16 +15024,15 @@
         "createdAt": "2026-03-13T19:31:50Z",
         "updatedAt": "2026-03-13T19:31:50Z",
         "description": "No",
-        "price": "1",
         "marketId": 6948,
         "long": false,
         "tradable": true
        }
       ],
       "outcomes": "[\"No\",\"Yes\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "TERMINATED",
+      "status": "MARKET_STATUS_CLOSED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -15429,6 +15431,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15704,19 +15719,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
