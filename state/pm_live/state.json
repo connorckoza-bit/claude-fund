@@ -24,6 +24,14 @@
    "price": 0.46,
    "cost": 2.76,
    "order": "EDMR3SD016TG"
+  },
+  "atc-j1-jef-cer-2026-12-18-draw": {
+   "t": "2026-12-19T04:57:50+00:00",
+   "title": "JEF United Chiba vs. Cerezo Osaka: Tie (Reg. Time)",
+   "qty": 7,
+   "price": 0.4,
+   "cost": 2.8,
+   "order": "EDP1BAX016TG"
   }
  },
  "halted": null,
@@ -43,18 +51,23 @@
    "t": "2026-12-19T03:27:55+00:00",
    "live": true,
    "why": "BUY 6 YES @ 0.46 ($2.76): JEF United Chiba vs. Cerezo Osaka: JEF United Chiba (Reg. Time) (up +9% from its session low (0.37), at its high)"
+  },
+  {
+   "t": "2026-12-19T04:57:50+00:00",
+   "live": true,
+   "why": "BUY 7 YES @ 0.40 ($2.80): JEF United Chiba vs. Cerezo Osaka: Tie (Reg. Time) (up +12% from its session low (0.27), at its high)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T04:20:00+00:00",
+  "t": "2026-12-19T04:57:50+00:00",
   "live": true,
   "mirroring": "pm_momentum",
   "markets_tracked": 97,
-  "quoted_now": 16,
-  "open_bets": 3,
-  "open_cost": 6.53,
+  "quoted_now": 26,
+  "open_bets": 4,
+  "open_cost": 9.33,
   "cap": 36.0,
-  "keys": "OK: account value $34.32, buying power $24.68",
+  "keys": "OK: account value $33.84, buying power $21.70",
   "switch": "on"
  },
  "equity_log": [
@@ -89,6 +102,10 @@
   [
    "2026-12-19T04:20:00+00:00",
    34.26
+  ],
+  [
+   "2026-12-19T04:57:50+00:00",
+   34.02
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
