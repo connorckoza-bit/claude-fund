@@ -110,7 +110,7 @@ def run(client, now=None, live=False):
     quotes = {}
     for m in markets:
         slug = m.get("slug")
-        time.sleep(0.3)                                   # stay under Polymarket's rate limit (Cloudflare 1015)
+        time.sleep(1.0)                                   # stay under Polymarket's rate limit (Cloudflare 1015)
         try:
             bbo = client.markets.bbo(slug).get("marketData", {})
         except Exception as e:
