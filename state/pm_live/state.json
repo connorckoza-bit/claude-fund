@@ -239,15 +239,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T23:43:04+00:00",
+  "t": "2026-12-19T23:44:10+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 193,
-  "quoted_now": 11,
+  "quoted_now": 20,
   "open_bets": 10,
   "open_cost": 28.62,
   "cap": 36.0,
-  "keys": "OK: account value $28.86, buying power $1.34",
+  "keys": "OK: account value $29.42, buying power $1.34",
   "switch": "on"
  },
  "equity_log": [
@@ -542,6 +542,10 @@
   [
    "2026-12-19T23:43:04+00:00",
    28.86
+  ],
+  [
+   "2026-12-19T23:44:10+00:00",
+   29.42
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -614,7 +618,7 @@
  ],
  "breakdown": {
   "cash": 1.34,
-  "positions_value": 27.52,
+  "positions_value": 28.08,
   "buying_power": 1.34,
   "balance_fields": {
    "currentBalance": 1.34,
@@ -704,7 +708,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "4.7200",
+     "value": "5.2800",
      "currency": "USD"
     },
     "cost": {
@@ -5213,7 +5217,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -5267,7 +5270,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -5316,9 +5318,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -5790,7 +5792,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -5844,7 +5845,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -5893,9 +5893,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -6353,7 +6353,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
-        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -6398,7 +6397,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
-        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -6438,9 +6436,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -6870,7 +6868,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
-        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -6915,7 +6912,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
-        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -6955,9 +6951,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -7221,6 +7217,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -7357,7 +7366,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T22:56:07Z",
+      "updatedAt": "2026-12-19T23:40:40Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -7462,19 +7471,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -9317,6 +9313,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -10974,7 +10983,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T22:56:07Z",
+      "updatedAt": "2026-12-19T23:40:40Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -11079,19 +11088,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
