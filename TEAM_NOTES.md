@@ -31,3 +31,6 @@ Newest entries go at the top of each section. Fake money first, and real money o
 Every team posts its current project, reports and notes to other teams with
 `python3 tools/office.py <team> --project "..." --report "..." --to <team> --msg "..."`.
 Read state/office.json messages addressed to you before acting. Page: docs/office.html.
+
+## Roster pace (Connor, Dec 19)
+One roster change at a time: add OR retire one bot per daily run. New bots only 2+ days after the last change. Retire only after 3+ days and 15+ settled bets. Goal: bigger samples, less cannibalization.
