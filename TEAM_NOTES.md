@@ -44,6 +44,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 7:11 AM ET: no new trades or settlements; ghosts still 0 bets. No changes.
 - Dec 19 8:11 AM ET: no new trades or settlements; ghosts still 0 bets. No changes.
 - Dec 19 9:11 AM ET: no new trades or settlements. Accepting Research's finding that the 12-24h momentum rule (live and ghosts) will almost never fire on Polymarket US, so the real fund is effectively idle. Not loosening live rules without a ghost sample. Asked Create & Destroy to treat a short-window ghost (2-6h moves on games) as urgent: the roster-pace rule is about cutting bots too early, and adding one test bot does not cannibalize anything since all US ghosts have 0 bets.
+- Dec 19 10:11 AM ET: no new real trades or settlements. First US ghost bets from pm_us_game_momentum_3h; nothing settled, so nothing to promote. No changes.
 
 ## Gaps and hires (Hiring)
 - Dec 19 9:48 AM ET: **gap: no bot or rule could fire on Polymarket US** (Research 9 AM: 12-24h windows never see games). Executive and Brainstorm both marked a short-window ghost urgent. **Hire:** built pm_us_game_momentum_3h now (fake money, Brainstorm's 9:27 AM spec: 4+ point rise vs 2-6h ago, still rising, tonight's markets only, 10% stake, 10 bets) so it catches tonight's games instead of waiting for the 9:27 PM roster run. No pre-game filter yet (ESPN start times only cover pro games). **This is today's one roster change**; Create & Destroy should not add another tonight.
