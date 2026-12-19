@@ -151,15 +151,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T21:10:43+00:00",
+  "t": "2026-12-19T21:19:15+00:00",
   "live": true,
   "mirroring": "own rules (no ghost ahead yet)",
-  "markets_tracked": 142,
-  "quoted_now": 24,
+  "markets_tracked": 149,
+  "quoted_now": 29,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
-  "keys": "OK: account value $29.18, buying power $11.10",
+  "keys": "OK: account value $29.26, buying power $11.10",
   "switch": "on"
  },
  "equity_log": [
@@ -406,6 +406,10 @@
   [
    "2026-12-19T20:27:35+00:00",
    29.18
+  ],
+  [
+   "2026-12-19T21:19:15+00:00",
+   29.26
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -479,7 +483,7 @@
  ],
  "breakdown": {
   "cash": 11.1,
-  "positions_value": 18.08,
+  "positions_value": 18.16,
   "buying_power": 11.1,
   "balance_fields": {
    "currentBalance": 11.1,
@@ -521,7 +525,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "4.8000",
+     "value": "4.8800",
      "currency": "USD"
     },
     "cost": {
@@ -2196,7 +2200,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T20:54:29Z",
+      "updatedAt": "2026-12-19T21:09:34Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -2210,6 +2214,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -2263,6 +2268,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -2311,9 +2317,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -2771,7 +2777,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T20:54:29Z",
+      "updatedAt": "2026-12-19T21:09:34Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -2785,6 +2791,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -2838,6 +2845,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -2886,9 +2894,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -8968,7 +8976,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-19T18:57:41Z",
+      "updatedAt": "2026-12-19T20:12:53Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -11062,7 +11070,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-19T18:57:41Z",
+      "updatedAt": "2026-12-19T20:12:53Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
