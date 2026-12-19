@@ -40,6 +40,36 @@
    "price": 0.41000000000000003,
    "cost": 2.92,
    "order": "EE2FQ0Q016TC"
+  },
+  "aec-nba-uta-cle-2026-12-20": {
+   "t": "2026-12-19T22:33:12+00:00",
+   "title": "UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers",
+   "qty": 10,
+   "price": 0.3,
+   "cost": 3.0,
+   "order": "EE54DCY016TC",
+   "hold": true,
+   "rule": "underdog"
+  },
+  "aec-nba-lal-den-2026-12-19": {
+   "t": "2026-12-19T22:33:12+00:00",
+   "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "qty": 9,
+   "price": 0.32,
+   "cost": 2.88,
+   "order": "EE54DE4016T7",
+   "hold": true,
+   "rule": "underdog"
+  },
+  "aec-nba-chi-dal-2026-12-19": {
+   "t": "2026-12-19T22:33:12+00:00",
+   "title": "CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
+   "qty": 9,
+   "price": 0.33,
+   "cost": 2.97,
+   "order": "EE54DFNG16TP",
+   "hold": true,
+   "rule": "underdog"
   }
  },
  "halted": null,
@@ -148,18 +178,33 @@
    "t": "2026-12-19T21:03:38+00:00",
    "live": true,
    "why": "GHOSTS SEEDED from the real account (pm_us_edge_maker): $11.10 cash + 5 positions"
+  },
+  {
+   "t": "2026-12-19T22:33:12+00:00",
+   "live": true,
+   "why": "BUY 10 YES @ 0.30 ($3.00): UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-19T22:33:12+00:00",
+   "live": true,
+   "why": "BUY 9 YES @ 0.32 ($2.88): LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-19T22:33:12+00:00",
+   "live": true,
+   "why": "BUY 9 YES @ 0.33 ($2.97): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (underdog value, hold to the end)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T22:26:14+00:00",
+  "t": "2026-12-19T22:33:12+00:00",
   "live": true,
-  "mirroring": "pm_us_game_momentum_3h",
-  "markets_tracked": 164,
-  "quoted_now": 36,
-  "open_bets": 5,
-  "open_cost": 18.86,
+  "mirroring": "backtest rules (underdogs + crash bids)",
+  "markets_tracked": 166,
+  "quoted_now": 38,
+  "open_bets": 8,
+  "open_cost": 27.71,
   "cap": 36.0,
-  "keys": "OK: account value $29.28, buying power $11.10",
+  "keys": "OK: account value $28.77, buying power $2.12",
   "switch": "on"
  },
  "equity_log": [
@@ -422,17 +467,14 @@
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
  "mirror": {
-  "bot": "pm_us_game_momentum_3h",
-  "move": 0.03,
+  "bot": "backtest rules (underdogs + crash bids)",
+  "move": 1.0,
   "pmin": 0.3,
   "pmax": 0.8,
   "max_bets": 10,
   "min_liq": 10000,
-  "window": [
-   2,
-   6
-  ],
-  "soon_only": true,
+  "window": null,
+  "soon_only": false,
   "book_edge": null,
   "tp": 0.1,
   "sl": 0.15
@@ -492,14 +534,14 @@
   }
  ],
  "breakdown": {
-  "cash": 11.1,
-  "positions_value": 18.18,
-  "buying_power": 11.1,
+  "cash": 2.12,
+  "positions_value": 26.65,
+  "buying_power": 2.12,
   "balance_fields": {
-   "currentBalance": 11.1,
+   "currentBalance": 2.12,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 11.1,
+   "buyingPower": 2.12,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -511,11 +553,43 @@
    "bonusReservation": 0.984,
    "displayedBonus": 0.984,
    "displayedAvailableSoon": 0,
-   "displayedCash": 10.116,
-   "availableToWithdraw": 10.11,
+   "displayedCash": 1.136,
+   "availableToWithdraw": 1.13,
    "bonusHold": 0.984
   },
   "positions": {
+   "aec-nba-chi-dal-2026-12-19": {
+    "netPosition": "9",
+    "cashValue": {
+     "value": "2.8800",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "3.0200",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.3360",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "aec-nba-lal-den-2026-12-19": {
+    "netPosition": "9",
+    "cashValue": {
+     "value": "2.7900",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "2.9200",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.3240",
+     "currency": "USD"
+    },
+    "expired": false
+   },
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
@@ -544,6 +618,22 @@
     },
     "avgPx": {
      "value": "0.6450",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "aec-nba-uta-cle-2026-12-20": {
+    "netPosition": "10",
+    "cashValue": {
+     "value": "2.8000",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "3.0400",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.3040",
      "currency": "USD"
     },
     "expired": false
@@ -598,6 +688,1714 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE54DE4G372X",
+     "aggressorExecution": {
+      "id": "EE54DE4G372Y",
+      "order": {
+       "id": "EE54DE4016T7",
+       "marketSlug": "aec-nba-lal-den-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.32",
+        "currency": "USD"
+       },
+       "quantity": 9,
+       "cumQuantity": 9,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-nba-lal-den-2026-12-19",
+        "icon": "",
+        "title": "LA Lakers vs. DEN Nuggets",
+        "outcome": "Lakers",
+        "eventSlug": "nba-lal-den-2026-12-19",
+        "teamId": 24,
+        "team": {
+         "id": 24,
+         "name": "Los Angeles Lakers",
+         "abbreviation": "lal",
+         "league": "nba",
+         "record": "21-6",
+         "logo": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "alias": "Los Angeles Lakers",
+         "safeName": "Lakers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "colorPrimary": "#862edc",
+         "providerId": 27,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "displayAbbreviation": "LAL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "27"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecae2-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "73AEB6743EC2"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
+         "color": {
+          "light": "#862edc",
+          "dark": "#862edc"
+         }
+        },
+        "eventId": "350324"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1300",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3100",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T22:35:41.202375589Z",
+       "createTime": "2026-12-19T22:35:41.201216880Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "9.0000",
+      "lastPx": {
+       "value": "0.3100",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T22:35:41.202375589Z",
+      "legPrices": [],
+      "tradeId": "EE54DE4G372X",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3100",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE54DE4G572V",
+      "order": {
+       "id": "EE2YZZ8GB70A",
+       "marketSlug": "aec-nba-lal-den-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.31",
+        "currency": "USD"
+       },
+       "quantity": 30000,
+       "cumQuantity": 5795.36,
+       "leavesQuantity": 24204.64,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-nba-lal-den-2026-12-19",
+        "icon": "",
+        "title": "LA Lakers vs. DEN Nuggets",
+        "outcome": "Nuggets",
+        "eventSlug": "nba-lal-den-2026-12-19",
+        "teamId": 40,
+        "team": {
+         "id": 40,
+         "name": "Denver Nuggets",
+         "abbreviation": "den",
+         "league": "nba",
+         "record": "14-11",
+         "logo": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "alias": "Denver Nuggets",
+         "safeName": "Nuggets",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "colorPrimary": "#255fb5",
+         "providerId": 20,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "displayAbbreviation": "DEN",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "20"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ed102-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "C0312DE08463"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
+         "color": {
+          "light": "#255fb5",
+          "dark": "#255fb5"
+         }
+        },
+        "eventId": "350324"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-12.8800",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3100",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T20:04:02.085253261Z",
+       "createTime": "2026-12-19T20:04:02.083897168Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "9.0000",
+      "lastPx": {
+       "value": "0.3100",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T22:35:41.202375589Z",
+      "legPrices": [],
+      "tradeId": "EE54DE4G372X",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0200",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3100",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-nba-lal-den-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-19T22:35:41.202375589Z",
+     "updateTime": "2026-12-19T22:35:41.202375589Z",
+     "price": {
+      "value": "0.3100",
+      "currency": "USD"
+     },
+     "qty": "9",
+     "cost": {
+      "value": "2.92",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE54DE4016T7",
+      "marketSlug": "aec-nba-lal-den-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.32",
+       "currency": "USD"
+      },
+      "quantity": 9,
+      "cumQuantity": 9,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-nba-lal-den-2026-12-19",
+       "icon": "",
+       "title": "LA Lakers vs. DEN Nuggets",
+       "outcome": "Lakers",
+       "eventSlug": "nba-lal-den-2026-12-19",
+       "teamId": 24,
+       "team": {
+        "id": 24,
+        "name": "Los Angeles Lakers",
+        "abbreviation": "lal",
+        "league": "nba",
+        "record": "21-6",
+        "logo": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+        "alias": "Los Angeles Lakers",
+        "safeName": "Lakers",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+        "colorPrimary": "#862edc",
+        "providerId": 27,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+        "displayAbbreviation": "LAL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "27"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ecae2-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "73AEB6743EC2"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
+        "color": {
+         "light": "#862edc",
+         "dark": "#862edc"
+        }
+       },
+       "eventId": "350324"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3100",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T22:35:41.202375589Z",
+      "createTime": "2026-12-19T22:35:41.201216880Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE2YZZ8GB70A",
+      "marketSlug": "aec-nba-lal-den-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.31",
+       "currency": "USD"
+      },
+      "quantity": 30000,
+      "cumQuantity": 5795.36,
+      "leavesQuantity": 24204.64,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-nba-lal-den-2026-12-19",
+       "icon": "",
+       "title": "LA Lakers vs. DEN Nuggets",
+       "outcome": "Nuggets",
+       "eventSlug": "nba-lal-den-2026-12-19",
+       "teamId": 40,
+       "team": {
+        "id": 40,
+        "name": "Denver Nuggets",
+        "abbreviation": "den",
+        "league": "nba",
+        "record": "14-11",
+        "logo": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+        "alias": "Denver Nuggets",
+        "safeName": "Nuggets",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+        "colorPrimary": "#255fb5",
+        "providerId": 20,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+        "displayAbbreviation": "DEN",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "20"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ed102-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "C0312DE08463"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
+        "color": {
+         "light": "#255fb5",
+         "dark": "#255fb5"
+        }
+       },
+       "eventId": "350324"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-12.8800",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3100",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T20:04:02.085253261Z",
+      "createTime": "2026-12-19T20:04:02.083897168Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE54DE901705",
+     "isAggressor": true,
+     "market": {
+      "id": "3236025",
+      "question": "Who will win in the upcoming basketball event LA Lakers vs DEN Nuggets scheduled for December 20, 2026 at 2:00 AM UTC?",
+      "slug": "aec-nba-lal-den-2026-12-19",
+      "endDate": "2027-01-03T02:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:00:22Z",
+      "description": "This market will settle to the winner of the LA Lakers vs DEN Nuggets professional basketball game scheduled for December 19, 2026 at 9:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:00:22Z",
+      "updatedAt": "2026-12-19T12:53:48Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T02:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6471362",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-lal-den-2026-12-19",
+        "createdAt": "2026-12-05T05:00:22Z",
+        "updatedAt": "2026-12-05T05:00:22Z",
+        "description": "Lakers",
+        "marketId": 3236025,
+        "long": true,
+        "teamId": 24,
+        "team": {
+         "id": 24,
+         "name": "Los Angeles Lakers",
+         "abbreviation": "lal",
+         "league": "nba",
+         "record": "21-6",
+         "logo": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "alias": "Los Angeles Lakers",
+         "safeName": "Lakers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "colorPrimary": "#862edc",
+         "providerId": 27,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
+         "displayAbbreviation": "LAL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "27"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecae2-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "73AEB6743EC2"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
+         "color": {
+          "light": "#862edc",
+          "dark": "#862edc"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6471363",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-lal-den-2026-12-19",
+        "createdAt": "2026-12-05T05:00:22Z",
+        "updatedAt": "2026-12-05T05:00:22Z",
+        "description": "Nuggets",
+        "marketId": 3236025,
+        "long": false,
+        "teamId": 40,
+        "team": {
+         "id": 40,
+         "name": "Denver Nuggets",
+         "abbreviation": "den",
+         "league": "nba",
+         "record": "14-11",
+         "logo": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "alias": "Denver Nuggets",
+         "safeName": "Nuggets",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "colorPrimary": "#255fb5",
+         "providerId": 20,
+         "ordering": "home",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
+         "displayAbbreviation": "DEN",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "20"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ed102-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "C0312DE08463"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
+         "color": {
+          "light": "#255fb5",
+          "dark": "#255fb5"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Lakers\",\"Nuggets\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:00:22Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "9.0000",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE54DCYG972V",
+     "aggressorExecution": {
+      "id": "EE54DCYG972W",
+      "order": {
+       "id": "EE54DCY016TC",
+       "marketSlug": "aec-nba-uta-cle-2026-12-20",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.3",
+        "currency": "USD"
+       },
+       "quantity": 10,
+       "cumQuantity": 10,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-nba-uta-cle-2026-12-20",
+        "icon": "",
+        "title": "UTA Jazz vs. CLE Cavaliers",
+        "outcome": "Jazz",
+        "eventSlug": "nba-uta-cle-2026-12-20",
+        "teamId": 35,
+        "team": {
+         "id": 35,
+         "name": "Utah Jazz",
+         "abbreviation": "uta",
+         "league": "nba",
+         "record": "7-22",
+         "logo": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "alias": "Utah Jazz",
+         "safeName": "Jazz",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "colorPrimary": "#4f0190",
+         "providerId": 17,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "displayAbbreviation": "UTA",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "17"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ece50-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "7C902BB2E272"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
+         "color": {
+          "light": "#4f0190",
+          "dark": "#410F83"
+         }
+        },
+        "eventId": "354148"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1400",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2900",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T22:35:41.050952646Z",
+       "createTime": "2026-12-19T22:35:41.049577887Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "10.0000",
+      "lastPx": {
+       "value": "0.2900",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T22:35:41.050952646Z",
+      "legPrices": [],
+      "tradeId": "EE54DCYG972V",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.1400",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2900",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE54DCYG972X",
+      "order": {
+       "id": "EDY9NEC016T7",
+       "marketSlug": "aec-nba-uta-cle-2026-12-20",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.29",
+        "currency": "USD"
+       },
+       "quantity": 84,
+       "cumQuantity": 10.96,
+       "leavesQuantity": 73.04,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+       "goodTillTime": "2026-12-20T23:10:00Z",
+       "intent": "ORDER_INTENT_BUY_SHORT",
+       "marketMetadata": {
+        "slug": "aec-nba-uta-cle-2026-12-20",
+        "icon": "",
+        "title": "UTA Jazz vs. CLE Cavaliers",
+        "outcome": "Cavaliers",
+        "eventSlug": "nba-uta-cle-2026-12-20",
+        "teamId": 38,
+        "team": {
+         "id": 38,
+         "name": "Cleveland Cavaliers",
+         "abbreviation": "cle",
+         "league": "nba",
+         "record": "11-17",
+         "logo": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "alias": "Cleveland Cavaliers",
+         "safeName": "Cavaliers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "colorPrimary": "#b31445",
+         "providerId": 12,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "displayAbbreviation": "CLE",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "12"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ec773-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "D5348BDFEBCC"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
+         "color": {
+          "light": "#b31445",
+          "dark": "#b31445"
+         }
+        },
+        "eventId": "354148"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2900",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T14:37:49.234157736Z",
+       "createTime": "2026-12-19T14:37:49.233106834Z",
+       "outcomeSide": "OUTCOME_SIDE_NO",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "10.0000",
+      "lastPx": {
+       "value": "0.2900",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T22:35:41.050952646Z",
+      "legPrices": [],
+      "tradeId": "EE54DCYG972V",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2900",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-nba-uta-cle-2026-12-20",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-19T22:35:41.050952646Z",
+     "updateTime": "2026-12-19T22:35:41.050952646Z",
+     "price": {
+      "value": "0.2900",
+      "currency": "USD"
+     },
+     "qty": "10",
+     "cost": {
+      "value": "3.04",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE54DCY016TC",
+      "marketSlug": "aec-nba-uta-cle-2026-12-20",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.3",
+       "currency": "USD"
+      },
+      "quantity": 10,
+      "cumQuantity": 10,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-nba-uta-cle-2026-12-20",
+       "icon": "",
+       "title": "UTA Jazz vs. CLE Cavaliers",
+       "outcome": "Jazz",
+       "eventSlug": "nba-uta-cle-2026-12-20",
+       "teamId": 35,
+       "team": {
+        "id": 35,
+        "name": "Utah Jazz",
+        "abbreviation": "uta",
+        "league": "nba",
+        "record": "7-22",
+        "logo": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+        "alias": "Utah Jazz",
+        "safeName": "Jazz",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+        "colorPrimary": "#4f0190",
+        "providerId": 17,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+        "displayAbbreviation": "UTA",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "17"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ece50-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "7C902BB2E272"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
+        "color": {
+         "light": "#4f0190",
+         "dark": "#410F83"
+        }
+       },
+       "eventId": "354148"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1400",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2900",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T22:35:41.050952646Z",
+      "createTime": "2026-12-19T22:35:41.049577887Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EDY9NEC016T7",
+      "marketSlug": "aec-nba-uta-cle-2026-12-20",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.29",
+       "currency": "USD"
+      },
+      "quantity": 84,
+      "cumQuantity": 10.96,
+      "leavesQuantity": 73.04,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+      "goodTillTime": "2026-12-20T23:10:00Z",
+      "intent": "ORDER_INTENT_BUY_SHORT",
+      "marketMetadata": {
+       "slug": "aec-nba-uta-cle-2026-12-20",
+       "icon": "",
+       "title": "UTA Jazz vs. CLE Cavaliers",
+       "outcome": "Cavaliers",
+       "eventSlug": "nba-uta-cle-2026-12-20",
+       "teamId": 38,
+       "team": {
+        "id": 38,
+        "name": "Cleveland Cavaliers",
+        "abbreviation": "cle",
+        "league": "nba",
+        "record": "11-17",
+        "logo": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+        "alias": "Cleveland Cavaliers",
+        "safeName": "Cavaliers",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+        "colorPrimary": "#b31445",
+        "providerId": 12,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+        "displayAbbreviation": "CLE",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "12"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ec773-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "D5348BDFEBCC"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
+        "color": {
+         "light": "#b31445",
+         "dark": "#b31445"
+        }
+       },
+       "eventId": "354148"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2900",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T14:37:49.234157736Z",
+      "createTime": "2026-12-19T14:37:49.233106834Z",
+      "outcomeSide": "OUTCOME_SIDE_NO",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE54DD1016ZX",
+     "isAggressor": true,
+     "market": {
+      "id": "3267906",
+      "question": "Who will win in the upcoming basketball event UTA Jazz vs CLE Cavaliers scheduled for December 20, 2026 at 11:00 PM UTC?",
+      "slug": "aec-nba-uta-cle-2026-12-20",
+      "endDate": "2027-01-03T23:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:00:27Z",
+      "description": "This market will settle to the winner of the UTA Jazz vs CLE Cavaliers professional basketball game scheduled for December 20, 2026 at 6:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:00:28Z",
+      "updatedAt": "2026-12-19T22:09:40Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T23:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6535122",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-uta-cle-2026-12-20",
+        "createdAt": "2026-12-06T05:00:28Z",
+        "updatedAt": "2026-12-06T05:00:28Z",
+        "description": "Jazz",
+        "marketId": 3267906,
+        "long": true,
+        "teamId": 35,
+        "team": {
+         "id": 35,
+         "name": "Utah Jazz",
+         "abbreviation": "uta",
+         "league": "nba",
+         "record": "7-22",
+         "logo": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "alias": "Utah Jazz",
+         "safeName": "Jazz",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "colorPrimary": "#4f0190",
+         "providerId": 17,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
+         "displayAbbreviation": "UTA",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "17"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ece50-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "7C902BB2E272"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
+         "color": {
+          "light": "#4f0190",
+          "dark": "#4f0190"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6535123",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-uta-cle-2026-12-20",
+        "createdAt": "2026-12-06T05:00:28Z",
+        "updatedAt": "2026-12-06T05:00:28Z",
+        "description": "Cavaliers",
+        "marketId": 3267906,
+        "long": false,
+        "teamId": 38,
+        "team": {
+         "id": 38,
+         "name": "Cleveland Cavaliers",
+         "abbreviation": "cle",
+         "league": "nba",
+         "record": "11-17",
+         "logo": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "alias": "Cleveland Cavaliers",
+         "safeName": "Cavaliers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "colorPrimary": "#b31445",
+         "providerId": 12,
+         "ordering": "home",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
+         "displayAbbreviation": "CLE",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "12"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ec773-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "D5348BDFEBCC"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
+         "color": {
+          "light": "#b31445",
+          "dark": "#b31445"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Jazz\",\"Cavaliers\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:00:28Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "10.0000",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE54DFNGH72V",
+     "aggressorExecution": {
+      "id": "EE54DFNGH72W",
+      "order": {
+       "id": "EE54DFNG16TP",
+       "marketSlug": "aec-nba-chi-dal-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.33",
+        "currency": "USD"
+       },
+       "quantity": 9,
+       "cumQuantity": 9,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-nba-chi-dal-2026-12-19",
+        "icon": "",
+        "title": "CHI Bulls vs. DAL Mavericks",
+        "outcome": "Bulls",
+        "eventSlug": "nba-chi-dal-2026-12-19",
+        "teamId": 37,
+        "team": {
+         "id": 37,
+         "name": "Chicago Bulls",
+         "abbreviation": "chi",
+         "league": "nba",
+         "record": "12-15",
+         "logo": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "alias": "Chicago Bulls",
+         "safeName": "Bulls",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "colorPrimary": "#d5021f",
+         "providerId": 11,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "displayAbbreviation": "CHI",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "11"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ec5fd-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "CA98E3A931AE"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
+         "color": {
+          "light": "#d5021f",
+          "dark": "#9E2836"
+         }
+        },
+        "eventId": "350322"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1400",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3200",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T22:35:41.399650554Z",
+       "createTime": "2026-12-19T22:35:41.398218573Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "9.0000",
+      "lastPx": {
+       "value": "0.3200",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T22:35:41.399650554Z",
+      "legPrices": [],
+      "tradeId": "EE54DFNGH72V",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.1400",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3200",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE54DFNGH72X",
+      "order": {
+       "id": "EE3ZSRC0571Q",
+       "marketSlug": "aec-nba-chi-dal-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.32",
+        "currency": "USD"
+       },
+       "quantity": 4581,
+       "cumQuantity": 351.96,
+       "leavesQuantity": 4229.04,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+       "goodTillTime": "2026-12-20T01:00:00Z",
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-nba-chi-dal-2026-12-19",
+        "icon": "",
+        "title": "CHI Bulls vs. DAL Mavericks",
+        "outcome": "Mavericks",
+        "eventSlug": "nba-chi-dal-2026-12-19",
+        "teamId": 39,
+        "team": {
+         "id": 39,
+         "name": "Dallas Mavericks",
+         "abbreviation": "dal",
+         "league": "nba",
+         "record": "15-11",
+         "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "alias": "Dallas Mavericks",
+         "safeName": "Mavericks",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "colorPrimary": "#0b6dda",
+         "providerId": 25,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "displayAbbreviation": "DAL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "25"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "7165DAB9CAE4"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
+         "color": {
+          "light": "#0b6dda",
+          "dark": "#497BBC"
+         }
+        },
+        "eventId": "350322"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-2.1400",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3200",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T21:15:42.002424457Z",
+       "createTime": "2026-12-19T21:15:42.001547796Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "9.0000",
+      "lastPx": {
+       "value": "0.3200",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T22:35:41.399650554Z",
+      "legPrices": [],
+      "tradeId": "EE54DFNGH72V",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0500",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3200",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-nba-chi-dal-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-19T22:35:41.399650554Z",
+     "updateTime": "2026-12-19T22:35:41.399650554Z",
+     "price": {
+      "value": "0.3200",
+      "currency": "USD"
+     },
+     "qty": "9",
+     "cost": {
+      "value": "3.02",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE54DFNG16TP",
+      "marketSlug": "aec-nba-chi-dal-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.33",
+       "currency": "USD"
+      },
+      "quantity": 9,
+      "cumQuantity": 9,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-nba-chi-dal-2026-12-19",
+       "icon": "",
+       "title": "CHI Bulls vs. DAL Mavericks",
+       "outcome": "Bulls",
+       "eventSlug": "nba-chi-dal-2026-12-19",
+       "teamId": 37,
+       "team": {
+        "id": 37,
+        "name": "Chicago Bulls",
+        "abbreviation": "chi",
+        "league": "nba",
+        "record": "12-15",
+        "logo": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+        "alias": "Chicago Bulls",
+        "safeName": "Bulls",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+        "colorPrimary": "#d5021f",
+        "providerId": 11,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+        "displayAbbreviation": "CHI",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "11"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ec5fd-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "CA98E3A931AE"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
+        "color": {
+         "light": "#d5021f",
+         "dark": "#9E2836"
+        }
+       },
+       "eventId": "350322"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1400",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3200",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T22:35:41.399650554Z",
+      "createTime": "2026-12-19T22:35:41.398218573Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE3ZSRC0571Q",
+      "marketSlug": "aec-nba-chi-dal-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.32",
+       "currency": "USD"
+      },
+      "quantity": 4581,
+      "cumQuantity": 351.96,
+      "leavesQuantity": 4229.04,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+      "goodTillTime": "2026-12-20T01:00:00Z",
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-nba-chi-dal-2026-12-19",
+       "icon": "",
+       "title": "CHI Bulls vs. DAL Mavericks",
+       "outcome": "Mavericks",
+       "eventSlug": "nba-chi-dal-2026-12-19",
+       "teamId": 39,
+       "team": {
+        "id": 39,
+        "name": "Dallas Mavericks",
+        "abbreviation": "dal",
+        "league": "nba",
+        "record": "15-11",
+        "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+        "alias": "Dallas Mavericks",
+        "safeName": "Mavericks",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+        "colorPrimary": "#0b6dda",
+        "providerId": 25,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+        "displayAbbreviation": "DAL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "25"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "7165DAB9CAE4"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
+        "color": {
+         "light": "#0b6dda",
+         "dark": "#497BBC"
+        }
+       },
+       "eventId": "350322"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-2.1400",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3200",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T21:15:42.002424457Z",
+      "createTime": "2026-12-19T21:15:42.001547796Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE54DFR01703",
+     "isAggressor": true,
+     "market": {
+      "id": "3236023",
+      "question": "Who will win in the upcoming basketball event CHI Bulls vs DAL Mavericks scheduled for December 20, 2026 at 1:00 AM UTC?",
+      "slug": "aec-nba-chi-dal-2026-12-19",
+      "endDate": "2027-01-03T01:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:00:21Z",
+      "description": "This market will settle to the winner of the CHI Bulls vs DAL Mavericks professional basketball game scheduled for December 19, 2026 at 8:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:00:21Z",
+      "updatedAt": "2026-12-19T13:23:50Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T01:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6471358",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-chi-dal-2026-12-19",
+        "createdAt": "2026-12-05T05:00:21Z",
+        "updatedAt": "2026-12-05T05:00:21Z",
+        "description": "Bulls",
+        "marketId": 3236023,
+        "long": true,
+        "teamId": 37,
+        "team": {
+         "id": 37,
+         "name": "Chicago Bulls",
+         "abbreviation": "chi",
+         "league": "nba",
+         "record": "12-15",
+         "logo": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "alias": "Chicago Bulls",
+         "safeName": "Bulls",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "colorPrimary": "#d5021f",
+         "providerId": 11,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
+         "displayAbbreviation": "CHI",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "11"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ec5fd-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "CA98E3A931AE"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
+         "color": {
+          "light": "#d5021f",
+          "dark": "#d5021f"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6471359",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-chi-dal-2026-12-19",
+        "createdAt": "2026-12-05T05:00:21Z",
+        "updatedAt": "2026-12-05T05:00:21Z",
+        "description": "Mavericks",
+        "marketId": 3236023,
+        "long": false,
+        "teamId": 39,
+        "team": {
+         "id": 39,
+         "name": "Dallas Mavericks",
+         "abbreviation": "dal",
+         "league": "nba",
+         "record": "15-11",
+         "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "alias": "Dallas Mavericks",
+         "safeName": "Mavericks",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "colorPrimary": "#0b6dda",
+         "providerId": 25,
+         "ordering": "home",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
+         "displayAbbreviation": "DAL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "25"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "7165DAB9CAE4"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
+         "color": {
+          "light": "#0b6dda",
+          "dark": "#0b6dda"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Bulls\",\"Mavericks\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:00:21Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "9.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -1611,7 +3409,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-23T15:56:56Z",
-      "updatedAt": "2026-12-19T19:57:50Z",
+      "updatedAt": "2026-12-19T22:28:11Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-01-26T00:30:00Z",
@@ -14112,19 +15910,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14689,1048 +16474,14 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "1.0000",
      "comboLegDetails": []
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "9CJKWJMG00AE",
-     "aggressorExecution": {
-      "id": "9CJKWJMG40AE",
-      "order": {
-       "id": "9C7S7BV000A5",
-       "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.011",
-        "currency": "USD"
-       },
-       "quantity": 47,
-       "cumQuantity": 47,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_SELL_LONG",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-scosch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "Yes",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Scottie Scheffler",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0300",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0110",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T22:37:46.417238124Z",
-       "createTime": "2026-04-12T22:37:46.408583292Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_SELL",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-       "lastTransactTime": "2026-04-12T22:37:46.417238124Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "47.0000",
-      "lastPx": {
-       "value": "0.0110",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T22:37:46.417238124Z",
-      "legPrices": [],
-      "tradeId": "9CJKWJMG00AE",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0300",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.9890",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-13T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "9CJKWJN000AE",
-      "order": {
-       "id": "9C7TCT2000A2",
-       "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.011",
-        "currency": "USD"
-       },
-       "quantity": 200,
-       "cumQuantity": 194,
-       "leavesQuantity": 6,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-scosch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "Yes",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Scottie Scheffler",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.0300",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0110",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T22:37:24.342363399Z",
-       "createTime": "2026-04-12T22:37:24.336786988Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-04-12T22:37:46.417238124Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "47.0000",
-      "lastPx": {
-       "value": "0.0110",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T22:37:46.417238124Z",
-      "legPrices": [],
-      "tradeId": "9CJKWJMG00AE",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.0110",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-13T00:00:00Z"
-     },
-     "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-04-12T22:37:46.417238124Z",
-     "updateTime": "2026-04-12T22:37:46.417238124Z",
-     "price": {
-      "value": "0.0110",
-      "currency": "USD"
-     },
-     "qty": "47",
-     "cost": {
-      "value": "0.487",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "9C7S7BV000A5",
-      "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.011",
-       "currency": "USD"
-      },
-      "quantity": 47,
-      "cumQuantity": 47,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_SELL_LONG",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-scosch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "Yes",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Scottie Scheffler",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0300",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0110",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T22:37:46.417238124Z",
-      "createTime": "2026-04-12T22:37:46.408583292Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_SELL",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-      "lastTransactTime": "2026-04-12T22:37:46.417238124Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "9C7TCT2000A2",
-      "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.011",
-       "currency": "USD"
-      },
-      "quantity": 200,
-      "cumQuantity": 194,
-      "leavesQuantity": 6,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-scosch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "Yes",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Scottie Scheffler",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.0300",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0110",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T22:37:24.342363399Z",
-      "createTime": "2026-04-12T22:37:24.336786988Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-04-12T22:37:46.417238124Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-04-13T00:00:00Z",
-     "updateTradeDate": "2026-04-13T00:00:00Z",
-     "tradeLinkId": "99XZ09V0002Z",
-     "isAggressor": true,
-     "costBasis": {
-      "value": "5.87",
-      "currency": "USD"
-     },
-     "originalPrice": {
-      "value": "0.12",
-      "currency": "USD"
-     },
-     "realizedPnl": {
-      "value": "-5.38",
-      "currency": "USD"
-     },
-     "effectiveOriginalPrice": {
-      "value": "0.12",
-      "currency": "USD"
-     },
-     "effectiveCostBasis": {
-      "value": "5.87",
-      "currency": "USD"
-     },
-     "effectiveRealizedPnl": {
-      "value": "-5.38",
-      "currency": "USD"
-     },
-     "market": {
-      "id": "6948",
-      "question": "2026 Masters Tournament Winner",
-      "slug": "tec-masters-winner-2026-04-12-scosch",
-      "endDate": "2026-04-20T20:20:09Z",
-      "category": "sports",
-      "startDate": "2026-03-13T19:26:16Z",
-      "description": "Will Scottie Scheffler win the 2026 Masters Tournament, scheduled for April 6-12, 2026? If the event is postponed, delayed, or rescheduled, the expiration date will be amended to align with the new event date. If the event is not rescheduled within two weeks of the originally scheduled date, the instrument may settle at last fair market prices. If the event is canceled, the instrument may settle at last fair market prices. If the event concludes early, or the participant retires mid-event, the outcome shall be the declared official result. If the participant is eliminated from contention, the instrument will settle to $0.00. In the case of a withdrawal, no-contest, or removal of the participant before the event commences, the instrument will settle to $0.00. If multiple participants are declared as having attained the result, holders receive $1.00 divided by the number of such participants, rounded down to the nearest tick.",
-      "active": false,
-      "marketType": "futures",
-      "closed": true,
-      "createdAt": "2026-03-13T19:31:50Z",
-      "updatedAt": "2026-09-24T23:43:10Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.001,
-      "gameStartTime": "2026-04-06T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "13895",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-scosch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "Yes",
-        "marketId": 6948,
-        "long": true,
-        "tradable": true
-       },
-       {
-        "id": "13896",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-scosch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "No",
-        "marketId": 6948,
-        "long": false,
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"No\",\"Yes\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "TERMINATED",
-      "status": "MARKET_STATUS_CLOSED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Scottie Scheffler",
-      "feeCoefficient": 0.11,
-      "titleShort": "Scottie Scheffler",
-      "ep3SyncedAt": "2026-09-24T23:43:10Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": false,
-      "politics": null,
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "47.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "9CDNZ2X0A0AE",
-     "aggressorExecution": {
-      "id": "9CDNZ2X0C0AE",
-      "order": {
-       "id": "9C1PSQR000A0",
-       "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.002",
-        "currency": "USD"
-       },
-       "quantity": 16,
-       "cumQuantity": 16,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_SELL_LONG",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-xansch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "Yes",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Xander Schauffele",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0020",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T16:57:30.673135205Z",
-       "createTime": "2026-04-12T16:57:30.669004089Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_SELL",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-       "lastTransactTime": "2026-04-12T16:57:30.673135205Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "16.0000",
-      "lastPx": {
-       "value": "0.0020",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T16:57:30.673135205Z",
-      "legPrices": [],
-      "tradeId": "9CDNZ2X0A0AE",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.9980",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-12T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "9CDNZ2X0J0AE",
-      "order": {
-       "id": "9BRFKDEG00AN",
-       "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.002",
-        "currency": "USD"
-       },
-       "quantity": 50000,
-       "cumQuantity": 8801,
-       "leavesQuantity": 41199,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-xansch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "No",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Xander Schauffele",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.2100",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0020",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T03:00:33.753869997Z",
-       "createTime": "2026-04-12T03:00:33.743652908Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-04-12T16:57:30.673135205Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "16.0000",
-      "lastPx": {
-       "value": "0.0020",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T16:57:30.673135205Z",
-      "legPrices": [],
-      "tradeId": "9CDNZ2X0A0AE",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.0020",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-12T00:00:00Z"
-     },
-     "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-04-12T16:57:30.673135205Z",
-     "updateTime": "2026-04-12T16:57:30.673135205Z",
-     "price": {
-      "value": "0.0020",
-      "currency": "USD"
-     },
-     "qty": "16",
-     "cost": {
-      "value": "0.032",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "9C1PSQR000A0",
-      "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.002",
-       "currency": "USD"
-      },
-      "quantity": 16,
-      "cumQuantity": 16,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_SELL_LONG",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-xansch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "Yes",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Xander Schauffele",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0020",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T16:57:30.673135205Z",
-      "createTime": "2026-04-12T16:57:30.669004089Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_SELL",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-      "lastTransactTime": "2026-04-12T16:57:30.673135205Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "9BRFKDEG00AN",
-      "marketSlug": "tec-masters-winner-2026-04-12-xansch",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.002",
-       "currency": "USD"
-      },
-      "quantity": 50000,
-      "cumQuantity": 8801,
-      "leavesQuantity": 41199,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-xansch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "No",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Xander Schauffele",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.2100",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0020",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T03:00:33.753869997Z",
-      "createTime": "2026-04-12T03:00:33.743652908Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-04-12T16:57:30.673135205Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-04-12T00:00:00Z",
-     "updateTradeDate": "2026-04-12T00:00:00Z",
-     "tradeLinkId": "996Q03B00033",
-     "isAggressor": true,
-     "costBasis": {
-      "value": "1.21",
-      "currency": "USD"
-     },
-     "originalPrice": {
-      "value": "0.07",
-      "currency": "USD"
-     },
-     "realizedPnl": {
-      "value": "-1.18",
-      "currency": "USD"
-     },
-     "effectiveOriginalPrice": {
-      "value": "0.07",
-      "currency": "USD"
-     },
-     "effectiveCostBasis": {
-      "value": "1.21",
-      "currency": "USD"
-     },
-     "effectiveRealizedPnl": {
-      "value": "-1.18",
-      "currency": "USD"
-     },
-     "market": {
-      "id": "6953",
-      "question": "2026 Masters Tournament Winner",
-      "slug": "tec-masters-winner-2026-04-12-xansch",
-      "endDate": "2026-04-20T20:20:09Z",
-      "category": "sports",
-      "startDate": "2026-03-13T19:26:17Z",
-      "description": "Will Xander Schauffele win the 2026 Masters Tournament, scheduled for April 6-12, 2026? If the event is postponed, delayed, or rescheduled, the expiration date will be amended to align with the new event date. If the event is not rescheduled within two weeks of the originally scheduled date, the instrument may settle at last fair market prices. If the event is canceled, the instrument may settle at last fair market prices. If the event concludes early, or the participant retires mid-event, the outcome shall be the declared official result. If the participant is eliminated from contention, the instrument will settle to $0.00. In the case of a withdrawal, no-contest, or removal of the participant before the event commences, the instrument will settle to $0.00. If multiple participants are declared as having attained the result, holders receive $1.00 divided by the number of such participants, rounded down to the nearest tick.",
-      "active": false,
-      "marketType": "futures",
-      "closed": true,
-      "createdAt": "2026-03-13T19:31:50Z",
-      "updatedAt": "2026-09-24T23:43:09Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.001,
-      "gameStartTime": "2026-04-06T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "13905",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-xansch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "Yes",
-        "marketId": 6953,
-        "long": true,
-        "tradable": true
-       },
-       {
-        "id": "13906",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-xansch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "No",
-        "marketId": 6953,
-        "long": false,
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "TERMINATED",
-      "status": "MARKET_STATUS_CLOSED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Xander Schauffele",
-      "feeCoefficient": 0.11,
-      "titleShort": "Xander Schauffele",
-      "ep3SyncedAt": "2026-09-24T23:43:09Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": false,
-      "politics": null,
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "16.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
-    "positionResolution": {
-     "marketSlug": "aec-nba-min-hou-2026-04-10",
-     "beforePosition": {
-      "netPosition": "-1",
-      "qtyBought": "0",
-      "qtySold": "1",
-      "cost": {
-       "value": "0.8200",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-04-11T00:37:19.019694059Z",
-      "marketMetadata": {
-       "slug": "aec-nba-min-hou-2026-04-10",
-       "icon": "",
-       "title": "Minnesota vs. Houston 2026-04-10",
-       "outcome": "Rockets",
-       "eventSlug": "nba-min-hou-2026-04-10",
-       "teamId": 18,
-       "team": {
-        "id": 18,
-        "name": "Houston Rockets",
-        "abbreviation": "hou",
-        "league": "nba",
-        "record": "21-7",
-        "logo": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-        "alias": "Houston Rockets",
-        "safeName": "Rockets",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-        "colorPrimary": "#d93025",
-        "providerId": 22,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-        "displayAbbreviation": "HOU",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "22"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ecb3a-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "DF2D9E9E8E20"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-hou/HOU_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-hou/HOU_dark_inset6.png",
-        "color": {
-         "light": "#d93025",
-         "dark": "#CE1141"
-        }
-       },
-       "eventId": "7801"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": {
-       "value": "0.8100",
-       "currency": "USD"
-      },
-      "fees": {
-       "value": "0.0100",
-       "currency": "USD"
-      },
-      "baseCost": {
-       "value": "0.8100",
-       "currency": "USD"
-      },
-      "costPerShare": null,
-      "netPositionDecimal": "-1.0000",
-      "qtyBoughtDecimal": "0.0000",
-      "qtySoldDecimal": "1.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "afterPosition": {
-      "netPosition": "0",
-      "qtyBought": "1",
-      "qtySold": "1",
-      "cost": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "-0.8100",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-04-11T04:08:12.697233716Z",
-      "marketMetadata": {
-       "slug": "aec-nba-min-hou-2026-04-10",
-       "icon": "",
-       "title": "Minnesota vs. Houston 2026-04-10",
-       "outcome": "None",
-       "eventSlug": "nba-min-hou-2026-04-10",
-       "eventId": "7801"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": null,
-      "fees": null,
-      "baseCost": null,
-      "costPerShare": null,
-      "netPositionDecimal": "0.0000",
-      "qtyBoughtDecimal": "1.0000",
-      "qtySoldDecimal": "1.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "updateTime": "2026-04-11T04:08:12.697233716Z",
-     "tradeId": "",
-     "side": "POSITION_RESOLUTION_SIDE_LONG",
-     "market": {
-      "id": "10458",
-      "question": "Minnesota vs. Houston",
-      "slug": "aec-nba-min-hou-2026-04-10",
-      "endDate": "2026-04-25T01:30:00Z",
-      "category": "sports",
-      "startDate": "2026-04-03T01:30:05Z",
-      "description": "Who will win the upcoming basketball event, scheduled for April 10 at 9:30PM ET, Minnesota or Houston?\nIn the case of a tie or draw, the instrument will settle at $0.50 per instrument. If the event is postponed, delayed, or rescheduled, the settlement date will be amended to the rescheduled date.\nIf the rescheduled date is not within two weeks of the originally scheduled date, the instrument will settle at last-traded prices.\nIf the event is rescheduled to an earlier date than originally scheduled, the settlement date will be the rescheduled date.\nIf the event is canceled, the instrument will settle at last-traded prices.\nIf the event concludes early, or is shortened or truncated, the outcome shall be the declared official result.\nIf a participant retires after the event has commenced, the outcome shall be the declared official result.\nIn the case of a withdrawal, walkover, forfeit, no-contest, or the removal of a participant before the event commences, the instrument will settle at last-traded prices.",
-      "active": false,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-04-03T01:42:47Z",
-      "updatedAt": "2026-09-25T18:39:19Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-04-11T01:30:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "moneyline",
-      "marketSides": [
-       {
-        "id": "20915",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-min-hou-2026-04-10",
-        "createdAt": "2026-04-03T01:42:47Z",
-        "updatedAt": "2026-04-03T01:42:47Z",
-        "description": "Timberwolves",
-        "price": "1",
-        "marketId": 10458,
-        "long": true,
-        "teamId": 15,
-        "team": {
-         "id": 15,
-         "name": "Minnesota Timberwolves",
-         "abbreviation": "min",
-         "league": "nba",
-         "record": "20-9",
-         "logo": "https://static.polymarket.us/images/teams/nba-min/MIN_light_inset6.png",
-         "alias": "Minnesota Timberwolves",
-         "safeName": "Timberwolves",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-min/MIN_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-min/MIN_light_inset6.png",
-         "colorPrimary": "#2e7dbc",
-         "providerId": 16,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-min/MIN_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-min/MIN_light_inset6.png",
-         "displayAbbreviation": "MIN",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "16"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583eca2f-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "FDAE71FA88C6"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-min/MIN_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-min/MIN_dark_inset6.png",
-         "color": {
-          "light": "#2e7dbc",
-          "dark": "#2e7dbc"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "20916",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-min-hou-2026-04-10",
-        "createdAt": "2026-04-03T01:42:47Z",
-        "updatedAt": "2026-04-03T01:42:47Z",
-        "description": "Rockets",
-        "price": "0",
-        "marketId": 10458,
-        "long": false,
-        "teamId": 18,
-        "team": {
-         "id": 18,
-         "name": "Houston Rockets",
-         "abbreviation": "hou",
-         "league": "nba",
-         "record": "21-7",
-         "logo": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-         "alias": "Houston Rockets",
-         "safeName": "Rockets",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-         "colorPrimary": "#d93025",
-         "providerId": 22,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-hou/HOU_light_inset6.png",
-         "displayAbbreviation": "HOU",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "22"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecb3a-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "DF2D9E9E8E20"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-hou/HOU_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-hou/HOU_dark_inset6.png",
-         "color": {
-          "light": "#d93025",
-          "dark": "#d93025"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Rockets\",\"Timberwolves\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-09-25T18:39:19Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": true,
-      "politics": null,
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "comboLegDetails": []
-    }
    }
   ]
- }
+ },
+ "resting": {}
 }
