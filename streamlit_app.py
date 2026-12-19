@@ -65,8 +65,8 @@ lb, books = load("leaderboard.json", {}), load("books.json", {})
 rows = {r["strategy"]: r for r in lb.get("rows", []) if r["strategy"] in BOTS}
 
 st.markdown("## Claude Fund")
-page = st.segmented_control("Page", ["Tournament", "Real money: Polymarket"], default="Tournament",
-                            label_visibility="collapsed") or "Tournament"
+page = st.segmented_control("Page", ["Polymarket bots", "Real money: Polymarket", "Stocks (side project)"],
+                            default="Polymarket bots", label_visibility="collapsed") or "Polymarket bots"
 
 if page == "Real money: Polymarket":
     live = json.loads((Path(__file__).parent / "state" / "pm_live" / "state.json").read_text()) \
@@ -117,8 +117,11 @@ if page == "Real money: Polymarket":
     st.stop()
 
 upd = f" · updated {pd.Timestamp(lb['t']).tz_convert('America/New_York'):%b %d, %I:%M %p} ET" if lb.get("t") else ""
-st.markdown(f"<div class='sub'>Five bots, each on its own fake $100 priced with real market data. "
-            f"Stock bots check every 10 minutes in market hours; Polymarket bots run around the clock{upd}.</div>", unsafe_allow_html=True)
+stocks = page == "Stocks (side project)"
+rows = {k: v for k, v in rows.items() if k.startswith("pm_") != stocks}
+st.markdown(f"<div class='sub'>" + ("Side project: stock bots on fake $100 each, checked every 30 minutes in market hours. "
+            if stocks else "Polymarket bots, each on its own fake $100 priced with real odds, checked every 5 minutes around the clock. ")
+            + f"{upd}</div>", unsafe_allow_html=True)
 if not rows:
     st.info("Waiting for the first run.")
     st.stop()

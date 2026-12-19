@@ -1,7 +1,7 @@
 name: trade
 on:
   schedule:
-    - cron: "*/10 13-20 * * 1-5"   # every 10 minutes around US market hours (runs exit fast when closed)
+    - cron: "*/30 13-20 * * 1-5"   # side project: every 30 minutes around US market hours
   workflow_dispatch: {}
 concurrency: { group: trade, cancel-in-progress: false }
 permissions: { contents: write, issues: write }

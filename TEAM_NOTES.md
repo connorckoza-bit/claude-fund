@@ -34,3 +34,6 @@ Read state/office.json messages addressed to you before acting. Page: docs/offic
 
 ## Roster pace (Connor, Dec 19)
 One roster change at a time: add OR retire one bot per daily run. New bots only 2+ days after the last change. Retire only after 3+ days and 15+ settled bets. Goal: bigger samples, less cannibalization.
+
+## Focus (Connor, Dec 19)
+Polymarket is the main project. Stocks are a small side project: the stock bots run every 30 minutes in market hours, have their own dashboard tab, and get no team work unless something breaks. All teams spend their runs on Polymarket.
