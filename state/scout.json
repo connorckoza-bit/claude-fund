@@ -1,42 +1,42 @@
 {
- "t": "2026-12-19T19:21:56+00:00",
+ "t": "2026-12-19T20:21:54+00:00",
  "candidates": [
   {
-   "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
-   "price": 0.7115,
-   "move_2_6h": 0.35,
+   "slug": "aec-nba-orl-atl-2026-12-19",
+   "price": 0.395,
+   "move_2_6h": 0.01,
+   "fair": 0.3845,
+   "gap": -0.011,
+   "held": true
+  },
+  {
+   "slug": "aec-nba-chi-dal-2026-12-19",
+   "price": 0.315,
+   "move_2_6h": -0.02,
+   "fair": 0.3242,
+   "gap": 0.009,
+   "held": false
+  },
+  {
+   "slug": "aqc-cfb-cfp-2026-12-19-qfq-mia",
+   "price": 0.7435,
+   "move_2_6h": 0.0,
    "fair": null,
    "gap": null,
    "held": false
   },
   {
-   "slug": "aec-wcbb-scup-camp-2026-12-19",
-   "price": 0.84,
-   "move_2_6h": 0.305,
+   "slug": "aec-wcbb-coast-loulaf-2026-12-19",
+   "price": 0.595,
+   "move_2_6h": -0.15,
    "fair": null,
    "gap": null,
    "held": false
   },
   {
-   "slug": "aec-wcbb-verm-bostu-2026-12-19",
-   "price": 0.9,
-   "move_2_6h": 0.095,
-   "fair": null,
-   "gap": null,
-   "held": false
-  },
-  {
-   "slug": "aec-wcbb-chist-clvst-2026-12-19",
-   "price": 0.065,
-   "move_2_6h": 0.02,
-   "fair": null,
-   "gap": null,
-   "held": false
-  },
-  {
-   "slug": "aec-wcbb-iupui-sdkst-2026-12-19",
-   "price": 0.035,
-   "move_2_6h": 0.02,
+   "slug": "aec-wcbb-oak-wmich-2026-12-19",
+   "price": 0.44,
+   "move_2_6h": -0.035,
    "fair": null,
    "gap": null,
    "held": false
@@ -54,6 +54,14 @@
   "aec-nba-por-cha-2026-12-19": {
    "paid": 0.645,
    "now": 0.595
+  },
+  "tec-cfb-champ-2027-01-25-w-uga": {
+   "paid": 0.507,
+   "now": 0.485
+  },
+  "aec-nba-orl-atl-2026-12-19": {
+   "paid": 0.417,
+   "now": 0.395
   }
  }
 }
