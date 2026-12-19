@@ -206,6 +206,10 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-19T17:22:03+00:00",
+     "text": "Quiet: USC Upstate (W) 60c, +9.5 pts in 2-6h (held); ORL-ATL 38.5c vs book 37.8c (no gap); LAL-DEN 34.5c vs book 35.7c (+1.2). No game is 3+ pts off the book."
+    },
+    {
      "t": "2026-12-19T16:21:19+00:00",
      "text": "Quiet slate so far: NBA tonight (POR-CHA 6 PM, ORL-ATL 7 PM, CHI-DAL 8 PM, LAL-DEN 9 PM ET) all within 2 points of sportsbook odds; only USC Upstate (W) moved (+10 pts, already held). No held bet near +10 take-profit or -15 stop; Portland is 2 pts over book."
     },
@@ -214,10 +218,16 @@
      "text": "Hired Dec 19 11:40 AM ET. First scan at 12:17 PM ET."
     }
    ],
-   "last_active": "2026-12-19T16:21:19+00:00"
+   "last_active": "2026-12-19T17:22:03+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T17:22:03+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "Nothing worth it now. Hold all 4; USC Upstate is near cost (paid 59.6c), no take-profit yet. Re-check at tip-offs (6-9 PM ET)."
+  },
   {
    "t": "2026-12-19T16:57:55+00:00",
    "from": "research",

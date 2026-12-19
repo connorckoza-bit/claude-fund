@@ -1,67 +1,63 @@
 {
- "t": "2026-12-19T16:18:47+00:00",
+ "t": "2026-12-19T17:21:59+00:00",
  "candidates": [
   {
    "slug": "aec-wcbb-scup-camp-2026-12-19",
-   "price": 0.59,
+   "price": 0.6,
+   "move_2_6h": 0.095,
    "fair": null,
    "gap": null,
-   "move_2_6h": 0.1,
-   "start": null
-  },
-  {
-   "slug": "aec-nba-por-cha-2026-12-19",
-   "price": 0.635,
-   "fair": 0.616,
-   "gap": -0.019,
-   "move_2_6h": 0.01,
-   "start": "2026-12-19T23:00Z"
+   "held": true
   },
   {
    "slug": "aec-nba-orl-atl-2026-12-19",
    "price": 0.385,
+   "move_2_6h": 0.02,
    "fair": 0.378,
    "gap": -0.007,
+   "held": false
+  },
+  {
+   "slug": "aec-wcbb-chist-clvst-2026-12-19",
+   "price": 0.065,
    "move_2_6h": 0.02,
-   "start": "2026-12-20T00:00Z"
+   "fair": null,
+   "gap": null,
+   "held": false
   },
   {
-   "slug": "aec-nba-lal-den-2026-12-19",
-   "price": 0.345,
-   "fair": 0.3569,
-   "gap": 0.012,
-   "move_2_6h": 0.0,
-   "start": "2026-12-20T02:00Z"
+   "slug": "aec-wcbb-pur-day-2026-12-19",
+   "price": 0.655,
+   "move_2_6h": 0.02,
+   "fair": null,
+   "gap": null,
+   "held": false
   },
   {
-   "slug": "aec-nba-chi-dal-2026-12-19",
-   "price": 0.325,
-   "fair": 0.3313,
-   "gap": 0.006,
-   "move_2_6h": -0.01,
-   "start": "2026-12-20T01:00Z"
+   "slug": "aec-wcbb-ncc-flint-2026-12-19",
+   "price": 0.05,
+   "move_2_6h": 0.015,
+   "fair": null,
+   "gap": null,
+   "held": false
   }
  ],
- "held": [
-  {
-   "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
+ "held": {
+  "tec-nba-mvp-2027-05-17-w-vicwem": {
    "paid": 0.743,
    "now": 0.695
   },
-  {
-   "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+  "tec-nfl-nfcsouth-2027-01-10-w-car": {
    "paid": 0.9,
    "now": 0.885
   },
-  {
-   "slug": "aec-nba-por-cha-2026-12-19",
+  "aec-nba-por-cha-2026-12-19": {
    "paid": 0.645,
    "now": 0.635
   },
-  {
-   "slug": "aec-wcbb-scup-camp-2026-12-19",
+  "aec-wcbb-scup-camp-2026-12-19": {
    "paid": 0.596,
-   "now": 0.59
+   "now": 0.6
   }
- ]
+ }
 }
