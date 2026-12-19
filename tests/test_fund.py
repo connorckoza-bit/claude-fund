@@ -1144,3 +1144,17 @@ def test_pm_live_buy_requotes_with_one_cent_room(tmp_path, monkeypatch):
     L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
     o = c.orders_made[0]
     assert o["price"]["value"] == "0.63" and o["quantity"] * 0.63 <= L.STAKE
+
+
+def test_us_ghosts_mark_at_bid_and_pay_fees():
+    from datetime import datetime, timezone
+    from fund import us_ghosts as U
+    now = datetime(2026, 12, 19, 16, tzinfo=timezone.utc)
+    books = {n: {"started": "x", "cash": 90.0, "bets": {"m": {"t": "x", "title": "M", "side": "YES", "entry": 0.50,
+             "price": 0.50, "stake": 10.0, "shares": 19.6}}, "log": [], "history": [], "trades": 1, "value": 100}
+             for n in U.PROFILES}
+    b = U.step({"m": (0.55, 0.56, "M")}, {}, now, soon=set(), books=books, save=False)
+    assert abs(b["pm_momentum"]["bets"]["m"]["price"] - 0.54) < 1e-9          # bid, not the 0.55 mid
+    b = U.step({"m": (0.62, 0.63, "M")}, {}, now, soon=set(), books=books, save=False)
+    assert "m" not in b["pm_momentum"]["bets"]                                 # bid 0.61 >= 0.50 + 0.10: sold
+    assert abs(b["pm_momentum"]["cash"] - (90 + round(19.6 * 0.61 * (1 - U.FEE), 2))) < 0.02

@@ -75,8 +75,11 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
             x = b["bets"][slug]
             q = quotes.get(slug)
             if q:
-                mid = q[0]
-                x["price"] = round(1 - mid if x["side"] == "NO" else mid, 4)
+                mid, ask = q[0], q[1]
+                bid = 2 * mid - ask
+                # Dec 19 2:30 PM ET (Connor: "reflect the fees in the ghosts so it's as close to real as possible"):
+                # value and sell at what the real bot could actually get: the bid for YES (1 - ask for NO), not the mid.
+                x["price"] = round(1 - ask if x["side"] == "NO" else bid, 4)
             # Dec 19 (Connor): ghosts trade like the real bot, including early exits: take profit +10 points, stop loss -15.
             if 0.02 < x["price"] < 0.98 and q and (x["price"] >= x["entry"] + 0.10 or x["price"] <= x["entry"] - 0.15):
                 pay = round(x["shares"] * x["price"] * (1 - FEE), 2)   # trading fee on the sale, like the real account
