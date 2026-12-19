@@ -1026,3 +1026,13 @@ def _no_repo_ghost_books(tmp_path, monkeypatch):
     # Live-bot tests must not depend on the repo's current ghost standings.
     from fund import pm_live as L
     monkeypatch.setattr(L, "BOOKS", tmp_path / "no_books.json")
+
+
+def test_mirror_never_copies_losing_ghost():
+    from fund import pm_live as L
+    bets5 = {str(i): {} for i in range(5)}
+    books = {"pm_near_resolution": {"value": 99.7, "bets": bets5}, "pm_momentum_max": {"value": 100.52}}
+    assert L.mirror_best(books)[0] == "pm_momentum_max"
+    books["pm_momentum_max"]["value"] = 99.9
+    name, R = L.mirror_best(books)
+    assert name.startswith("none") and R["move"] == 1.0
