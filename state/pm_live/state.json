@@ -79,15 +79,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T16:01:05+00:00",
+  "t": "2026-12-19T16:06:57+00:00",
   "live": true,
   "mirroring": "pm_momentum",
   "markets_tracked": 126,
-  "quoted_now": 26,
+  "quoted_now": 5,
   "open_bets": 4,
   "open_cost": 15.88,
   "cap": 36.0,
-  "keys": "OK: account value $29.45, buying power $14.00",
+  "keys": "OK: account value $29.50, buying power $14.00",
   "switch": "on"
  },
  "equity_log": [
@@ -246,6 +246,10 @@
   [
    "2026-12-19T16:01:05+00:00",
    29.45
+  ],
+  [
+   "2026-12-19T16:06:57+00:00",
+   29.5
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -285,7 +289,7 @@
  ],
  "breakdown": {
   "cash": 14.0,
-  "positions_value": 15.45,
+  "positions_value": 15.5,
   "buying_power": 14.0,
   "balance_fields": {
    "currentBalance": 13.996,
@@ -327,7 +331,7 @@
    "aec-wcbb-scup-camp-2026-12-19": {
     "netPosition": "5",
     "cashValue": {
-     "value": "2.9500",
+     "value": "3.0000",
      "currency": "USD"
     },
     "cost": {
