@@ -66,11 +66,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T07:58:42+00:00",
+  "t": "2026-12-19T08:05:36+00:00",
   "live": true,
   "mirroring": "pm_momentum",
   "markets_tracked": 126,
-  "quoted_now": 41,
+  "quoted_now": 40,
   "open_bets": 3,
   "open_cost": 6.29,
   "cap": 36.0,
