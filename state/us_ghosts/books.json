@@ -8,7 +8,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "YES",
     "entry": 0.626,
-    "price": 0.652,
+    "price": 0.7045,
     "stake": 10.84,
     "shares": 17.3163
    }
@@ -160,15 +160,19 @@
    {
     "t": "2026-12-19T18:30:44+00:00",
     "value": 108.87
+   },
+   {
+    "t": "2026-12-19T19:04:19+00:00",
+    "value": 109.78
    }
   ],
   "trades": 3,
-  "value": 108.87,
+  "value": 109.78,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "YES @ 70%: College Football Playoff Quarterfinal Qualifiers: Iowa"
   ]
  },
  "pm_momentum_max": {
@@ -180,7 +184,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "YES",
     "entry": 0.626,
-    "price": 0.652,
+    "price": 0.7045,
     "stake": 23.43,
     "shares": 37.4281
    }
@@ -332,15 +336,19 @@
    {
     "t": "2026-12-19T18:30:44+00:00",
     "value": 118.13
+   },
+   {
+    "t": "2026-12-19T19:04:19+00:00",
+    "value": 120.1
    }
   ],
   "trades": 3,
-  "value": 118.13,
+  "value": 120.1,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "YES @ 70%: College Football Playoff Quarterfinal Qualifiers: Iowa"
   ]
  },
  "pm_momentum_fast": {
@@ -352,7 +360,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "YES",
     "entry": 0.626,
-    "price": 0.652,
+    "price": 0.7045,
     "stake": 13.13,
     "shares": 20.9744
    }
@@ -528,15 +536,19 @@
    {
     "t": "2026-12-19T18:36:52+00:00",
     "value": 96.68
+   },
+   {
+    "t": "2026-12-19T19:04:19+00:00",
+    "value": 97.78
    }
   ],
   "trades": 5,
-  "value": 96.68,
+  "value": 97.78,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1165,
   "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "YES @ 70%: College Football Playoff Quarterfinal Qualifiers: Iowa"
   ]
  },
  "pm_momentum_strict": {
@@ -548,7 +560,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "YES",
     "entry": 0.626,
-    "price": 0.652,
+    "price": 0.7045,
     "stake": 16.91,
     "shares": 27.0128
    }
@@ -700,15 +712,19 @@
    {
     "t": "2026-12-19T18:30:44+00:00",
     "value": 113.45
+   },
+   {
+    "t": "2026-12-19T19:04:19+00:00",
+    "value": 114.87
    }
   ],
   "trades": 3,
-  "value": 113.45,
+  "value": 114.87,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
   "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "YES @ 70%: College Football Playoff Quarterfinal Qualifiers: Iowa"
   ]
  },
  "pm_near_resolution": {
@@ -967,7 +983,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "NO",
     "entry": 0.375,
-    "price": 0.348,
+    "price": 0.2955,
     "stake": 9.99,
     "shares": 26.64
    },
@@ -1162,16 +1178,20 @@
    {
     "t": "2026-12-19T18:30:44+00:00",
     "value": 100.52
+   },
+   {
+    "t": "2026-12-19T19:04:19+00:00",
+    "value": 99.12
    }
   ],
   "trades": 7,
-  "value": 100.52,
+  "value": 99.12,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1063,
   "holding_text": [
    "NO @ 16%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
-   "NO @ 35%: College Football Playoff Quarterfinal Qualifiers: Iowa",
+   "NO @ 30%: College Football Playoff Quarterfinal Qualifiers: Iowa",
    "NO @ 11%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)"
   ]
  },
@@ -1184,7 +1204,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "YES",
     "entry": 0.626,
-    "price": 0.652,
+    "price": 0.7045,
     "stake": 10.96,
     "shares": 17.508
    }
@@ -1268,15 +1288,19 @@
    {
     "t": "2026-12-19T18:30:44+00:00",
     "value": 110.02
+   },
+   {
+    "t": "2026-12-19T19:04:19+00:00",
+    "value": 110.93
    }
   ],
   "trades": 3,
-  "value": 110.02,
+  "value": 110.93,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0009,
   "holding_text": [
-   "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "YES @ 70%: College Football Playoff Quarterfinal Qualifiers: Iowa"
   ]
  },
  "pm_us_book_value": {
