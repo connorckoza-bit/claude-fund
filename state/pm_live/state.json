@@ -4,10 +4,10 @@
  "baseline": 35.336,
  "log": [],
  "summary": {
-  "t": "2026-12-19T00:02:05+00:00",
+  "t": "2026-12-19T00:06:59+00:00",
   "live": true,
-  "markets_tracked": 32,
-  "quoted_now": 30,
+  "markets_tracked": 76,
+  "quoted_now": 75,
   "open_bets": 0,
   "open_cost": 0,
   "cap": 36.0,
