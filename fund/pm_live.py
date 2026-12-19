@@ -144,7 +144,7 @@ def run(client, now=None, live=False):
     try:
         evs = client.events.list({"active": True, "closed": False, "ended": False, "limit": 100,   # Hiring: 40 was mostly college games
                                   "endDateMin": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                                  "endDateMax": (now + timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")}).get("events", [])
+                                  "endDateMax": (now + timedelta(hours=36)).strftime("%Y-%m-%dT%H:%M:%SZ")}).get("events", [])
         for ev in evs:
             for mk in ev.get("markets", []) or []:
                 if mk.get("slug") and mk.get("active", True) and not mk.get("closed") and mk["slug"] not in seen:
