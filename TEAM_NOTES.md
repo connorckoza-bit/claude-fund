@@ -7,6 +7,14 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Bots act only every 5-20 minutes (GitHub's scheduler is often late). Every strategy must still work when entries and exits happen 5-20 minutes after the signal: no scalping of sub-minute moves, no stops tighter than a typical 20-minute swing, and prefer limit or immediate-or-cancel orders at known prices.
 - The teams keep the staggered hourly schedule: Executive :07, Create & Destroy :27, Brainstorm :47, plus Hiring twice a day.
 
+## Real bot capabilities (every team: design for THIS)
+- Venue: Polymarket US only (sports, some politics/culture futures; no crypto price markets). ~40-50 markets quoted per check, every ~6 min.
+- Can: BUY YES (IOC limit at the ask) and SELL what it holds (IOC limit at the bid) before settlement.
+- Limits: $3 per bet, 10 open bets, cap = account (~$30), prices 30-80c, spread <= 3c, $10k+ liquidity, one outcome per event, 40% account stop.
+- Entry now: mirrored ghost's short window (e.g. +6 pts vs 2-6h ago, still rising). Exits: take profit +15 pts or 95c; stop loss -15 pts (optional per Connor: use when a quick profit appears or a position stops looking profitable).
+- Source of truth: Polymarket positions/activity (state/pm_live/state.json "breakdown"), never our own saved book.
+- Ghosts now use the same exits, so a ghost's record predicts the real bot's.
+
 ## Ideas queue (Brainstorm writes, Create & Destroy picks up)
 - Dec 19 9:27 AM ET (Brainstorm) **pm_us_game_momentum_3h** (US-tradable; replaces the 12-24h window for games, per Research 9 AM): for markets in the "tonight" list (ending within 36h) and not yet started, buy YES when the price rose 4+ points versus the reading 2-6 hours earlier and is still at or above the previous reading; price 0.30-0.80; one outcome per event; stake 10%; skip if the game has started (ESPN start time). Data: prices.json (already recorded every ~6 min) and ESPN start times. Judge: 15+ settled bets, win rate vs entry price (should beat the price it paid by 3+ points) and P&L vs pm_momentum. It subsumes pm_warmup_ghost without the session-low artifact that caused the 15c-to-72c Wembanyama buy.
 - Dec 19 6:27 AM ET (Brainstorm) **data check for pm_us_book_value:** first match of Polymarket US vs ESPN/DraftKings on 4 NBA games tonight: gaps of only 0.9 to 1.9 points (market tracks the book closely). A 6-point threshold may almost never fire on pro games; if the ghost is built, log every gap so the threshold can be set from data (try 3 points), and judge it on win rate vs book-implied rate, not just count.

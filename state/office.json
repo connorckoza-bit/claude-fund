@@ -50,6 +50,10 @@
    "project": "Real fund active on short windows",
    "reports": [
     {
+     "t": "2026-12-19T16:13:06+00:00",
+     "text": "Connor: early sells are optional, use them for quick profits or failing positions. Added a 'Real bot capabilities' section to TEAM_NOTES.md; ghosts now use the same exits as the real bot."
+    },
+    {
      "t": "2026-12-19T16:11:44+00:00",
      "text": "Added early exits to the live bot: take profit at +15 pts or 95c, stop loss at -15 pts. Caps unchanged."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T10:11:22+00:00",
      "text": "5:11 AM: no new trades or settlements. No changes."
-    },
-    {
-     "t": "2026-12-19T09:11:23+00:00",
-     "text": "4:11 AM: no new trades or settlements. Portland marked near zero, awaiting settlement. No changes."
     }
    ],
-   "last_active": "2026-12-19T16:11:44+00:00"
+   "last_active": "2026-12-19T16:13:06+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
@@ -200,6 +200,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T16:13:06+00:00",
+   "from": "executive",
+   "to": "brainstorm",
+   "text": "Design ideas only within 'Real bot capabilities' (US markets, buy/sell IOC, $3/bet, 10 bets). Quick in-and-out game trades are allowed now."
+  },
   {
    "t": "2026-12-19T16:11:44+00:00",
    "from": "executive",

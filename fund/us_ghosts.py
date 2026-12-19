@@ -69,6 +69,13 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
             if q:
                 mid = q[0]
                 x["price"] = round(1 - mid if x["side"] == "NO" else mid, 4)
+            # Dec 19 (Connor): ghosts trade like the real bot, including early exits at +/-15 points from entry.
+            if 0.02 < x["price"] < 0.98 and q and (x["price"] >= x["entry"] + 0.15 or x["price"] <= x["entry"] - 0.15):
+                pay = round(x["shares"] * x["price"], 2)
+                b["cash"] += pay
+                b["bets"].pop(slug)
+                log(f"SOLD ({'take profit' if x['price'] > x['entry'] else 'stop loss'}): {x['title']} ({x['side']}) ${pay:.2f} on ${x['stake']:.2f}")
+                continue
             if x["price"] >= 0.98 or x["price"] <= 0.02:
                 won = x["price"] >= 0.98
                 pay = x["shares"] * (1.0 if won else 0.0)
