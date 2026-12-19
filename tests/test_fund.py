@@ -592,6 +592,16 @@ def test_momentum_variants_registered():
     assert PM.PROFILES["pm_momentum_fast"]["hmax"] <= 48
 
 
+
+import pytest as _pytest
+
+
+@_pytest.fixture(autouse=True)
+def autouse_nosleep(monkeypatch):
+    import fund.pm_live as _L
+    monkeypatch.setattr(_L.time, "sleep", lambda s: None)
+
+
 class _FakePMUS:
     """Minimal stand-in for the polymarket_us client."""
     def __init__(self, quotes, balance=10.0):

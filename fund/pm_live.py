@@ -9,7 +9,7 @@ Safety (all enforced here, on every run):
 - Hard cap: never more than CAP (the full ~$35 balance) in open positions, STAKE ($3) per bet, at most MAX_BETS (10) open.
 - Loss stop: if account equity falls 40% below where it started, it stops buying for good (sticky halt).
 - Any error: no orders this run."""
-import json, os
+import json, os, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -17,9 +17,9 @@ from pathlib import Path
 # So the live bar is stricter than the ghost: an 8+ point move, $20k+ liquidity, a tight 3-cent spread.
 # Dec 18 later (Connor): "use the full money". Cap = the full ~$35 balance; per-bet size and the bar stay strict.
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
-# Dec 19 (Connor: "whatever you think is optimal"): watch 100 markets instead of 40 (the top 40 were mostly slow
+# Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.06, 0.30, 0.80, 10_000, 100, 0.03
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.06, 0.30, 0.80, 10_000, 50, 0.03
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 
@@ -84,10 +84,13 @@ def run(client, now=None, live=False):
     quotes = {}
     for m in markets:
         slug = m.get("slug")
+        time.sleep(0.3)                                   # stay under Polymarket's rate limit (Cloudflare 1015)
         try:
             bbo = client.markets.bbo(slug).get("marketData", {})
         except Exception as e:
-            print(f"bbo {slug} failed (skipped): {e}"); continue
+            if "1015" in str(e) or "rate limit" in str(e).lower():
+                print("rate limited; stopping the scan for this run"); break
+            print(f"bbo {slug} failed (skipped): {str(e)[:120]}"); continue
         bid, ask = _amt(bbo.get("bestBid")), _amt(bbo.get("bestAsk"))
         if bid is None or ask is None or ask - bid > MAX_SPREAD:
             continue
@@ -203,7 +206,8 @@ def main():
         print(json.dumps(st.get("summary", {})))
     except Exception as e:
         msg = str(e)
-        why = "Polymarket's Cloudflare blocked this GitHub server" if "Cloudflare" in msg else f"{type(e).__name__}: {msg[:150]}"
+        why = ("Polymarket rate-limited this GitHub server (too many requests)" if "1015" in msg else
+               "Polymarket's Cloudflare blocked this GitHub server") if "cloudflare" in msg.lower() else f"{type(e).__name__}: {msg[:150]}"
         print(f"pm_live failed, no orders this run: {why}")
         DIR.mkdir(parents=True, exist_ok=True)
         st = _load("state.json", {"bets": {}, "halted": None, "baseline": None, "log": []})
