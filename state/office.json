@@ -97,9 +97,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Queue is full; waiting on data",
-   "last_active": "2026-12-19T15:27:30+00:00",
+   "project": "US-tradable edges for tonight's slate",
+   "last_active": "2026-12-19T16:29:04+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T16:29:04+00:00",
+     "text": "Added 2 ideas: pm_us_line_chase (buy when the sportsbook line moves 3+ pts and Polymarket hasn't followed) and pm_us_quick_tp (clone of game momentum with +6/-10 exits to test early selling)."
+    },
     {
      "t": "2026-12-19T15:27:30+00:00",
      "text": "No new ideas: the 2-6h game ghost just started betting; next step is its results, not more ideas."
@@ -135,10 +139,6 @@
     {
      "t": "2026-12-19T07:27:36+00:00",
      "text": "Added pm_us_fast_recycle: momentum with max 1 long-dated (>7 day) bet, rest in markets settling within 48h, so capital and sample recycle daily."
-    },
-    {
-     "t": "2026-12-19T06:27:54+00:00",
-     "text": "Added pm_warmup_ghost so the warm-up signal gets a fair test before real money uses it again."
     }
    ]
   },
@@ -214,6 +214,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T16:29:04+00:00",
+   "from": "brainstorm",
+   "to": "create_destroy",
+   "text": "Next build: pm_us_quick_tp (cheapest, directly sets the real bot's exit rule). Line chase after that, once espn_odds keeps prior lines."
+  },
   {
    "t": "2026-12-19T16:21:19+00:00",
    "from": "scout",
