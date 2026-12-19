@@ -67,7 +67,9 @@ def mirror_best(books=None):
                                               "min_liq": MIN_LIQ, "window": None, "soon_only": False, "book_edge": None}
     name = max(ok)[1] if ok else live[0][1]
     P = PROFILES[name]
-    return name, {"move": max(MOVE, P["move"]), "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
+    # Dec 19 2:25 PM ET (Connor: "perform in the real like these ghosts"): use the ghost's own move threshold
+    # (MAX: 3 pts) instead of the stricter 6-pt floor, so the real bot takes the same signals. Caps unchanged.
+    return name, {"move": P["move"], "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
                   "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0)),
                   "window": P.get("window"), "soon_only": bool(P.get("soon_only")), "book_edge": P.get("book_edge")}
 
@@ -397,10 +399,21 @@ def run(client, now=None, live=False):
             except Exception:
                 lo = hi = None
             # Dec 19 lesson: a 0.15 -> 0.72 "move" was a thin-market print, not momentum. Only moves of 6-20 points count.
-            if lo is not None and hi is not None and R["move"] <= mid - lo <= 0.20 and mid >= hi - 0.01:
+            if lo is not None and hi is not None and max(MOVE, R["move"]) <= mid - lo <= 0.20 and mid >= hi - 0.01:
                 why_sig = f"up {mid - lo:+.0%} from its session low ({lo:.2f}), at its high"
         if not why_sig:
             continue
+        # Dec 19 2:25 PM ET: the 12:41 Iowa IOC buy missed because the ask was quoted minutes earlier in the scan.
+        # Re-quote right before ordering, give it 1c of room, and still size so the cost stays within $3.
+        if live:
+            try:
+                fb = client.markets.bbo(slug).get("marketData", {})
+                fbid, fask = _amt(fb.get("bestBid")), _amt(fb.get("bestAsk"))
+                if fask is None or fbid is None or fask - fbid > MAX_SPREAD or fask > ask + 0.02:
+                    log(f"SKIP {title}: price moved before the order (ask {ask:.2f} -> {fask})"); continue
+                ask = min(fask + 0.01, R["pmax"])
+            except Exception:
+                pass
         qty = int(STAKE // ask)
         cost = qty * ask
         if qty < 1 or open_cost + cost > CAP or cost > buying_power:

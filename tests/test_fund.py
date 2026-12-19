@@ -748,7 +748,7 @@ def test_pm_live_mirrors_best_momentum_bot_within_limits():
              "pm_momentum_max": {"value": 140, "log": [won] * 2},          # too few settled bets: ignored
              "pm_objective": {"value": 200, "log": [won] * 9}}             # not a momentum bot: ignored
     name, R = L.mirror_best(books)
-    assert name == "pm_momentum_strict" and R["move"] == 0.06 and R["min_liq"] >= 10_000
+    assert name == "pm_momentum_strict" and R["move"] == 0.05 and R["min_liq"] >= 10_000
     assert R["max_bets"] <= L.MAX_BETS and R["pmin"] >= L.PMIN and R["pmax"] <= L.PMAX
     assert L.mirror_best({})[0] == "pm_momentum"
 
@@ -1132,3 +1132,15 @@ def test_pm_live_reenters_after_take_profit_only(tmp_path, monkeypatch):
     c = _FakePMUS({"aec-nba-por-cha-2026-12-19": (0.61, 0.62), "aec-nba-lal-den-2026-12-19": (0.61, 0.62)}, balance=30.0)
     L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
     assert [o["marketSlug"] for o in c.orders_made] == ["aec-nba-por-cha-2026-12-19"]
+
+
+def test_pm_live_buy_requotes_with_one_cent_room(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from fund import pm_live as L, game_match as G
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    monkeypatch.setattr(G, "load", lambda *a: [{"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR",
+                                                "home_p": 0.30, "away_p": 0.70}])
+    c = _FakePMUS({"aec-nba-por-cha-2026-12-19": (0.61, 0.62)}, balance=30.0)
+    L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
+    o = c.orders_made[0]
+    assert o["price"]["value"] == "0.63" and o["quantity"] * 0.63 <= L.STAKE

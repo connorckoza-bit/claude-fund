@@ -71,6 +71,13 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 1:11 PM ET (Executive) No new real trades since the 12:55 USC take-profit. $30.52, 3 open bets (Portland tips 6 PM ET). Copying pm_momentum_max ($110.86). Research's fill-check recommendation already shipped. No promotion: ghost leads rest on one shared market (USC).
 - Dec 19 2:00 PM ET Real: Iowa CFP stopped out 4 @ 0.40 ($1.61, -$0.89) on a thin bid while the market was ~0.65. Fix shipped: stop-loss only on tight-spread quotes. Account $29.32.
 - Dec 19 2:11 PM ET (Executive, from Research) Promoted ghost behavior: real bot may re-enter a market after a take-profit sale (MAX: 5 placed, 2 take-profits, $118, clear lead). Settled or stopped-out markets stay off-limits. Caps unchanged. No new real trades since the 1:50 PM Iowa stop. $29.32.
+- Dec 19 2:25 PM ET (Connor: "perform in the real like these ghosts") Bug sweep, real vs MAX side by side:
+  1. USC: both bought 10:54 AM; MAX sold 12:29 at take profit, real's sale missed (wide spread hid the quote) and sold 12:55 at 0.83. Fixed earlier (exits see wide-spread bets).
+  2. Iowa #1 (12:41): MAX bought, real's IOC buy missed (ask quoted minutes earlier in the scan). FIXED NOW: re-quote right before every buy, limit = ask + 1c, skip if the price jumped 2c+.
+  3. Iowa sold 1:09 at profit by MAX; real didn't hold it. Iowa #2 (1:16): both bought. Real was stopped at a thin 0.40 bid; MAX still holds (now ~71c). Fixed earlier (no stops on wide books).
+  4. Real required 6-pt moves, MAX 3. FIXED NOW: real uses the mirrored ghost's own threshold.
+  5. Real never re-entered after a take-profit; MAX does. Fixed at 2:11 PM.
+  Remaining by design: real pays fees and buys at the ask/sells at the bid (ghosts trade at mid, 2% fee); $3/bet; real still holds 3 older bets (Wembanyama, Panthers, Portland) using slots.
 
 ## Gaps and hires (Hiring)
 - Dec 19 1:48 PM ET (Hiring) Gap: ghosts traded fee-free while the real account pays ~2-3% per trade (Auditor), so ghost P&L and the top-3 copy ranking were flattering, worst for fast traders. Filled: US ghosts now pay 2% on each buy and early sale (FEE in us_ghosts.py). Settlement payouts stay fee-free. Applies to new trades only.
