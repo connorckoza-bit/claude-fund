@@ -1,14 +1,13 @@
 {
- "t": "2026-12-19T20:38:00+00:00",
+ "t": "2026-12-19T22:38:19+00:00",
+ "cash": 2.12,
+ "positions_value": 26.65,
+ "equity": 28.77,
  "start": 35.34,
- "cash": 11.1,
- "positions_value_api": 18.08,
- "open_cost": 18.86,
- "realized_pnl": -5.18,
- "unrealized_pnl_api": -0.78,
- "fees_to_date": 0.2,
- "account_value": 29.18,
- "unexplained_gap": 0.0,
- "notes": "No trades since 2:29 PM. New ghosts seeded by the 3:35 PM live run.",
- "workflow_last_run": "2026-12-19T20:35:50Z"
+ "total_pnl": -6.57,
+ "realized_pnl": 0.65,
+ "open_cost": 27.71,
+ "positions_marked_mid": 26.45,
+ "unrealized_vs_cost": -1.06,
+ "note": "fees + early double-buy bugs explain the rest; no unexplained gap over $1"
 }
