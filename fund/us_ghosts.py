@@ -27,6 +27,10 @@ PROFILES = {
     # Hired Dec 19 9:48 AM ET (Research: 12-24h windows never fire on US games). 4+ point rise vs 2-6h ago, still rising.
     "pm_us_game_momentum_3h": {"move": 0.03, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
                                "window": (2, 6)},
+    # Dec 19 11:40 AM ET (Connor: hire whoever gets us closer): back the side ESPN's no-vig sportsbook odds say is
+    # underpriced on Polymarket US by 3+ points, pre-game NBA/NFL/NHL only.
+    "pm_us_book_value": {"move": 0.0, "pmin": 0.20, "pmax": 0.85, "stake": 0.10, "max_bets": 10, "soon_only": True,
+                         "book_edge": 0.03},
 }
 
 
@@ -99,7 +103,13 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                     continue
                 side, price = "NO", round(1 - mid + (ask - mid), 4)
             else:
-                ok = short_signal(hist, now, mid, P["move"], *P["window"]) if P.get("window") else signal(hist, now, mid, P["move"])
+                if P.get("book_edge"):
+                    from .game_match import fair_yes, load
+                    games = games if "games" in locals() else load()
+                    fair = fair_yes(slug, games)
+                    ok = fair is not None and fair - ask >= P["book_edge"]
+                else:
+                    ok = short_signal(hist, now, mid, P["move"], *P["window"]) if P.get("window") else signal(hist, now, mid, P["move"])
                 if not (P["pmin"] <= ask <= P["pmax"]) or not ok:
                     continue
                 side, price = "YES", ask

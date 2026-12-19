@@ -81,6 +81,7 @@ const TEAMS={
  research:{name:"Research",c:"#53c556",icon:"🔬",role:"Studies the ghosts' and the US shadow's wins and losses. Hourly at :57."},
  brainstorm:{name:"Brainstorm",c:"#b07fe0",icon:"💡",role:"Comes up with new strategy ideas. Hourly at :27."},
  hiring:{name:"Hiring",c:"#fbb315",icon:"🧲",role:"Finds gaps (data, tools, roles) and fills them. Hourly at :47."},
+ scout:{name:"Scout",c:"#a1d99b",icon:"🔭",role:"Hired Dec 19: scans tonight's slate (sportsbook odds vs Polymarket, momentum, tip-off times) and hands Executive a watch list. Hourly at :17."},
  auditor:{name:"Auditor",c:"#7cc6fe",icon:"🧾",role:"Hired Dec 19: reconciles the real account to the cent and checks every ghost is trading. Hourly at :37."},
  create_destroy:{name:"Create & Destroy",c:"#f18a59",icon:"🛠️",role:"Adds or retires one ghost at a time, once a day at 9:27 PM."}};
 const BOTS={pm_momentum:["Momentum","#338ced","Buys YES when a market's odds rose 5+ points in 12-24 hours and are still rising. 10% per bet, up to 12 bets."],
@@ -90,6 +91,7 @@ const BOTS={pm_momentum:["Momentum","#338ced","Buys YES when a market's odds ros
  pm_near_resolution:["Near resolution","#f18a59","Markets settling within 24 hours where the leader (75-90¢) gained 3+ points and is still rising."],
  pm_fade_spike:["Spike fader","#fbb315","Control for momentum: when odds jump 15+ points, it bets the jump reverses (buys NO)."],
  pm_us_game_momentum_3h:["Game momentum (2-6h)","#7cc6fe","Tonight's games only: buys YES when odds rose 4+ points over the last 2-6 hours and are still rising."],
+ pm_us_book_value:["Book value","#a1d99b","Pre-game NBA/NFL/NHL: backs the side that sportsbooks (ESPN/DraftKings, no-vig) price 3+ points above Polymarket US."],
  day_trader:["Day trader","#e76624","Buys volatile stocks up 2-8% today while the S&P 500 is green; -1.2% stop, trailing stop on winners."],
  regime_switcher:["Hybrid regime switcher","#00a888","Picks a style by market mood: breakout, dip buying, sectors + T-bills, or sitting out."],
  aggressive_5:["Momentum top 5","#d28e05","Holds the 5 strongest large-cap stocks or sector ETFs, boosted by insider buying."]};
@@ -247,7 +249,7 @@ let built=false;const tags={};
 function buildPeople(){if(built||!scene)return;built=true;
  Object.keys(BOTS).filter(k=>!STOCKS.includes(k)).forEach((k,i)=>addWorker({open:"bot:"+k,color:new THREE.Color(BOTS[k][1]).getHex(),x:-7+(i%3)*3.7,y:FY[0],z:-2.6+Math.floor(i/3)*3.3}));
  STOCKS.forEach((k,i)=>addWorker({open:"bot:"+k,color:new THREE.Color(BOTS[k][1]).getHex(),x:4.9+(i%2)*3,y:FY[0],z:-2.6+Math.floor(i/2)*3.3}));
- [["research",-6.5,-2.4],["brainstorm",-3,2.2],["hiring",6.5,-2.4],["create_destroy",3,2.2],["auditor",0,-3.2]].forEach(([k,x,z])=>addWorker({open:"team:"+k,color:new THREE.Color(TEAMS[k].c).getHex(),x,y:FY[1],z,tie:new THREE.Color(TEAMS[k].c).getHex()}));
+ [["research",-6.5,-2.4],["brainstorm",-3,2.2],["hiring",6.5,-2.4],["create_destroy",3,2.2],["auditor",-1.6,-3.2],["scout",1.6,-3.2]].forEach(([k,x,z])=>addWorker({open:"team:"+k,color:new THREE.Color(TEAMS[k].c).getHex(),x,y:FY[1],z,tie:new THREE.Color(TEAMS[k].c).getHex()}));
  addWorker({open:"team:executive",color:0xf5c451,x:-3.2,y:FY[2],z:1.4,suit:true,tie:0xf5c451,seated:false,deskless:true,rotY:.25});
  addWorker({open:"real",color:0xf5c451,x:0,y:FY[2],z:1.9,suit:true,tie:0xf5c451,seated:false,deskless:true});
  addWorker({open:"ghosts",color:0x3ddc84,x:3.2,y:FY[2],z:1.4,suit:true,tie:0x3ddc84,seated:false,deskless:true,rotY:-.25});

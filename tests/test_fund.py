@@ -494,7 +494,7 @@ def test_roster():
     from fund import polymarket as PM
     assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(__import__("fund.us_ghosts", fromlist=["x"]).PROFILES) == \
         {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum",
-         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike", "pm_us_game_momentum_3h"}
+         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike", "pm_us_game_momentum_3h", "pm_us_book_value"}
 
 
 def test_day_trader_time_limit_is_clock_based():
@@ -985,3 +985,14 @@ def test_pm_live_sells_early_on_take_profit_and_stop(tmp_path, monkeypatch):
     pos.pop("win"); pos.pop("lose")                                     # now they filled
     st = L.run(c, now=datetime(2026, 12, 19, 16, 10, tzinfo=timezone.utc), live=True)
     assert "win" not in st["bets"] and "lose" not in st["bets"]
+
+
+def test_us_ghost_book_value(monkeypatch):
+    from datetime import datetime, timezone
+    from fund import us_ghosts as U, game_match as G
+    games = [{"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR", "home_p": 0.30, "away_p": 0.70},
+             {"league": "nba", "status": "pre", "home_abbr": "DEN", "away_abbr": "LAL", "home_p": 0.64, "away_p": 0.36}]
+    monkeypatch.setattr(G, "load", lambda *a: games)
+    q = {"aec-nba-por-cha-2026-12-19": (0.62, 0.63, "POR vs CHA: POR"), "aec-nba-lal-den-2026-12-19": (0.35, 0.36, "LAL vs DEN: LAL")}
+    b = U.step(q, {}, datetime(2026, 12, 19, 16, tzinfo=timezone.utc), soon=set(q), books={}, save=False)
+    assert list(b["pm_us_book_value"]["bets"]) == ["aec-nba-por-cha-2026-12-19"]     # book 70% vs ask 63%; LAL no edge

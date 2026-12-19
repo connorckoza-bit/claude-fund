@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 P = Path(__file__).resolve().parent.parent / "state" / "office.json"
-TEAMS = ["executive", "research", "create_destroy", "brainstorm", "hiring", "auditor"]
+TEAMS = ["executive", "research", "create_destroy", "brainstorm", "hiring", "auditor", "scout"]
 
 
 def post(team, project=None, report=None, to=None, msg=None, now=None):
