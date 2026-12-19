@@ -86,6 +86,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
   5. Real never re-entered after a take-profit; MAX does. Fixed at 2:11 PM.
   Remaining by design: real pays fees and buys at the ask/sells at the bid (ghosts trade at mid, 2% fee); $3/bet; real still holds 3 older bets (Wembanyama, Panthers, Portland) using slots.
 - Dec 19 2:42 PM ET Real buys 2:29 PM: Georgia 6 @ 0.50 ($3.00) and ORL Magic 7 @ 0.41 ($2.87), both on the old 12-24h "history" fallback at the new 3-pt threshold, which MAX never uses. Bug fixed: when the mirrored ghost has a short window, the real bot no longer falls back to the 12-24h signal. Both positions kept (normal exits apply). $29.10.
+- Dec 19 3:11 PM ET (Executive) No real trades since 2:29 PM. $29.10. Real bot on its own rules until 4 PM ET; if no ghost is above its 2:55 PM start at 4 PM, it keeps its own rules (changed at 3:00 PM from "no copied buys"). All ghosts within $0.22 of start; book_value placed its first bet.
 
 ## Gaps and hires (Hiring)
 - Dec 19 2:48 PM ET (Hiring) Gap: the ghost reset was overwritten once by a concurrent live run. Filled: the reset now lives inside pm_live (any ghost without start_value is re-seeded from the live account in the same run), so it cannot be undone. Teams briefed in "Real bot capabilities".

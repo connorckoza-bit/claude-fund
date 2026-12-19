@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T19:59:30+00:00"
   },
   "executive": {
-   "project": "Real follows #1 from 4 PM ET",
+   "project": "4 PM handover to the #1 ghost",
    "reports": [
+    {
+     "t": "2026-12-19T20:11:20+00:00",
+     "text": "No real trades since 2:29 PM. $29.10. Ghosts all within $0.22 of the reset; at 4 PM the real bot follows #1 only if it's above its start, else keeps its own rules."
+    },
     {
      "t": "2026-12-19T19:49:51+00:00",
      "text": "New setup: ghosts reset to the real account with real limits; real trades on its own rules until 4 PM ET, then mirrors the #1 ghost. No forced sells on a leader change."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T16:10:38+00:00",
      "text": "Live bot now trades the mirrored ghost's 2-6h window (+6 pts, still rising) under the same caps, per Connor. Unproven; judge on bets after 11:15 AM ET."
-    },
-    {
-     "t": "2026-12-19T15:57:36+00:00",
-     "text": "Losses explained to the cent: duplicate buys from lost records (doubled JEF tie -$5.96, untracked women's game -$2.58). Live bot now reads real positions before buying. Stocks paused; ghost thresholds lowered so all Polymarket ghosts trade."
     }
    ],
-   "last_active": "2026-12-19T19:49:51+00:00"
+   "last_active": "2026-12-19T20:11:20+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
