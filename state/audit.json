@@ -1,14 +1,14 @@
 {
- "t": "2026-12-19T19:38:00+00:00",
+ "t": "2026-12-19T20:38:00+00:00",
  "start": 35.34,
  "cash": 11.1,
- "positions_value_api": 18.0,
+ "positions_value_api": 18.08,
  "open_cost": 18.86,
  "realized_pnl": -5.18,
- "unrealized_pnl_api": -0.86,
+ "unrealized_pnl_api": -0.78,
  "fees_to_date": 0.2,
- "account_value": 29.1,
+ "account_value": 29.18,
  "unexplained_gap": 0.0,
- "notes": "New buys 2:29 PM: Georgia 6 @ 0.50 ($3.00), ORL Magic 7 @ 0.41 ($2.87). Iowa stop 1:50 PM -$0.89.",
- "workflow_last_run": "2026-12-19T19:35:11Z"
+ "notes": "No trades since 2:29 PM. New ghosts seeded by the 3:35 PM live run.",
+ "workflow_last_run": "2026-12-19T20:35:50Z"
 }
