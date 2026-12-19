@@ -93,15 +93,25 @@ def signal(hist, now, mid, move=None):
     return base is not None and hour is not None and mid - base >= move and mid >= hour
 
 
+BREAKDOWN = {}
+
+
 def equity(client):
     """(cash + market value of open positions, buying power). Positions are valued at their cashValue."""
     b = (client.account.balances().get("balances") or [{}])[0]
     cash, bp = float(b.get("currentBalance") or 0), float(b.get("buyingPower") or 0)
+    pos = {}
     try:
         pos = client.portfolio.positions().get("positions", {}) or {}
         held = sum(_amt(p.get("cashValue")) or 0.0 for p in pos.values() if not p.get("expired"))
     except Exception:
         held = float(b.get("assetNotional") or 0)
+    # Dec 19 (Connor asked where the money went): keep the raw pieces so the account value can be audited.
+    BREAKDOWN.clear()
+    BREAKDOWN.update({"cash": round(cash, 2), "positions_value": round(held, 2), "buying_power": round(bp, 2),
+                      "balance_fields": {k: v for k, v in b.items() if not isinstance(v, (dict, list))},
+                      "positions": {k: {f: p.get(f) for f in ("netPosition", "cashValue", "cost", "avgPx", "expired") if f in p}
+                                    for k, p in pos.items()}})
     return cash + held, bp
 
 
@@ -302,6 +312,7 @@ def main():
             try:
                 eq, bp = equity(client)
                 st.setdefault("summary", {})["keys"] = f"OK: account value ${eq:.2f}, buying power ${bp:.2f}"
+                st["breakdown"] = json.loads(json.dumps(BREAKDOWN, default=str))
             except Exception as e:
                 st.setdefault("summary", {})["keys"] = f"key check failed: {type(e).__name__}: {e}"[:200]
         else:
