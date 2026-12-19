@@ -572,7 +572,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.54,
-    "price": 0.535,
+    "price": 0.555,
     "stake": 10.0,
     "shares": 18.5185
    }
@@ -592,15 +592,19 @@
    {
     "t": "2026-12-19T14:57:33+00:00",
     "value": 99.91
+   },
+   {
+    "t": "2026-12-19T15:12:13+00:00",
+    "value": 100.28
    }
   ],
   "trades": 1,
-  "value": 99.91,
+  "value": 100.28,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0009,
   "holding_text": [
-   "YES @ 54%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 56%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  }
 }
