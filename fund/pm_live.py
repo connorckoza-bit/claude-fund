@@ -151,6 +151,10 @@ def run(client, now=None, live=False):
                     seen.add(mk["slug"]); markets.append({"slug": mk["slug"], "title": f"{ev.get('title', '')}: {mk.get('title') or mk.get('outcome') or ''}".strip(": ")})
     except Exception as e:
         print(f"events scan failed (ignored): {str(e)[:120]}")
+    # Hiring, Dec 19 6:48 AM: women's college basketball filled 21 of the ~30 "tonight" slots, crowding out NBA/NFL/NHL,
+    # the only games with sportsbook odds to compare against. Put pro-league games first (stable sort).
+    pro = lambda m: 0 if (m.get("slug") or "").split("-")[1:2] in (["nba"], ["nfl"], ["nhl"]) else 1
+    markets.sort(key=pro)
     markets = markets[:SOON]
     soon = {m["slug"] for m in markets}
     for mk in client.markets.list({"active": True, "closed": False, "liquidityMin": R["min_liq"], "limit": SCAN,
