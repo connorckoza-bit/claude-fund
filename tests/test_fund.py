@@ -632,7 +632,6 @@ def test_pm_live_caps_and_dry_run(tmp_path, monkeypatch):
     assert c.orders_made == []                                      # no 24h history yet: no bets
     c.quotes = {s: (0.50, 0.52) for s in slugs}                     # +10 points in a day, rising
     st = L.run(c, t0, live=True)
-    c.orders_made = [o for o in c.orders_made if o["quantity"] > 1]          # ignore the one-time test bet
     assert len(c.orders_made) == min(L.MAX_BETS, 8) and all(o["tif"] == "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL" for o in c.orders_made)
     assert sum(b["cost"] for b in st["bets"].values()) <= L.CAP and all(b["cost"] <= L.STAKE for b in st["bets"].values())
     assert all(o["intent"] == "ORDER_INTENT_BUY_LONG" for o in c.orders_made)
@@ -704,20 +703,6 @@ def test_pm_live_warmup_uses_session_low_high(tmp_path, monkeypatch):
     L.run(c, datetime(2026, 12, 20, 12, tzinfo=timezone.utc), live=True)
     assert [o["marketSlug"] for o in c.orders_made] == ["up"]
 
-
-def test_pm_live_one_time_test_bet(tmp_path, monkeypatch):
-    from datetime import datetime, timezone, timedelta
-    from fund import pm_live as L
-    monkeypatch.setattr(L, "DIR", tmp_path)
-    c = _FakePMUS({"fav": (0.90, 0.91), "coin": (0.50, 0.52)}, balance=30.0)
-    t = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
-    st = L.run(c, t, live=True)
-    assert [o["marketSlug"] for o in c.orders_made] == ["fav"] and c.orders_made[0]["quantity"] == 1 and st["test_bet_done"]
-    L.run(c, t + timedelta(minutes=5), live=True)
-    assert len(c.orders_made) == 1                                   # never repeats
-    d = _FakePMUS({"fav": (0.90, 0.91)}); monkeypatch.setattr(L, "DIR", tmp_path / "dry")
-    L.run(d, t)
-    assert d.orders_made == []                                       # never in dry run
 
 
 def test_pm_live_equity_counts_positions_and_ignores_wild_moves(tmp_path, monkeypatch):
