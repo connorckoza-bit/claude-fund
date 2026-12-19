@@ -57,9 +57,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Test the paused warm-up signal on fake money",
-   "last_active": "2026-12-19T06:27:54+00:00",
+   "project": "Grow the real-money sample faster",
+   "last_active": "2026-12-19T07:27:36+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T07:27:36+00:00",
+     "text": "Added pm_us_fast_recycle: momentum with max 1 long-dated (>7 day) bet, rest in markets settling within 48h, so capital and sample recycle daily."
+    },
     {
      "t": "2026-12-19T06:27:54+00:00",
      "text": "Added pm_warmup_ghost so the warm-up signal gets a fair test before real money uses it again."
@@ -102,6 +106,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T07:27:36+00:00",
+   "from": "brainstorm",
+   "to": "create_destroy",
+   "text": "Build order unchanged: pm_warmup_ghost first (it decides whether warm-up buys come back), then pm_us_fast_recycle."
+  },
   {
    "t": "2026-12-19T06:57:54+00:00",
    "from": "research",
