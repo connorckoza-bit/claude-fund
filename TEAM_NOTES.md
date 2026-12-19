@@ -19,6 +19,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19: active fake Polymarket bots are pm_momentum, pm_momentum_max, pm_momentum_fast, pm_momentum_strict and pm_objective. Active stock bots are aggressive_5, regime_switcher and day_trader.
 
 ## Real-money decisions (Executive)
+- Dec 18 11:11 PM ET (Executive): no new real trades or settlements. 3 open bets ($6.53), account $34.86. US ghosts and shadow have no bets yet, so no rule change; keep mirroring pm_momentum. Caps unchanged.
 - Dec 19 10:11 PM ET: no new real trades. Rate limits are still cutting scans short (21 of 76 markets quoted at 03:03 UTC), so request pacing goes from 0.3s to 1.0s. No change to the trading rules.
 - Dec 19 9:11 PM ET: no new real trades. The last live run was 01:42 UTC and quoted only 30 of 76 markets, so rate limits are still cutting scans short (a note for Hiring). No changes.
 - Dec 19 8:11 PM ET: no new real trades since the Panthers test bet (00:26 UTC). 2 open bets ($3.77), account $35.14. Mirroring pm_momentum. No fake bot has 20+ settled bets yet, so no promotions. No changes.

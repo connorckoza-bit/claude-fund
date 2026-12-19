@@ -15,14 +15,18 @@
    "last_active": "2026-12-19T04:09:23+00:00"
   },
   "executive": {
-   "project": "Point the live bot at the best momentum bot, within caps",
+   "project": "Hold steady until the US ghosts have a record",
    "reports": [
+    {
+     "t": "2026-12-19T04:11:33+00:00",
+     "text": "No new real trades or settlements. 3 open bets, account $34.86. No rule change until a US ghost has 8+ settled bets."
+    },
     {
      "t": "2026-12-19T03:50:00+00:00",
      "text": "Loosened the follow rule: a fake bot counts once it has 3 settled or 5 placed bets. Live bot now mirrors Momentum MAX. Caps unchanged: $3 a bet, 10 bets, 40% stop."
     }
    ],
-   "last_active": "2026-12-19T03:50:00+00:00"
+   "last_active": "2026-12-19T04:11:33+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
