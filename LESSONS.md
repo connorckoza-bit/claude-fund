@@ -15,3 +15,7 @@ Each review reads this file first, adds what it learned, and applies anything th
 - **Dec 18: the mega day trader made 143 trades and lost 1.1%, mostly to costs.** Heavy churn on small accounts loses money. Cut.
 - **Dec 18: "Cut losses at -12%" lowered the worst drop but cost returns on momentum stocks.** It stays off. The volatility brake (half to T-bills in wild markets) is kept.
 - Sitting 100% in T-bills in downtrends missed rebounds. Now 50% stays invested.
+
+- Dec 19: test data leaked into state/us_ghosts/books.json (fake markets "m0, m1..."). Cause: a module wrote to its real
+  state folder while tests only redirected pm_live's folder. Fix: an autouse test fixture redirects every state writer.
+  Rule: any new module that writes state must get a test fixture before its first commit.

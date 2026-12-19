@@ -598,6 +598,13 @@ import pytest as _pytest
 
 
 @_pytest.fixture(autouse=True)
+def _isolate_us_ghosts(tmp_path_factory, monkeypatch):
+    # Never let tests write the real ghost books (Dec 19 lesson: test data leaked into state/us_ghosts).
+    from fund import us_ghosts as U
+    monkeypatch.setattr(U, "DIR", tmp_path_factory.mktemp("us_ghosts"))
+
+
+@_pytest.fixture(autouse=True)
 def autouse_nosleep(monkeypatch):
     import fund.pm_live as _L
     monkeypatch.setattr(_L.time, "sleep", lambda s: None)
