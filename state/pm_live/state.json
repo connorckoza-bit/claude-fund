@@ -141,15 +141,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T20:21:08+00:00",
+  "t": "2026-12-19T20:27:35+00:00",
   "live": true,
   "mirroring": "own rules (until 4 PM ET)",
   "markets_tracked": 137,
-  "quoted_now": 29,
+  "quoted_now": 17,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
-  "keys": "OK: account value $29.10, buying power $11.10",
+  "keys": "OK: account value $29.18, buying power $11.10",
   "switch": "on"
  },
  "equity_log": [
@@ -392,6 +392,10 @@
   [
    "2026-12-19T19:35:11+00:00",
    29.1
+  ],
+  [
+   "2026-12-19T20:27:35+00:00",
+   29.18
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -465,7 +469,7 @@
  ],
  "breakdown": {
   "cash": 11.1,
-  "positions_value": 18.0,
+  "positions_value": 18.08,
   "buying_power": 11.1,
   "balance_fields": {
    "currentBalance": 11.1,
@@ -539,7 +543,7 @@
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.6800",
+     "value": "5.7600",
      "currency": "USD"
     },
     "cost": {
@@ -14081,6 +14085,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14645,6 +14662,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
