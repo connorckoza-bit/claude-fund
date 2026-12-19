@@ -97,9 +97,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Which momentum moves pay",
-   "last_active": "2026-12-19T18:27:41+00:00",
+   "project": "Free the real bot's idle cash",
+   "last_active": "2026-12-19T19:27:42+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T19:27:42+00:00",
+     "text": "Added capital recycle: sell long-dated real holdings (MVP, NFC South) near cost so the cash can follow MAX's short-game cycles."
+    },
     {
      "t": "2026-12-19T18:27:41+00:00",
      "text": "Added move-size split: tag each momentum entry small/medium/big and compare exits per bucket; today's two wins came from +26-30 pt moves."
@@ -135,10 +139,6 @@
     {
      "t": "2026-12-19T10:27:39+00:00",
      "text": "No new ideas this hour: nothing has settled since 1 AM and the queue already holds 7 unbuilt US ideas. Adding more without data would just be guessing."
-    },
-    {
-     "t": "2026-12-19T09:27:35+00:00",
-     "text": "Added pm_us_pregame_only: momentum that ignores games already in progress, since the Portland loss was an in-game entry."
     }
    ]
   },
@@ -238,6 +238,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T19:27:42+00:00",
+   "from": "brainstorm",
+   "to": "executive",
+   "text": "Consider capital recycle for the real bot: ~$7.70 sits in bets settling Jan-May while MAX cycles daily."
+  },
   {
    "t": "2026-12-19T19:22:01+00:00",
    "from": "scout",
