@@ -72,15 +72,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T05:40:37+00:00",
+  "t": "2026-12-19T05:46:38+00:00",
   "live": true,
   "mirroring": "pm_momentum",
-  "markets_tracked": 111,
-  "quoted_now": 24,
+  "markets_tracked": 120,
+  "quoted_now": 37,
   "open_bets": 5,
   "open_cost": 11.85,
   "cap": 36.0,
-  "keys": "OK: account value $33.48, buying power $10.98",
+  "keys": "OK: account value $32.66, buying power $10.98",
   "switch": "on"
  },
  "equity_log": [
@@ -131,6 +131,10 @@
   [
    "2026-12-19T05:40:37+00:00",
    33.56
+  ],
+  [
+   "2026-12-19T05:46:38+00:00",
+   32.8
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
