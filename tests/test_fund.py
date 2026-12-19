@@ -1051,3 +1051,17 @@ def test_espn_keeps_previous_line(tmp_path):
     d = E.update(now=t0 + timedelta(hours=1), fetch=lambda u: board(-200) if "nba" in u else {"events": []}, out=out)
     g = [x for x in d["games"] if x["league"] == "nba"][0]
     assert g["home_move"] > 0.02 and "prev_home_p" in g
+
+
+def test_pm_live_copies_mirrored_ghost_pick(tmp_path, monkeypatch):
+    import json as _j
+    from fund import pm_live as L
+    books = tmp_path / "b.json"
+    bets5 = {f"x{i}": {"side": "YES", "entry": 0.5} for i in range(4)}
+    bets5["pick"] = {"side": "YES", "entry": 0.55}
+    books.write_text(_j.dumps({"pm_us_game_momentum_3h": {"value": 101, "bets": bets5}}))
+    monkeypatch.setattr(L, "BOOKS", books)
+    name, _ = L.mirror_best()
+    assert name == "pm_us_game_momentum_3h"
+    src = open(L.__file__).read()
+    assert "copying {mirror}'s pick" in src and "COPY_SLIP" in src

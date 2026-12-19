@@ -65,6 +65,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 11:47 AM ET (Connor) Real bot copies only the top 3 earners by value: the best of those with 3+ settled (WON/LOST/SOLD) or 5+ placed bets, else the #1 earner. Never a bottom-of-list ghost. Now copying pm_us_game_momentum_3h ($101.02). Caps unchanged.
 - Dec 19 11:50 AM ET (Connor) Real bot never copies a ghost at or below $100 (e.g. near_resolution $99.77). Top 3 among profitable ghosts only; if none is profitable, no copied momentum buys (sportsbook-edge rule still runs).
 - Dec 19 12:11 PM ET (Executive) No new real trades or settlements since 10:54 AM. Account $29.40, 4 open bets ($15.88 cost). Copying pm_us_game_momentum_3h (top-3 profitable rule). Per Research: zero settled ghost bets, rank is noise; no promotion. Re-rank after tonight's games.
+- Dec 19 12:40 PM ET (Connor: "mirroring the best momentum bots picks") Real bot now also buys the exact markets the mirrored ghost holds (YES side), if the ask is within 3 points of the ghost's entry. Same caps. Also: first take-profit sell (USC Upstate 5 @ 0.86) did not fill at the exact bid; sells now go 1 cent under the bid.
 
 ## Gaps and hires (Hiring)
 - Dec 19 11:48 AM ET (Hiring) Gap: Brainstorm's pm_us_line_chase needs to see how far a sportsbook line moved, but espn_odds.json kept only the latest line. Filled: each game now carries prev_home_p, prev_t and home_move (change since the previous pull, about 30 min). Create & Destroy can build line chase off this with no new data source.

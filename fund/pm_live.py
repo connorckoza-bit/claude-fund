@@ -23,7 +23,8 @@ SOON = 30          # up to 30 of the 50 scanned markets come from events ending 
 # which the ghosts and the US shadow test, once 12h of history exists (the 5-minute loop builds it).
 WARMUP = False
 BIG_EDGE = 0.06                       # sportsbook-vs-market gap that always justifies a real bet
-TAKE_PROFIT, STOP_LOSS = 0.10, 0.15   # per-bet early exits (points of price)
+TAKE_PROFIT, STOP_LOSS = 0.10, 0.15
+COPY_SLIP = 0.03   # copy a mirrored ghost's open pick only within 3 points of its entry   # per-bet early exits (points of price)
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
@@ -166,6 +167,11 @@ def run(client, now=None, live=False):
     log = lambda why: st["log"].append({"t": stamp, "live": live, "why": why}) or print(why)
 
     mirror, R = mirror_best()
+    try:
+        _gb = json.loads(BOOKS.read_text()).get(mirror, {}).get("bets", {}) or {}
+        ghost_picks = {k: float(v.get("entry", v.get("price", 0))) for k, v in _gb.items() if v.get("side", "YES") in ("YES", "yes")}
+    except Exception:
+        ghost_picks = {}
     st["mirror"] = {"bot": mirror, **R}
     # Dec 19 lesson: the top markets by all-time volume are season-long futures that barely move. Scan tonight's
     # events first (ending within 24h: games, nightly markets), then fill the rest with the busiest futures.
@@ -256,10 +262,13 @@ def run(client, now=None, live=False):
             if not why or bid <= 0.01:
                 continue
             order = {"marketSlug": slug, "intent": "ORDER_INTENT_SELL_LONG", "type": "ORDER_TYPE_LIMIT",
-                     "price": {"value": f"{bid:.2f}", "currency": "USD"}, "quantity": int(b["qty"]),
+                     "price": {"value": f"{max(0.01, bid - 0.01):.2f}", "currency": "USD"}, "quantity": int(b["qty"]),
                      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"}
+            # Dec 19 12:40 PM ET: the first take-profit (USC Upstate @ 0.86) didn't fill at the exact bid, so sell
+            # 1 cent under it, and log what the exchange said.
             try:
                 res = client.orders.create(order)
+                print("sell order response:", json.dumps(res)[:300])
             except Exception as e:
                 log(f"SELL FAILED {b['title']}: {str(e)[:120]}"); continue
             proceeds = round(int(b["qty"]) * bid, 2)
@@ -348,7 +357,12 @@ def run(client, now=None, live=False):
         # Dec 19 11:45 AM ET (Connor: "if its forecast is many points ahead, implement that bot's strategy"): a pre-game
         # NBA/NFL/NHL side that sportsbooks price 6+ points above our ask is bought whatever ghost is mirrored
         # (3+ points when the book-value ghost itself is the one mirrored). Same caps.
-        if fair is not None and fair - ask >= (R.get("book_edge") or BIG_EDGE):
+        gp = ghost_picks.get(slug)
+        if gp is not None and ask <= gp + COPY_SLIP:
+            # Dec 19 12:36 PM ET (Connor: "make sure its picking and mirroring the best momentum bots picks"): buy the
+            # same market the mirrored ghost holds, if we can still get in within 3 points of its entry. Same caps.
+            why_sig = f"copying {mirror}'s pick (it bought at {gp:.2f})"
+        elif fair is not None and fair - ask >= (R.get("book_edge") or BIG_EDGE):
             why_sig = f"sportsbooks say {fair:.0%}, market asks {ask:.0%}"
         elif R.get("book_edge"):
             why_sig = None
