@@ -746,7 +746,7 @@
     "title": "Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W)",
     "side": "YES",
     "entry": 0.81,
-    "price": 0.8,
+    "price": 0.805,
     "stake": 11.97,
     "shares": 14.7778
    },
@@ -916,10 +916,14 @@
    {
     "t": "2026-12-19T18:16:41+00:00",
     "value": 99.54
+   },
+   {
+    "t": "2026-12-19T18:23:47+00:00",
+    "value": 99.61
    }
   ],
   "trades": 6,
-  "value": 99.54,
+  "value": 99.61,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0069,

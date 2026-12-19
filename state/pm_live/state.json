@@ -30,7 +30,7 @@
    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
    "qty": 4,
    "price": 0.626,
-   "cost": 2.5,
+   "cost": 2.57,
    "order": "EE1F1AD016MW"
   }
  },
@@ -118,15 +118,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T18:16:41+00:00",
+  "t": "2026-12-19T18:23:47+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 127,
-  "quoted_now": 34,
+  "quoted_now": 31,
   "open_bets": 4,
-  "open_cost": 15.4,
+  "open_cost": 15.47,
   "cap": 36.0,
-  "keys": "OK: account value $30.53, buying power $15.52",
+  "keys": "OK: account value $30.79, buying power $15.52",
   "switch": "on"
  },
  "equity_log": [
@@ -345,6 +345,10 @@
   [
    "2026-12-19T18:16:41+00:00",
    30.6
+  ],
+  [
+   "2026-12-19T18:23:47+00:00",
+   30.79
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -404,7 +408,7 @@
  ],
  "breakdown": {
   "cash": 15.52,
-  "positions_value": 15.0,
+  "positions_value": 15.26,
   "buying_power": 15.52,
   "balance_fields": {
    "currentBalance": 15.522,
@@ -424,14 +428,13 @@
    "displayedAvailableSoon": 0,
    "displayedCash": 13.642,
    "availableToWithdraw": 13.64,
-   "bonusHold": 1.88,
-   "bonusPositions": null
+   "bonusHold": 1.88
   },
   "positions": {
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.1200",
+     "value": "4.8800",
      "currency": "USD"
     },
     "cost": {
@@ -447,15 +450,15 @@
    "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
     "netPosition": "4",
     "cashValue": {
-     "value": "2.5040",
+     "value": "3.0040",
      "currency": "USD"
     },
     "cost": {
-     "value": "2.5040",
+     "value": "2.5740",
      "currency": "USD"
     },
     "avgPx": {
-     "value": "0.6260",
+     "value": "0.6440",
      "currency": "USD"
     },
     "expired": false
@@ -494,6 +497,581 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE1F1AE0372W",
+     "aggressorExecution": {
+      "id": "EE1F1AE0372X",
+      "order": {
+       "id": "EE1F1AD016MW",
+       "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.63",
+        "currency": "USD"
+       },
+       "quantity": 4,
+       "cumQuantity": 4,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+        "title": "College Football Playoff Quarterfinal Qualifiers",
+        "outcome": "Yes",
+        "eventSlug": "cfb-cfp-2026-12-19-qfq",
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         }
+        },
+        "eventId": "308562"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0700",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.6260",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T18:19:16.152111421Z",
+       "createTime": "2026-12-19T18:19:16.149797975Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T18:19:16.152111421Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "4.0000",
+      "lastPx": {
+       "value": "0.6260",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T18:19:16.152111421Z",
+      "legPrices": [],
+      "tradeId": "EE1F1AE0372W",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0700",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.6260",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-19T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE1F1AE0372Y",
+      "order": {
+       "id": "EE1E6GB0171Z",
+       "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.626",
+        "currency": "USD"
+       },
+       "quantity": 800,
+       "cumQuantity": 4,
+       "leavesQuantity": 796,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+        "title": "College Football Playoff Quarterfinal Qualifiers",
+        "outcome": "No",
+        "eventSlug": "cfb-cfp-2026-12-19-qfq",
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         }
+        },
+        "eventId": "308562"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.6260",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T18:17:26.319267143Z",
+       "createTime": "2026-12-19T18:17:26.316766811Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-19T18:19:16.152111421Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "4.0000",
+      "lastPx": {
+       "value": "0.6260",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-19T18:19:16.152111421Z",
+      "legPrices": [],
+      "tradeId": "EE1F1AE0372W",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.6260",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-19T00:00:00Z"
+     },
+     "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-19T18:19:16.152111421Z",
+     "updateTime": "2026-12-19T18:19:16.152111421Z",
+     "price": {
+      "value": "0.6260",
+      "currency": "USD"
+     },
+     "qty": "4",
+     "cost": {
+      "value": "2.574",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE1F1AD016MW",
+      "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.63",
+       "currency": "USD"
+      },
+      "quantity": 4,
+      "cumQuantity": 4,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+       "title": "College Football Playoff Quarterfinal Qualifiers",
+       "outcome": "Yes",
+       "eventSlug": "cfb-cfp-2026-12-19-qfq",
+       "teamId": 1122,
+       "team": {
+        "id": 1122,
+        "name": "Iowa",
+        "abbreviation": "iowa",
+        "league": "cfb",
+        "record": "10-2",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+        "alias": "Hawkeyes",
+        "safeName": "Iowa",
+        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+        "colorPrimary": "#FFCD00",
+        "providerId": 91,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+        "displayAbbreviation": "IOWA",
+        "ranking": "11",
+        "conference": "Big Ten",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "91"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "9F321A1DA403"
+         }
+        ],
+        "color": {
+         "light": "#FFCD00",
+         "dark": "#FFCD00"
+        }
+       },
+       "eventId": "308562"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0700",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.6260",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T18:19:16.152111421Z",
+      "createTime": "2026-12-19T18:19:16.149797975Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T18:19:16.152111421Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE1E6GB0171Z",
+      "marketSlug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.626",
+       "currency": "USD"
+      },
+      "quantity": 800,
+      "cumQuantity": 4,
+      "leavesQuantity": 796,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+       "icon": "https://static.polymarket.us/images/Random/College-Football-Playoff-Qualifiers.png",
+       "title": "College Football Playoff Quarterfinal Qualifiers",
+       "outcome": "No",
+       "eventSlug": "cfb-cfp-2026-12-19-qfq",
+       "teamId": 1122,
+       "team": {
+        "id": 1122,
+        "name": "Iowa",
+        "abbreviation": "iowa",
+        "league": "cfb",
+        "record": "10-2",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+        "alias": "Hawkeyes",
+        "safeName": "Iowa",
+        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+        "colorPrimary": "#FFCD00",
+        "providerId": 91,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+        "displayAbbreviation": "IOWA",
+        "ranking": "11",
+        "conference": "Big Ten",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "91"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "9F321A1DA403"
+         }
+        ],
+        "color": {
+         "light": "#FFCD00",
+         "dark": "#FFCD00"
+        }
+       },
+       "eventId": "308562"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.6260",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T18:17:26.319267143Z",
+      "createTime": "2026-12-19T18:17:26.316766811Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-19T18:19:16.152111421Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-19T00:00:00Z",
+     "updateTradeDate": "2026-12-19T00:00:00Z",
+     "tradeLinkId": "EE1F1AG01703",
+     "isAggressor": true,
+     "market": {
+      "id": "2886867",
+      "question": "College Football Playoff Quarterfinal Qualifiers",
+      "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+      "endDate": "2027-01-03T04:00:00Z",
+      "category": "sports",
+      "startDate": "2026-11-24T15:41:56Z",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO",
+      "description": "This market will settle to Yes if Iowa advances to the quarterfinals of the 2026-27 College Football Playoff, including by receiving a first-round bye. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "futures",
+      "closed": false,
+      "createdAt": "2026-11-24T15:41:56Z",
+      "updatedAt": "2026-12-19T11:53:52Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.001,
+      "gameStartTime": "2026-11-21T00:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "futures",
+      "marketSides": [
+       {
+        "id": "5773092",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "createdAt": "2026-11-24T15:41:56Z",
+        "updatedAt": "2026-11-24T15:41:56Z",
+        "description": "Yes",
+        "marketId": 2886867,
+        "long": true,
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "5773093",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+        "createdAt": "2026-11-24T15:41:56Z",
+        "updatedAt": "2026-11-24T15:41:56Z",
+        "description": "No",
+        "marketId": 2886867,
+        "long": false,
+        "teamId": 1122,
+        "team": {
+         "id": 1122,
+         "name": "Iowa",
+         "abbreviation": "iowa",
+         "league": "cfb",
+         "record": "10-2",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_iowa_50000091.png",
+         "alias": "Hawkeyes",
+         "safeName": "Iowa",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Iowa+Hawkeyes_L%40160x160.png",
+         "colorPrimary": "#FFCD00",
+         "providerId": 91,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "displayAbbreviation": "IOWA",
+         "ranking": "11",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "91"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "a2ee495d-37c7-45ac-ac3d-d3a492a219c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9F321A1DA403"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_R@320x320.png",
+         "color": {
+          "light": "#FFCD00",
+          "dark": "#FFCD00"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Yes\",\"No\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
+      "hidden": false,
+      "tags": [],
+      "title": "Iowa",
+      "subtitle": "10-2",
+      "color": "#FFCD00",
+      "feeCoefficient": 0.11,
+      "titleShort": "Iowa",
+      "ep3SyncedAt": "2026-12-12T06:31:27Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": false,
+      "politics": null,
+      "eventSubcategory": "FOOTBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "4.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -13269,19 +13847,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -13847,19 +14412,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15052,186 +15604,6 @@
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "2.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
-    "positionResolution": {
-     "marketSlug": "tec-masters-winner-2026-04-12-brydec",
-     "beforePosition": {
-      "netPosition": "40",
-      "qtyBought": "40",
-      "qtySold": "0",
-      "cost": {
-       "value": "3.1400",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-04-07T20:39:26.470142989Z",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-brydec",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "Yes",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Bryson Dechambeau",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": {
-       "value": "0.0750",
-       "currency": "USD"
-      },
-      "fees": {
-       "value": "0.1400",
-       "currency": "USD"
-      },
-      "baseCost": {
-       "value": "3.0000",
-       "currency": "USD"
-      },
-      "costPerShare": null,
-      "netPositionDecimal": "40.0000",
-      "qtyBoughtDecimal": "40.0000",
-      "qtySoldDecimal": "0.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "afterPosition": {
-      "netPosition": "0",
-      "qtyBought": "40",
-      "qtySold": "40",
-      "cost": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "-3.0000",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-04-11T00:07:28.179590178Z",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-brydec",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "None",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Bryson Dechambeau",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": null,
-      "fees": null,
-      "baseCost": null,
-      "costPerShare": null,
-      "netPositionDecimal": "0.0000",
-      "qtyBoughtDecimal": "40.0000",
-      "qtySoldDecimal": "40.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "updateTime": "2026-04-11T00:07:28.179590178Z",
-     "tradeId": "",
-     "side": "POSITION_RESOLUTION_SIDE_SHORT",
-     "market": {
-      "id": "6949",
-      "question": "2026 Masters Tournament Winner",
-      "slug": "tec-masters-winner-2026-04-12-brydec",
-      "endDate": "2026-04-20T20:20:09Z",
-      "category": "sports",
-      "startDate": "2026-03-13T19:26:16Z",
-      "description": "Will Bryson Dechambeau win the 2026 Masters Tournament, scheduled for April 6-12, 2026? If the event is postponed, delayed, or rescheduled, the expiration date will be amended to align with the new event date. If the event is not rescheduled within two weeks of the originally scheduled date, the instrument may settle at last fair market prices. If the event is canceled, the instrument may settle at last fair market prices. If the event concludes early, or the participant retires mid-event, the outcome shall be the declared official result. If the participant is eliminated from contention, the instrument will settle to $0.00. In the case of a withdrawal, no-contest, or removal of the participant before the event commences, the instrument will settle to $0.00. If multiple participants are declared as having attained the result, holders receive $1.00 divided by the number of such participants, rounded down to the nearest tick.",
-      "active": false,
-      "marketType": "futures",
-      "closed": true,
-      "createdAt": "2026-03-13T19:31:50Z",
-      "updatedAt": "2026-09-24T23:43:06Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.001,
-      "gameStartTime": "2026-04-06T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "13897",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-brydec",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "Yes",
-        "price": "0",
-        "marketId": 6949,
-        "long": true,
-        "tradable": true
-       },
-       {
-        "id": "13898",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-brydec",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "No",
-        "price": "1",
-        "marketId": 6949,
-        "long": false,
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"No\",\"Yes\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Bryson Dechambeau",
-      "feeCoefficient": 0.11,
-      "titleShort": "Bryson Dechambeau",
-      "ep3SyncedAt": "2026-09-24T23:43:06Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": false,
-      "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
      "comboLegDetails": []
     }
    }
