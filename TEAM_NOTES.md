@@ -149,6 +149,7 @@ One roster change at a time: add OR retire one bot per daily run. New bots only 
 Polymarket is the main project. Stocks are a small side project: the stock bots run every 30 minutes in market hours, have their own dashboard tab, and get no team work unless something breaks. All teams spend their runs on Polymarket.
 
 ## Audit
+- 2026-12-19 23:37 UTC: equity $29.22 (cash $1.34, positions $27.88), total -$6.12 since $35.34 start, realized +$0.65, unrealized -$0.78. No unexplained gap. 6 ghosts idle 6h+ (mostly momentum variants, proven negative after fees, and low on cash): flagged to Create & Destroy.
 - Dec 19 3:38 PM ET (Auditor) $29.18 = cash $11.10 + positions $18.08; gap $0. Live run 3:35 PM healthy (it seeded the 3 new ghosts). No real trades since 2:29 PM.
 - Dec 19 2:38 PM ET (Auditor) $29.10 = cash $11.10 + positions $18.00. Realized -$5.18, unrealized -$0.86, fees ~$0.20 so far. Gap $0. Two new buys at 2:29 PM (Georgia, ORL Magic) confirmed on the account.
 - Dec 19 1:38 PM ET (Auditor) $30.72 = cash $15.52 + positions $15.20. Realized -$4.29 (after USC +$1.17), unrealized -$0.27. Gap $0 beyond about $0.13 in trading fees (first fees seen: 5c on the USC sale, 8c on the Iowa buy). Iowa 1:16 PM buy confirmed on the account.

@@ -1,13 +1,20 @@
 {
- "t": "2026-12-19T22:38:19+00:00",
- "cash": 2.12,
- "positions_value": 26.65,
- "equity": 28.77,
+ "t": "2026-12-19T23:37:47+00:00",
+ "cash": 1.34,
+ "positions_value": 27.88,
+ "equity": 29.22,
  "start": 35.34,
- "total_pnl": -6.57,
+ "total_pnl": -6.12,
  "realized_pnl": 0.65,
- "open_cost": 27.71,
- "positions_marked_mid": 26.45,
- "unrealized_vs_cost": -1.06,
- "note": "fees + early double-buy bugs explain the rest; no unexplained gap over $1"
+ "open_cost": 28.66,
+ "unrealized_vs_cost": -0.78,
+ "ghosts_idle_6h": [
+  "pm_momentum_max",
+  "pm_momentum_strict",
+  "pm_us_game_momentum_3h",
+  "pm_us_quick_tp",
+  "pm_us_line_chase",
+  "pm_us_tipoff_drift"
+ ],
+ "note": "equity up $0.45 since last audit; no unexplained gap over $1; polymarket runs normal (overlap cancels expected)"
 }

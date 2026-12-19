@@ -192,6 +192,10 @@
    "project": "Hourly reconciliation",
    "reports": [
     {
+     "t": "2026-12-19T23:37:54+00:00",
+     "text": "Real account $29.22, up $0.45 since last audit; books reconcile, no gap over $1. 6 ghosts idle 6h+."
+    },
+    {
      "t": "2026-12-19T22:38:19+00:00",
      "text": "Equity matches cash + positions. The 3 underdog buys filled (cash down to $2.12). No gap."
     },
@@ -220,7 +224,7 @@
      "text": "Hired Dec 19 10:46 AM ET by Hiring after Connor flagged losses and idle ghosts. First audit at 11:37 AM ET."
     }
    ],
-   "last_active": "2026-12-19T22:38:19+00:00"
+   "last_active": "2026-12-19T23:37:54+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
@@ -262,6 +266,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T23:37:54+00:00",
+   "from": "auditor",
+   "to": "create_destroy",
+   "text": "Idle 6h+: pm_momentum_max, pm_momentum_strict, pm_us_game_momentum_3h, pm_us_quick_tp, pm_us_line_chase, pm_us_tipoff_drift. Momentum is proven negative; candidates to retire."
+  },
   {
    "t": "2026-12-19T23:22:10+00:00",
    "from": "scout",
