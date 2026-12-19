@@ -24,6 +24,14 @@
    "price": 0.63,
    "cost": 5.16,
    "order": "EDPEW9T016TE"
+  },
+  "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
+   "t": "2026-12-19T18:16:41+00:00",
+   "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
+   "qty": 4,
+   "price": 0.626,
+   "cost": 2.5,
+   "order": "EE1F1AD016MW"
   }
  },
  "halted": null,
@@ -102,18 +110,23 @@
   {
    "t": "2026-12-19T18:00:00+00:00",
    "why": "CORRECTION: Iowa CFP buy (12:41 PM) never filled; removed from closed bets."
+  },
+  {
+   "t": "2026-12-19T18:16:41+00:00",
+   "live": true,
+   "why": "BUY 4 YES @ 0.63 ($2.50): College Football Playoff Quarterfinal Qualifiers: Iowa (up +26% vs ~2-6h ago)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T18:11:20+00:00",
+  "t": "2026-12-19T18:16:41+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 127,
-  "quoted_now": 16,
-  "open_bets": 3,
-  "open_cost": 12.9,
+  "quoted_now": 34,
+  "open_bets": 4,
+  "open_cost": 15.4,
   "cap": 36.0,
-  "keys": "OK: account value $30.52, buying power $18.10",
+  "keys": "OK: account value $30.53, buying power $15.52",
   "switch": "on"
  },
  "equity_log": [
@@ -328,6 +341,10 @@
   [
    "2026-12-19T18:01:56+00:00",
    30.52
+  ],
+  [
+   "2026-12-19T18:16:41+00:00",
+   30.6
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -386,14 +403,14 @@
   }
  ],
  "breakdown": {
-  "cash": 18.1,
-  "positions_value": 12.42,
-  "buying_power": 18.1,
+  "cash": 15.52,
+  "positions_value": 15.0,
+  "buying_power": 15.52,
   "balance_fields": {
-   "currentBalance": 18.096,
+   "currentBalance": 15.522,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 18.096,
+   "buyingPower": 15.522,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -405,9 +422,10 @@
    "bonusReservation": 1.88,
    "displayedBonus": 1.88,
    "displayedAvailableSoon": 0,
-   "displayedCash": 16.216,
-   "availableToWithdraw": 16.21,
-   "bonusHold": 1.88
+   "displayedCash": 13.642,
+   "availableToWithdraw": 13.64,
+   "bonusHold": 1.88,
+   "bonusPositions": null
   },
   "positions": {
    "aec-nba-por-cha-2026-12-19": {
@@ -426,10 +444,26 @@
     },
     "expired": false
    },
+   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
+    "netPosition": "4",
+    "cashValue": {
+     "value": "2.5040",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "2.5040",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.6260",
+     "currency": "USD"
+    },
+    "expired": false
+   },
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.5200",
+     "value": "5.6000",
      "currency": "USD"
     },
     "cost": {
@@ -1760,19 +1794,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -3869,19 +3890,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
