@@ -112,6 +112,10 @@ def equity(client):
                       "balance_fields": {k: v for k, v in b.items() if not isinstance(v, (dict, list))},
                       "positions": {k: {f: p.get(f) for f in ("netPosition", "cashValue", "cost", "avgPx", "expired") if f in p}
                                     for k, p in pos.items()}})
+    try:                                          # account activity (fills, settlements) for the Auditor
+        BREAKDOWN["activities"] = (client.portfolio.activities({"limit": 50}) or {}).get("activities", [])[:50]
+    except Exception as e:
+        BREAKDOWN["activities_error"] = str(e)[:120]
     return cash + held, bp
 
 
@@ -250,7 +254,34 @@ def run(client, now=None, live=False):
             print(f"ESPN odds failed (ignored): {str(e)[:160]}")
     book = st["bets"] if live else {}          # dry runs never touch the real book
     open_cost = sum(b["cost"] for b in book.values())
-    for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
+    # Dec 19 10:50 AM ET (Auditor finding): the account held 2x the shares our records showed (Portland 8 vs 4,
+    # Wembanyama 8 vs 4, Panthers 2 vs 1). Saved state can be lost between runs, so the bot re-bought markets it
+    # already held. Polymarket's own positions are now the source of truth: anything held there is adopted into
+    # the book, never bought again, and counts toward the bet limit and the cap at its real cost.
+    if live:
+        try:
+            held = client.portfolio.positions().get("positions", {}) or {}
+        except Exception as e:
+            log(f"positions check failed, no new buys this run: {str(e)[:120]}")
+            held = None
+        if held is None:
+            quotes_to_scan = {}
+        else:
+            quotes_to_scan = quotes
+            for hs, hp in held.items():
+                if hp.get("expired") or float(hp.get("netPosition") or 0) <= 0:
+                    continue
+                real_cost = _amt(hp.get("cost")) or 0.0
+                if hs not in book:
+                    book[hs] = {"t": stamp, "title": quotes.get(hs, (0, 0, hs))[2], "qty": int(float(hp["netPosition"])),
+                                "price": _amt(hp.get("avgPx")), "cost": round(real_cost, 2), "order": "adopted from account"}
+                    log(f"ADOPTED untracked position: {book[hs]['qty']} YES {hs} (cost ${real_cost:.2f})")
+                elif abs(book[hs]["cost"] - real_cost) > 0.01:
+                    book[hs]["qty"], book[hs]["cost"] = int(float(hp["netPosition"])), round(real_cost, 2)
+            open_cost = sum(b["cost"] for b in book.values())
+    else:
+        quotes_to_scan = quotes
+    for slug, (mid, ask, title) in sorted(quotes_to_scan.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
         # Executive, Dec 19: never hold two outcomes of the same event (it bought JEF win AND the tie on one match).

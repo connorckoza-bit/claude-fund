@@ -933,3 +933,20 @@ def test_us_ghost_short_window_momentum():
     g = b["pm_us_game_momentum_3h"]["bets"]
     assert list(g) == ["aec-nba-a-b-2026-12-19"]          # +5 points over ~4h; C only +2; future isn't a tonight market
     assert b["pm_momentum"]["bets"] == {}                   # 12-24h bots need a 12h base
+
+
+def test_pm_live_never_rebuys_a_position_the_account_already_holds(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    now = datetime(2026, 12, 19, 16, tzinfo=timezone.utc)
+    iso = lambda h: (now - timedelta(hours=h)).isoformat()
+    import json
+    (tmp_path / "prices.json").write_text(json.dumps({"up": [[iso(20), 0.40], [iso(1), 0.52]]}))
+    (tmp_path / "state.json").write_text(json.dumps({"bets": {}, "halted": None, "baseline": 35.0, "log": []}))  # state was lost
+    c = _FakePMUS({"up": (0.55, 0.56)}, balance=30.0)
+    c.portfolio.positions = lambda *a: {"positions": {"up": {"netPosition": "4", "cost": {"value": "2.52"},
+                                                               "avgPx": {"value": "0.63"}, "cashValue": {"value": "2.20"}}}}
+    st = L.run(c, now=now, live=True)
+    assert c.orders_made == []                                  # already held: no second buy
+    assert st["bets"]["up"]["order"] == "adopted from account" and st["bets"]["up"]["cost"] == 2.52
