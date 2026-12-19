@@ -196,15 +196,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T22:55:17+00:00",
+  "t": "2026-12-19T23:02:18+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 166,
-  "quoted_now": 33,
+  "markets_tracked": 167,
+  "quoted_now": 34,
   "open_bets": 8,
   "open_cost": 27.84,
   "cap": 36.0,
-  "keys": "OK: account value $28.68, buying power $2.12",
+  "keys": "OK: account value $28.60, buying power $2.12",
   "switch": "on"
  },
  "equity_log": [
@@ -471,6 +471,10 @@
   [
    "2026-12-19T22:45:17+00:00",
    28.68
+  ],
+  [
+   "2026-12-19T23:02:18+00:00",
+   28.6
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -543,7 +547,7 @@
  ],
  "breakdown": {
   "cash": 2.12,
-  "positions_value": 26.56,
+  "positions_value": 26.48,
   "buying_power": 2.12,
   "balance_fields": {
    "currentBalance": 2.12,
@@ -617,7 +621,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "4.8000",
+     "value": "4.7200",
      "currency": "USD"
     },
     "cost": {
@@ -6166,7 +6170,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T22:11:58Z",
+      "updatedAt": "2026-12-19T22:56:07Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -9796,7 +9800,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T22:11:58Z",
+      "updatedAt": "2026-12-19T22:56:07Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
