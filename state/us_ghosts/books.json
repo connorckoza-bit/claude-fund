@@ -325,7 +325,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
     "side": "YES",
     "entry": 0.769,
-    "price": 0.769,
+    "price": 0.768,
     "stake": 2.31,
     "shares": 3
    }
@@ -400,13 +400,17 @@
    {
     "t": "2026-12-19T23:02:18+00:00",
     "value": 28.48
+   },
+   {
+    "t": "2026-12-19T23:09:19+00:00",
+    "value": 28.47
    }
   ],
   "trades": 3,
-  "value": 28.48,
+  "value": 28.47,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0162,
+  "worst_drop": -0.0166,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",

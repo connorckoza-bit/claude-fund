@@ -196,7 +196,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T23:02:18+00:00",
+  "t": "2026-12-19T23:09:19+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 167,
@@ -204,7 +204,7 @@
   "open_bets": 8,
   "open_cost": 27.84,
   "cap": 36.0,
-  "keys": "OK: account value $28.60, buying power $2.12",
+  "keys": "OK: account value $28.92, buying power $2.12",
   "switch": "on"
  },
  "equity_log": [
@@ -475,6 +475,10 @@
   [
    "2026-12-19T23:02:18+00:00",
    28.6
+  ],
+  [
+   "2026-12-19T23:09:19+00:00",
+   28.92
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -547,7 +551,7 @@
  ],
  "breakdown": {
   "cash": 2.12,
-  "positions_value": 26.48,
+  "positions_value": 26.8,
   "buying_power": 2.12,
   "balance_fields": {
    "currentBalance": 2.12,
@@ -621,7 +625,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "4.7200",
+     "value": "5.0400",
      "currency": "USD"
     },
     "cost": {
