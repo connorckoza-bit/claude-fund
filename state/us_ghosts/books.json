@@ -1,973 +1,146 @@
 {
  "pm_momentum": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.896,
-    "price": 0.895,
-    "stake": 12.0,
-    "shares": 13.3929
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T05:59:43+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T06:35:13+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T07:11:11+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T07:45:24+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T08:19:23+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T08:51:04+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T09:26:27+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T09:58:21+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T10:31:09+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T11:06:27+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T11:39:32+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T12:14:53+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T12:47:51+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T13:18:57+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T13:54:48+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T14:29:32+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T15:00:12+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T15:31:26+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T16:06:57+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T16:11:48+00:00",
-    "value": 99.99
-   },
-   {
-    "t": "2026-12-19T16:24:41+00:00",
-    "value": 99.77
-   },
-   {
-    "t": "2026-12-19T16:39:22+00:00",
-    "value": 99.91
-   },
-   {
-    "t": "2026-12-19T17:13:21+00:00",
-    "value": 99.91
-   },
-   {
-    "t": "2026-12-19T17:34:31+00:00",
-    "value": 100.06
-   },
-   {
-    "t": "2026-12-19T17:41:28+00:00",
-    "value": 99.99
-   },
-   {
-    "t": "2026-12-19T17:55:32+00:00",
-    "value": 99.37
-   },
-   {
-    "t": "2026-12-19T18:09:02+00:00",
-    "value": 99.69
-   },
-   {
-    "t": "2026-12-19T18:16:41+00:00",
-    "value": 99.54
-   },
-   {
-    "t": "2026-12-19T18:23:47+00:00",
-    "value": 99.61
-   },
-   {
-    "t": "2026-12-19T18:30:44+00:00",
-    "value": 96.09
-   },
-   {
-    "t": "2026-12-19T18:43:48+00:00",
-    "value": 97.43
-   },
-   {
-    "t": "2026-12-19T19:17:15+00:00",
-    "value": 97.43
-   },
-   {
-    "t": "2026-12-19T19:40:19+00:00",
-    "value": 97.42
-   }
-  ],
-  "trades": 6,
-  "value": 97.42,
-  "ghost": true,
-  "venue": "Polymarket US",
-  "worst_drop": -0.0397,
-  "holding_text": [
-   "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas",
-   "YES @ 90%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
-   "YES @ 81%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
-   "YES @ 80%: Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W)",
-   "YES @ 84%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
-  ]
- },
- "pm_fade_spike": {
-  "started": "2026-12-19T04:05:15+00:00",
-  "cash": 65.85000000000001,
-  "bets": {
-   "aec-wcbb-scup-camp-2026-12-19": {
-    "t": "2026-12-19T17:29:41+00:00",
-    "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
-    "side": "NO",
-    "entry": 0.14,
-    "price": 0.16,
-    "stake": 9.31,
-    "shares": 66.5
-   },
-   "aec-wcbb-verm-bostu-2026-12-19": {
-    "t": "2026-12-19T18:43:48+00:00",
-    "title": "Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
-    "side": "NO",
-    "entry": 0.11,
-    "price": 0.11,
-    "stake": 10.05,
-    "shares": 91.3636
-   },
-   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "t": "2026-12-19T19:22:24+00:00",
-    "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
-    "side": "NO",
-    "entry": 0.188,
-    "price": 0.1875,
-    "stake": 9.61,
-    "shares": 50.0947
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T16:11:48+00:00",
-    "value": 100.0,
-    "why": "BET $10.00 on NO at 42%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (moved +5% vs ~1-4h ago)"
-   },
-   {
-    "t": "2026-12-19T17:29:41+00:00",
-    "value": 99.52,
-    "why": "SOLD (stop loss): USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (NO) $3.10 on $10.00"
-   },
-   {
-    "t": "2026-12-19T17:29:41+00:00",
-    "value": 93.1,
-    "why": "BET $9.31 on NO at 14%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (moved +34% vs ~1-4h ago)"
-   },
-   {
-    "t": "2026-12-19T17:41:28+00:00",
-    "value": 93.1,
-    "why": "BET $9.31 on NO at 38%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~1-4h ago)"
-   },
-   {
-    "t": "2026-12-19T18:09:02+00:00",
-    "value": 93.8,
-    "why": "SOLD (stop loss): College Football Playoff Quarterfinal Qualifiers: Iowa (NO) $4.25 on $9.31"
-   },
-   {
-    "t": "2026-12-19T18:09:02+00:00",
-    "value": 89.37,
-    "why": "BET $8.94 on NO at 17%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +47% vs ~1-4h ago)"
-   },
-   {
-    "t": "2026-12-19T18:16:41+00:00",
-    "value": 89.37,
-    "why": "SOLD (take profit): College Football Playoff Quarterfinal Qualifiers: Iowa (NO) $19.47 on $8.94"
-   },
-   {
-    "t": "2026-12-19T18:16:41+00:00",
-    "value": 99.9,
-    "why": "BET $9.99 on NO at 38%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +26% vs ~1-4h ago)"
-   },
-   {
-    "t": "2026-12-19T18:16:41+00:00",
-    "value": 99.9,
-    "why": "BET $9.99 on NO at 78%: Niagara (W) vs. Mount St. Mary's (W): Niagara (W) vs Mount St. Mary's (W) (moved +6% vs ~1-4h ago)"
-   },
-   {
-    "t": "2026-12-19T18:30:44+00:00",
-    "value": 99.9,
-    "why": "SOLD (take profit): Niagara (W) vs. Mount St. Mary's (W): Niagara (W) vs Mount St. Mary's (W) (NO) $11.33 on $9.99"
-   },
-   {
-    "t": "2026-12-19T18:43:48+00:00",
-    "value": 100.52,
-    "why": "BET $10.05 on NO at 11%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W) (moved +9% vs ~1-4h ago)"
-   },
-   {
-    "t": "2026-12-19T19:22:24+00:00",
-    "value": 98.94,
-    "why": "SOLD (stop loss): College Football Playoff Quarterfinal Qualifiers: Iowa (NO) $4.90 on $9.99"
-   },
-   {
-    "t": "2026-12-19T19:22:24+00:00",
-    "value": 96.15,
-    "why": "BET $9.61 on NO at 19%: College Football Playoff Quarterfinal Qualifiers: Iowa (moved +45% vs ~1-4h ago)"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T04:05:15+00:00",
+    "t": "2026-12-19T19:43:15+00:00",
     "value": 100.0
-   },
-   {
-    "t": "2026-12-19T04:57:50+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T05:28:35+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T05:59:43+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T06:35:13+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T07:11:11+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T07:45:24+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T08:19:23+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T08:51:04+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T09:26:27+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T09:58:21+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T10:31:09+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T11:06:27+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T11:39:32+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T12:14:53+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T12:47:51+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T13:18:57+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T13:54:48+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T14:29:32+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T15:00:12+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T15:31:26+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T16:06:57+00:00",
-    "value": 100.0
-   },
-   {
-    "t": "2026-12-19T16:24:41+00:00",
-    "value": 99.64
-   },
-   {
-    "t": "2026-12-19T16:39:22+00:00",
-    "value": 99.52
-   },
-   {
-    "t": "2026-12-19T17:13:21+00:00",
-    "value": 99.52
-   },
-   {
-    "t": "2026-12-19T17:29:41+00:00",
-    "value": 93.1
-   },
-   {
-    "t": "2026-12-19T17:48:25+00:00",
-    "value": 92.47
-   },
-   {
-    "t": "2026-12-19T17:55:32+00:00",
-    "value": 93.8
-   },
-   {
-    "t": "2026-12-19T18:09:02+00:00",
-    "value": 89.37
-   },
-   {
-    "t": "2026-12-19T18:16:41+00:00",
-    "value": 99.9
-   },
-   {
-    "t": "2026-12-19T18:30:44+00:00",
-    "value": 100.52
-   },
-   {
-    "t": "2026-12-19T19:04:19+00:00",
-    "value": 99.12
-   },
-   {
-    "t": "2026-12-19T19:11:20+00:00",
-    "value": 98.94
-   },
-   {
-    "t": "2026-12-19T19:22:24+00:00",
-    "value": 95.96
-   },
-   {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
-  "history": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
   "venue": "Polymarket US",
-  "eliminated": {
-   "t": "2026-12-19T19:40:58+00:00",
-   "why": "duplicate of Momentum MAX once both use the real bot's $3 sizing (same 3-pt, 2-6h signal)"
-  }
+  "worst_drop": 0.0,
+  "holding_text": []
  },
  "pm_momentum_max": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.7425,
-    "price": 0.705,
-    "stake": 5.94,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-    "side": "YES",
-    "entry": 0.645,
-    "price": 0.595,
-    "stake": 5.16,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
+    "t": "2026-12-19T19:43:15+00:00",
+    "value": 100.0
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
-  "venue": "Polymarket US"
+  "venue": "Polymarket US",
+  "worst_drop": 0.0,
+  "holding_text": []
  },
  "pm_momentum_fast": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.7425,
-    "price": 0.705,
-    "stake": 5.94,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-    "side": "YES",
-    "entry": 0.645,
-    "price": 0.595,
-    "stake": 5.16,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
+    "t": "2026-12-19T19:43:15+00:00",
+    "value": 100.0
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
-  "venue": "Polymarket US"
+  "venue": "Polymarket US",
+  "worst_drop": 0.0,
+  "holding_text": []
  },
  "pm_momentum_strict": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.7425,
-    "price": 0.705,
-    "stake": 5.94,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-    "side": "YES",
-    "entry": 0.645,
-    "price": 0.595,
-    "stake": 5.16,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
+    "t": "2026-12-19T19:43:15+00:00",
+    "value": 100.0
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
-  "venue": "Polymarket US"
+  "venue": "Polymarket US",
+  "worst_drop": 0.0,
+  "holding_text": []
  },
  "pm_near_resolution": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.7425,
-    "price": 0.705,
-    "stake": 5.94,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-    "side": "YES",
-    "entry": 0.645,
-    "price": 0.595,
-    "stake": 5.16,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
+    "t": "2026-12-19T19:43:15+00:00",
+    "value": 100.0
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
-  "venue": "Polymarket US"
+  "venue": "Polymarket US",
+  "worst_drop": 0.0,
+  "holding_text": []
  },
  "pm_fade_spike": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.7425,
-    "price": 0.705,
-    "stake": 5.94,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-    "side": "YES",
-    "entry": 0.645,
-    "price": 0.595,
-    "stake": 5.16,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
+    "t": "2026-12-19T19:43:15+00:00",
+    "value": 100.0
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
-  "venue": "Polymarket US"
+  "venue": "Polymarket US",
+  "worst_drop": 0.0,
+  "holding_text": []
  },
  "pm_us_game_momentum_3h": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.7425,
-    "price": 0.705,
-    "stake": 5.94,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-    "side": "YES",
-    "entry": 0.645,
-    "price": 0.595,
-    "stake": 5.16,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
+    "t": "2026-12-19T19:43:15+00:00",
+    "value": 100.0
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
-  "venue": "Polymarket US"
+  "venue": "Polymarket US",
+  "worst_drop": 0.0,
+  "holding_text": []
  },
  "pm_us_book_value": {
-  "started": "2026-12-19T19:40:58+00:00",
-  "start_value": 28.95,
-  "cash": 11.1,
-  "bets": {
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "t": "2026-12-19T00:14:24+00:00",
-    "title": "Victor Wembanyama",
-    "side": "YES",
-    "entry": 0.7425,
-    "price": 0.705,
-    "stake": 5.94,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "t": "2026-12-19T00:26:09+00:00",
-    "title": "Panthers",
-    "side": "YES",
-    "entry": 0.9,
-    "price": 0.885,
-    "stake": 1.8,
-    "shares": 2,
-    "inherited": true
-   },
-   "aec-nba-por-cha-2026-12-19": {
-    "t": "2026-12-19T05:28:35+00:00",
-    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-    "side": "YES",
-    "entry": 0.645,
-    "price": 0.595,
-    "stake": 5.16,
-    "shares": 8,
-    "inherited": true
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "Georgia",
-    "side": "YES",
-    "entry": 0.5067,
-    "price": 0.485,
-    "stake": 3.04,
-    "shares": 6,
-    "inherited": true
-   },
-   "aec-nba-orl-atl-2026-12-19": {
-    "t": "2026-12-19T19:29:16+00:00",
-    "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-    "side": "YES",
-    "entry": 0.4171,
-    "price": 0.395,
-    "stake": 2.92,
-    "shares": 7,
-    "inherited": true
-   }
-  },
-  "log": [
-   {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95,
-    "why": "RESET to the real account: $11.10 cash + 5 real positions"
-   }
-  ],
+  "started": "2026-12-19T19:43:15+00:00",
+  "cash": 100.0,
+  "bets": {},
+  "log": [],
   "history": [
    {
-    "t": "2026-12-19T19:40:58+00:00",
-    "value": 28.95
+    "t": "2026-12-19T19:43:15+00:00",
+    "value": 100.0
    }
   ],
   "trades": 0,
-  "value": 28.95,
+  "value": 100.0,
   "ghost": true,
-  "venue": "Polymarket US"
+  "venue": "Polymarket US",
+  "worst_drop": 0.0,
+  "holding_text": []
  }
 }
