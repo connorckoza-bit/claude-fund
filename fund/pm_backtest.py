@@ -181,7 +181,10 @@ def simulate(h, won, i, tp, sl, stake=3.0):
 
 
 def run(days=35, max_markets=600):
-    ms = sorted(markets(days), key=lambda m: -m["vol"])[:max_markets]
+    global TAGS
+    if tags:
+        TAGS = tags
+    ms = sorted(markets(days, max_pages=40), key=lambda m: -m["vol"])[:max_markets]
     print(f"{len(ms)} settled game markets", file=sys.stderr)
     res = {k: [] for k in STRATS}
     used = 0
@@ -222,11 +225,14 @@ def summarize(res):
     return sorted(rows, key=lambda r: -r[5])
 
 
-def fetch(days=60, max_markets=2500, path=OUT / "pm_hist.json.gz"):
+def fetch(days=60, max_markets=2500, path=OUT / "pm_hist.json.gz", tags=None):
     """Download settled game markets and both sides' 5-min price histories once; analysis runs offline on the cache."""
     import gzip
     from concurrent.futures import ThreadPoolExecutor
-    ms = sorted(markets(days), key=lambda m: -m["vol"])
+    global TAGS
+    if tags:
+        TAGS = tags
+    ms = sorted(markets(days, max_pages=40), key=lambda m: -m["vol"])
     ms = [m for m in ms if m["vol"] >= 5000][:max_markets]
     print(f"{len(ms)} markets", file=sys.stderr)
 
@@ -248,7 +254,9 @@ def fetch(days=60, max_markets=2500, path=OUT / "pm_hist.json.gz"):
 
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == "fetch":
-        return fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 60)
+        tag = sys.argv[3] if len(sys.argv) > 3 else None
+        return fetch(int(sys.argv[2]) if len(sys.argv) > 2 else 60, max_markets=400 if tag else 2500,
+                     path=OUT / (f"pm_hist_{tag}.json.gz" if tag else "pm_hist.json.gz"), tags=[tag] if tag else None)
     days = int(sys.argv[1]) if len(sys.argv) > 1 else 35
     res, nm, used = run(days)
     rows = summarize(res)
