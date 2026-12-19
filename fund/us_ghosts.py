@@ -31,6 +31,17 @@ PROFILES = {
     # underpriced on Polymarket US by 3+ points, pre-game NBA/NFL/NHL only.
     "pm_us_book_value": {"move": 0.0, "pmin": 0.20, "pmax": 0.85, "stake": 0.10, "max_bets": 10, "soon_only": True,
                          "book_edge": 0.03},
+    # Dec 19 3:30 PM ET (Connor: "make sure ghosts are employing all the strategies you think will be aggressive and
+    # profitable"). Built from the Ideas queue, all under the real limits and starting from the real account:
+    # Quick take-profit: game momentum, but cash out at +6 points and cut at -10 (tests "profits came from selling early").
+    "pm_us_quick_tp": {"move": 0.03, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
+                       "window": (2, 6), "tp": 0.06, "sl": 0.10},
+    # Line chase: the sportsbook line moved 3+ points toward a side since its last pull and Polymarket has not followed.
+    "pm_us_line_chase": {"move": 0.0, "pmin": 0.25, "pmax": 0.85, "stake": 0.10, "max_bets": 10, "soon_only": True,
+                         "line_chase": 0.03, "tp": 0.06, "sl": 0.10},
+    # Tip-off drift: within 90 min of a pro game's start, price up 3+ points vs 60-90 min ago and not above the book line.
+    "pm_us_tipoff_drift": {"move": 0.03, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
+                           "tipoff": True},
 }
 
 
@@ -85,7 +96,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 # value and sell at what the real bot could actually get: the bid for YES (1 - ask for NO), not the mid.
                 x["price"] = round(1 - ask if x["side"] == "NO" else bid, 4)
             # Dec 19 (Connor): ghosts trade like the real bot, including early exits: take profit +10 points, stop loss -15.
-            if 0.02 < x["price"] < 0.98 and q and (x["price"] >= x["entry"] + 0.10 or x["price"] <= x["entry"] - 0.15):
+            if 0.02 < x["price"] < 0.98 and q and (x["price"] >= x["entry"] + P.get("tp", 0.10) or x["price"] <= x["entry"] - P.get("sl", 0.15)):
                 pay = round(x["shares"] * x["price"] * (1 - FEE), 2)   # trading fee on the sale, like the real account
                 b["cash"] += pay
                 b["bets"].pop(slug)
@@ -121,6 +132,23 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                     games = games if "games" in locals() else load()
                     fair = fair_yes(slug, games)
                     ok = fair is not None and fair - ask >= P["book_edge"]
+                elif P.get("line_chase"):
+                    from .game_match import line_move, load
+                    games = games if "games" in locals() else load()
+                    lm = line_move(slug, games)
+                    pm_base = short_base(hist, now, 0.4, 1.0)       # Polymarket ~25-60 min ago, the book's pull spacing
+                    ok = lm is not None and lm >= P["line_chase"] and pm_base is not None and mid - pm_base < 0.01
+                elif P.get("tipoff"):
+                    from .game_match import fair_yes, start_of, load
+                    games = games if "games" in locals() else load()
+                    st_ = start_of(slug, games)
+                    try:
+                        mins = (datetime.fromisoformat(st_.replace("Z", "+00:00")) - now).total_seconds() / 60 if st_ else None
+                    except ValueError:
+                        mins = None
+                    fair = fair_yes(slug, games)
+                    ok = (mins is not None and 0 < mins <= 90 and fair is not None and ask <= fair + 0.01
+                          and short_signal(hist, now, mid, P["move"], 1.0, 1.5))
                 else:
                     ok = short_signal(hist, now, mid, P["move"], *P["window"]) if P.get("window") else signal(hist, now, mid, P["move"])
                 if not (max(P["pmin"], REAL_PMIN) <= ask <= min(P["pmax"], REAL_PMAX)) or not ok:
@@ -156,7 +184,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
     return books
 
 
-def reset_to_real(real_state, prices, now, books=None, save=True):
+def reset_to_real(real_state, prices, now, books=None, save=True, only=None):
     """Dec 19 2:45 PM ET (Connor): start every ghost from the real account's exact cash and positions, so the
     only difference between them is the signal each one trades. Old books are archived by the caller."""
     stamp = now.isoformat(timespec="seconds")
@@ -166,13 +194,14 @@ def reset_to_real(real_state, prices, now, books=None, save=True):
         last = (prices.get(slug) or [[None, x["cost"] / x["qty"]]])[-1][1]
         held[slug] = {"t": x.get("t", stamp), "title": x.get("title", slug), "side": "YES", "entry": round(x["cost"] / x["qty"], 4),
                       "price": last, "stake": x["cost"], "shares": x["qty"], "inherited": True}
-    out = {}
-    for name in PROFILES:
+    out = dict(books or {}) if only else {}
+    for name in (only or PROFILES):
         v = round(cash + sum(h["shares"] * h["price"] for h in held.values()), 2)
         out[name] = {"started": stamp, "start_value": v, "cash": cash, "bets": json.loads(json.dumps(held)),
                      "log": [{"t": stamp, "value": v, "why": f"RESET to the real account: ${cash:.2f} cash + {len(held)} real positions"}],
                      "history": [{"t": stamp, "value": v}], "trades": 0, "value": v, "ghost": True, "venue": "Polymarket US"}
-    out["pm_momentum"]["eliminated"] = {"t": stamp, "why": "duplicate of Momentum MAX once both use the real bot's $3 sizing"}
+    if "pm_momentum" in out and not only:
+      out["pm_momentum"]["eliminated"] = {"t": stamp, "why": "duplicate of Momentum MAX once both use the real bot's $3 sizing"}
     if save:
         DIR.mkdir(parents=True, exist_ok=True)
         (DIR / "books.json").write_text(json.dumps(out, indent=1))

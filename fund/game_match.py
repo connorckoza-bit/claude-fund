@@ -30,3 +30,31 @@ def fair_yes(slug, games):
         if {h, a} == {t1, t2}:
             return g["home_p"] if t1 == h else g["away_p"]
     return None
+
+
+def _game(slug, games):
+    parts = (slug or "").split("-")
+    if len(parts) < 7 or parts[0] != "aec" or parts[1] not in LEAGUES:
+        return None, None
+    lg, t1, t2 = LEAGUES[parts[1]], parts[2].upper(), parts[3].upper()
+    for g in games:
+        if g.get("league") != lg or g.get("status") not in (None, "pre"):
+            continue
+        h, a = (g.get("home_abbr") or "").upper(), (g.get("away_abbr") or "").upper()
+        if {h, a} == {t1, t2}:
+            return g, t1 == h
+    return None, None
+
+
+def line_move(slug, games):
+    """How far the sportsbook moved toward YES (team1) since its previous pull (about 30 min), or None."""
+    g, yes_home = _game(slug, games)
+    if not g or g.get("home_move") is None:
+        return None
+    return g["home_move"] if yes_home else -g["home_move"]
+
+
+def start_of(slug, games):
+    """Game start time (ISO string from ESPN) for a matched pre-game market, or None."""
+    g, _ = _game(slug, games)
+    return (g or {}).get("start")

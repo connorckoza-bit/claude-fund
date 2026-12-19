@@ -35,7 +35,8 @@ DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 # Dec 19 (Connor: "be using all the ghosts to optimize the real"): every US ghost that buys YES is a candidate.
 # (pm_fade_spike buys NO, which the live bot doesn't do.)
 MOMENTUM_GHOSTS = ["pm_momentum", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict",
-                   "pm_near_resolution", "pm_us_game_momentum_3h", "pm_us_book_value"]
+                   "pm_near_resolution", "pm_us_game_momentum_3h", "pm_us_book_value",
+                   "pm_us_quick_tp", "pm_us_line_chase", "pm_us_tipoff_drift"]
 BOOKS = Path(__file__).resolve().parent.parent / "state" / "us_ghosts" / "books.json"   # Dec 19: ghosts trade Polymarket US only
 
 
@@ -80,7 +81,8 @@ def mirror_best(books=None, now=None):
     # (MAX: 3 pts) instead of the stricter 6-pt floor, so the real bot takes the same signals. Caps unchanged.
     return name, {"move": P["move"], "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
                   "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0)),
-                  "window": P.get("window"), "soon_only": bool(P.get("soon_only")), "book_edge": P.get("book_edge")}
+                  "window": P.get("window"), "soon_only": bool(P.get("soon_only")), "book_edge": P.get("book_edge"),
+                  "tp": P.get("tp", TAKE_PROFIT), "sl": P.get("sl", STOP_LOSS)}
 
 
 def _amt(a):
@@ -281,7 +283,8 @@ def run(client, now=None, live=False):
             mid, ask = q[0], q[1]
             bid = round(2 * mid - ask, 4)
             paid = b["cost"] / b["qty"]
-            why = "take profit" if (bid >= paid + TAKE_PROFIT or bid >= 0.95) else ("stop loss" if bid <= paid - STOP_LOSS else None)
+            tp_, sl_ = R.get("tp", TAKE_PROFIT), R.get("sl", STOP_LOSS)    # mirrored ghost's exits (default +10/-15)
+            why = "take profit" if (bid >= paid + tp_ or bid >= 0.95) else ("stop loss" if bid <= paid - sl_ else None)
             # Dec 19 2:00 PM ET: Iowa was stopped out at a thin 0.40 bid while the market traded ~0.65 (wide spread).
             # A wide-spread quote may only trigger a take-profit (selling into a high bid); stops need a tight market.
             if why == "stop loss" and slug not in quotes:
@@ -325,9 +328,14 @@ def run(client, now=None, live=False):
         # Dec 19 2:50 PM ET (Connor: "put them all at the same positions and wallet as the real"): if any ghost has not
         # been reset to the real account yet (no start_value), reset all of them here, inside the live run, so a
         # concurrent run can never undo it. Uses the cash and positions just read from the account.
-        if live and BREAKDOWN.get("cash") is not None and any(n not in gb or "start_value" not in gb[n] for n in us_ghosts.PROFILES):
-            gb = us_ghosts.reset_to_real({"breakdown": {"cash": BREAKDOWN["cash"]}, "bets": st["bets"]}, prices, now)
-            log(f"GHOSTS RESET to the real account: ${float(BREAKDOWN['cash']):.2f} cash + {len(st['bets'])} positions")
+        missing = [n for n in us_ghosts.PROFILES if n not in gb or "start_value" not in gb[n]]
+        if live and BREAKDOWN.get("cash") is not None and missing:
+            # all missing -> full reset; some missing (a newly hired ghost) -> seed just those from the real account
+            only = None if len(missing) == len(us_ghosts.PROFILES) else missing
+            gb = us_ghosts.reset_to_real({"breakdown": {"cash": BREAKDOWN["cash"]}, "bets": st["bets"]}, prices, now,
+                                         books=gb, only=only)
+            log(f"GHOSTS SEEDED from the real account ({', '.join(only) if only else 'all'}): "
+                f"${float(BREAKDOWN['cash']):.2f} cash + {len(st['bets'])} positions")
         us_ghosts.step(quotes, prices, now, soon, books=gb)
     except Exception as e:
         print(f"US ghosts step failed (ignored): {str(e)[:160]}")

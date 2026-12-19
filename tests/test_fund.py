@@ -494,7 +494,7 @@ def test_roster():
     from fund import polymarket as PM
     assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(__import__("fund.us_ghosts", fromlist=["x"]).PROFILES) == \
         {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum",
-         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike", "pm_us_game_momentum_3h", "pm_us_book_value"}
+         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike", "pm_us_game_momentum_3h", "pm_us_book_value", "pm_us_quick_tp", "pm_us_line_chase", "pm_us_tipoff_drift"}
 
 
 def test_day_trader_time_limit_is_clock_based():
@@ -1187,3 +1187,24 @@ def test_mirror_independent_until_4pm_then_follows_leader():
     assert L.mirror_best(books, now=datetime(2026, 12, 19, 21, 1, tzinfo=timezone.utc))[0] == "pm_momentum_max"
     books["pm_momentum_strict"]["value"] = 31.0                      # strict pulls ahead
     assert L.mirror_best(books, now=datetime(2026, 12, 19, 22, tzinfo=timezone.utc))[0] == "pm_momentum_strict"
+
+
+def test_new_aggressive_ghosts(monkeypatch):
+    from datetime import datetime, timezone, timedelta
+    from fund import us_ghosts as U, game_match as G
+    now = datetime(2026, 12, 19, 22, tzinfo=timezone.utc)
+    slug = "aec-nba-por-cha-2026-12-19"
+    games = [{"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR", "home_p": 0.30, "away_p": 0.70,
+              "home_move": -0.04, "start": (now + timedelta(minutes=60)).isoformat()}]
+    monkeypatch.setattr(G, "load", lambda *a: games)
+    assert G.line_move(slug, games) == 0.04 and G.start_of(slug, games)
+    t = lambda m: (now - timedelta(minutes=m)).isoformat()
+    prices = {slug: [[t(80), 0.60], [t(40), 0.625], [t(6), 0.625]]}
+    books = {n: {"started": "x", "start_value": 30.0, "cash": 30.0, "bets": {}, "log": [], "history": [], "trades": 0, "value": 30.0}
+             for n in U.PROFILES}
+    b = U.step({slug: (0.63, 0.64, "POR vs CHA: POR")}, prices, now, soon={slug}, books=books, save=False)
+    assert slug in b["pm_us_line_chase"]["bets"]          # book +4 toward POR, Polymarket +0.5 in ~40 min
+    assert slug in b["pm_us_tipoff_drift"]["bets"]        # +3 vs 60-90 min ago, 60 min to tip, ask 0.64 <= book 0.70
+    # quick tp exits at +6 while the default ghosts hold
+    b = U.step({slug: (0.71, 0.72, "POR vs CHA: POR")}, prices, now, soon={slug}, books=b, save=False)
+    assert slug not in b["pm_us_line_chase"]["bets"]
