@@ -861,9 +861,9 @@ def test_espn_odds_parse_and_throttle(tmp_path):
     calls = []
     out = tmp_path / "o.json"
     d = E.update(fetch=lambda u: calls.append(u) or board, out=out)
-    assert len(d["games"]) == len(E.LEAGUES) and d["errors"] == []
+    assert len(d["games"]) == 2 * len(E.LEAGUES) and d["errors"] == [] and all("?dates=" in u for u in calls)
     n = len(calls)
     E.update(fetch=lambda u: calls.append(u) or board, out=out)       # within 30 min: no refetch
     assert len(calls) == n
     d = E.update(now=datetime.now(timezone.utc) + timedelta(hours=1), fetch=lambda u: 1 / 0, out=out)
-    assert d["games"] == [] and len(d["errors"]) == len(E.LEAGUES)    # failures never raise
+    assert d["games"] == [] and len(d["errors"]) == 2 * len(E.LEAGUES)    # failures never raise
