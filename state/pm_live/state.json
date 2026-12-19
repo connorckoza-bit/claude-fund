@@ -4,18 +4,20 @@
  "baseline": 35.336,
  "log": [],
  "summary": {
-  "t": "2026-12-18T23:06:16+00:00",
+  "t": "2026-12-19T00:02:05+00:00",
   "live": true,
-  "markets_tracked": 31,
+  "markets_tracked": 32,
   "quoted_now": 30,
   "open_bets": 0,
   "open_cost": 0,
   "cap": 36.0,
   "keys": "OK: account value $35.34, buying power $35.34",
-  "switch": "on",
-  "last_error": {
-   "t": "2026-12-18T23:33:40+00:00",
-   "why": "Polymarket's Cloudflare blocked this GitHub server"
-  }
- }
+  "switch": "on"
+ },
+ "equity_log": [
+  [
+   "2026-12-19T00:02:05+00:00",
+   35.34
+  ]
+ ]
 }
