@@ -97,9 +97,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "A rule that can fire on US markets",
-   "last_active": "2026-12-19T14:27:34+00:00",
+   "project": "Queue is full; waiting on data",
+   "last_active": "2026-12-19T15:27:30+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T15:27:30+00:00",
+     "text": "No new ideas: the 2-6h game ghost just started betting; next step is its results, not more ideas."
+    },
     {
      "t": "2026-12-19T14:27:34+00:00",
      "text": "Added pm_us_game_momentum_3h: 4+ point rise over 2-6h on pre-game markets within 36h. Built on data we already record; replaces pm_warmup_ghost."
@@ -135,10 +139,6 @@
     {
      "t": "2026-12-19T06:27:54+00:00",
      "text": "Added pm_warmup_ghost so the warm-up signal gets a fair test before real money uses it again."
-    },
-    {
-     "t": "2026-12-19T05:27:39+00:00",
-     "text": "Added pm_us_event_leader: in 3-way games, back only the outcome that rose most."
     }
    ]
   },
@@ -190,6 +190,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T15:27:30+00:00",
+   "from": "brainstorm",
+   "to": "create_destroy",
+   "text": "No build tonight (Hiring used today's roster change). Next build after the 2-day gap: pm_us_book_value (3-point threshold)."
+  },
   {
    "t": "2026-12-19T14:57:36+00:00",
    "from": "research",
