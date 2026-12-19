@@ -22,7 +22,7 @@ SOON = 30          # up to 30 of the 50 scanned markets come from events ending 
 # it produced the thin-print Wembanyama buy and the JEF win+tie hedge. Real bets resume on the history signal,
 # which the ghosts and the US shadow test, once 12h of history exists (the 5-minute loop builds it).
 WARMUP = False
-TAKE_PROFIT, STOP_LOSS = 0.15, 0.15   # per-bet early exits (points of price)
+TAKE_PROFIT, STOP_LOSS = 0.10, 0.15   # per-bet early exits (points of price)
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
