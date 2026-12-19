@@ -24,14 +24,6 @@
    "price": 0.63,
    "cost": 5.16,
    "order": "EDPEW9T016TE"
-  },
-  "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-   "t": "2026-12-19T18:16:41+00:00",
-   "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
-   "qty": 4,
-   "price": 0.626,
-   "cost": 2.57,
-   "order": "EE1F1AD016MW"
   }
  },
  "halted": null,
@@ -115,18 +107,23 @@
    "t": "2026-12-19T18:16:41+00:00",
    "live": true,
    "why": "BUY 4 YES @ 0.63 ($2.50): College Football Playoff Quarterfinal Qualifiers: Iowa (up +26% vs ~2-6h ago)"
+  },
+  {
+   "t": "2026-12-19T18:50:45+00:00",
+   "live": true,
+   "why": "SOLD (stop loss) 4 YES @ 0.40 ($1.61): College Football Playoff Quarterfinal Qualifiers: Iowa P&L -0.96"
   }
  ],
  "summary": {
-  "t": "2026-12-19T18:43:48+00:00",
+  "t": "2026-12-19T18:50:45+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
-  "markets_tracked": 127,
-  "quoted_now": 32,
-  "open_bets": 4,
-  "open_cost": 15.47,
+  "markets_tracked": 129,
+  "quoted_now": 31,
+  "open_bets": 3,
+  "open_cost": 12.9,
   "cap": 36.0,
-  "keys": "OK: account value $30.51, buying power $15.52",
+  "keys": "OK: account value $29.32, buying power $17.06",
   "switch": "on"
  },
  "equity_log": [
@@ -361,6 +358,10 @@
   [
    "2026-12-19T18:43:48+00:00",
    30.5
+  ],
+  [
+   "2026-12-19T18:50:45+00:00",
+   29.32
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -416,17 +417,31 @@
    "pnl": 1.17,
    "exit": "take profit",
    "order_sell": "EE1515G016TP"
+  },
+  {
+   "t": "2026-12-19T18:16:41+00:00",
+   "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
+   "qty": 4,
+   "price": 0.626,
+   "cost": 2.57,
+   "order": "EE1F1AD016MW",
+   "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
+   "closed_t": "2026-12-19T18:50:45+00:00",
+   "payout": 1.61,
+   "pnl": -0.96,
+   "exit": "stop loss",
+   "order_sell": "EE1YHV8G16TE"
   }
  ],
  "breakdown": {
-  "cash": 15.52,
-  "positions_value": 14.98,
-  "buying_power": 15.52,
+  "cash": 17.06,
+  "positions_value": 12.26,
+  "buying_power": 17.06,
   "balance_fields": {
-   "currentBalance": 15.522,
+   "currentBalance": 17.06,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 15.522,
+   "buyingPower": 17.06,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -438,9 +453,10 @@
    "bonusReservation": 1.88,
    "displayedBonus": 1.88,
    "displayedAvailableSoon": 0,
-   "displayedCash": 13.642,
-   "availableToWithdraw": 13.64,
-   "bonusHold": 1.88
+   "displayedCash": 15.18,
+   "availableToWithdraw": 15.18,
+   "bonusHold": 1.88,
+   "bonusPositions": null
   },
   "positions": {
    "aec-nba-por-cha-2026-12-19": {
@@ -455,22 +471,6 @@
     },
     "avgPx": {
      "value": "0.6450",
-     "currency": "USD"
-    },
-    "expired": false
-   },
-   "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
-    "netPosition": "4",
-    "cashValue": {
-     "value": "2.7240",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "2.5740",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.6440",
      "currency": "USD"
     },
     "expired": false
@@ -1520,6 +1520,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
+        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -1564,6 +1565,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
+        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -1603,9 +1605,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -2035,6 +2037,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
+        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -2079,6 +2082,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
+        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -2118,9 +2122,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -9949,6 +9953,7 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
      "comboLegDetails": []
@@ -10526,6 +10531,7 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "1.0000",
