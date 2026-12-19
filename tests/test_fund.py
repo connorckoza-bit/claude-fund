@@ -648,7 +648,7 @@ def test_pm_live_caps_and_dry_run(tmp_path, monkeypatch):
     t0 = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
     slugs = [f"m{i}" for i in range(8)]
     c = _FakePMUS({s: (0.40, 0.42) for s in slugs}, balance=30.0)
-    L.run(c, t0 - timedelta(hours=24), live=True)                  # history: YES at 0.41
+    L.run(c, t0 - timedelta(hours=4), live=True)                  # history: YES at 0.41
     L.run(c, t0 - timedelta(hours=1), live=True)
     assert c.orders_made == []                                      # no 24h history yet: no bets
     c.quotes = {s: (0.50, 0.52) for s in slugs}                     # +10 points in a day, rising
@@ -659,7 +659,7 @@ def test_pm_live_caps_and_dry_run(tmp_path, monkeypatch):
     # dry run: same signal, zero orders
     monkeypatch.setattr(L, "DIR", tmp_path / "dry")
     d = _FakePMUS({s: (0.40, 0.42) for s in slugs})
-    L.run(d, t0 - timedelta(hours=24)); L.run(d, t0 - timedelta(hours=1))
+    L.run(d, t0 - timedelta(hours=4)); L.run(d, t0 - timedelta(hours=1))
     d.quotes = {s: (0.50, 0.52) for s in slugs}
     st = L.run(d, t0)
     assert d.orders_made == [] and any("DRY RUN" in e["why"] for e in st["log"])
@@ -705,7 +705,7 @@ def test_pm_live_records_settlement_pnl_and_equity(tmp_path, monkeypatch):
     monkeypatch.setattr(L, "DIR", tmp_path)
     t0 = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
     c = _FakePMUS({"a": (0.40, 0.42), "b": (0.40, 0.42)}, balance=30.0)
-    L.run(c, t0 - timedelta(hours=24), live=True); L.run(c, t0 - timedelta(hours=1), live=True)
+    L.run(c, t0 - timedelta(hours=4), live=True); L.run(c, t0 - timedelta(hours=1), live=True)
     c.quotes = {k: (0.50, 0.52) for k in c.quotes}
     L.run(c, t0, live=True)
     c.settled = {"a": 1.0, "b": 0.0}

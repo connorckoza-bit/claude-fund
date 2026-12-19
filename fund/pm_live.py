@@ -388,7 +388,9 @@ def run(client, now=None, live=False):
             why_sig = None
         elif R.get("window") and short_signal(prices.get(slug, []), now, mid, R["move"], *R["window"]):
             why_sig = f"up {mid - short_base(prices[slug], now, *R['window']):+.0%} vs ~{R['window'][0]}-{R['window'][1]}h ago"
-        elif signal(prices.get(slug, []), now, mid, R["move"]):
+        elif not R.get("window") and signal(prices.get(slug, []), now, mid, R["move"]):
+            # Dec 19 2:40 PM ET: a mirrored ghost with a short window (MAX: 2-6h) never uses the 12-24h signal, so the
+            # real bot mustn't either (it bought Georgia on a +4-pt 24h drift that MAX would not have taken).
             why_sig = "history"
         elif WARMUP and _base(prices.get(slug, []), now) is None:
             # Warm-up (no 12-24h history yet): use the market's own session low/high from its order book.

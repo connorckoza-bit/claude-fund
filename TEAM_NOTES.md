@@ -79,6 +79,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
   4. Real required 6-pt moves, MAX 3. FIXED NOW: real uses the mirrored ghost's own threshold.
   5. Real never re-entered after a take-profit; MAX does. Fixed at 2:11 PM.
   Remaining by design: real pays fees and buys at the ask/sells at the bid (ghosts trade at mid, 2% fee); $3/bet; real still holds 3 older bets (Wembanyama, Panthers, Portland) using slots.
+- Dec 19 2:42 PM ET Real buys 2:29 PM: Georgia 6 @ 0.50 ($3.00) and ORL Magic 7 @ 0.41 ($2.87), both on the old 12-24h "history" fallback at the new 3-pt threshold, which MAX never uses. Bug fixed: when the mirrored ghost has a short window, the real bot no longer falls back to the 12-24h signal. Both positions kept (normal exits apply). $29.10.
 
 ## Gaps and hires (Hiring)
 - Dec 19 2:32 PM ET (Connor: "account for the fees, reflect them in the ghosts") Ghosts now trade on real costs: buy at the ask, value and sell at the bid (YES) or 1 - ask (NO), and pay 2% on each buy and early sale (real fees seen: 1.2-3.2%). Bet size is still each ghost's own % of its balance (MAX 20%, others 10%) since that is what makes MAX different; the real bot's $3 = ~10% of $29.
