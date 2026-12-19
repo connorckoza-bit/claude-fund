@@ -24,14 +24,6 @@
    "price": 0.63,
    "cost": 5.16,
    "order": "EDPEW9T016TE"
-  },
-  "aec-wcbb-scup-camp-2026-12-19": {
-   "t": "2026-12-19T17:29:41+00:00",
-   "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
-   "qty": 5,
-   "price": 0.596,
-   "cost": 2.98,
-   "order": "adopted from account"
   }
  },
  "halted": null,
@@ -101,18 +93,23 @@
    "t": "2026-12-19T17:48:25+00:00",
    "live": true,
    "why": "CLOSED/SETTLED: College Football Playoff Quarterfinal Qualifiers: Iowa"
+  },
+  {
+   "t": "2026-12-19T17:55:32+00:00",
+   "live": true,
+   "why": "SOLD (take profit) 5 YES @ 0.83 ($4.15): USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) P&L +1.17"
   }
  ],
  "summary": {
-  "t": "2026-12-19T17:48:25+00:00",
+  "t": "2026-12-19T17:55:32+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 127,
-  "quoted_now": 37,
-  "open_bets": 4,
-  "open_cost": 15.88,
+  "quoted_now": 34,
+  "open_bets": 3,
+  "open_cost": 12.9,
   "cap": 36.0,
-  "keys": "OK: account value $30.75, buying power $14.00",
+  "keys": "OK: account value $30.52, buying power $18.10",
   "switch": "on"
  },
  "equity_log": [
@@ -319,6 +316,10 @@
   [
    "2026-12-19T17:48:25+00:00",
    30.75
+  ],
+  [
+   "2026-12-19T17:55:32+00:00",
+   34.82
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -372,17 +373,31 @@
    "closed_t": "2026-12-19T17:48:25+00:00",
    "payout": null,
    "pnl": null
+  },
+  {
+   "t": "2026-12-19T17:29:41+00:00",
+   "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
+   "qty": 5,
+   "price": 0.596,
+   "cost": 2.98,
+   "order": "adopted from account",
+   "slug": "aec-wcbb-scup-camp-2026-12-19",
+   "closed_t": "2026-12-19T17:55:32+00:00",
+   "payout": 4.15,
+   "pnl": 1.17,
+   "exit": "take profit",
+   "order_sell": "EE1515G016TP"
   }
  ],
  "breakdown": {
-  "cash": 14.0,
-  "positions_value": 16.75,
-  "buying_power": 14.0,
+  "cash": 18.1,
+  "positions_value": 12.42,
+  "buying_power": 18.1,
   "balance_fields": {
-   "currentBalance": 13.996,
+   "currentBalance": 18.096,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 13.996,
+   "buyingPower": 18.096,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -394,9 +409,10 @@
    "bonusReservation": 1.88,
    "displayedBonus": 1.88,
    "displayedAvailableSoon": 0,
-   "displayedCash": 12.116,
-   "availableToWithdraw": 12.11,
-   "bonusHold": 1.88
+   "displayedCash": 16.216,
+   "availableToWithdraw": 16.21,
+   "bonusHold": 1.88,
+   "bonusPositions": null
   },
   "positions": {
    "aec-nba-por-cha-2026-12-19": {
@@ -415,26 +431,10 @@
     },
     "expired": false
    },
-   "aec-wcbb-scup-camp-2026-12-19": {
-    "netPosition": "5",
-    "cashValue": {
-     "value": "4.2500",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "2.9800",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.5960",
-     "currency": "USD"
-    },
-    "expired": false
-   },
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.6000",
+     "value": "5.5200",
      "currency": "USD"
     },
     "cost": {
@@ -1480,6 +1480,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -5097,6 +5110,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12439,19 +12465,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15010,19 +15023,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
