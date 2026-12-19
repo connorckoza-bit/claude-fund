@@ -76,11 +76,23 @@
    "title": "DET Pistons vs. BOS Celtics: Detroit Pistons vs Boston Celtics",
    "qty": 1,
    "price": 0.33,
-   "cost": 0.33,
+   "cost": 0.34,
    "order": "EE5T8PY036T7",
    "hold": true,
    "rule": "underdog",
    "sport": "nba"
+  },
+  "aec-wcbb-duke-tx-2026-12-19": {
+   "t": "2026-12-19T23:27:58+00:00",
+   "title": "Duke (W) vs. Texas (W): Duke (W) vs Texas (W)",
+   "qty": 2,
+   "price": 0.24,
+   "cost": 0.48,
+   "order": "EE5XQ7EG16TG",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null
   }
  },
  "halted": null,
@@ -214,18 +226,28 @@
    "t": "2026-12-19T23:21:29+00:00",
    "live": true,
    "why": "CRASH BID posted: 1 YES @ 0.46 (calm price 0.71): HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
+  },
+  {
+   "t": "2026-12-19T23:27:58+00:00",
+   "live": true,
+   "why": "BUY 2 YES @ 0.24 ($0.48): Duke (W) vs. Texas (W): Duke (W) vs Texas (W) (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-19T23:27:58+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled @ 0.46: HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
   }
  ],
  "summary": {
-  "t": "2026-12-19T23:21:29+00:00",
+  "t": "2026-12-19T23:27:58+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 167,
-  "quoted_now": 32,
-  "open_bets": 9,
-  "open_cost": 28.17,
+  "markets_tracked": 186,
+  "quoted_now": 38,
+  "open_bets": 10,
+  "open_cost": 28.66,
   "cap": 36.0,
-  "keys": "OK: account value $28.60, buying power $1.78",
+  "keys": "OK: account value $29.22, buying power $1.34",
   "switch": "on"
  },
  "equity_log": [
@@ -508,6 +530,10 @@
   [
    "2026-12-19T23:21:29+00:00",
    28.7
+  ],
+  [
+   "2026-12-19T23:27:58+00:00",
+   29.24
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -579,14 +605,14 @@
   }
  ],
  "breakdown": {
-  "cash": 1.78,
-  "positions_value": 26.82,
-  "buying_power": 1.78,
+  "cash": 1.34,
+  "positions_value": 27.88,
+  "buying_power": 1.34,
   "balance_fields": {
-   "currentBalance": 1.78,
+   "currentBalance": 1.34,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 1.78,
+   "buyingPower": 1.34,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -598,9 +624,10 @@
    "bonusReservation": 0.984,
    "displayedBonus": 0.984,
    "displayedAvailableSoon": 0,
-   "displayedCash": 0.796,
-   "availableToWithdraw": 0.79,
-   "bonusHold": 0.984
+   "displayedCash": 0.356,
+   "availableToWithdraw": 0.35,
+   "bonusHold": 0.984,
+   "bonusPositions": null
   },
   "positions": {
    "aec-nba-chi-dal-2026-12-19": {
@@ -670,7 +697,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "4.4000",
+     "value": "5.0400",
      "currency": "USD"
     },
     "cost": {
@@ -695,6 +722,22 @@
     },
     "avgPx": {
      "value": "0.3040",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "aec-wcbb-duke-tx-2026-12-19": {
+    "netPosition": "2",
+    "cashValue": {
+     "value": "0.4200",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.2200",
      "currency": "USD"
     },
     "expired": false
@@ -4635,7 +4678,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -4689,7 +4731,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -4738,9 +4779,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -5212,7 +5253,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -5266,7 +5306,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -5315,9 +5354,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -6527,7 +6566,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-19T22:09:45Z",
+      "updatedAt": "2026-12-19T23:24:11Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -6639,19 +6678,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -8636,7 +8662,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-19T22:09:45Z",
+      "updatedAt": "2026-12-19T23:24:11Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -8748,19 +8774,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14217,19 +14230,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14795,19 +14795,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15486,19 +15473,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15901,19 +15875,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -16562,14 +16523,5 @@
    }
   ]
  },
- "resting": {
-  "aec-nba-hou-tor-2026-12-20": {
-   "t": "2026-12-19T23:21:29+00:00",
-   "title": "HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors",
-   "price": 0.46,
-   "qty": 1,
-   "id": "EE5T8QVG16T7",
-   "ref": 0.715
-  }
- }
+ "resting": {}
 }

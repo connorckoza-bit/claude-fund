@@ -341,7 +341,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
     "side": "YES",
     "entry": 0.769,
-    "price": 0.768,
+    "price": 0.753,
     "stake": 2.31,
     "shares": 3
    }
@@ -428,13 +428,17 @@
    {
     "t": "2026-12-19T23:21:29+00:00",
     "value": 28.7
+   },
+   {
+    "t": "2026-12-19T23:27:58+00:00",
+    "value": 28.66
    }
   ],
   "trades": 3,
-  "value": 28.7,
+  "value": 28.66,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0166,
+  "worst_drop": -0.0178,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -443,7 +447,7 @@
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
-   "YES @ 77%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
+   "YES @ 75%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
   ]
  },
  "pm_momentum_strict": {
@@ -636,7 +640,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
     "side": "YES",
     "entry": 0.769,
-    "price": 0.768,
+    "price": 0.753,
     "stake": 2.31,
     "shares": 3
    }
@@ -713,20 +717,24 @@
    {
     "t": "2026-12-19T23:21:29+00:00",
     "value": 28.99
+   },
+   {
+    "t": "2026-12-19T23:27:58+00:00",
+    "value": 28.94
    }
   ],
   "trades": 1,
-  "value": 28.99,
+  "value": 28.94,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0163,
+  "worst_drop": -0.018,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-   "YES @ 77%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
+   "YES @ 75%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
   ]
  },
  "pm_fade_spike": {
