@@ -1277,3 +1277,17 @@ def test_backtest_v1_sport_rules():
     assert L.sport_of("aec-nba-lal-den-2026-12-19") == "nba" and L.sport_of("aec-wcbb-scup-camp-2026-12-19") == "ncaa-basketball"
     assert L.sport_of("atc-j1-jef-cer-2026-12-18-jef") == "soccer" and L.sport_of("atc-epl-ars-che-2026-12-20-ars") == "epl"
     assert L.DOG_RULES["nhl"] is None and L.DOG_RULES["epl"] == {"sl": 0.15} and "soccer" in L.CRASH_SKIP
+
+
+def test_lab_pass_bar(monkeypatch):
+    import numpy as np
+    from fund import lab
+    S = []
+    for k in range(200):
+        T = np.arange(0, 600, 5.0); P = np.full(len(T), 0.30)
+        S.append({"T": T, "P": P, "start": 1000 + k * 10, "won": 1 if k % 2 == 0 else 0, "tag": "nba", "side": "a"})
+    monkeypatch.setattr(lab, "_S", S)
+    r = lab.evaluate(lambda s: 10, name="t")
+    assert r["n"] == 200 and r["PASS"]
+    r2 = lab.evaluate(lambda s: None, name="none")
+    assert r2["n"] == 0 and not r2["PASS"]
