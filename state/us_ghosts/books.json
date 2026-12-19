@@ -1,9 +1,25 @@
 {
  "pm_momentum": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 100.0,
-  "bets": {},
-  "log": [],
+  "cash": 90.0,
+  "bets": {
+   "aec-wcbb-scup-camp-2026-12-19": {
+    "t": "2026-12-19T15:54:06+00:00",
+    "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
+    "side": "YES",
+    "entry": 0.58,
+    "price": 0.58,
+    "stake": 10.0,
+    "shares": 17.2414
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-19T15:54:06+00:00",
+    "value": 100.0,
+    "why": "BET $10.00 on YES at 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (moved +8% vs ~2-6h ago)"
+   }
+  ],
   "history": [
    {
     "t": "2026-12-19T04:05:15+00:00",
@@ -90,18 +106,36 @@
     "value": 100.0
    }
   ],
-  "trades": 0,
+  "trades": 1,
   "value": 100.0,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": []
+  "holding_text": [
+   "YES @ 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+  ]
  },
  "pm_momentum_max": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 100.0,
-  "bets": {},
-  "log": [],
+  "cash": 80.0,
+  "bets": {
+   "aec-wcbb-scup-camp-2026-12-19": {
+    "t": "2026-12-19T15:54:06+00:00",
+    "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
+    "side": "YES",
+    "entry": 0.58,
+    "price": 0.58,
+    "stake": 20.0,
+    "shares": 34.4828
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-19T15:54:06+00:00",
+    "value": 100.0,
+    "why": "BET $20.00 on YES at 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (moved +8% vs ~2-6h ago)"
+   }
+  ],
   "history": [
    {
     "t": "2026-12-19T04:05:15+00:00",
@@ -188,12 +222,14 @@
     "value": 100.0
    }
   ],
-  "trades": 0,
+  "trades": 1,
   "value": 100.0,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": []
+  "holding_text": [
+   "YES @ 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+  ]
  },
  "pm_momentum_fast": {
   "started": "2026-12-19T04:05:15+00:00",
@@ -295,9 +331,25 @@
  },
  "pm_momentum_strict": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 100.0,
-  "bets": {},
-  "log": [],
+  "cash": 85.0,
+  "bets": {
+   "aec-wcbb-scup-camp-2026-12-19": {
+    "t": "2026-12-19T15:54:06+00:00",
+    "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
+    "side": "YES",
+    "entry": 0.58,
+    "price": 0.58,
+    "stake": 15.0,
+    "shares": 25.8621
+   }
+  },
+  "log": [
+   {
+    "t": "2026-12-19T15:54:06+00:00",
+    "value": 100.0,
+    "why": "BET $15.00 on YES at 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) (moved +8% vs ~3-8h ago)"
+   }
+  ],
   "history": [
    {
     "t": "2026-12-19T04:05:15+00:00",
@@ -384,12 +436,14 @@
     "value": 100.0
    }
   ],
-  "trades": 0,
+  "trades": 1,
   "value": 100.0,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
-  "holding_text": []
+  "holding_text": [
+   "YES @ 58%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+  ]
  },
  "pm_near_resolution": {
   "started": "2026-12-19T04:05:15+00:00",
@@ -596,7 +650,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.54,
-    "price": 0.555,
+    "price": 0.57,
     "stake": 10.0,
     "shares": 18.5185
    }
@@ -624,15 +678,19 @@
    {
     "t": "2026-12-19T15:44:13+00:00",
     "value": 100.28
+   },
+   {
+    "t": "2026-12-19T15:54:06+00:00",
+    "value": 100.56
    }
   ],
   "trades": 1,
-  "value": 100.28,
+  "value": 100.56,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0009,
   "holding_text": [
-   "YES @ 56%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
+   "YES @ 57%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
  }
 }

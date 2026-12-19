@@ -1,9 +1,17 @@
 {
- "bets": {},
+ "bets": {
+  "aec-wcbb-scup-camp-2026-12-19": {
+   "t": "2026-12-19T15:54:06+00:00",
+   "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
+   "entry": 0.58,
+   "mark": 0.5700000000000001,
+   "t_mark": "2026-12-19T15:54:06+00:00"
+  }
+ },
  "summary": {
-  "t": "2026-12-19T15:47:07+00:00",
-  "signals": 0,
-  "avg_return": null,
+  "t": "2026-12-19T15:54:06+00:00",
+  "signals": 1,
+  "avg_return": -0.0172,
   "winning": 0
  }
 }
