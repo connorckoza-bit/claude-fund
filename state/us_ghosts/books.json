@@ -1000,7 +1000,7 @@
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
     "side": "NO",
     "entry": 0.188,
-    "price": 0.188,
+    "price": 0.1875,
     "stake": 9.61,
     "shares": 50.0947
    }
@@ -1208,10 +1208,14 @@
    {
     "t": "2026-12-19T19:22:24+00:00",
     "value": 95.96
+   },
+   {
+    "t": "2026-12-19T19:29:16+00:00",
+    "value": 95.93
    }
   ],
   "trades": 8,
-  "value": 95.96,
+  "value": 95.93,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1063,

@@ -24,6 +24,22 @@
    "price": 0.63,
    "cost": 5.16,
    "order": "EDPEW9T016TE"
+  },
+  "tec-cfb-champ-2027-01-25-w-uga": {
+   "t": "2026-12-19T19:29:16+00:00",
+   "title": "Georgia",
+   "qty": 6,
+   "price": 0.5,
+   "cost": 3.0,
+   "order": "EE2FPZ9G16T5"
+  },
+  "aec-nba-orl-atl-2026-12-19": {
+   "t": "2026-12-19T19:29:16+00:00",
+   "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "qty": 7,
+   "price": 0.41000000000000003,
+   "cost": 2.87,
+   "order": "EE2FQ0Q016TC"
   }
  },
  "halted": null,
@@ -112,18 +128,28 @@
    "t": "2026-12-19T18:50:45+00:00",
    "live": true,
    "why": "SOLD (stop loss) 4 YES @ 0.40 ($1.61): College Football Playoff Quarterfinal Qualifiers: Iowa P&L -0.96"
+  },
+  {
+   "t": "2026-12-19T19:29:16+00:00",
+   "live": true,
+   "why": "BUY 6 YES @ 0.50 ($3.00): Georgia (up +4% since ~24h ago)"
+  },
+  {
+   "t": "2026-12-19T19:29:16+00:00",
+   "live": true,
+   "why": "BUY 7 YES @ 0.41 ($2.87): ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks (up +3% since ~12h ago)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T19:22:24+00:00",
+  "t": "2026-12-19T19:29:16+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 130,
-  "quoted_now": 27,
-  "open_bets": 3,
-  "open_cost": 12.9,
+  "quoted_now": 26,
+  "open_bets": 5,
+  "open_cost": 18.77,
   "cap": 36.0,
-  "keys": "OK: account value $29.32, buying power $17.06",
+  "keys": "OK: account value $29.10, buying power $11.10",
   "switch": "on"
  },
  "equity_log": [
@@ -367,7 +393,7 @@
  "test_bet_done": "2026-12-19T00:26:09+00:00",
  "mirror": {
   "bot": "pm_momentum_max",
-  "move": 0.06,
+  "move": 0.03,
   "pmin": 0.3,
   "pmax": 0.8,
   "max_bets": 10,
@@ -434,14 +460,14 @@
   }
  ],
  "breakdown": {
-  "cash": 17.06,
-  "positions_value": 12.26,
-  "buying_power": 17.06,
+  "cash": 11.1,
+  "positions_value": 18.0,
+  "buying_power": 11.1,
   "balance_fields": {
-   "currentBalance": 17.06,
+   "currentBalance": 11.1,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 17.06,
+   "buyingPower": 11.1,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -453,11 +479,28 @@
    "bonusReservation": 0.984,
    "displayedBonus": 0.984,
    "displayedAvailableSoon": 0,
-   "displayedCash": 16.076,
-   "availableToWithdraw": 16.07,
-   "bonusHold": 0.984
+   "displayedCash": 10.116,
+   "availableToWithdraw": 10.11,
+   "bonusHold": 0.984,
+   "bonusPositions": null
   },
   "positions": {
+   "aec-nba-orl-atl-2026-12-19": {
+    "netPosition": "7",
+    "cashValue": {
+     "value": "2.8000",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "2.9200",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.4170",
+     "currency": "USD"
+    },
+    "expired": false
+   },
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
@@ -470,6 +513,22 @@
     },
     "avgPx": {
      "value": "0.6450",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "tec-cfb-champ-2027-01-25-w-uga": {
+    "netPosition": "6",
+    "cashValue": {
+     "value": "2.9400",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "3.0400",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.5070",
      "currency": "USD"
     },
     "expired": false
@@ -13833,6 +13892,7 @@
         "createdAt": "2026-03-13T19:31:50Z",
         "updatedAt": "2026-03-13T19:31:50Z",
         "description": "Yes",
+        "price": "0",
         "marketId": 6948,
         "long": true,
         "tradable": true
@@ -13844,15 +13904,16 @@
         "createdAt": "2026-03-13T19:31:50Z",
         "updatedAt": "2026-03-13T19:31:50Z",
         "description": "No",
+        "price": "1",
         "marketId": 6948,
         "long": false,
         "tradable": true
        }
       ],
       "outcomes": "[\"No\",\"Yes\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "TERMINATED",
-      "status": "MARKET_STATUS_CLOSED",
+      "outcomePrices": "[\"0\",\"1\"]",
+      "ep3Status": "EXPIRED",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
