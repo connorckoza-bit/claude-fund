@@ -39,6 +39,11 @@ PROFILES = {
     # Line chase: the sportsbook line moved 3+ points toward a side since its last pull and Polymarket has not followed.
     "pm_us_line_chase": {"move": 0.0, "pmin": 0.25, "pmax": 0.85, "stake": 0.10, "max_bets": 10, "soon_only": True,
                          "line_chase": 0.03, "tp": 0.06, "sl": 0.10},
+    # Edge maker (research: makers +1.1%/trade vs takers -1.1%; maker fee 0 on Polymarket US): when sportsbooks price a
+    # pre-game pro side 3+ points above our bid, post a resting bid 1c above the best bid instead of paying the ask.
+    # Fills only if sellers later come down through our price (back of queue); cancelled when the edge fades or <5 min to start.
+    "pm_us_edge_maker": {"move": 0.0, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
+                         "book_edge": 0.03, "maker": True},
     # Tip-off drift: within 90 min of a pro game's start, price up 3+ points vs 60-90 min ago and not above the book line.
     "pm_us_tipoff_drift": {"move": 0.03, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
                            "tipoff": True},
@@ -47,11 +52,62 @@ PROFILES = {
 
 # Hiring, Dec 19 1:48 PM: the real account pays about 2-3% per trade (Auditor: 5c on a $4.15 sale, 8c on a $2.50 buy).
 # Ghosts paid nothing, so their P&L (and the "copy the top 3" ranking) was flattering. Charge 2% on buys and early sales.
-FEE = 0.02
+FEE = 0.02   # legacy flat rate (kept for reference/tests); trades now use taker_fee() below
+
+
+def taker_fee(price, shares):
+    """Dec 19 4 PM ET (research + Auditor): Polymarket US API taker fee = 0.0695 x p x (1-p) per share (matches the real
+    account: ORL 7 @ 0.40 -> $0.12). A 70% API rebate may be credited later; not counted until it shows up. Makers pay 0."""
+    return round(0.0695 * price * (1 - price) * shares, 4)
 
 # Dec 19 2:45 PM ET (Connor: "make the ghosts exact replicas of the parameters for the real"): every ghost trades
 # with the real bot's limits. Each ghost keeps only its own SIGNAL (move, window, filters); sizing and limits are real.
 REAL_STAKE, REAL_MAX_BETS, REAL_PMIN, REAL_PMAX = 3.0, 10, 0.30, 0.80
+
+def _maker_step(b, P, quotes, now, stamp, log):
+    """Resting-bid simulation for the edge-maker ghost: fill, cancel or post orders. Cash is reserved while an order rests."""
+    from .game_match import fair_yes, start_of, load, fresh
+    games = load() if fresh(now) else []
+    orders = b.setdefault("orders", {})
+    for slug in list(orders):
+        o, q = orders[slug], quotes.get(slug)
+        st_ = start_of(slug, games)
+        try:
+            mins = (datetime.fromisoformat(st_.replace("Z", "+00:00")) - now).total_seconds() / 60 if st_ else None
+        except ValueError:
+            mins = None
+        fair = fair_yes(slug, games)
+        if q and q[1] <= o["limit"] - 0.01:                     # sellers came through our price: filled (no fee as maker)
+            orders.pop(slug)
+            b["bets"][slug] = {"t": stamp, "title": o["title"], "side": "YES", "entry": o["limit"], "price": o["limit"],
+                               "stake": round(o["limit"] * o["qty"], 2), "shares": o["qty"]}
+            b["trades"] += 1
+            log(f"FILLED (maker) {o['qty']} YES @ {o['limit']:.2f}: {o['title']}")
+        elif not q or fair is None or mins is None or mins < 5 or fair - o["limit"] < 0.02:
+            orders.pop(slug)
+            b["cash"] += round(o["limit"] * o["qty"], 2)            # release the reserved cash
+            log(f"CANCELLED bid @ {o['limit']:.2f}: {o['title']}")
+    for slug, (mid, ask, title) in quotes.items():
+        if len(b["bets"]) + len(orders) >= min(P["max_bets"], REAL_MAX_BETS) or slug in b["bets"] or slug in orders:
+            continue
+        fair, st_ = fair_yes(slug, games), start_of(slug, games)
+        if fair is None or not st_:
+            continue
+        try:
+            mins = (datetime.fromisoformat(st_.replace("Z", "+00:00")) - now).total_seconds() / 60
+        except ValueError:
+            continue
+        bid = 2 * mid - ask
+        limit = round(min(bid + 0.01, ask - 0.01), 2)
+        if mins < 5 or not (max(P["pmin"], REAL_PMIN) <= limit <= min(P["pmax"], REAL_PMAX)) or fair - limit < P["book_edge"]:
+            continue
+        qty = int(REAL_STAKE // limit)
+        if qty < 1 or limit * qty > b["cash"]:
+            continue
+        b["cash"] -= round(limit * qty, 2)
+        orders[slug] = {"t": stamp, "title": title, "limit": limit, "qty": qty}
+        log(f"POSTED bid {qty} YES @ {limit:.2f} (sportsbooks say {fair:.0%}): {title}")
+
 
 def short_base(hist, now, lo, hi):
     past = [(datetime.fromisoformat(t), p) for t, p in hist if timedelta(hours=lo) <= now - datetime.fromisoformat(t) <= timedelta(hours=hi)]
@@ -97,7 +153,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 x["price"] = round(1 - ask if x["side"] == "NO" else bid, 4)
             # Dec 19 (Connor): ghosts trade like the real bot, including early exits: take profit +10 points, stop loss -15.
             if 0.02 < x["price"] < 0.98 and q and (x["price"] >= x["entry"] + P.get("tp", 0.10) or x["price"] <= x["entry"] - P.get("sl", 0.15)):
-                pay = round(x["shares"] * x["price"] * (1 - FEE), 2)   # trading fee on the sale, like the real account
+                pay = round(x["shares"] * x["price"] - taker_fee(x["price"], x["shares"]), 2)   # taker fee on the sale
                 b["cash"] += pay
                 b["bets"].pop(slug)
                 log(f"SOLD ({'take profit' if x['price'] > x['entry'] else 'stop loss'}): {x['title']} ({x['side']}) ${pay:.2f} on ${x['stake']:.2f}")
@@ -108,6 +164,8 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 b["cash"] += pay
                 b["bets"].pop(slug)
                 log(f"{'WON' if won else 'LOST'}: {x['title']} ({x['side']}) paid ${pay:.2f} on ${x['stake']:.2f}")
+        if P.get("maker"):
+            _maker_step(b, P, quotes, now, stamp, log)
         value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
         # 2) new bets
         for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
@@ -127,20 +185,22 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                     continue
                 side, price = "NO", round(1 - mid + (ask - mid), 4)
             else:
-                if P.get("book_edge"):
-                    from .game_match import fair_yes, load
-                    games = games if "games" in locals() else load()
+                if P.get("book_edge") and not P.get("maker"):
+                    from .game_match import fair_yes, load, fresh
+                    games = games if "games" in locals() else (load() if fresh(now) else [])
                     fair = fair_yes(slug, games)
                     ok = fair is not None and fair - ask >= P["book_edge"]
+                elif P.get("maker"):
+                    ok = False                                    # makers post resting bids in step 3, never take
                 elif P.get("line_chase"):
-                    from .game_match import line_move, load
-                    games = games if "games" in locals() else load()
+                    from .game_match import line_move, load, fresh
+                    games = games if "games" in locals() else (load() if fresh(now) else [])
                     lm = line_move(slug, games)
                     pm_base = short_base(hist, now, 0.2, 0.6)       # Polymarket ~12-36 min ago, the book pull spacing (15 min)
                     ok = lm is not None and lm >= P["line_chase"] and pm_base is not None and mid - pm_base < 0.01
                 elif P.get("tipoff"):
-                    from .game_match import fair_yes, start_of, load
-                    games = games if "games" in locals() else load()
+                    from .game_match import fair_yes, start_of, load, fresh
+                    games = games if "games" in locals() else (load() if fresh(now) else [])
                     st_ = start_of(slug, games)
                     try:
                         mins = (datetime.fromisoformat(st_.replace("Z", "+00:00")) - now).total_seconds() / 60 if st_ else None
@@ -158,9 +218,9 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 continue
             qty = int(REAL_STAKE // price)                       # whole shares, $3 max, like the real bot
             stake = round(qty * price, 2)
-            if qty < 1 or stake * (1 + FEE) > b["cash"]:
+            if qty < 1 or stake + taker_fee(price, qty) > b["cash"]:
                 continue
-            b["cash"] -= round(stake * (1 + FEE), 2)                # fee on the buy
+            b["cash"] -= round(stake + taker_fee(price, qty), 4)     # taker fee on the buy
             b["bets"][slug] = {"t": stamp, "title": title, "side": side, "entry": price, "price": price,
                                "stake": stake, "shares": qty}
             b["trades"] += 1
@@ -168,7 +228,8 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
             base = short_base(hist, now, *w) if w else _base(hist, now)
             ago = f"{w[0]}-{w[1]}h" if w else "12-24h"
             log(f"BET ${stake:.2f} on {side} at {price:.0%}: {title}" + (f" (moved {mid - base:+.0%} vs ~{ago} ago)" if base is not None else ""), value)
-        b["value"] = round(b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values()), 2)
+        b["value"] = round(b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
+                           + sum(o["limit"] * o["qty"] for o in b.get("orders", {}).values()), 2)
         if not b["history"] or b["history"][-1]["value"] != b["value"] or \
                 now - datetime.fromisoformat(b["history"][-1]["t"]) >= timedelta(minutes=30):
             b["history"].append({"t": stamp, "value": b["value"]})

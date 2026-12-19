@@ -494,7 +494,7 @@ def test_roster():
     from fund import polymarket as PM
     assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(__import__("fund.us_ghosts", fromlist=["x"]).PROFILES) == \
         {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum",
-         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike", "pm_us_game_momentum_3h", "pm_us_book_value", "pm_us_quick_tp", "pm_us_line_chase", "pm_us_tipoff_drift"}
+         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike", "pm_us_game_momentum_3h", "pm_us_book_value", "pm_us_quick_tp", "pm_us_line_chase", "pm_us_tipoff_drift", "pm_us_edge_maker"}
 
 
 def test_day_trader_time_limit_is_clock_based():
@@ -1101,7 +1101,7 @@ def test_us_ghosts_charge_fees():
     from fund import us_ghosts as U
     assert 0.01 <= U.FEE <= 0.03
     src = open(U.__file__).read()
-    assert "stake * (1 + FEE)" in src and "* (1 - FEE), 2)" in src
+    assert "stake + taker_fee(price, qty)" in src and '- taker_fee(x["price"], x["shares"])' in src
 
 
 def test_pm_live_no_stop_loss_on_thin_bid(tmp_path, monkeypatch):
@@ -1156,7 +1156,7 @@ def test_us_ghosts_mark_at_bid_and_pay_fees():
     assert abs(b["pm_momentum"]["bets"]["m"]["price"] - 0.54) < 1e-9          # bid, not the 0.55 mid
     b = U.step({"m": (0.62, 0.63, "M")}, {}, now, soon=set(), books=books, save=False)
     assert "m" not in b["pm_momentum"]["bets"]                                 # bid 0.61 >= 0.50 + 0.10: sold
-    assert abs(b["pm_momentum"]["cash"] - (90 + round(19.6 * 0.61 * (1 - U.FEE), 2))) < 0.02
+    assert abs(b["pm_momentum"]["cash"] - (90 + round(19.6 * 0.61 - U.taker_fee(0.61, 19.6), 2))) < 0.02
 
 
 def test_us_ghosts_reset_to_real_and_real_limits():
@@ -1197,6 +1197,7 @@ def test_new_aggressive_ghosts(monkeypatch):
     games = [{"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR", "home_p": 0.30, "away_p": 0.70,
               "home_move": -0.04, "start": (now + timedelta(minutes=60)).isoformat()}]
     monkeypatch.setattr(G, "load", lambda *a: games)
+    monkeypatch.setattr(G, "fresh", lambda *a, **k: True)
     assert G.line_move(slug, games) == 0.04 and G.start_of(slug, games)
     t = lambda m: (now - timedelta(minutes=m)).isoformat()
     prices = {slug: [[t(80), 0.60], [t(25), 0.625], [t(6), 0.625]]}
@@ -1208,3 +1209,34 @@ def test_new_aggressive_ghosts(monkeypatch):
     # quick tp exits at +6 while the default ghosts hold
     b = U.step({slug: (0.71, 0.72, "POR vs CHA: POR")}, prices, now, soon={slug}, books=b, save=False)
     assert slug not in b["pm_us_line_chase"]["bets"]
+
+
+
+def test_taker_fee_matches_real_account():
+    from fund import us_ghosts as U
+    assert round(U.taker_fee(0.40, 7), 2) == 0.12          # ORL: 7 @ 0.40 charged $0.12
+
+
+def test_edge_maker_posts_fills_and_cancels(monkeypatch):
+    from datetime import datetime, timezone, timedelta
+    from fund import us_ghosts as U, game_match as G
+    now = datetime(2026, 12, 19, 22, tzinfo=timezone.utc)
+    slug = "aec-nba-por-cha-2026-12-19"
+    games = [{"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR", "home_p": 0.30, "away_p": 0.70,
+              "start": (now + timedelta(minutes=60)).isoformat()}]
+    monkeypatch.setattr(G, "load", lambda *a: games)
+    monkeypatch.setattr(G, "fresh", lambda *a, **k: True)
+    books = {n: {"started": "x", "start_value": 30.0, "cash": 30.0, "bets": {}, "log": [], "history": [], "trades": 0, "value": 30.0}
+             for n in U.PROFILES}
+    b = U.step({slug: (0.62, 0.64, "POR vs CHA: POR")}, {}, now, soon={slug}, books=books, save=False)["pm_us_edge_maker"]
+    assert slug in b["orders"] and b["orders"][slug]["limit"] == 0.61 and not b["bets"]   # bid 0.60 + 1c, fair 0.70
+    assert abs(b["value"] - 30.0) < 0.01                                                  # reserved cash still counted
+    books["pm_us_edge_maker"] = b
+    b = U.step({slug: (0.595, 0.60, "POR vs CHA: POR")}, {}, now, soon={slug}, books=books, save=False)["pm_us_edge_maker"]
+    assert slug in b["bets"] and not b["orders"]                                          # sellers came down: filled, no fee
+    # stale odds -> no new bids
+    monkeypatch.setattr(G, "fresh", lambda *a, **k: False)
+    books2 = {n: {"started": "x", "start_value": 30.0, "cash": 30.0, "bets": {}, "log": [], "history": [], "trades": 0, "value": 30.0}
+              for n in U.PROFILES}
+    b = U.step({slug: (0.62, 0.64, "POR vs CHA: POR")}, {}, now, soon={slug}, books=books2, save=False)["pm_us_edge_maker"]
+    assert not b.get("orders")

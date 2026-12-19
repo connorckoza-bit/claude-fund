@@ -10,6 +10,20 @@ ODDS = Path(__file__).resolve().parent.parent / "state" / "espn_odds.json"
 LEAGUES = {"nba": "nba", "nfl": "nfl", "nhl": "nhl"}
 
 
+MAX_AGE_MIN = 16   # Dec 19 (research: a public de-vig bot died on stale odds). Our free ESPN feed refreshes every 15
+                   # min on 5-min runs, so ~16 min is the freshest we can guarantee; anything older is ignored.
+
+
+def fresh(now, path=ODDS):
+    """True if the sportsbook odds file was pulled within MAX_AGE_MIN minutes of `now`."""
+    from datetime import datetime, timedelta
+    try:
+        t = datetime.fromisoformat(json.loads(Path(path).read_text())["t"])
+        return now - t <= timedelta(minutes=MAX_AGE_MIN)
+    except Exception:
+        return False
+
+
 def load(path=ODDS):
     try:
         return json.loads(Path(path).read_text()).get("games", [])

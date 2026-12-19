@@ -396,7 +396,8 @@ def run(client, now=None, live=False):
         # markets, so the live bot uses the mirrored ghost's short window (e.g. 2-6h). All caps are unchanged.
         from .us_ghosts import short_signal, short_base
         from .game_match import fair_yes, load as load_games
-        games = games if "games" in locals() else load_games()
+        from .game_match import fresh as _fresh
+        games = games if "games" in locals() else (load_games() if _fresh(now) else [])   # stale odds are ignored
         fair = fair_yes(slug, games)
         # Dec 19 11:45 AM ET (Connor: "if its forecast is many points ahead, implement that bot's strategy"): a pre-game
         # NBA/NFL/NHL side that sportsbooks price 6+ points above our ask is bought whatever ghost is mirrored
