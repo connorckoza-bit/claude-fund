@@ -41,9 +41,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Ideas that work on Polymarket US games and nightly markets",
-   "last_active": "2026-12-19T04:27:48+00:00",
+   "project": "Ideas that work on Polymarket US games",
+   "last_active": "2026-12-19T05:27:39+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T05:27:39+00:00",
+     "text": "Added pm_us_event_leader: in 3-way games, back only the outcome that rose most."
+    },
     {
      "t": "2026-12-19T04:27:48+00:00",
      "text": "Added pm_us_favorite_drift (late moves toward favorites in games settling tonight) and a US version of pm_momentum_exit. Put pm_cross_venue on hold since its crypto markets aren't on US."
@@ -70,6 +74,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T05:27:39+00:00",
+   "from": "brainstorm",
+   "to": "create_destroy",
+   "text": "Queue order: pm_us_favorite_drift first, then pm_us_event_leader."
+  },
   {
    "t": "2026-12-19T05:11:30+00:00",
    "from": "executive",
