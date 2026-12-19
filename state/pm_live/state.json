@@ -98,6 +98,10 @@
    "t": "2026-12-19T17:55:32+00:00",
    "live": true,
    "why": "SOLD (take profit) 5 YES @ 0.83 ($4.15): USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W) P&L +1.17"
+  },
+  {
+   "t": "2026-12-19T18:00:00+00:00",
+   "why": "CORRECTION: Iowa CFP buy (12:41 PM) never filled; removed from closed bets."
   }
  ],
  "summary": {
@@ -361,18 +365,6 @@
    "closed_t": "2026-12-19T06:07:09+00:00",
    "payout": 0.0,
    "pnl": -2.8
-  },
-  {
-   "t": "2026-12-19T17:41:28+00:00",
-   "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
-   "qty": 4,
-   "price": 0.625,
-   "cost": 2.5,
-   "order": "EE0YV2K016T5",
-   "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
-   "closed_t": "2026-12-19T17:48:25+00:00",
-   "payout": null,
-   "pnl": null
   },
   {
    "t": "2026-12-19T17:29:41+00:00",

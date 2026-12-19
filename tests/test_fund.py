@@ -1080,3 +1080,19 @@ def test_pm_live_exits_held_bet_with_wide_spread(tmp_path, monkeypatch):
     sells = [o for o in c.orders_made if o["intent"] == "ORDER_INTENT_SELL_LONG"]
     assert [o["marketSlug"] for o in sells] == ["live"] and sells[0]["price"]["value"] == "0.79"
     assert not any(o["intent"] == "ORDER_INTENT_BUY_LONG" for o in c.orders_made)   # wide spread still blocks buys
+
+
+def test_pm_live_unfilled_buy_is_not_a_settlement(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    (tmp_path / "state.json").write_text(json.dumps({"bets": {
+        "iowa": {"t": "2026-12-19T15:50:00+00:00", "title": "Iowa", "qty": 4, "price": 0.62, "cost": 2.5, "order": "X"}},
+        "halted": None, "baseline": 30.0, "log": []}))
+    c = _FakePMUS({}, balance=30.0)
+    c.portfolio.positions = lambda *a: {"positions": {}}
+    c.markets.settlement = lambda s: (_ for _ in ()).throw(RuntimeError("not settled"))
+    st = L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
+    assert "iowa" not in st["bets"] and not st.get("closed")
+    assert any("BUY NOT FILLED" in e["why"] for e in st["log"])

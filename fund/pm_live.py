@@ -248,6 +248,12 @@ def run(client, now=None, live=False):
                 except Exception:
                     pass
                 pnl = None if payout is None else round(payout - b["cost"], 2)
+                # Dec 19 1:00 PM ET (Research): an IOC buy that never filled (Iowa CFP) looked like a settlement.
+                # Never in the account + no settlement + bought under an hour ago = the buy didn't fill.
+                young = b.get("t") and now - datetime.fromisoformat(b["t"]) < timedelta(hours=1)
+                if p is None and payout is None and young and b.get("order") != "adopted from account":
+                    log(f"BUY NOT FILLED (no position on the account): {b['title']}")
+                    continue
                 st.setdefault("closed", []).append({**b, "slug": slug, "closed_t": stamp, "payout": payout, "pnl": pnl})
                 log(f"CLOSED/SETTLED: {b['title']}" + ("" if pnl is None else f" P&L {pnl:+.2f}"))
     except Exception as e:
