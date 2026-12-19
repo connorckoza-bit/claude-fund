@@ -29,7 +29,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -110,21 +110,25 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
   "eliminated": {
    "t": "2026-12-19T19:49:51+00:00",
    "why": "duplicate of Momentum MAX once both use the real bot's $3 sizing"
   },
-  "worst_drop": -0.0059,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
@@ -159,7 +163,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -240,17 +244,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0059,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
@@ -285,7 +293,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -416,17 +424,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.18
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 28.7
    }
   ],
   "trades": 3,
-  "value": 29.18,
+  "value": 28.7,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0166,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
@@ -464,7 +476,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -545,17 +557,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0059,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
@@ -590,7 +606,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -693,17 +709,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.47
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 28.99
    }
   ],
   "trades": 1,
-  "value": 29.47,
+  "value": 28.99,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0066,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "YES @ 77%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
@@ -739,7 +759,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -834,17 +854,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.45
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 28.97
    }
   ],
   "trades": 1,
-  "value": 29.45,
+  "value": 28.97,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0076,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "NO @ 46%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)"
@@ -880,7 +904,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -961,17 +985,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0059,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
@@ -1006,7 +1034,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -1105,17 +1133,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.45
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 28.97
    }
   ],
   "trades": 1,
-  "value": 29.45,
+  "value": 28.97,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0111,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
@@ -1151,7 +1183,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -1224,17 +1256,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0076,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
@@ -1269,7 +1305,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -1342,17 +1378,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0076,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
@@ -1387,7 +1427,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -1460,17 +1500,21 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0076,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
@@ -1505,7 +1549,7 @@
     "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
     "side": "YES",
     "entry": 0.645,
-    "price": 0.66,
+    "price": 0.6,
     "stake": 5.16,
     "shares": 8,
     "inherited": true
@@ -1614,18 +1658,22 @@
    {
     "t": "2026-12-19T23:15:48+00:00",
     "value": 29.51
+   },
+   {
+    "t": "2026-12-19T23:21:29+00:00",
+    "value": 29.03
    }
   ],
   "trades": 0,
-  "value": 29.51,
+  "value": 29.03,
   "ghost": true,
   "venue": "Polymarket US",
   "orders": {},
-  "worst_drop": -0.0076,
+  "worst_drop": -0.0163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 66%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 60%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
