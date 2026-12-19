@@ -39,7 +39,12 @@ MOMENTUM_GHOSTS = ["pm_momentum", "pm_momentum_max", "pm_momentum_fast", "pm_mom
 BOOKS = Path(__file__).resolve().parent.parent / "state" / "us_ghosts" / "books.json"   # Dec 19: ghosts trade Polymarket US only
 
 
-def mirror_best(books=None):
+MIRROR_FROM = "2026-12-19T21:00:00+00:00"   # Connor: the real bot trades on its own until 4 PM ET Dec 19, then follows #1
+INDEPENDENT = {"move": 0.06, "pmin": PMIN, "pmax": PMAX, "max_bets": MAX_BETS, "min_liq": MIN_LIQ,
+               "window": (2, 6), "soon_only": False, "book_edge": None}
+
+
+def mirror_best(books=None, now=None):
     """Pick the fake momentum bot with the highest value (needs 3+ settled or 5+ placed bets, else pm_momentum) and translate its
     rules to the live bot, clamped by the live safety limits. Returns (name, settings)."""
     from .us_ghosts import PROFILES
@@ -54,12 +59,17 @@ def mirror_best(books=None):
         return settled(b) + len(b.get("bets", {}) or {})
     # Dec 19 (Executive, from Research): rank on 3+ settled bets OR 5+ bets placed, since open bets are marked to
     # live odds. Lets the live bot follow a leader sooner; the live caps below still bound everything.
+    if now is not None and now < datetime.fromisoformat(MIRROR_FROM):
+        return "own rules (until 4 PM ET)", dict(INDEPENDENT)
+    # Dec 19 2:50 PM ET (Connor): from 4 PM ET follow whoever is #1 on the leaderboard (gain over its own start, which
+    # is the real account's state at the reset) and mirror it exactly until someone else pulls ahead. Open bets are
+    # NOT dumped when the leader changes: they ride their normal exits, and only new buys follow the new leader.
     # Dec 19 (Connor): "only copy top three earners". Rank every active candidate by value, keep the top 3,
     # copy the best of those with a real sample (3+ settled or 5+ placed); if none has one yet, copy #1.
     live = sorted(((books[n].get("value", 100) - books[n].get("start_value", 100), n) for n in MOMENTUM_GHOSTS
                    if n in books and not books[n].get("eliminated")
-                   and books[n].get("value", 100) > books[n].get("start_value", 100)), reverse=True)[:3]   # never copy a ghost in the red
-    ok = [(v, n) for v, n in live if settled(books[n]) >= 3 or placed(books[n]) >= 5]
+                   and books[n].get("value", 100) > books[n].get("start_value", 100)), reverse=True)[:1]   # #1 only (Connor, 2:41 PM); never a ghost in the red
+    ok = [(v, n) for v, n in live if books[n].get("trades", 0) >= 1 or settled(books[n]) >= 3 or placed(books[n]) >= 5]
     if not books:   # no ghost data at all (first boot): fall back to the original momentum rules
         live = [(100, "pm_momentum")]
     if not live:   # no ghost is profitable: no copied momentum buys (sportsbook-edge rule still runs)
@@ -168,7 +178,7 @@ def run(client, now=None, live=False):
     prices = _load("prices.json", {})
     log = lambda why: st["log"].append({"t": stamp, "live": live, "why": why}) or print(why)
 
-    mirror, R = mirror_best()
+    mirror, R = mirror_best(now=now)
     try:
         _gb = json.loads(BOOKS.read_text()).get(mirror, {}).get("bets", {}) or {}
         ghost_picks = {k: float(v.get("entry", v.get("price", 0))) for k, v in _gb.items() if v.get("side", "YES") in ("YES", "yes")}
@@ -312,7 +322,14 @@ def run(client, now=None, live=False):
     shadow_update(quotes, prices, now, stamp, R)
     try:
         from . import us_ghosts
-        us_ghosts.step(quotes, prices, now, soon)
+        gb = us_ghosts._load()
+        # Dec 19 2:50 PM ET (Connor: "put them all at the same positions and wallet as the real"): if any ghost has not
+        # been reset to the real account yet (no start_value), reset all of them here, inside the live run, so a
+        # concurrent run can never undo it. Uses the cash and positions just read from the account.
+        if live and BREAKDOWN.get("cash") is not None and any(n not in gb or "start_value" not in gb[n] for n in us_ghosts.PROFILES):
+            gb = us_ghosts.reset_to_real({"breakdown": {"cash": BREAKDOWN["cash"]}, "bets": st["bets"]}, prices, now)
+            log(f"GHOSTS RESET to the real account: ${float(BREAKDOWN['cash']):.2f} cash + {len(st['bets'])} positions")
+        us_ghosts.step(quotes, prices, now, soon, books=gb)
     except Exception as e:
         print(f"US ghosts step failed (ignored): {str(e)[:160]}")
     if os.environ.get("GITHUB_ACTIONS"):          # Hiring, Dec 19: free sportsbook odds for a US objective pricer

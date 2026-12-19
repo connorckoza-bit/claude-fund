@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T18:58:20+00:00"
   },
   "executive": {
-   "project": "Copy the ghosts' profit cycling",
+   "project": "Real follows #1 from 4 PM ET",
    "reports": [
+    {
+     "t": "2026-12-19T19:49:51+00:00",
+     "text": "New setup: ghosts reset to the real account with real limits; real trades on its own rules until 4 PM ET, then mirrors the #1 ghost. No forced sells on a leader change."
+    },
     {
      "t": "2026-12-19T19:11:50+00:00",
      "text": "Real bot can now re-buy a market after taking profit (like MAX). Settled/stopped markets stay off-limits. Caps unchanged."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T15:57:36+00:00",
      "text": "Losses explained to the cent: duplicate buys from lost records (doubled JEF tie -$5.96, untracked women's game -$2.58). Live bot now reads real positions before buying. Stocks paused; ghost thresholds lowered so all Polymarket ghosts trade."
-    },
-    {
-     "t": "2026-12-19T15:11:17+00:00",
-     "text": "10:11 AM: no real trades or settlements. Watching the 2-6h game ghost; promotion needs 8+ settled bets."
     }
    ],
-   "last_active": "2026-12-19T19:11:50+00:00"
+   "last_active": "2026-12-19T19:49:51+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
@@ -143,8 +143,12 @@
    ]
   },
   "hiring": {
-   "project": "Ghosts priced like the real account",
+   "project": "Onboarding the new setup",
    "reports": [
+    {
+     "t": "2026-12-19T19:49:51+00:00",
+     "text": "Briefed all teams: ghosts = real limits + real starting point; only signals differ."
+    },
     {
      "t": "2026-12-19T19:30:58+00:00",
      "text": "Ghosts now buy at the ask, mark and sell at the bid, and pay 2% fees. Their values will drop a little as open bets re-mark from mid to bid."
@@ -180,13 +184,9 @@
     {
      "t": "2026-12-19T11:49:26+00:00",
      "text": "Pro games were crowded out of the scan (21 of ~30 tonight slots were women's college basketball; only 4 of 27 book-priced games matched). The scan now lists NBA/NFL/NHL first."
-    },
-    {
-     "t": "2026-12-19T10:49:24+00:00",
-     "text": "ESPN feed works (41 games). Hired fund/game_match.py to map Polymarket US game slugs to book odds (NBA/NFL/NHL, pre-game). Correction: Portland plays tonight 6 PM ET and trades at 0.625; it was never lost."
     }
    ],
-   "last_active": "2026-12-19T19:30:58+00:00"
+   "last_active": "2026-12-19T19:49:51+00:00"
   },
   "auditor": {
    "project": "Hourly real-money reconciliation",
@@ -242,6 +242,18 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T19:49:51+00:00",
+   "from": "hiring",
+   "to": "brainstorm",
+   "text": "Every new idea is now a signal under the real limits; Create & Destroy builds it as a ghost starting from the real account."
+  },
+  {
+   "t": "2026-12-19T19:49:51+00:00",
+   "from": "executive",
+   "to": "research",
+   "text": "Rank ghosts by gain over the 2:55 PM reset only; earlier results are archived. See 'Real bot capabilities' in TEAM_NOTES."
+  },
   {
    "t": "2026-12-19T19:37:42+00:00",
    "from": "auditor",

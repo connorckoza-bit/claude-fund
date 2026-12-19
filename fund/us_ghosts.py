@@ -172,8 +172,7 @@ def reset_to_real(real_state, prices, now, books=None, save=True):
         out[name] = {"started": stamp, "start_value": v, "cash": cash, "bets": json.loads(json.dumps(held)),
                      "log": [{"t": stamp, "value": v, "why": f"RESET to the real account: ${cash:.2f} cash + {len(held)} real positions"}],
                      "history": [{"t": stamp, "value": v}], "trades": 0, "value": v, "ghost": True, "venue": "Polymarket US"}
-    if books is not None and books.get("pm_momentum", {}).get("eliminated"):
-        out["pm_momentum"]["eliminated"] = books["pm_momentum"]["eliminated"]
+    out["pm_momentum"]["eliminated"] = {"t": stamp, "why": "duplicate of Momentum MAX once both use the real bot's $3 sizing"}
     if save:
         DIR.mkdir(parents=True, exist_ok=True)
         (DIR / "books.json").write_text(json.dumps(out, indent=1))

@@ -745,7 +745,6 @@ def test_pm_live_mirrors_best_momentum_bot_within_limits():
     won = {"why": "WON: x"}
     books = {"pm_momentum": {"value": 110, "log": [won] * 3},
              "pm_momentum_strict": {"value": 125, "log": [won] * 3},
-             "pm_momentum_max": {"value": 140, "log": [won] * 2},          # too few settled bets: ignored
              "pm_objective": {"value": 200, "log": [won] * 9}}             # not a momentum bot: ignored
     name, R = L.mirror_best(books)
     assert name == "pm_momentum_strict" and R["move"] == 0.05 and R["min_liq"] >= 10_000
@@ -1018,7 +1017,7 @@ def test_mirror_best_only_top_three():
              "pm_us_game_momentum_3h": {"value": 102}}
     assert L.mirror_best(books)[0] == "pm_us_game_momentum_3h"
     books["pm_momentum_max"]["bets"] = bets5
-    assert L.mirror_best(books)[0] == "pm_momentum_max"
+    assert L.mirror_best(books)[0] == "pm_us_game_momentum_3h"        # #1 only now (Connor, Dec 19 2:41 PM)
 
 
 @pytest.fixture(autouse=True)
@@ -1177,3 +1176,14 @@ def test_us_ghosts_reset_to_real_and_real_limits():
     for n in b:
         b[n]["value"] = b[n]["start_value"] - 0.1
     assert L.mirror_best(b)[0].startswith("none")
+
+
+def test_mirror_independent_until_4pm_then_follows_leader():
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    books = {"pm_momentum_max": {"value": 30.0, "start_value": 29.0, "trades": 1},
+             "pm_momentum_strict": {"value": 29.5, "start_value": 29.0, "trades": 2}}
+    assert L.mirror_best(books, now=datetime(2026, 12, 19, 20, 59, tzinfo=timezone.utc))[0].startswith("own rules")
+    assert L.mirror_best(books, now=datetime(2026, 12, 19, 21, 1, tzinfo=timezone.utc))[0] == "pm_momentum_max"
+    books["pm_momentum_strict"]["value"] = 31.0                      # strict pulls ahead
+    assert L.mirror_best(books, now=datetime(2026, 12, 19, 22, tzinfo=timezone.utc))[0] == "pm_momentum_strict"

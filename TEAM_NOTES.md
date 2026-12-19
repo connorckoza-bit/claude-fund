@@ -8,6 +8,11 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - The teams keep the staggered hourly schedule: Executive :07, Create & Destroy :27, Brainstorm :47, plus Hiring twice a day.
 
 ## Real bot capabilities (every team: design for THIS)
+- **Dec 19 2:55 PM ET, new setup (Connor). Every team adapts to this:**
+  - All US ghosts restarted from the real account's exact cash and positions and trade with the real limits ($3 whole-share bets, 10 max incl. held, 30-80c, 2% fees, buy at ask / sell at bid, +10/-15 exits). Only the SIGNAL differs. pm_momentum retired (identical to MAX). Rank = gain over each ghost's own start.
+  - The real bot trades on its OWN rules (6-pt move in 2-6h, plus the 6-pt sportsbook-edge rule) until 4 PM ET today. From 4 PM ET it mirrors the #1 ghost exactly (its signal and its picks) until another ghost pulls ahead.
+  - On a leader change the real bot does NOT dump positions: open bets ride their normal exits and only new buys follow the new leader. Executive assesses whether selling a position to switch is worth it, case by case (Connor will be watching).
+  - Brainstorm/Create & Destroy: new ideas must be signals that fit these limits; a ghost that wins is copied directly.
 - Venue: Polymarket US only (sports, some politics/culture futures; no crypto price markets). ~40-50 markets quoted per check, every ~6 min.
 - Can: BUY YES (IOC limit at the ask) and SELL what it holds (IOC limit at the bid) before settlement.
 - Limits: $3 per bet, 10 open bets, cap = account (~$30), prices 30-80c, spread <= 3c, $10k+ liquidity, one outcome per event, 40% account stop.
