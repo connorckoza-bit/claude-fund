@@ -1102,7 +1102,7 @@ def test_us_ghosts_charge_fees():
     from fund import us_ghosts as U
     assert 0.01 <= U.FEE <= 0.03
     src = open(U.__file__).read()
-    assert "(1 - FEE) / price" in src and "* (1 - FEE), 2)" in src
+    assert "stake * (1 + FEE)" in src and "* (1 - FEE), 2)" in src
 
 
 def test_pm_live_no_stop_loss_on_thin_bid(tmp_path, monkeypatch):
@@ -1158,3 +1158,22 @@ def test_us_ghosts_mark_at_bid_and_pay_fees():
     b = U.step({"m": (0.62, 0.63, "M")}, {}, now, soon=set(), books=books, save=False)
     assert "m" not in b["pm_momentum"]["bets"]                                 # bid 0.61 >= 0.50 + 0.10: sold
     assert abs(b["pm_momentum"]["cash"] - (90 + round(19.6 * 0.61 * (1 - U.FEE), 2))) < 0.02
+
+
+def test_us_ghosts_reset_to_real_and_real_limits():
+    from datetime import datetime, timezone
+    from fund import us_ghosts as U, pm_live as L
+    now = datetime(2026, 12, 19, 19, 45, tzinfo=timezone.utc)
+    real = {"breakdown": {"cash": 11.10}, "bets": {"g": {"title": "G", "qty": 6, "cost": 3.0}}}
+    b = U.reset_to_real(real, {"g": [["x", 0.48]]}, now, save=False)
+    for n in U.PROFILES:
+        assert b[n]["cash"] == 11.10 and b[n]["bets"]["g"]["shares"] == 6 and b[n]["start_value"] == round(11.10 + 6 * 0.48, 2)
+    # a new ghost buy is whole shares, $3 max
+    b = U.step({"up": (0.51, 0.52, "Up")}, {"up": [["2026-12-19T15:45:00+00:00", 0.40]]}, now, books=b, save=False)
+    new = b["pm_momentum_max"]["bets"]["up"]
+    assert new["shares"] == 5 and new["stake"] <= U.REAL_STAKE
+    # the real bot only copies a ghost that is above its OWN starting value
+    b["pm_momentum_max"]["value"] = b["pm_momentum_max"]["start_value"] - 0.5
+    for n in b:
+        b[n]["value"] = b[n]["start_value"] - 0.1
+    assert L.mirror_best(b)[0].startswith("none")

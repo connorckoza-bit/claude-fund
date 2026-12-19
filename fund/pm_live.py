@@ -56,9 +56,9 @@ def mirror_best(books=None):
     # live odds. Lets the live bot follow a leader sooner; the live caps below still bound everything.
     # Dec 19 (Connor): "only copy top three earners". Rank every active candidate by value, keep the top 3,
     # copy the best of those with a real sample (3+ settled or 5+ placed); if none has one yet, copy #1.
-    live = sorted(((books[n].get("value", 100), n) for n in MOMENTUM_GHOSTS
+    live = sorted(((books[n].get("value", 100) - books[n].get("start_value", 100), n) for n in MOMENTUM_GHOSTS
                    if n in books and not books[n].get("eliminated")
-                   and books[n].get("value", 100) > 100), reverse=True)[:3]   # Connor: never copy a ghost in the red
+                   and books[n].get("value", 100) > books[n].get("start_value", 100)), reverse=True)[:3]   # never copy a ghost in the red
     ok = [(v, n) for v, n in live if settled(books[n]) >= 3 or placed(books[n]) >= 5]
     if not books:   # no ghost data at all (first boot): fall back to the original momentum rules
         live = [(100, "pm_momentum")]

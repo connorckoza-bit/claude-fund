@@ -38,6 +38,10 @@ PROFILES = {
 # Ghosts paid nothing, so their P&L (and the "copy the top 3" ranking) was flattering. Charge 2% on buys and early sales.
 FEE = 0.02
 
+# Dec 19 2:45 PM ET (Connor: "make the ghosts exact replicas of the parameters for the real"): every ghost trades
+# with the real bot's limits. Each ghost keeps only its own SIGNAL (move, window, filters); sizing and limits are real.
+REAL_STAKE, REAL_MAX_BETS, REAL_PMIN, REAL_PMAX = 3.0, 10, 0.30, 0.80
+
 def short_base(hist, now, lo, hi):
     past = [(datetime.fromisoformat(t), p) for t, p in hist if timedelta(hours=lo) <= now - datetime.fromisoformat(t) <= timedelta(hours=hi)]
     return min(past)[1] if past else None
@@ -96,7 +100,9 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
         value = b["cash"] + sum(x["shares"] * x["price"] for x in b["bets"].values())
         # 2) new bets
         for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
-            if len(b["bets"]) >= P["max_bets"] or slug in b["bets"]:
+            if b.get("eliminated"):
+                break
+            if len(b["bets"]) >= min(P["max_bets"], REAL_MAX_BETS) or slug in b["bets"]:
                 continue
             if P.get("soon_only") and slug not in soon:
                 continue
@@ -117,17 +123,18 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                     ok = fair is not None and fair - ask >= P["book_edge"]
                 else:
                     ok = short_signal(hist, now, mid, P["move"], *P["window"]) if P.get("window") else signal(hist, now, mid, P["move"])
-                if not (P["pmin"] <= ask <= P["pmax"]) or not ok:
+                if not (max(P["pmin"], REAL_PMIN) <= ask <= min(P["pmax"], REAL_PMAX)) or not ok:
                     continue
                 side, price = "YES", ask
             if not (0.02 < price < 0.98):
                 continue
-            stake = round(min(b["cash"], value * P["stake"]), 2)
-            if stake < 1:
-                break
-            b["cash"] -= stake
+            qty = int(REAL_STAKE // price)                       # whole shares, $3 max, like the real bot
+            stake = round(qty * price, 2)
+            if qty < 1 or stake * (1 + FEE) > b["cash"]:
+                continue
+            b["cash"] -= round(stake * (1 + FEE), 2)                # fee on the buy
             b["bets"][slug] = {"t": stamp, "title": title, "side": side, "entry": price, "price": price,
-                               "stake": stake, "shares": round(stake * (1 - FEE) / price, 4)}   # fee on the buy
+                               "stake": stake, "shares": qty}
             b["trades"] += 1
             w = P.get("window")
             base = short_base(hist, now, *w) if w else _base(hist, now)
@@ -138,7 +145,7 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                 now - datetime.fromisoformat(b["history"][-1]["t"]) >= timedelta(minutes=30):
             b["history"].append({"t": stamp, "value": b["value"]})
         b["history"], b["log"] = b["history"][-2000:], b["log"][-300:]
-        peak, dd = START, 0.0
+        peak, dd = b.get("start_value", START), 0.0
         for h in b["history"]:
             peak = max(peak, h["value"]); dd = min(dd, h["value"] / peak - 1)
         b["worst_drop"] = round(dd, 4)
@@ -147,3 +154,27 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
         DIR.mkdir(parents=True, exist_ok=True)
         (DIR / "books.json").write_text(json.dumps(books, indent=1))
     return books
+
+
+def reset_to_real(real_state, prices, now, books=None, save=True):
+    """Dec 19 2:45 PM ET (Connor): start every ghost from the real account's exact cash and positions, so the
+    only difference between them is the signal each one trades. Old books are archived by the caller."""
+    stamp = now.isoformat(timespec="seconds")
+    cash = float(real_state["breakdown"]["cash"])
+    held = {}
+    for slug, x in real_state.get("bets", {}).items():
+        last = (prices.get(slug) or [[None, x["cost"] / x["qty"]]])[-1][1]
+        held[slug] = {"t": x.get("t", stamp), "title": x.get("title", slug), "side": "YES", "entry": round(x["cost"] / x["qty"], 4),
+                      "price": last, "stake": x["cost"], "shares": x["qty"], "inherited": True}
+    out = {}
+    for name in PROFILES:
+        v = round(cash + sum(h["shares"] * h["price"] for h in held.values()), 2)
+        out[name] = {"started": stamp, "start_value": v, "cash": cash, "bets": json.loads(json.dumps(held)),
+                     "log": [{"t": stamp, "value": v, "why": f"RESET to the real account: ${cash:.2f} cash + {len(held)} real positions"}],
+                     "history": [{"t": stamp, "value": v}], "trades": 0, "value": v, "ghost": True, "venue": "Polymarket US"}
+    if books is not None and books.get("pm_momentum", {}).get("eliminated"):
+        out["pm_momentum"]["eliminated"] = books["pm_momentum"]["eliminated"]
+    if save:
+        DIR.mkdir(parents=True, exist_ok=True)
+        (DIR / "books.json").write_text(json.dumps(out, indent=1))
+    return out

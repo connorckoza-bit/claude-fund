@@ -100,7 +100,7 @@ const nm=k=>(BOTS[k]||[k])[0];
 
 let D={live:{},shadow:{},office:{},us:{},stocks:{},slb:{},intl:[]};
 function liveNums(){const s=D.live||{},sm=s.summary||{},eqs=s.equity_log||[],base=s.baseline;const now=eqs.length?eqs[eqs.length-1][1]:(base||0);return{s,sm,eqs,base,now}}
-function ghostRows(){return Object.entries(D.us||{}).filter(([k])=>BOTS[k]).map(([k,b])=>({k,b,value:b.value,ret:b.value/100-1})).sort((a,b)=>b.value-a.value)}
+function ghostRows(){return Object.entries(D.us||{}).filter(([k])=>BOTS[k]).filter(([k,b])=>!b.eliminated).map(([k,b])=>({k,b,value:b.value,ret:b.value/(b.start_value||100)-1})).sort((a,b)=>b.ret-a.ret)}
 function stockRow(k){return (D.slb.rows||[]).find(x=>x.strategy===k)||{}}
 function stockRows(){return STOCKS.filter(k=>D.stocks[k]).map(k=>({k,b:D.stocks[k],value:D.stocks[k].value,ret:D.stocks[k].value/100-1})).sort((a,b)=>b.value-a.value)}
 
@@ -115,7 +115,7 @@ function renderDrawer(){if(!CUR)return;const i=CUR.indexOf(":"),kind=i<0?CUR:CUR
   :`<h2>💬 Messages between teams</h2>${(D.office.messages||[]).slice(0,60).map(msgRow).join("")||'<div class="empty">None yet.</div>'}`;
  B.querySelectorAll("[data-chart]").forEach(el=>{const [src,k]=el.dataset.chart.split(":");
   if(src==="real"){const {eqs,base}=liveNums();chart(el,eqs,base,"#f5c451")}
-  else{const b=src==="us"?D.us[k]:D.stocks[k];chart(el,((b||{}).history||[]).map(p=>[p.t,p.value]),100,BOTS[k][1])}})}
+  else{const b=src==="us"?D.us[k]:D.stocks[k];chart(el,((b||{}).history||[]).map(p=>[p.t,p.value]),(b&&b.start_value)||100,BOTS[k][1])}})}
 
 function realHTML(){const {s,sm,eqs,base,now}=liveNums(),live=sm.live||sm.switch==="on",halted=s.halted;
  const closed=s.closed||[],openB=Object.values(s.bets||{}),realized=closed.reduce((a,c)=>a+(c.pnl||0),0),wins=closed.filter(c=>(c.pnl||0)>0).length,inBets=openB.reduce((a,b)=>a+b.cost,0);
@@ -133,12 +133,12 @@ function realHTML(){const {s,sm,eqs,base,now}=liveNums(),live=sm.live||sm.switch
  <p class="sub">Buys YES when a liquid market's odds rose 6+ points in 12 to 24 hours and are still rising, copying the best US ghost's settings. Limits: $3 a bet, 10 bets at once, never more than the balance, and it stops for good if the account falls 40% below its start.</p>`}
 
 function ghostsHTML(){const R=ghostRows(),cop=(D.live.summary||{}).mirroring;
- return`<h2 style="color:var(--green)">● Ghost funds · Polymarket US</h2><div class="sub">Each ghost has its own fake $100 and trades only Polymarket US markets, priced every 5 minutes, so the real fund can copy any of them. Click a ghost for its chart, bets and log.</div>
+ return`<h2 style="color:var(--green)">● Ghost funds · Polymarket US</h2><div class="sub">Every ghost restarted at 2:45 PM ET Dec 19 with the real account's exact cash and bets, and trades with the real bot's limits ($3 bets, 10 max, fees, bid/ask). Only the signal differs. They trade only Polymarket US markets, priced every 5 minutes, so the real fund can copy any of them. Click a ghost for its chart, bets and log.</div>
  <div class="box" style="margin-top:12px">${R.map((r,i)=>`<div class="lead" data-open="bot:${r.k}"><span><span class="sub">#${i+1}</span>&nbsp; <span class="dot" style="--c:${BOTS[r.k][1]}"></span>${esc(nm(r.k))}${cop===r.k?' <span class="pill" style="color:var(--gold);border-color:var(--gold)">real fund copies</span>':""}<div class="sub">${Object.keys(r.b.bets||{}).length} open bets · ${r.b.trades||0} trades</div></span><span>${usd(r.value)} &nbsp;<span class="${cls(r.ret)}">${pct(r.ret)}</span></span></div>`).join("")||'<div class="empty">The US ghosts start on the next 5-minute run.</div>'}</div>
  ${D.intl.length?`<details><summary>Archived: the international run (Dec 18), before the switch to US only</summary>${table(D.intl,[["Bot",r=>esc(r.strategy.replace("pm_","").replace(/_/g," "))],["Final value",r=>usd(r.value),"n"],["Return",r=>`<span class="${cls(r.return)}">${pct(r.return)}</span>`,"n"]])}</details>`:""}`}
 
 function botHTML(k){const us=!STOCKS.includes(k),b=(us?D.us[k]:D.stocks[k])||{},[n,c,d]=BOTS[k]||[k,"#888",""],sr=stockRow(k);
- const v=b.value??100,ret=v/100-1,dd=us?(b.worst_drop||0):(sr.worst_drop||0),cop=(D.live.summary||{}).mirroring===k;
+ const v=b.value??100,ret=v/((us&&b.start_value)||100)-1,dd=us?(b.worst_drop||0):(sr.worst_drop||0),cop=(D.live.summary||{}).mirroring===k;
  return`<h2><span class="dot" style="--c:${c}"></span>${esc(n)}</h2><div class="sub">${esc(d)}</div>${cop?'<div class="pill" style="color:var(--gold);border-color:var(--gold);margin-top:8px">The real fund is copying this ghost</div>':""}
  <div class="kpis">${[["Value",usd(v)],["Return",`<span class="${cls(ret)}">${pct(ret)}</span>`],["Worst drop",`<span class="${cls(dd)}">${pct(dd)}</span>`],["Trades",b.trades||0]].map(([l,x])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${x}</div></div>`).join("")}</div>
  <div class="box"><div class="sub">Value over time</div><div data-chart="${us?"us":"st"}:${k}"></div></div>
@@ -259,7 +259,7 @@ function buildPeople(){if(built||!scene)return;built=true;
 function updateWorld(){if(!scene)return;buildPeople();
  const sm=(D.live.summary||{}),T=D.office.teams||{};
  people.forEach(p=>{const i=p.open.indexOf(":"),kind=i<0?p.open:p.open.slice(0,i),k=i<0?"":p.open.slice(i+1);let html="",c="#9aa3b2",good=null;
-  if(kind==="bot"){const us=!STOCKS.includes(k),b=(us?D.us[k]:D.stocks[k])||{},v=b.value??100,r=v/100-1;c=BOTS[k][1];good=r;
+  if(kind==="bot"){const us=!STOCKS.includes(k),b=(us?D.us[k]:D.stocks[k])||{},v=b.value??100,r=v/((us&&b.start_value)||100)-1;c=BOTS[k][1];good=r;
    html=`${esc(nm(k))}${sm.mirroring===k?" <span style='color:var(--gold)'>★</span>":""} <b class="${cls(r)}">${usd(v)}</b><span class="s2"><br><span class="s">${us?(Object.keys(b.bets||{}).length+" open bets · "+(b.trades||0)+" trades"):"stocks side project"} · click for details</span></span>`;
    p.active=us?Object.keys(b.bets||{}).length>0:false}
   else if(kind==="team"){const t=T[k]||{},m=TEAMS[k];if(k==="executive")m.icon="👔";c=m.c;p.active=!!(t.last_active&&(Date.now()-new Date(t.last_active))<75*6e4);html=`${m.icon} ${m.name} <span class="s">${p.active?"<span class=up>●</span>":"○"}</span><span class="s2"><br><span class="s">${esc((t.project||"").slice(0,60))} · ${ago(t.last_active)}</span></span>`}
