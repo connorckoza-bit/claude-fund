@@ -22,10 +22,15 @@ jobs:
         run: |
           git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
           for i in 1 2 3 4 5 6 7 8; do
-            git pull -q --rebase || true
-            python -m fund.pm_live || echo "pm_live failed (continuing)"
-            git add state && git commit -qm "polymarket $(date -u +%FT%TZ)" && \
-              for j in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git checkout -q -B main origin/main
+            timeout 240 python -m fund.pm_live || echo "pm_live failed or timed out (continuing)"
+            if git add state && git commit -qm "polymarket $(date -u +%FT%TZ)"; then
+              for j in 1 2 3 4 5; do
+                git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && break
+                git rebase --abort 2>/dev/null || true; sleep 10
+              done
+            fi
             [ "$i" -lt 8 ] && sleep 270
           done
           exit 0
