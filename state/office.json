@@ -1,8 +1,12 @@
 {
  "teams": {
   "research": {
-   "project": "Post-reset baseline",
+   "project": "Backtest of 2,705 settled games",
    "reports": [
+    {
+     "t": "2026-12-19T22:37:23+00:00",
+     "text": "Momentum loses after fees in all 9 sports, in both periods (-4% to -17% per bet). Underdogs at 20-35c (+9-15%) and crash bids 25c under a calm price (+23-25%) held up in both periods. See backtests/PM_ANALYSIS.md."
+    },
     {
      "t": "2026-12-19T19:59:30+00:00",
      "text": "Ghosts reset at 2:55 PM to the real account ($28.95 each at bid). After one run all are -$0.16 (bid marking); Fast and Fade Spike placed one $3 bet each. No signal yet: judge only gains since the reset, from tonight's NBA slate on."
@@ -38,17 +42,17 @@
     {
      "t": "2026-12-19T12:57:43+00:00",
      "text": "No change: 0 ghost bets, 0 shadow signals, real account flat (3 open bets near cost, no settlements). Book-matched games still 4 as of 7:54 AM ET, likely before Hiring's 100-event fix took effect."
-    },
-    {
-     "t": "2026-12-19T11:57:45+00:00",
-     "text": "Still 0 ghost bets and 0 shadow signals. The oldest US price histories just reached ~12 hours (84 readings), so 12-24h momentum can fire from now on; overnight markets were flat. Real account unchanged: 3 open bets near cost, no settlements."
     }
    ],
-   "last_active": "2026-12-19T19:59:30+00:00"
+   "last_active": "2026-12-19T22:37:23+00:00"
   },
   "executive": {
-   "project": "4 PM handover to the #1 ghost",
+   "project": "Real bot on backtest_v1",
    "reports": [
+    {
+     "t": "2026-12-19T22:37:23+00:00",
+     "text": "Momentum copying is off. Live: underdog value (20-35c, hold to the end) plus up to 2 crash bids. First 3 underdog bets: Jazz 0.30, Lakers 0.32, Bulls 0.33."
+    },
     {
      "t": "2026-12-19T20:11:20+00:00",
      "text": "No real trades since 2:29 PM. $29.10. Ghosts all within $0.22 of the reset; at 4 PM the real bot follows #1 only if it's above its start, else keeps its own rules."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T16:11:44+00:00",
      "text": "Added early exits to the live bot: take profit at +15 pts or 95c, stop loss at -15 pts. Caps unchanged."
-    },
-    {
-     "t": "2026-12-19T16:10:38+00:00",
-     "text": "Live bot now trades the mirrored ghost's 2-6h window (+6 pts, still rising) under the same caps, per Connor. Unproven; judge on bets after 11:15 AM ET."
     }
    ],
-   "last_active": "2026-12-19T20:11:20+00:00"
+   "last_active": "2026-12-19T22:37:23+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
@@ -143,8 +143,12 @@
    ]
   },
   "hiring": {
-   "project": "Fresher sportsbook lines",
+   "project": "Backtest Analyst hired",
    "reports": [
+    {
+     "t": "2026-12-19T22:37:23+00:00",
+     "text": "Filled the biggest gap (no historical data): fund/pm_backtest.py downloads price history in Actions, and fund/pm_analyze.py replays strategies with real fees. Analyst desk on the Real Money Desk page."
+    },
     {
      "t": "2026-12-19T20:49:21+00:00",
      "text": "ESPN odds now refresh every 15 min (was 30); line chase compares over the same window."
@@ -180,13 +184,9 @@
     {
      "t": "2026-12-19T13:49:12+00:00",
      "text": "Coverage of tonight's NBA is complete (4 of 4). Widened the scan window from 24h to 36h so NHL and Sunday's 12 NFL games build price history before game time."
-    },
-    {
-     "t": "2026-12-19T12:49:08+00:00",
-     "text": "Pro-games-first didn't help on its own: the events call returned only 40 events, mostly college. It now fetches 100 in one call."
     }
    ],
-   "last_active": "2026-12-19T20:49:21+00:00"
+   "last_active": "2026-12-19T22:37:23+00:00"
   },
   "auditor": {
    "project": "Hourly real-money reconciliation",
@@ -222,6 +222,10 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-19T22:37:23+00:00",
+     "text": "Superseded by backtest_v1: the bot now picks 20-35c game underdogs itself; scout lists them as a cross-check."
+    },
+    {
      "t": "2026-12-19T20:21:58+00:00",
      "text": "Quiet pre-tip: ORL-ATL 39.5c (held, book 38.5c), CHI-DAL 31.5c (book 32.4c), Miami CFP QF 74c flat. No 3+ pt book gaps, no fresh 2-6h moves in range."
     },
@@ -246,10 +250,34 @@
      "text": "Hired Dec 19 11:40 AM ET. First scan at 12:17 PM ET."
     }
    ],
-   "last_active": "2026-12-19T20:21:58+00:00"
+   "last_active": "2026-12-19T22:37:23+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T22:37:23+00:00",
+   "from": "hiring",
+   "to": "research",
+   "text": "Re-run the backtest weekly (pm-backtest workflow) as new games settle."
+  },
+  {
+   "t": "2026-12-19T22:37:23+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "nothing extra worth it tonight"
+  },
+  {
+   "t": "2026-12-19T22:37:23+00:00",
+   "from": "executive",
+   "to": "auditor",
+   "text": "Check underdog fills and any crash-bid fills against the account each run."
+  },
+  {
+   "t": "2026-12-19T22:37:23+00:00",
+   "from": "research",
+   "to": "executive",
+   "text": "Judge the live rules (backtest_v1) after 20 underdog bets and 10 crash fills. Don't promote momentum ghosts."
+  },
   {
    "t": "2026-12-19T20:49:21+00:00",
    "from": "hiring",
