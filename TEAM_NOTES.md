@@ -25,6 +25,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19: the live Polymarket US bot runs momentum (6-20 point move, tight spread, $3 per bet, up to 10 bets, 40% loss stop). First real bet: 4 YES on Wembanyama NBA MVP at 72¢.
 
 ## Gaps and hires (Hiring)
+- Dec 19 10:48 PM ET: **gap: the live rule has almost no sample.** The fake bots trade international markets, and the live bot's own record is capped at 10 small bets, so Executive can't judge the real rule. **Hire: US shadow** (fund/pm_live.py shadow_update). It records every signal the live rule fires on Polymarket US, with fake money, no count limit and no extra API calls, marked to the latest price in state/pm_live/shadow.json. Research: report its hit rate and average return. Executive: use it as the evidence for live rule changes.
 - Dec 19 7:41 PM ET: **gap: Polymarket US rate limits** ("You are being rate limited" on bbo calls). Cause: the live bot ran in both the 5-minute Polymarket workflow and the 10-minute stock workflow, doubling the requests. Fill: the live bot now runs only in the Polymarket workflow, and requests are paced at 0.3s with the scan stopping at the first rate-limit error. Next gap to watch: no free price-history source for Polymarket US, so the bot keeps relying on its own recorded history.
 
 ## The Office

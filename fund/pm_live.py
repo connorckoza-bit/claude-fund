@@ -100,6 +100,29 @@ def equity(client):
     return cash + held, bp
 
 
+def shadow_update(quotes, prices, now, stamp, R):
+    """US shadow (hired by Hiring, Dec 19): fake-money record of EVERY history signal the live rule fires on
+    Polymarket US, with no bet-count or cash limits and no extra API calls. Gives the live rule a much bigger
+    sample than its 10 capped real bets. Each entry is marked to the latest mid; markets that stop quoting keep
+    their last mark."""
+    f = DIR / "shadow.json"
+    try:
+        sh = json.loads(f.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        sh = {"bets": {}}
+    for slug, (mid, ask, title) in quotes.items():
+        b = sh["bets"].get(slug)
+        if b:
+            b["mark"], b["t_mark"] = mid, stamp
+        elif R["pmin"] <= ask <= R["pmax"] and signal(prices.get(slug, []), now, mid, R["move"]):
+            sh["bets"][slug] = {"t": stamp, "title": title, "entry": ask, "mark": mid, "t_mark": stamp}
+    rets = [b["mark"] / b["entry"] - 1 for b in sh["bets"].values() if b["entry"]]
+    sh["summary"] = {"t": stamp, "signals": len(rets), "avg_return": round(sum(rets) / len(rets), 4) if rets else None,
+                     "winning": sum(r > 0 for r in rets)}
+    f.write_text(json.dumps(sh, indent=1))
+    return sh
+
+
 def run(client, now=None, live=False):
     now = now or datetime.now(timezone.utc)
     stamp = now.isoformat(timespec="seconds")
@@ -185,6 +208,7 @@ def run(client, now=None, live=False):
     if st["halted"]:
         (DIR / "state.json").write_text(json.dumps(st, indent=1)); return st
 
+    shadow_update(quotes, prices, now, stamp, R)
     book = st["bets"] if live else {}          # dry runs never touch the real book
     open_cost = sum(b["cost"] for b in book.values())
     for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):

@@ -781,3 +781,17 @@ def test_office_post(tmp_path, monkeypatch):
     off.post("research", project="Review ghosts", report="r1", to="executive", msg="promote X", now="2026-12-19T00:00:00+00:00")
     o = off.post("executive", project="Decide", now="2026-12-19T01:00:00+00:00")
     assert o["teams"]["research"]["reports"][0]["text"] == "r1" and o["messages"][0]["to"] == "executive"
+
+
+def test_us_shadow_records_signals(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    now = datetime(2026, 12, 19, 12, tzinfo=timezone.utc)
+    iso = lambda h: (now - timedelta(hours=h)).isoformat()
+    prices = {"up": [[iso(24), 0.40], [iso(1), 0.52]], "flat": [[iso(24), 0.50], [iso(1), 0.50]]}
+    R = {"pmin": 0.30, "pmax": 0.80, "move": 0.06}
+    sh = L.shadow_update({"up": (0.55, 0.56, "Up"), "flat": (0.50, 0.51, "Flat")}, prices, now, now.isoformat(), R)
+    assert list(sh["bets"]) == ["up"]
+    sh = L.shadow_update({"up": (0.70, 0.71, "Up")}, prices, now, now.isoformat(), R)
+    assert sh["bets"]["up"]["mark"] == 0.70 and sh["summary"]["winning"] == 1
