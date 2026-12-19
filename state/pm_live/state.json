@@ -151,11 +151,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T21:31:40+00:00",
+  "t": "2026-12-19T21:36:32+00:00",
   "live": true,
   "mirroring": "own rules (no ghost ahead yet)",
-  "markets_tracked": 149,
-  "quoted_now": 5,
+  "markets_tracked": 156,
+  "quoted_now": 34,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
@@ -15427,19 +15427,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
