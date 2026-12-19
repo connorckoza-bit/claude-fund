@@ -17,6 +17,10 @@ from pathlib import Path
 # So the live bar is stricter than the ghost: an 8+ point move, $20k+ liquidity, a tight 3-cent spread.
 # Dec 18 later (Connor): "use the full money". Cap = the full ~$35 balance; per-bet size and the bar stay strict.
 SOON = 30          # up to 30 of the 50 scanned markets come from events ending within 24h
+# Executive, Dec 19: warm-up buys (session low/high, no 12-24h history) are paused. No ghost tests that signal, and
+# it produced the thin-print Wembanyama buy and the JEF win+tie hedge. Real bets resume on the history signal,
+# which the ghosts and the US shadow test, once 12h of history exists (the 5-minute loop builds it).
+WARMUP = False
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
@@ -230,7 +234,7 @@ def run(client, now=None, live=False):
         why_sig = None
         if signal(prices.get(slug, []), now, mid, R["move"]):
             why_sig = "history"
-        elif _base(prices.get(slug, []), now) is None:
+        elif WARMUP and _base(prices.get(slug, []), now) is None:
             # Warm-up (no 12-24h history yet): use the market's own session low/high from its order book.
             # Bet only if YES is 6+ points above its low AND trading within 1 point of its high (still at the top).
             try:

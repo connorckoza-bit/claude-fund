@@ -718,7 +718,7 @@ def test_pm_live_records_settlement_pnl_and_equity(tmp_path, monkeypatch):
 def test_pm_live_warmup_uses_session_low_high(tmp_path, monkeypatch):
     from datetime import datetime, timezone
     from fund import pm_live as L
-    monkeypatch.setattr(L, "DIR", tmp_path)
+    monkeypatch.setattr(L, "DIR", tmp_path); monkeypatch.setattr(L, "WARMUP", True)
     c = _FakePMUS({"up": (0.55, 0.57), "fading": (0.55, 0.57), "flat": (0.55, 0.57)}, balance=30.0)
     c.stats = {"up": (0.45, 0.56), "fading": (0.45, 0.65), "flat": (0.52, 0.56)}
     L.run(c, datetime(2026, 12, 20, 12, tzinfo=timezone.utc), live=True)
@@ -840,3 +840,8 @@ def test_us_ghosts_one_outcome_per_event():
     q = {"w": (0.45, 0.46, "A vs B: A"), "t": (0.44, 0.45, "A vs B: Tie")}
     b = U.step(q, prices, now, save=False, books={})
     assert len(b["pm_momentum"]["bets"]) == 1
+
+
+def test_pm_live_warmup_paused_by_default():
+    from fund import pm_live as L
+    assert L.WARMUP is False
