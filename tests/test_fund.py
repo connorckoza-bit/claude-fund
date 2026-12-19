@@ -605,7 +605,7 @@ def autouse_nosleep(monkeypatch):
 class _FakePMUS:
     """Minimal stand-in for the polymarket_us client."""
     def __init__(self, quotes, balance=10.0):
-        self.quotes, self.orders_made, self.bal, self.settled, self.stats = quotes, [], balance, {}, {}
+        self.quotes, self.orders_made, self.bal, self.settled, self.stats, self.events = quotes, [], balance, {}, {}, []
         fake = self
 
         class M:
@@ -627,6 +627,9 @@ class _FakePMUS:
         class P:
             def positions(self): return {"positions": {o["marketSlug"]: {"netPosition": "1", "cashValue": {"value": "0"}} for o in fake.orders_made
                                                        if o["marketSlug"] not in fake.settled}}
+        class E:
+            def list(self, params): return {"events": fake.events}
+        self.events = E()
         self.markets, self.orders, self.account, self.portfolio = M(), O(), A(), P()
 
 
@@ -755,3 +758,15 @@ def test_fade_spike_takes_the_other_side_only_in_thin_markets():
     assert PM._candidates(m, P) == [("No", 0.30)]
     m["liquidityNum"] = 80_000
     assert PM._candidates(m, P) == []
+
+
+def test_pm_live_scans_tonights_events_first(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    c = _FakePMUS({"future": (0.40, 0.42), "game": (0.55, 0.57)}, balance=30.0)
+    c.events = [{"title": "Lakers vs Suns", "markets": [{"slug": "game", "title": "Lakers"}]}]
+    st = L.run(c, datetime(2026, 12, 20, 2, tzinfo=timezone.utc), live=True)
+    assert st["summary"]["quoted_now"] == 2
+    prices = __import__("json").loads((tmp_path / "prices.json").read_text())
+    assert set(prices) == {"future", "game"}

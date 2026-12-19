@@ -16,6 +16,7 @@ from pathlib import Path
 # Dec 18 (Connor): $25.33 to play with; "be extremely careful, high degree of confidence".
 # So the live bar is stricter than the ghost: an 8+ point move, $20k+ liquidity, a tight 3-cent spread.
 # Dec 18 later (Connor): "use the full money". Cap = the full ~$35 balance; per-bet size and the bar stay strict.
+SOON = 30          # up to 30 of the 50 scanned markets come from events ending within 24h
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
@@ -105,8 +106,26 @@ def run(client, now=None, live=False):
 
     mirror, R = mirror_best()
     st["mirror"] = {"bot": mirror, **R}
-    markets = client.markets.list({"active": True, "closed": False, "liquidityMin": R["min_liq"], "limit": SCAN,
-                                   "orderBy": ["volume"], "orderDirection": "desc"}).get("markets", [])
+    # Dec 19 lesson: the top markets by all-time volume are season-long futures that barely move. Scan tonight's
+    # events first (ending within 24h: games, nightly markets), then fill the rest with the busiest futures.
+    markets, seen = [], set()
+    try:
+        evs = client.events.list({"active": True, "closed": False, "ended": False, "limit": 40,
+                                  "endDateMin": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                  "endDateMax": (now + timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")}).get("events", [])
+        for ev in evs:
+            for mk in ev.get("markets", []) or []:
+                if mk.get("slug") and mk.get("active", True) and not mk.get("closed") and mk["slug"] not in seen:
+                    seen.add(mk["slug"]); markets.append({"slug": mk["slug"], "title": f"{ev.get('title', '')}: {mk.get('title') or mk.get('outcome') or ''}".strip(": ")})
+    except Exception as e:
+        print(f"events scan failed (ignored): {str(e)[:120]}")
+    markets = markets[:SOON]
+    for mk in client.markets.list({"active": True, "closed": False, "liquidityMin": R["min_liq"], "limit": SCAN,
+                                   "orderBy": ["volume"], "orderDirection": "desc"}).get("markets", []):
+        if len(markets) >= SCAN:
+            break
+        if mk.get("slug") not in seen:
+            seen.add(mk.get("slug")); markets.append(mk)
     quotes = {}
     for m in markets:
         slug = m.get("slug")
