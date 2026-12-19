@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T16:07:34+00:00"
   },
   "executive": {
-   "project": "Real fund copies the best ghost",
+   "project": "Real fund copies the leader",
    "reports": [
+    {
+     "t": "2026-12-19T16:18:39+00:00",
+     "text": "Real bot: copies whichever US ghost leads (now including book value) and always takes a 6+ point sportsbook edge pre-game. Caps unchanged."
+    },
     {
      "t": "2026-12-19T16:14:51+00:00",
      "text": "Real bot now chooses among all 6 YES-buying US ghosts (best by value, 3+ settled or 5+ placed), within live caps."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T12:11:16+00:00",
      "text": "7:11 AM: no trades or settlements. No changes."
-    },
-    {
-     "t": "2026-12-19T11:11:39+00:00",
-     "text": "6:11 AM: no trades or settlements. Live bot now quotes its own holdings first each run (Wembanyama and Panthers hadn't been priced since 7:26 PM ET). Monitoring fix only; caps unchanged."
     }
    ],
-   "last_active": "2026-12-19T16:14:51+00:00"
+   "last_active": "2026-12-19T16:18:39+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
@@ -210,6 +210,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T16:18:39+00:00",
+   "from": "executive",
+   "to": "scout",
+   "text": "Flag any pre-game pro game where the book edge is 6+ points; the real bot will act on it automatically."
+  },
   {
    "t": "2026-12-19T16:14:51+00:00",
    "from": "executive",

@@ -996,3 +996,15 @@ def test_us_ghost_book_value(monkeypatch):
     q = {"aec-nba-por-cha-2026-12-19": (0.62, 0.63, "POR vs CHA: POR"), "aec-nba-lal-den-2026-12-19": (0.35, 0.36, "LAL vs DEN: LAL")}
     b = U.step(q, {}, datetime(2026, 12, 19, 16, tzinfo=timezone.utc), soon=set(q), books={}, save=False)
     assert list(b["pm_us_book_value"]["bets"]) == ["aec-nba-por-cha-2026-12-19"]     # book 70% vs ask 63%; LAL no edge
+
+
+def test_pm_live_buys_big_sportsbook_edge(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from fund import pm_live as L, game_match as G
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    monkeypatch.setattr(L, "BOOKS", tmp_path / "none.json")
+    monkeypatch.setattr(G, "load", lambda *a: [{"league": "nba", "status": "pre", "home_abbr": "CHA", "away_abbr": "POR",
+                                                "home_p": 0.30, "away_p": 0.70}])
+    c = _FakePMUS({"aec-nba-por-cha-2026-12-19": (0.61, 0.62), "aec-nba-lal-den-2026-12-19": (0.40, 0.41)}, balance=30.0)
+    L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
+    assert [o["marketSlug"] for o in c.orders_made] == ["aec-nba-por-cha-2026-12-19"]   # 70% vs 62% ask: +8 pts

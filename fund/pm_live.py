@@ -22,6 +22,7 @@ SOON = 30          # up to 30 of the 50 scanned markets come from events ending 
 # it produced the thin-print Wembanyama buy and the JEF win+tie hedge. Real bets resume on the history signal,
 # which the ghosts and the US shadow test, once 12h of history exists (the 5-minute loop builds it).
 WARMUP = False
+BIG_EDGE = 0.06                       # sportsbook-vs-market gap that always justifies a real bet
 TAKE_PROFIT, STOP_LOSS = 0.10, 0.15   # per-bet early exits (points of price)
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
@@ -33,7 +34,7 @@ DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 # Dec 19 (Connor: "be using all the ghosts to optimize the real"): every US ghost that buys YES is a candidate.
 # (pm_fade_spike buys NO, which the live bot doesn't do.)
 MOMENTUM_GHOSTS = ["pm_momentum", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict",
-                   "pm_near_resolution", "pm_us_game_momentum_3h"]
+                   "pm_near_resolution", "pm_us_game_momentum_3h", "pm_us_book_value"]
 BOOKS = Path(__file__).resolve().parent.parent / "state" / "us_ghosts" / "books.json"   # Dec 19: ghosts trade Polymarket US only
 
 
@@ -58,7 +59,7 @@ def mirror_best(books=None):
     P = PROFILES[name]
     return name, {"move": max(MOVE, P["move"]), "pmin": max(PMIN, P["pmin"]), "pmax": min(PMAX, P["pmax"]),
                   "max_bets": min(MAX_BETS, P["max_bets"]), "min_liq": max(MIN_LIQ, P.get("min_liq", 0)),
-                  "window": P.get("window"), "soon_only": bool(P.get("soon_only"))}
+                  "window": P.get("window"), "soon_only": bool(P.get("soon_only")), "book_edge": P.get("book_edge")}
 
 
 def _amt(a):
@@ -332,7 +333,17 @@ def run(client, now=None, live=False):
         # Dec 19 11:10 AM ET (Connor: "lock in for the real one today"): the 12-24h window almost never fires on US
         # markets, so the live bot uses the mirrored ghost's short window (e.g. 2-6h). All caps are unchanged.
         from .us_ghosts import short_signal, short_base
-        if R.get("window") and short_signal(prices.get(slug, []), now, mid, R["move"], *R["window"]):
+        from .game_match import fair_yes, load as load_games
+        games = games if "games" in locals() else load_games()
+        fair = fair_yes(slug, games)
+        # Dec 19 11:45 AM ET (Connor: "if its forecast is many points ahead, implement that bot's strategy"): a pre-game
+        # NBA/NFL/NHL side that sportsbooks price 6+ points above our ask is bought whatever ghost is mirrored
+        # (3+ points when the book-value ghost itself is the one mirrored). Same caps.
+        if fair is not None and fair - ask >= (R.get("book_edge") or BIG_EDGE):
+            why_sig = f"sportsbooks say {fair:.0%}, market asks {ask:.0%}"
+        elif R.get("book_edge"):
+            why_sig = None
+        elif R.get("window") and short_signal(prices.get(slug, []), now, mid, R["move"], *R["window"]):
             why_sig = f"up {mid - short_base(prices[slug], now, *R['window']):+.0%} vs ~{R['window'][0]}-{R['window'][1]}h ago"
         elif signal(prices.get(slug, []), now, mid, R["move"]):
             why_sig = "history"
