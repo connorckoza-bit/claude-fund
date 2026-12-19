@@ -27,7 +27,7 @@ const TEAMS={
  executive:{name:"Executive",c:"#338ced",role:"Decides what the real-money bot does, based on the fake bots and research. Hourly at :07."},
  research:{name:"Research",c:"#53c556",role:"Studies the fake bots' wins and losses over the last 24 hours. Hourly at :57."},
  create_destroy:{name:"Create & Destroy",c:"#f18a59",role:"Adds or retires one fake bot at a time, once a day at 9:27 PM."},
- brainstorm:{name:"Brainstorm",c:"#b07fe0",role:"Comes up with new strategy ideas. Twice a day, 7:41 AM and PM."},
+ brainstorm:{name:"Brainstorm",c:"#b07fe0",role:"Comes up with new strategy ideas. Hourly at :27."},
  hiring:{name:"Hiring",c:"#fbb315",role:"Finds gaps in the team (data, tools, roles) and fills them. Hourly at :47."}};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=t=>t?new Date(t).toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" ET":"";
