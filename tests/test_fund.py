@@ -494,7 +494,7 @@ def test_roster():
     from fund import polymarket as PM
     assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(PM.ACTIVE) == \
         {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum", "pm_objective",
-         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"}
+         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution"}
 
 
 def test_day_trader_time_limit_is_clock_based():
@@ -740,3 +740,9 @@ def test_pm_live_mirrors_best_momentum_bot_within_limits():
     assert name == "pm_momentum_strict" and R["move"] == 0.10 and R["min_liq"] == 50_000
     assert R["max_bets"] <= L.MAX_BETS and R["pmin"] >= L.PMIN and R["pmax"] <= L.PMAX
     assert L.mirror_best({})[0] == "pm_momentum"
+
+
+def test_near_resolution_profile():
+    from fund import polymarket as PM
+    P = PM.PROFILES["pm_near_resolution"]
+    assert "pm_near_resolution" in PM.ACTIVE and P["hmax"] <= 12 and P["pmin"] >= 0.75

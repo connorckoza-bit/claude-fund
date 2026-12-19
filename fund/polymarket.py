@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 API = "https://gamma-api.polymarket.com"
 START, ENTRY_COST, MIN_LIQ = 100.0, 0.01, 10_000
 
-ACTIVE = ["pm_momentum", "pm_objective", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict"]
+ACTIVE = ["pm_momentum", "pm_objective", "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution"]
 
 # Each Polymarket bot is a profile: which outcomes it backs, in which time window, and how big.
 PROFILES = {
@@ -23,6 +23,8 @@ PROFILES = {
     # Dec 18 (Connor): optimise momentum. Three variants race the original on fake money.
     "pm_momentum_max":    {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.20, "max_bets": 10, "pick": "momentum", "move": 0.05, "confirm_hour": True},
     "pm_momentum_fast":   {"pmin": 0.30, "pmax": 0.80, "hmin": 1, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "momentum", "move": 0.05, "confirm_hour": True},
+    # Dec 19 (Create & Destroy, from Brainstorm): late moves near settlement often carry real information.
+    "pm_near_resolution": {"pmin": 0.75, "pmax": 0.90, "hmin": 2, "hmax": 12, "stake": 0.12, "max_bets": 8, "pick": "momentum", "move": 0.03, "confirm_hour": True},
     "pm_momentum_strict": {"pmin": 0.35, "pmax": 0.75, "hmin": 6, "hmax": 24 * 14, "stake": 0.15, "max_bets": 6, "pick": "momentum", "move": 0.10, "confirm_hour": True, "min_liq": 50_000},
 }
 
