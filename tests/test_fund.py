@@ -1065,3 +1065,18 @@ def test_pm_live_copies_mirrored_ghost_pick(tmp_path, monkeypatch):
     assert name == "pm_us_game_momentum_3h"
     src = open(L.__file__).read()
     assert "copying {mirror}'s pick" in src and "COPY_SLIP" in src
+
+
+def test_pm_live_exits_held_bet_with_wide_spread(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    (tmp_path / "state.json").write_text(json.dumps({"bets": {
+        "live": {"title": "Live game", "qty": 5, "price": 0.60, "cost": 3.00}}, "halted": None, "baseline": 30.0, "log": []}))
+    c = _FakePMUS({"live": (0.80, 0.90), "new": (0.50, 0.60)}, balance=30.0)       # 10c spreads
+    c.portfolio.positions = lambda *a: {"positions": {"live": {"netPosition": "5", "cost": {"value": "3.00"}}}}
+    L.run(c, now=datetime(2026, 12, 19, 16, tzinfo=timezone.utc), live=True)
+    sells = [o for o in c.orders_made if o["intent"] == "ORDER_INTENT_SELL_LONG"]
+    assert [o["marketSlug"] for o in sells] == ["live"] and sells[0]["price"]["value"] == "0.79"
+    assert not any(o["intent"] == "ORDER_INTENT_BUY_LONG" for o in c.orders_made)   # wide spread still blocks buys

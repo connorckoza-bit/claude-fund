@@ -206,7 +206,7 @@ def run(client, now=None, live=False):
     held = [{"slug": k, "title": v.get("title", k)} for k, v in st.get("bets", {}).items()]
     hs = {h["slug"] for h in held}
     markets = held + [m for m in markets if m.get("slug") not in hs]
-    quotes = {}
+    quotes, exit_quotes = {}, {}
     for m in markets:
         slug = m.get("slug")
         time.sleep(1.0)                                   # stay under Polymarket's rate limit (Cloudflare 1015)
@@ -217,6 +217,12 @@ def run(client, now=None, live=False):
                 print("rate limited; stopping the scan for this run"); break
             print(f"bbo {slug} failed (skipped): {str(e)[:120]}"); continue
         bid, ask = _amt(bbo.get("bestBid")), _amt(bbo.get("bestAsk"))
+        if bid is not None and ask is not None and slug in hs and ask - bid > MAX_SPREAD:
+            # Hiring, Dec 19 12:48 PM: a held bet in a live game (USC Upstate at 0.87) dropped out of quotes because the
+            # spread was over 3c, so its take-profit could never fire. The spread limit is for BUYING; for exits we
+            # keep the real best bid (mid/ask chosen so 2*mid - ask == bid). New buys still need a tight spread.
+            exit_quotes[slug] = ((bid + ask) / 2, ask, m.get("title") or slug)
+            continue
         if bid is None or ask is None or ask - bid > MAX_SPREAD:
             continue
         mid = (bid + ask) / 2
@@ -251,7 +257,7 @@ def run(client, now=None, live=False):
     # Take profit when the bid is 15+ points above what we paid (or 95c+); cut the loss when it is 15+ points below.
     if live:
         for slug in list(st["bets"]):
-            q = quotes.get(slug)
+            q = quotes.get(slug) or exit_quotes.get(slug)
             b = st["bets"][slug]
             if not q or not b.get("qty"):
                 continue
