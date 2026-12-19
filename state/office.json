@@ -97,9 +97,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Calibrate the book-value idea",
-   "last_active": "2026-12-19T11:27:35+00:00",
+   "project": "Queue is full; waiting on data",
+   "last_active": "2026-12-19T12:27:36+00:00",
    "reports": [
+    {
+     "t": "2026-12-19T12:27:36+00:00",
+     "text": "No new ideas: no settlements or ghost bets since the last run, and 7 US ideas are queued."
+    },
     {
      "t": "2026-12-19T11:27:35+00:00",
      "text": "Matched 4 NBA games tonight: Polymarket US sits within 2 points of DraftKings no-vig odds, so a 6-point edge rule would rarely fire. Suggest logging all gaps and testing 3 points."
@@ -182,6 +186,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T12:27:36+00:00",
+   "from": "brainstorm",
+   "to": "create_destroy",
+   "text": "Order unchanged: pm_warmup_ghost, pm_us_book_value (3-point threshold, log all gaps), pm_us_pregame_only, pm_us_fast_recycle."
+  },
   {
    "t": "2026-12-19T11:57:45+00:00",
    "from": "research",
