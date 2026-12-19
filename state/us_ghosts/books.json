@@ -729,7 +729,7 @@
     "title": "Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
     "side": "YES",
     "entry": 0.81,
-    "price": 0.81,
+    "price": 0.9,
     "stake": 12.0,
     "shares": 14.8148
    },
@@ -930,16 +930,20 @@
    {
     "t": "2026-12-19T18:30:44+00:00",
     "value": 96.09
+   },
+   {
+    "t": "2026-12-19T18:43:48+00:00",
+    "value": 97.43
    }
   ],
   "trades": 6,
-  "value": 96.09,
+  "value": 97.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0397,
   "holding_text": [
    "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas",
-   "YES @ 81%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
+   "YES @ 90%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
    "YES @ 81%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
    "YES @ 80%: Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W)",
    "YES @ 84%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
@@ -947,7 +951,7 @@
  },
  "pm_fade_spike": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 80.61,
+  "cash": 70.56,
   "bets": {
    "aec-wcbb-scup-camp-2026-12-19": {
     "t": "2026-12-19T17:29:41+00:00",
@@ -966,6 +970,15 @@
     "price": 0.348,
     "stake": 9.99,
     "shares": 26.64
+   },
+   "aec-wcbb-verm-bostu-2026-12-19": {
+    "t": "2026-12-19T18:43:48+00:00",
+    "title": "Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
+    "side": "NO",
+    "entry": 0.11,
+    "price": 0.11,
+    "stake": 10.05,
+    "shares": 91.3636
    }
   },
   "log": [
@@ -1018,6 +1031,11 @@
     "t": "2026-12-19T18:30:44+00:00",
     "value": 99.9,
     "why": "SOLD (take profit): Niagara (W) vs. Mount St. Mary's (W): Niagara (W) vs Mount St. Mary's (W) (NO) $11.33 on $9.99"
+   },
+   {
+    "t": "2026-12-19T18:43:48+00:00",
+    "value": 100.52,
+    "why": "BET $10.05 on NO at 11%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W) (moved +9% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -1146,14 +1164,15 @@
     "value": 100.52
    }
   ],
-  "trades": 6,
+  "trades": 7,
   "value": 100.52,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1063,
   "holding_text": [
    "NO @ 16%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
-   "NO @ 35%: College Football Playoff Quarterfinal Qualifiers: Iowa"
+   "NO @ 35%: College Football Playoff Quarterfinal Qualifiers: Iowa",
+   "NO @ 11%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)"
   ]
  },
  "pm_us_game_momentum_3h": {
