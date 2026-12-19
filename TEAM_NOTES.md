@@ -32,6 +32,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 8:11 PM ET: no new real trades since the Panthers test bet (00:26 UTC). 2 open bets ($3.77), account $35.14. Mirroring pm_momentum. No fake bot has 20+ settled bets yet, so no promotions. No changes.
 - Dec 19: the live Polymarket US bot runs momentum (6-20 point move, tight spread, $3 per bet, up to 10 bets, 40% loss stop). First real bet: 4 YES on Wembanyama NBA MVP at 72¢.
 - Dec 19 2:11 AM ET: no new real trades or settlements since 1:11 AM (JEF pair already logged: net +$0.44). Open: Wembanyama, Panthers, Portland ($6.29 cost); account $30.92 marked. US ghosts and shadow still at 0 bets (history warming up), so nothing to promote. Warm-up buys stay paused. No rule changes.
+- Dec 19 3:11 AM ET: no new real trades or settlements. Account marked $29.40 (cash unchanged at $16.98), so the dip is open-bet marks, per Research likely Portland in-game. US ghosts still 0 bets. No changes.
 
 ## Gaps and hires (Hiring)
 - Dec 19 2:48 AM ET: **gap: no fair-value source for Polymarket US games** (the objective pricer only works on international crypto; the Odds API key was never added). **Fill:** fund/espn_odds.py pulls ESPN's free public scoreboards (NBA, NFL, NHL, college) every 30 min inside the Polymarket job and saves no-vig sportsbook win probabilities to state/espn_odds.json. Failures are ignored. Next: Brainstorm/Create & Destroy can design a US objective-pricer ghost on it once a few hours of data confirm the feed works from GitHub.
