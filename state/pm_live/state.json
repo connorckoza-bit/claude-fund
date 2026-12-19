@@ -32,6 +32,14 @@
    "price": 0.596,
    "cost": 2.98,
    "order": "adopted from account"
+  },
+  "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
+   "t": "2026-12-19T17:41:28+00:00",
+   "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
+   "qty": 4,
+   "price": 0.625,
+   "cost": 2.5,
+   "order": "EE0YV2K016T5"
   }
  },
  "halted": null,
@@ -91,18 +99,23 @@
    "t": "2026-12-19T17:29:41+00:00",
    "live": true,
    "why": "ADOPTED untracked position: 5 YES aec-wcbb-scup-camp-2026-12-19 (cost $2.98)"
+  },
+  {
+   "t": "2026-12-19T17:41:28+00:00",
+   "live": true,
+   "why": "BUY 4 YES @ 0.62 ($2.50): College Football Playoff Quarterfinal Qualifiers: Iowa (up +26% vs ~2-6h ago)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T17:34:31+00:00",
+  "t": "2026-12-19T17:41:28+00:00",
   "live": true,
   "mirroring": "pm_momentum_max",
   "markets_tracked": 127,
-  "quoted_now": 35,
-  "open_bets": 4,
-  "open_cost": 15.88,
+  "quoted_now": 37,
+  "open_bets": 5,
+  "open_cost": 18.38,
   "cap": 36.0,
-  "keys": "OK: account value $30.72, buying power $14.00",
+  "keys": "OK: account value $30.70, buying power $14.00",
   "switch": "on"
  },
  "equity_log": [
@@ -301,6 +314,10 @@
   [
    "2026-12-19T17:34:31+00:00",
    30.72
+  ],
+  [
+   "2026-12-19T17:41:28+00:00",
+   30.7
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -346,7 +363,7 @@
  ],
  "breakdown": {
   "cash": 14.0,
-  "positions_value": 16.72,
+  "positions_value": 16.7,
   "buying_power": 14.0,
   "balance_fields": {
    "currentBalance": 13.996,
@@ -388,7 +405,7 @@
    "aec-wcbb-scup-camp-2026-12-19": {
     "netPosition": "5",
     "cashValue": {
-     "value": "4.3000",
+     "value": "4.2000",
      "currency": "USD"
     },
     "cost": {
@@ -404,7 +421,7 @@
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.5200",
+     "value": "5.6000",
      "currency": "USD"
     },
     "cost": {
@@ -12370,6 +12387,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14915,6 +14945,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": false,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
       "protectedMarketAvailable": false
      },
