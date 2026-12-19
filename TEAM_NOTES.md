@@ -89,3 +89,6 @@ One roster change at a time: add OR retire one bot per daily run. New bots only 
 
 ## Focus (Connor, Dec 19)
 Polymarket is the main project. Stocks are a small side project: the stock bots run every 30 minutes in market hours, have their own dashboard tab, and get no team work unless something breaks. All teams spend their runs on Polymarket.
+
+## Audit
+- Dec 19 11:37 AM ET (Auditor) Real account $29.50 = cash $14.00 + positions $15.50. Realized -$5.46 (duplicate JEF tie buy, untracked SF women's game), unrealized -$0.38. Unexplained gap $0.00. Live bot ran 11:32 AM. 7 of 8 US ghosts bet within 6h; book_value has not (no 3-pt edge yet, expected).

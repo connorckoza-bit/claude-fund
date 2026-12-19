@@ -1,0 +1,17 @@
+{
+ "t": "2026-12-19T16:37:00+00:00",
+ "start": 35.34,
+ "cash": 14.0,
+ "positions_value_api": 15.5,
+ "open_cost": 15.88,
+ "positions_marked_prices_json": 15.39,
+ "realized_pnl": -5.46,
+ "unrealized_pnl_api": -0.38,
+ "account_value": 29.5,
+ "unexplained_gap": 0.0,
+ "notes": "Cash reconciles exactly: 35.34 - buys + JEF payout 6.00 = 14.00 (last reconciled 16.98 before the USC Upstate buy of 2.98). Marked value from prices.json within $0.12 of API.",
+ "idle_ghosts": [
+  "pm_us_book_value (no bet yet: tonight's NBA lines within 2 pts of book, below its 3-pt edge)"
+ ],
+ "workflow_last_run": "2026-12-19T16:32:24Z"
+}

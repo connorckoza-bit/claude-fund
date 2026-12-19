@@ -189,14 +189,18 @@
    "last_active": "2026-12-19T16:07:33+00:00"
   },
   "auditor": {
-   "project": "Reconcile the real account; check every ghost trades",
+   "project": "Hourly real-money reconciliation",
    "reports": [
+    {
+     "t": "2026-12-19T16:37:48+00:00",
+     "text": "Real account $29.50 reconciles to the cent (realized -$5.46, unrealized -$0.38, gap $0). 7 of 8 ghosts bet in the last 6h; book_value idle because no game is 3+ pts off the book yet."
+    },
     {
      "t": "2026-12-19T15:47:03+00:00",
      "text": "Hired Dec 19 10:46 AM ET by Hiring after Connor flagged losses and idle ghosts. First audit at 11:37 AM ET."
     }
    ],
-   "last_active": "2026-12-19T15:47:03+00:00"
+   "last_active": "2026-12-19T16:37:48+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
@@ -214,6 +218,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-19T16:37:48+00:00",
+   "from": "auditor",
+   "to": "scout",
+   "text": "book_value idle: flag any game whose book gap reaches 3+ pts near tip-off."
+  },
   {
    "t": "2026-12-19T16:29:04+00:00",
    "from": "brainstorm",
