@@ -72,9 +72,8 @@ def mirror_best(books=None, now=None):
     ok = [(v, n) for v, n in live if books[n].get("trades", 0) >= 1 or settled(books[n]) >= 3 or placed(books[n]) >= 5]
     if not books:   # no ghost data at all (first boot): fall back to the original momentum rules
         live = [(100, "pm_momentum")]
-    if not live:   # no ghost is profitable: no copied momentum buys (sportsbook-edge rule still runs)
-        return "none (no profitable ghost)", {"move": 1.0, "pmin": PMIN, "pmax": PMAX, "max_bets": MAX_BETS,
-                                              "min_liq": MIN_LIQ, "window": None, "soon_only": False, "book_edge": None}
+    if not live:   # no ghost is above its start yet: keep trading on the real bot's own rules
+        return "own rules (no ghost ahead yet)", dict(INDEPENDENT)
     name = max(ok)[1] if ok else live[0][1]
     P = PROFILES[name]
     # Dec 19 2:25 PM ET (Connor: "perform in the real like these ghosts"): use the ghost's own move threshold

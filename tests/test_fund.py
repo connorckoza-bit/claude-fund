@@ -1034,7 +1034,7 @@ def test_mirror_never_copies_losing_ghost():
     assert L.mirror_best(books)[0] == "pm_momentum_max"
     books["pm_momentum_max"]["value"] = 99.9
     name, R = L.mirror_best(books)
-    assert name.startswith("none") and R["move"] == 1.0
+    assert name.startswith("own rules") and R["move"] == L.INDEPENDENT["move"]
 
 
 def test_espn_keeps_previous_line(tmp_path):
@@ -1175,7 +1175,7 @@ def test_us_ghosts_reset_to_real_and_real_limits():
     b["pm_momentum_max"]["value"] = b["pm_momentum_max"]["start_value"] - 0.5
     for n in b:
         b[n]["value"] = b[n]["start_value"] - 0.1
-    assert L.mirror_best(b)[0].startswith("none")
+    assert L.mirror_best(b)[0].startswith("own rules")
 
 
 def test_mirror_independent_until_4pm_then_follows_leader():
