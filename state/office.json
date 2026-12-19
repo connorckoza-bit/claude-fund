@@ -187,6 +187,16 @@
     }
    ],
    "last_active": "2026-12-19T14:49:39+00:00"
+  },
+  "auditor": {
+   "project": "Reconcile the real account; check every ghost trades",
+   "reports": [
+    {
+     "t": "2026-12-19T15:47:03+00:00",
+     "text": "Hired Dec 19 10:46 AM ET by Hiring after Connor flagged losses and idle ghosts. First audit at 11:37 AM ET."
+    }
+   ],
+   "last_active": "2026-12-19T15:47:03+00:00"
   }
  },
  "messages": [

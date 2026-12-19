@@ -1,12 +1,12 @@
 """Post to the Claude Fund office (state/office.json), which docs/office.html shows.
   python3 tools/office.py TEAM --project "what we're working on" [--report "latest finding"] [--to OTHER_TEAM --msg "note"]
-Teams: executive, research, create_destroy, brainstorm, hiring."""
+Teams: executive, research, create_destroy, brainstorm, hiring, auditor."""
 import argparse, json
 from datetime import datetime, timezone
 from pathlib import Path
 
 P = Path(__file__).resolve().parent.parent / "state" / "office.json"
-TEAMS = ["executive", "research", "create_destroy", "brainstorm", "hiring"]
+TEAMS = ["executive", "research", "create_destroy", "brainstorm", "hiring", "auditor"]
 
 
 def post(team, project=None, report=None, to=None, msg=None, now=None):
