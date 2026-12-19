@@ -17,14 +17,6 @@
    "order": "EDJ5TPSG16TP",
    "test": true
   },
-  "aec-nba-por-cha-2026-12-19": {
-   "t": "2026-12-19T05:28:35+00:00",
-   "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "qty": 8,
-   "price": 0.63,
-   "cost": 5.16,
-   "order": "EDPEW9T016TE"
-  },
   "tec-cfb-champ-2027-01-25-w-uga": {
    "t": "2026-12-19T19:29:16+00:00",
    "title": "Georgia",
@@ -93,6 +85,14 @@
    "rule": "underdog",
    "sport": "ncaa-basketball",
    "book_fair": null
+  },
+  "aec-nba-por-cha-2026-12-19": {
+   "t": "2026-12-19T23:56:26+00:00",
+   "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "qty": 8,
+   "price": 0.645,
+   "cost": 5.16,
+   "order": "adopted from account"
   }
  },
  "halted": null,
@@ -236,18 +236,33 @@
    "t": "2026-12-19T23:27:58+00:00",
    "live": true,
    "why": "CRASH BID cancelled @ 0.46: HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
+  },
+  {
+   "t": "2026-12-19T23:56:26+00:00",
+   "live": true,
+   "why": "SOLD (stop loss) 8 YES @ 0.49 ($3.92): POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets P&L -1.24"
+  },
+  {
+   "t": "2026-12-19T23:56:26+00:00",
+   "live": true,
+   "why": "SELL DID NOT FILL, still holding aec-nba-por-cha-2026-12-19"
+  },
+  {
+   "t": "2026-12-19T23:56:26+00:00",
+   "live": true,
+   "why": "ADOPTED untracked position: 8 YES aec-nba-por-cha-2026-12-19 (cost $5.16)"
   }
  ],
  "summary": {
-  "t": "2026-12-19T23:49:47+00:00",
+  "t": "2026-12-19T23:56:26+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 193,
-  "quoted_now": 39,
+  "markets_tracked": 198,
+  "quoted_now": 46,
   "open_bets": 10,
   "open_cost": 28.62,
   "cap": 36.0,
-  "keys": "OK: account value $28.34, buying power $1.34",
+  "keys": "OK: account value $27.92, buying power $1.34",
   "switch": "on"
  },
  "equity_log": [
@@ -550,6 +565,10 @@
   [
    "2026-12-19T23:49:47+00:00",
    28.34
+  ],
+  [
+   "2026-12-19T23:56:26+00:00",
+   27.92
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -622,7 +641,7 @@
  ],
  "breakdown": {
   "cash": 1.34,
-  "positions_value": 27.0,
+  "positions_value": 26.58,
   "buying_power": 1.34,
   "balance_fields": {
    "currentBalance": 1.34,
@@ -712,7 +731,7 @@
    "aec-nba-por-cha-2026-12-19": {
     "netPosition": "8",
     "cashValue": {
-     "value": "4.1600",
+     "value": "3.5200",
      "currency": "USD"
     },
     "cost": {
@@ -744,7 +763,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.4200",
+     "value": "0.6400",
      "currency": "USD"
     },
     "cost": {
@@ -5207,7 +5226,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T22:09:48Z",
+      "updatedAt": "2026-12-19T23:54:11Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -5782,7 +5801,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T22:09:48Z",
+      "updatedAt": "2026-12-19T23:54:11Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
