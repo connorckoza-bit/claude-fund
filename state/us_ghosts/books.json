@@ -242,7 +242,7 @@
  "pm_momentum_fast": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 8.24,
+  "cash": 5.3162,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -302,6 +302,15 @@
     "price": 0.56,
     "stake": 2.8,
     "shares": 5
+   },
+   "aec-nba-lal-den-2026-12-19": {
+    "t": "2026-12-19T22:55:17+00:00",
+    "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+    "side": "YES",
+    "entry": 0.31,
+    "price": 0.31,
+    "stake": 2.79,
+    "shares": 9
    }
   },
   "log": [
@@ -314,6 +323,11 @@
     "t": "2026-12-19T19:53:12+00:00",
     "value": 28.79,
     "why": "BET $2.80 on YES at 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W) (moved +14% vs ~1-3h ago)"
+   },
+   {
+    "t": "2026-12-19T22:55:17+00:00",
+    "value": 28.82,
+    "why": "BET $2.79 on YES at 31%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (moved +3% vs ~1-3h ago)"
    }
   ],
   "history": [
@@ -356,20 +370,25 @@
    {
     "t": "2026-12-19T22:52:16+00:00",
     "value": 28.82
+   },
+   {
+    "t": "2026-12-19T22:55:17+00:00",
+    "value": 28.69
    }
   ],
-  "trades": 1,
-  "value": 28.82,
+  "trades": 2,
+  "value": 28.69,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0076,
+  "worst_drop": -0.009,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 59%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 47%: Georgia",
    "YES @ 40%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-   "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)"
+   "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
+   "YES @ 31%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  },
  "pm_momentum_strict": {
