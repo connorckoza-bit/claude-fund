@@ -17,7 +17,20 @@ PROFILES = {
     "pm_momentum_strict": {"move": 0.10, "pmin": 0.35, "pmax": 0.75, "stake": 0.15, "max_bets": 6},
     "pm_near_resolution": {"move": 0.03, "pmin": 0.75, "pmax": 0.90, "stake": 0.12, "max_bets": 8, "soon_only": True},
     "pm_fade_spike":      {"move": 0.15, "pmin": 0.30, "pmax": 0.85, "stake": 0.10, "max_bets": 8, "fade": True},
+    # Hired Dec 19 9:48 AM ET (Research: 12-24h windows never fire on US games). 4+ point rise vs 2-6h ago, still rising.
+    "pm_us_game_momentum_3h": {"move": 0.04, "pmin": 0.30, "pmax": 0.80, "stake": 0.10, "max_bets": 10, "soon_only": True,
+                               "window": (2, 6)},
 }
+
+
+def short_signal(hist, now, mid, move, lo, hi):
+    """YES rose `move`+ vs the earliest reading lo-hi hours ago, and is at or above the latest earlier reading."""
+    past = [(datetime.fromisoformat(t), p) for t, p in hist if timedelta(hours=lo) <= now - datetime.fromisoformat(t) <= timedelta(hours=hi)]
+    if not past:
+        return False
+    base = min(past)[1]
+    prev = [p for t, p in hist if datetime.fromisoformat(t) < now]
+    return mid - base >= move and (not prev or mid >= prev[-1])
 
 
 def _load():
@@ -67,7 +80,8 @@ def step(quotes, prices, now, soon=(), books=None, save=True):
                     continue
                 side, price = "NO", round(1 - mid + (ask - mid), 4)
             else:
-                if not (P["pmin"] <= ask <= P["pmax"]) or not signal(hist, now, mid, P["move"]):
+                ok = short_signal(hist, now, mid, P["move"], *P["window"]) if P.get("window") else signal(hist, now, mid, P["move"])
+                if not (P["pmin"] <= ask <= P["pmax"]) or not ok:
                     continue
                 side, price = "YES", ask
             if not (0.02 < price < 0.98):

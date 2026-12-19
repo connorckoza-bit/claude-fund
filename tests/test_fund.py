@@ -494,7 +494,7 @@ def test_roster():
     from fund import polymarket as PM
     assert set(strategy.TOURNAMENT) | set(strategy.GHOSTS) | set(__import__("fund.us_ghosts", fromlist=["x"]).PROFILES) == \
         {"aggressive_5", "regime_switcher", "day_trader", "pm_momentum",
-         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike"}
+         "pm_momentum_max", "pm_momentum_fast", "pm_momentum_strict", "pm_near_resolution", "pm_fade_spike", "pm_us_game_momentum_3h"}
 
 
 def test_day_trader_time_limit_is_clock_based():
@@ -918,3 +918,18 @@ def test_pm_live_soon_list_puts_pro_games_first(tmp_path, monkeypatch):
     c.markets.bbo = lambda slug: seen.append(slug) or real(slug)
     L.run(c, now=datetime(2026, 12, 19, 12, tzinfo=timezone.utc), live=False)
     assert "aec-nba-por-cha-2026-12-19" in seen
+
+
+def test_us_ghost_short_window_momentum():
+    from datetime import datetime, timedelta, timezone
+    from fund import us_ghosts as U
+    now = datetime(2026, 12, 19, 15, tzinfo=timezone.utc)
+    iso = lambda h: (now - timedelta(hours=h)).isoformat()
+    prices = {"aec-nba-a-b-2026-12-19": [[iso(4), 0.45], [iso(1), 0.48]], "aec-nba-c-d-2026-12-19": [[iso(4), 0.45], [iso(1), 0.47]],
+              "tec-future": [[iso(4), 0.45], [iso(1), 0.48]]}
+    quotes = {"aec-nba-a-b-2026-12-19": (0.50, 0.51, "A vs B: A"), "aec-nba-c-d-2026-12-19": (0.47, 0.48, "C vs D: C"),
+              "tec-future": (0.50, 0.51, "Future: X")}
+    b = U.step(quotes, prices, now, soon={"aec-nba-a-b-2026-12-19", "aec-nba-c-d-2026-12-19"}, books={}, save=False)
+    g = b["pm_us_game_momentum_3h"]["bets"]
+    assert list(g) == ["aec-nba-a-b-2026-12-19"]          # +5 points over ~4h; C only +2; future isn't a tonight market
+    assert b["pm_momentum"]["bets"] == {}                   # 12-24h bots need a 12h base
