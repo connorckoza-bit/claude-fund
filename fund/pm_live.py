@@ -17,7 +17,9 @@ from pathlib import Path
 # So the live bar is stricter than the ghost: an 8+ point move, $20k+ liquidity, a tight 3-cent spread.
 # Dec 18 later (Connor): "use the full money". Cap = the full ~$35 balance; per-bet size and the bar stay strict.
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.08, 0.30, 0.80, 20_000, 40, 0.03
+# Dec 19 (Connor: "whatever you think is optimal"): watch 100 markets instead of 40 (the top 40 were mostly slow
+# season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.06, 0.30, 0.80, 10_000, 100, 0.03
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 

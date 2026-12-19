@@ -74,8 +74,8 @@ if page == "Real money: Polymarket":
     status = f"STOPPED: {halted['why']}" if halted else mode
     st.markdown(f"<div style='margin:6px 0 14px'><span style='border:1px solid {color};color:{color};border-radius:999px;padding:4px 12px;font-weight:600;font-size:0.85rem'>{status}</span></div>",
                 unsafe_allow_html=True)
-    st.markdown(f"<div class='sub'>Real money on Polymarket US. Momentum strategy with a strict bar: YES up 8+ points in a day and still rising, "
-                f"$20k+ liquidity, spread of 3 cents or less. Limits: up to the full balance in open bets, $3 per bet, 10 bets at once, "
+    st.markdown(f"<div class='sub'>Real money on Polymarket US. Momentum strategy with a strict bar: YES up 6+ points in 12-24 hours and still rising, "
+                f"$10k+ liquidity, spread of 3 cents or less. Limits: up to the full balance in open bets, $3 per bet, 10 bets at once, "
                 f"and it stops for good if the account falls 40% below its starting value. It needs about 24 hours of price history before its first bet.</div>",
                 unsafe_allow_html=True)
     st.write("")

@@ -19,7 +19,7 @@ PROFILES = {
     # quarter-Kelly, max 15% per bet, and a bigger edge required.
     "pm_objective":    {"min_edge": 0.08, "hmin": 1, "hmax": 24 * 10, "stake": 0.0, "max_bets": 5, "pick": "objective",
                         "kelly": 0.25, "cap": 0.15, "pmin": 0.10, "pmax": 0.92, "max_edge": 0.25, "one_per_underlying": True},
-    "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 8, "pick": "momentum", "move": 0.05, "confirm_hour": True},
+    "pm_momentum":     {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.10, "max_bets": 12, "pick": "momentum", "move": 0.05, "confirm_hour": True},
     # Dec 18 (Connor): optimise momentum. Three variants race the original on fake money.
     "pm_momentum_max":    {"pmin": 0.30, "pmax": 0.80, "hmin": 24, "hmax": 24 * 14, "stake": 0.20, "max_bets": 10, "pick": "momentum", "move": 0.05, "confirm_hour": True},
     "pm_momentum_fast":   {"pmin": 0.30, "pmax": 0.80, "hmin": 1, "hmax": 48, "stake": 0.12, "max_bets": 8, "pick": "momentum", "move": 0.05, "confirm_hour": True},
