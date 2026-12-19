@@ -8,7 +8,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.595,
+    "price": 0.6,
     "stake": 10.0,
     "shares": 17.2414
    }
@@ -116,10 +116,14 @@
    {
     "t": "2026-12-19T16:24:41+00:00",
     "value": 100.26
+   },
+   {
+    "t": "2026-12-19T16:39:22+00:00",
+    "value": 100.34
    }
   ],
   "trades": 1,
-  "value": 100.26,
+  "value": 100.34,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
@@ -136,7 +140,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.595,
+    "price": 0.6,
     "stake": 20.0,
     "shares": 34.4828
    }
@@ -244,10 +248,14 @@
    {
     "t": "2026-12-19T16:24:41+00:00",
     "value": 100.52
+   },
+   {
+    "t": "2026-12-19T16:39:22+00:00",
+    "value": 100.69
    }
   ],
   "trades": 1,
-  "value": 100.52,
+  "value": 100.69,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
@@ -273,7 +281,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.6,
-    "price": 0.595,
+    "price": 0.6,
     "stake": 12.0,
     "shares": 20.0
    }
@@ -386,10 +394,14 @@
    {
     "t": "2026-12-19T16:32:24+00:00",
     "value": 99.81
+   },
+   {
+    "t": "2026-12-19T16:39:22+00:00",
+    "value": 99.91
    }
   ],
   "trades": 2,
-  "value": 99.81,
+  "value": 99.91,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0019,
@@ -407,7 +419,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.58,
-    "price": 0.595,
+    "price": 0.6,
     "stake": 15.0,
     "shares": 25.8621
    }
@@ -515,10 +527,14 @@
    {
     "t": "2026-12-19T16:24:41+00:00",
     "value": 100.39
+   },
+   {
+    "t": "2026-12-19T16:39:22+00:00",
+    "value": 100.52
    }
   ],
   "trades": 1,
-  "value": 100.39,
+  "value": 100.52,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": 0.0,
@@ -544,7 +560,7 @@
     "title": "Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
     "side": "YES",
     "entry": 0.81,
-    "price": 0.805,
+    "price": 0.815,
     "stake": 12.0,
     "shares": 14.8148
    },
@@ -699,16 +715,20 @@
    {
     "t": "2026-12-19T16:24:41+00:00",
     "value": 99.77
+   },
+   {
+    "t": "2026-12-19T16:39:22+00:00",
+    "value": 99.91
    }
   ],
   "trades": 5,
-  "value": 99.77,
+  "value": 99.91,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0023,
   "holding_text": [
    "YES @ 90%: College Football Playoff Quarterfinal Qualifiers: Texas",
-   "YES @ 80%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
+   "YES @ 82%: Vermont (W) vs. Boston University (W): Vermont (W) vs Boston University (W)",
    "YES @ 80%: West Georgia (W) vs. West Florida (W): West Georgia (W) vs West Florida (W)",
    "YES @ 74%: Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W)",
    "YES @ 81%: Hampton (W) vs. Morgan State (W): Hampton (W) vs Morgan State (W)"
@@ -723,7 +743,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "NO",
     "entry": 0.42,
-    "price": 0.405,
+    "price": 0.4,
     "stake": 10.0,
     "shares": 23.8095
    }
@@ -827,13 +847,17 @@
    {
     "t": "2026-12-19T16:24:41+00:00",
     "value": 99.64
+   },
+   {
+    "t": "2026-12-19T16:39:22+00:00",
+    "value": 99.52
    }
   ],
   "trades": 1,
-  "value": 99.64,
+  "value": 99.52,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0036,
+  "worst_drop": -0.0048,
   "holding_text": [
    "NO @ 40%: USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)"
   ]
@@ -847,7 +871,7 @@
     "title": "USC Upstate (W) vs. Campbell (W): USC Upstate (W) vs Campbell (W)",
     "side": "YES",
     "entry": 0.54,
-    "price": 0.595,
+    "price": 0.6,
     "stake": 10.0,
     "shares": 18.5185
    }
@@ -887,10 +911,14 @@
    {
     "t": "2026-12-19T16:24:41+00:00",
     "value": 101.02
+   },
+   {
+    "t": "2026-12-19T16:39:22+00:00",
+    "value": 101.11
    }
   ],
   "trades": 1,
-  "value": 101.02,
+  "value": 101.11,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0009,
