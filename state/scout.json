@@ -1,67 +1,25 @@
 {
- "t": "2026-12-19T20:21:54+00:00",
- "candidates": [
-  {
-   "slug": "aec-nba-orl-atl-2026-12-19",
-   "price": 0.395,
-   "move_2_6h": 0.01,
-   "fair": 0.3845,
-   "gap": -0.011,
-   "held": true
-  },
-  {
-   "slug": "aec-nba-chi-dal-2026-12-19",
-   "price": 0.315,
-   "move_2_6h": -0.02,
-   "fair": 0.3242,
-   "gap": 0.009,
-   "held": false
-  },
-  {
-   "slug": "aqc-cfb-cfp-2026-12-19-qfq-mia",
-   "price": 0.7435,
-   "move_2_6h": 0.0,
-   "fair": null,
-   "gap": null,
-   "held": false
-  },
-  {
-   "slug": "aec-wcbb-coast-loulaf-2026-12-19",
-   "price": 0.595,
-   "move_2_6h": -0.15,
-   "fair": null,
-   "gap": null,
-   "held": false
-  },
-  {
-   "slug": "aec-wcbb-oak-wmich-2026-12-19",
-   "price": 0.44,
-   "move_2_6h": -0.035,
-   "fair": null,
-   "gap": null,
-   "held": false
-  }
- ],
- "held": {
-  "tec-nba-mvp-2027-05-17-w-vicwem": {
-   "paid": 0.743,
-   "now": 0.705
-  },
-  "tec-nfl-nfcsouth-2027-01-10-w-car": {
-   "paid": 0.9,
-   "now": 0.885
-  },
-  "aec-nba-por-cha-2026-12-19": {
-   "paid": 0.645,
-   "now": 0.595
-  },
-  "tec-cfb-champ-2027-01-25-w-uga": {
-   "paid": 0.507,
-   "now": 0.485
-  },
-  "aec-nba-orl-atl-2026-12-19": {
-   "paid": 0.417,
-   "now": 0.395
-  }
- }
+ "t": "2026-12-19T23:22:10+00:00",
+ "underdog_candidates": [
+  [
+   "aec-nba-uta-cle-2026-12-20",
+   0.285,
+   "nba"
+  ],
+  [
+   "aec-nba-lal-den-2026-12-19",
+   0.305,
+   "nba"
+  ],
+  [
+   "aec-nba-det-bos-2026-12-20",
+   0.315,
+   "nba"
+  ],
+  [
+   "aec-nba-chi-dal-2026-12-19",
+   0.325,
+   "nba"
+  ]
+ ]
 }
