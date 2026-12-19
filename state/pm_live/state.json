@@ -17,22 +17,6 @@
    "order": "EDJ5TPSG16TP",
    "test": true
   },
-  "atc-j1-jef-cer-2026-12-18-jef": {
-   "t": "2026-12-19T03:27:55+00:00",
-   "title": "JEF United Chiba vs. Cerezo Osaka: JEF United Chiba (Reg. Time)",
-   "qty": 6,
-   "price": 0.46,
-   "cost": 2.76,
-   "order": "EDMR3SD016TG"
-  },
-  "atc-j1-jef-cer-2026-12-18-draw": {
-   "t": "2026-12-19T04:57:50+00:00",
-   "title": "JEF United Chiba vs. Cerezo Osaka: Tie (Reg. Time)",
-   "qty": 7,
-   "price": 0.4,
-   "cost": 2.8,
-   "order": "EDP1BAX016TG"
-  },
   "aec-nba-por-cha-2026-12-19": {
    "t": "2026-12-19T05:28:35+00:00",
    "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
@@ -69,18 +53,28 @@
    "t": "2026-12-19T05:28:35+00:00",
    "live": true,
    "why": "BUY 4 YES @ 0.63 ($2.52): POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets (up +6% from its session low (0.56), at its high)"
+  },
+  {
+   "t": "2026-12-19T06:07:09+00:00",
+   "live": true,
+   "why": "CLOSED/SETTLED: JEF United Chiba vs. Cerezo Osaka: JEF United Chiba (Reg. Time) P&L +3.24"
+  },
+  {
+   "t": "2026-12-19T06:07:09+00:00",
+   "live": true,
+   "why": "CLOSED/SETTLED: JEF United Chiba vs. Cerezo Osaka: Tie (Reg. Time) P&L -2.80"
   }
  ],
  "summary": {
-  "t": "2026-12-19T05:59:43+00:00",
+  "t": "2026-12-19T06:07:09+00:00",
   "live": true,
   "mirroring": "pm_momentum",
   "markets_tracked": 121,
   "quoted_now": 38,
-  "open_bets": 5,
-  "open_cost": 11.85,
+  "open_bets": 3,
+  "open_cost": 6.29,
   "cap": 36.0,
-  "keys": "OK: account value $31.76, buying power $10.98",
+  "keys": "OK: account value $31.56, buying power $16.98",
   "switch": "on"
  },
  "equity_log": [
@@ -143,6 +137,10 @@
   [
    "2026-12-19T05:59:43+00:00",
    31.72
+  ],
+  [
+   "2026-12-19T06:07:09+00:00",
+   31.84
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -153,5 +151,31 @@
   "pmax": 0.8,
   "max_bets": 10,
   "min_liq": 10000
- }
+ },
+ "closed": [
+  {
+   "t": "2026-12-19T03:27:55+00:00",
+   "title": "JEF United Chiba vs. Cerezo Osaka: JEF United Chiba (Reg. Time)",
+   "qty": 6,
+   "price": 0.46,
+   "cost": 2.76,
+   "order": "EDMR3SD016TG",
+   "slug": "atc-j1-jef-cer-2026-12-18-jef",
+   "closed_t": "2026-12-19T06:07:09+00:00",
+   "payout": 6.0,
+   "pnl": 3.24
+  },
+  {
+   "t": "2026-12-19T04:57:50+00:00",
+   "title": "JEF United Chiba vs. Cerezo Osaka: Tie (Reg. Time)",
+   "qty": 7,
+   "price": 0.4,
+   "cost": 2.8,
+   "order": "EDP1BAX016TG",
+   "slug": "atc-j1-jef-cer-2026-12-18-draw",
+   "closed_t": "2026-12-19T06:07:09+00:00",
+   "payout": 0.0,
+   "pnl": -2.8
+  }
+ ]
 }
