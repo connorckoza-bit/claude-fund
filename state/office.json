@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T16:57:55+00:00"
   },
   "executive": {
-   "project": "Real fund copies the leader",
+   "project": "Hold steady until tonight's settlements",
    "reports": [
+    {
+     "t": "2026-12-19T17:11:27+00:00",
+     "text": "No new real trades. $29.40, 4 open bets. No rule changes: no ghost has a settled bet yet."
+    },
     {
      "t": "2026-12-19T16:18:39+00:00",
      "text": "Real bot: copies whichever US ghost leads (now including book value) and always takes a 6+ point sportsbook edge pre-game. Caps unchanged."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T13:11:24+00:00",
      "text": "8:11 AM: no trades or settlements. No changes."
-    },
-    {
-     "t": "2026-12-19T12:11:16+00:00",
-     "text": "7:11 AM: no trades or settlements. No changes."
     }
    ],
-   "last_active": "2026-12-19T16:18:39+00:00"
+   "last_active": "2026-12-19T17:11:27+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
