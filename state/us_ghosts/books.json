@@ -345,17 +345,8 @@
  },
  "pm_momentum_fast": {
   "started": "2026-12-19T04:05:15+00:00",
-  "cash": 80.55000000000001,
+  "cash": 83.00000000000001,
   "bets": {
-   "aec-wcbb-pur-day-2026-12-19": {
-    "t": "2026-12-19T16:11:48+00:00",
-    "title": "Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
-    "side": "YES",
-    "entry": 0.66,
-    "price": 0.655,
-    "stake": 12.0,
-    "shares": 18.1818
-   },
    "aqc-cfb-cfp-2026-12-19-qfq-iowa": {
     "t": "2026-12-19T18:16:41+00:00",
     "title": "College Football Playoff Quarterfinal Qualifiers: Iowa",
@@ -406,6 +397,11 @@
     "t": "2026-12-19T18:30:44+00:00",
     "value": 109.43,
     "why": "SOLD (stop loss): Coastal Carolina (W) vs. Louisiana (W): Coastal Carolina (W) vs Louisiana (W) (YES) $9.29 on $13.13"
+   },
+   {
+    "t": "2026-12-19T18:36:52+00:00",
+    "value": 106.13,
+    "why": "SOLD (stop loss): Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W) (YES) $2.45 on $12.00"
    }
   ],
   "history": [
@@ -528,15 +524,18 @@
    {
     "t": "2026-12-19T18:30:44+00:00",
     "value": 106.13
+   },
+   {
+    "t": "2026-12-19T18:36:52+00:00",
+    "value": 96.68
    }
   ],
   "trades": 5,
-  "value": 106.13,
+  "value": 96.68,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0302,
+  "worst_drop": -0.1165,
   "holding_text": [
-   "YES @ 66%: Purdue (W) vs. Dayton (W): Purdue (W) vs Dayton (W)",
    "YES @ 65%: College Football Playoff Quarterfinal Qualifiers: Iowa"
   ]
  },
@@ -1281,6 +1280,10 @@
    },
    {
     "t": "2026-12-19T18:01:56+00:00",
+    "value": 100.0
+   },
+   {
+    "t": "2026-12-19T18:36:52+00:00",
     "value": 100.0
    }
   ],
