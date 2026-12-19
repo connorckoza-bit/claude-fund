@@ -151,15 +151,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T22:05:30+00:00",
+  "t": "2026-12-19T22:12:28+00:00",
   "live": true,
   "mirroring": "own rules (no ghost ahead yet)",
-  "markets_tracked": 161,
-  "quoted_now": 36,
+  "markets_tracked": 162,
+  "quoted_now": 37,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
-  "keys": "OK: account value $29.26, buying power $11.10",
+  "keys": "OK: account value $29.20, buying power $11.10",
   "switch": "on"
  },
  "equity_log": [
@@ -410,6 +410,10 @@
   [
    "2026-12-19T21:19:15+00:00",
    29.26
+  ],
+  [
+   "2026-12-19T22:12:28+00:00",
+   29.2
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -483,7 +487,7 @@
  ],
  "breakdown": {
   "cash": 11.1,
-  "positions_value": 18.16,
+  "positions_value": 18.1,
   "buying_power": 11.1,
   "balance_fields": {
    "currentBalance": 11.1,
@@ -541,7 +545,7 @@
    "tec-cfb-champ-2027-01-25-w-uga": {
     "netPosition": "6",
     "cashValue": {
-     "value": "2.9400",
+     "value": "2.8800",
      "currency": "USD"
     },
     "cost": {
@@ -2190,7 +2194,7 @@
       "id": "2886867",
       "question": "College Football Playoff Quarterfinal Qualifiers",
       "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
-      "endDate": "2027-01-03T04:00:00Z",
+      "endDate": "2026-12-19T21:18:37Z",
       "category": "sports",
       "startDate": "2026-11-24T15:41:56Z",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
@@ -2198,9 +2202,9 @@
       "description": "This market will settle to Yes if Iowa advances to the quarterfinals of the 2026-27 College Football Playoff, including by receiving a first-round bye. Outcome sourced from the relevant governing body.",
       "active": true,
       "marketType": "futures",
-      "closed": false,
+      "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T21:09:34Z",
+      "updatedAt": "2026-12-19T22:09:48Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -2316,8 +2320,8 @@
       ],
       "outcomes": "[\"Yes\",\"No\"]",
       "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "ep3Status": "EXPIRED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -2327,7 +2331,7 @@
       "color": "#FFCD00",
       "feeCoefficient": 0.11,
       "titleShort": "Iowa",
-      "ep3SyncedAt": "2026-12-12T06:31:27Z",
+      "ep3SyncedAt": "2026-12-19T21:18:37Z",
       "minimumTradeQty": 0.01,
       "comboEnabled": false,
       "politics": null,
@@ -2765,7 +2769,7 @@
       "id": "2886867",
       "question": "College Football Playoff Quarterfinal Qualifiers",
       "slug": "aqc-cfb-cfp-2026-12-19-qfq-iowa",
-      "endDate": "2027-01-03T04:00:00Z",
+      "endDate": "2026-12-19T21:18:37Z",
       "category": "sports",
       "startDate": "2026-11-24T15:41:56Z",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Iowa-Hawkeyes_L@320x320.png",
@@ -2773,9 +2777,9 @@
       "description": "This market will settle to Yes if Iowa advances to the quarterfinals of the 2026-27 College Football Playoff, including by receiving a first-round bye. Outcome sourced from the relevant governing body.",
       "active": true,
       "marketType": "futures",
-      "closed": false,
+      "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T21:09:34Z",
+      "updatedAt": "2026-12-19T22:09:48Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -2891,8 +2895,8 @@
       ],
       "outcomes": "[\"Yes\",\"No\"]",
       "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "ep3Status": "EXPIRED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -2902,7 +2906,7 @@
       "color": "#FFCD00",
       "feeCoefficient": 0.11,
       "titleShort": "Iowa",
-      "ep3SyncedAt": "2026-12-12T06:31:27Z",
+      "ep3SyncedAt": "2026-12-19T21:18:37Z",
       "minimumTradeQty": 0.01,
       "comboEnabled": false,
       "politics": null,
@@ -4102,7 +4106,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-19T08:09:02Z",
+      "updatedAt": "2026-12-19T22:09:45Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -4363,7 +4367,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T20:26:45Z",
+      "updatedAt": "2026-12-19T22:11:58Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -4468,6 +4472,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -6185,7 +6202,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-19T08:09:02Z",
+      "updatedAt": "2026-12-19T22:09:45Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -7941,7 +7958,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T20:26:45Z",
+      "updatedAt": "2026-12-19T22:11:58Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -8046,6 +8063,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
