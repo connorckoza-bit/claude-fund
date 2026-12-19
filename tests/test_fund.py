@@ -595,12 +595,15 @@ def test_momentum_variants_registered():
 class _FakePMUS:
     """Minimal stand-in for the polymarket_us client."""
     def __init__(self, quotes, balance=10.0):
-        self.quotes, self.orders_made, self.bal, self.settled = quotes, [], balance, {}
+        self.quotes, self.orders_made, self.bal, self.settled, self.stats = quotes, [], balance, {}, {}
         fake = self
 
         class M:
             def list(self, params): return {"markets": [{"slug": s, "title": s} for s in fake.quotes]}
             def settlement(self, slug): return {"slug": slug, "settlement": fake.settled[slug]}
+            def book(self, slug):
+                lo, hi = fake.stats.get(slug, (None, None))
+                return {"marketData": {"stats": {"lowPx": lo and {"value": str(lo)}, "highPx": hi and {"value": str(hi)}}}}
             def bbo(self, slug):
                 b, a = fake.quotes[slug]
                 return {"marketData": {"bestBid": {"value": str(b)}, "bestAsk": {"value": str(a)}}}
@@ -689,3 +692,13 @@ def test_pm_live_records_settlement_pnl_and_equity(tmp_path, monkeypatch):
     pnl = {x["slug"]: x["pnl"] for x in st["closed"]}
     assert pnl["a"] > 0 and pnl["b"] < 0 and not st["bets"]
     assert len(st["equity_log"]) >= 1
+
+
+def test_pm_live_warmup_uses_session_low_high(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    from fund import pm_live as L
+    monkeypatch.setattr(L, "DIR", tmp_path)
+    c = _FakePMUS({"up": (0.55, 0.57), "fading": (0.55, 0.57), "flat": (0.55, 0.57)}, balance=30.0)
+    c.stats = {"up": (0.45, 0.56), "fading": (0.45, 0.65), "flat": (0.52, 0.56)}
+    L.run(c, datetime(2026, 12, 20, 12, tzinfo=timezone.utc), live=True)
+    assert [o["marketSlug"] for o in c.orders_made] == ["up"]

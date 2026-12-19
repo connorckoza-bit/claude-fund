@@ -131,7 +131,20 @@ def run(client, now=None, live=False):
     for slug, (mid, ask, title) in sorted(quotes.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= MAX_BETS or slug in book or not (PMIN <= ask <= PMAX):
             continue
-        if not signal(prices.get(slug, []), now, mid):
+        why_sig = None
+        if signal(prices.get(slug, []), now, mid):
+            why_sig = "history"
+        elif _base(prices.get(slug, []), now) is None:
+            # Warm-up (no 12-24h history yet): use the market's own session low/high from its order book.
+            # Bet only if YES is 6+ points above its low AND trading within 1 point of its high (still at the top).
+            try:
+                stats = client.markets.book(slug).get("marketData", {}).get("stats") or {}
+                lo, hi = _amt(stats.get("lowPx")), _amt(stats.get("highPx"))
+            except Exception:
+                lo = hi = None
+            if lo is not None and hi is not None and mid - lo >= MOVE and mid >= hi - 0.01:
+                why_sig = f"up {mid - lo:+.0%} from its session low ({lo:.2f}), at its high"
+        if not why_sig:
             continue
         qty = int(STAKE // ask)
         cost = qty * ask
@@ -151,7 +164,7 @@ def run(client, now=None, live=False):
         book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid}
         open_cost += cost
         buying_power -= cost
-        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (up {mid - _base(prices[slug], now):+.0%} since ~{12 if _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)) is None else 24}h ago)")
+        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} ({why_sig if why_sig != "history" else f"up {mid - _base(prices[slug], now):+.0%} since ~{12 if _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)) is None else 24}h ago"})")
     st["log"] = st["log"][-300:]
     st["summary"] = {"t": stamp, "live": live, "markets_tracked": len(prices), "quoted_now": len(quotes),
                      "open_bets": len(book), "open_cost": round(open_cost, 2), "cap": CAP}
