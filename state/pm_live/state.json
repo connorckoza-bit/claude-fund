@@ -1,17 +1,32 @@
 {
- "bets": {},
+ "bets": {
+  "tec-nba-mvp-2027-05-17-w-vicwem": {
+   "t": "2026-12-19T00:14:24+00:00",
+   "title": "Victor Wembanyama",
+   "qty": 4,
+   "price": 0.72,
+   "cost": 2.88,
+   "order": "EDJ09MRG16TE"
+  }
+ },
  "halted": null,
  "baseline": 35.336,
- "log": [],
+ "log": [
+  {
+   "t": "2026-12-19T00:14:24+00:00",
+   "live": true,
+   "why": "BUY 4 YES @ 0.72 ($2.88): Victor Wembanyama (up +56% from its session low (0.15), at its high)"
+  }
+ ],
  "summary": {
-  "t": "2026-12-19T00:06:59+00:00",
+  "t": "2026-12-19T00:14:24+00:00",
   "live": true,
   "markets_tracked": 76,
-  "quoted_now": 75,
-  "open_bets": 0,
-  "open_cost": 0,
+  "quoted_now": 74,
+  "open_bets": 1,
+  "open_cost": 2.88,
   "cap": 36.0,
-  "keys": "OK: account value $35.34, buying power $35.34",
+  "keys": "OK: account value $32.37, buying power $32.37",
   "switch": "on"
  },
  "equity_log": [
