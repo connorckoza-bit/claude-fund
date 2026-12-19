@@ -141,11 +141,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-19T20:07:15+00:00",
+  "t": "2026-12-19T20:14:12+00:00",
   "live": true,
   "mirroring": "own rules (until 4 PM ET)",
-  "markets_tracked": 135,
-  "quoted_now": 28,
+  "markets_tracked": 137,
+  "quoted_now": 29,
   "open_bets": 5,
   "open_cost": 18.86,
   "cap": 36.0,
@@ -4633,7 +4633,6 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
      "comboLegDetails": []
@@ -7241,7 +7240,6 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "7.0000",
@@ -7586,7 +7584,6 @@
        "ruleName": "singles-rfq-half-markets",
        "version": "singles-half-markets-v3"
       },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "7.0000",
@@ -15697,19 +15694,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },

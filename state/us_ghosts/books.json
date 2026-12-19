@@ -695,7 +695,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.3,
-    "price": 0.3,
+    "price": 0.29,
     "stake": 3.0,
     "shares": 10
    }
@@ -724,20 +724,24 @@
    {
     "t": "2026-12-19T20:07:15+00:00",
     "value": 28.73
+   },
+   {
+    "t": "2026-12-19T20:14:12+00:00",
+    "value": 28.63
    }
   ],
   "trades": 1,
-  "value": 28.73,
+  "value": 28.63,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0076,
+  "worst_drop": -0.0111,
   "holding_text": [
    "YES @ 70%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 59%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 48%: Georgia",
    "YES @ 39%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-   "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
+   "YES @ 29%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  }
 }
