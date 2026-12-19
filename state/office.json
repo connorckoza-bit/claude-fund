@@ -50,6 +50,10 @@
    "project": "Hold steady until US ghosts have a sample",
    "reports": [
     {
+     "t": "2026-12-19T13:11:24+00:00",
+     "text": "8:11 AM: no trades or settlements. No changes."
+    },
+    {
      "t": "2026-12-19T12:11:16+00:00",
      "text": "7:11 AM: no trades or settlements. No changes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T04:11:33+00:00",
      "text": "No new real trades or settlements. 3 open bets, account $34.86. No rule change until a US ghost has 8+ settled bets."
-    },
-    {
-     "t": "2026-12-19T03:50:00+00:00",
-     "text": "Loosened the follow rule: a fake bot counts once it has 3 settled or 5 placed bets. Live bot now mirrors Momentum MAX. Caps unchanged: $3 a bet, 10 bets, 40% stop."
     }
    ],
-   "last_active": "2026-12-19T12:11:16+00:00"
+   "last_active": "2026-12-19T13:11:24+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",

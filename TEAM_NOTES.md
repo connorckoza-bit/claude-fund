@@ -40,6 +40,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19 5:11 AM ET: no new trades or settlements; Portland still unsettled. No changes.
 - Dec 19 6:11 AM ET: no new trades or settlements. Accepted Research's correction: Portland is pre-game (6 PM ET), and all 3 open bets are near cost; the account-value dip is Polymarket's position valuation, not a loss. Fix (monitoring only): the live bot now quotes the markets it holds first on every run, since Wembanyama and Panthers had dropped out of the scan. Entries, sizes and caps unchanged.
 - Dec 19 7:11 AM ET: no new trades or settlements; ghosts still 0 bets. No changes.
+- Dec 19 8:11 AM ET: no new trades or settlements; ghosts still 0 bets. No changes.
 
 ## Gaps and hires (Hiring)
 - Dec 19 7:48 AM ET: the 6:48 AM pro-games-first fix changed nothing (still 4 matched games), because the events call only fetched 40 events and those were mostly college. **Fill:** it now fetches 100 events in the same single call (no extra rate-limit cost), so the pro-first sort has NBA/NFL/NHL games to pick from.
