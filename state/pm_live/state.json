@@ -456,11 +456,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T12:29:40+00:00",
+  "t": "2026-12-20T12:35:03+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 140,
-  "quoted_now": 16,
+  "quoted_now": 6,
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
@@ -3763,6 +3763,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
+        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -3814,6 +3815,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
+        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -3860,9 +3862,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -10795,7 +10797,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:47Z",
-      "updatedAt": "2026-12-20T12:08:06Z",
+      "updatedAt": "2026-12-20T12:23:01Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T01:00:00Z",
@@ -11961,7 +11963,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:47Z",
-      "updatedAt": "2026-12-20T12:08:06Z",
+      "updatedAt": "2026-12-20T12:23:01Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T01:00:00Z",
@@ -16654,6 +16656,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
+        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -16705,6 +16708,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
+        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -16751,9 +16755,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -19529,6 +19533,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -19582,6 +19587,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -19630,9 +19636,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -20104,6 +20110,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -20157,6 +20164,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -20205,9 +20213,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -21529,19 +21537,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -23599,19 +23594,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
