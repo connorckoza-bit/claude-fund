@@ -274,12 +274,24 @@ DOG_EARLY_HOURS = 15
 
 
 def _too_early(slug, now):
+    """True if the game starts more than 12h from now. Uses the sportsbook start time when the game is matched;
+    otherwise the market's end date (ignored if it is more than 2 days out, since some markets close days later)."""
+    try:
+        from .game_match import start_of, load
+        st = start_of(slug, load())
+        if st:
+            s0 = datetime.fromisoformat(str(st).replace("Z", "+00:00"))
+            return s0 > now + timedelta(hours=12)
+    except Exception:
+        pass
     end = GAME_END.get(slug)
     if not end:
         return False
     try:
         e = datetime.fromisoformat(str(end).replace("Z", "+00:00"))
     except Exception:
+        return False
+    if e > now + timedelta(hours=48):
         return False
     return e > now + timedelta(hours=DOG_EARLY_HOURS)
 

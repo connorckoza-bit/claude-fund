@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T14:57:36+00:00"
   },
   "executive": {
-   "project": "Watching 7 open strategy bets",
+   "project": "Underdog 12h window fix",
    "reports": [
+    {
+     "t": "2026-12-20T16:11:48+00:00",
+     "text": "Window now keyed to sportsbook start time; market end dates over 2 days out ignored, so dogs aren't blocked."
+    },
     {
      "t": "2026-12-20T15:11:19+00:00",
      "text": "15:11 UTC: no settlements, runs updating, no rule changes."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T08:11:40+00:00",
      "text": "Quiet hour: no settlements, 2 crash bids resting. Strategy -$2.44."
-    },
-    {
-     "t": "2026-12-20T07:11:31+00:00",
-     "text": "Notre Dame (W) underdog lost (-$2.63). Strategy -$2.44 all-time on 7 settled. No new Lab passes."
     }
    ],
-   "last_active": "2026-12-20T15:11:19+00:00"
+   "last_active": "2026-12-20T16:11:48+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
