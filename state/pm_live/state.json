@@ -40,7 +40,7 @@
    "title": "Florida Atlantic vs. Colorado State: Florida Atlantic vs Colorado State",
    "qty": 10,
    "price": 0.35,
-   "cost": 3.5,
+   "cost": 3.56,
    "order": "EESG5RGG16T9",
    "hold": true,
    "rule": "underdog",
@@ -54,7 +54,7 @@
    "title": "USF (W) vs. Auburn (W): USF (W) vs Auburn (W)",
    "qty": 8,
    "price": 0.45,
-   "cost": 3.6,
+   "cost": 3.69,
    "order": "EESG5SE016TE",
    "hold": true,
    "rule": "underdog",
@@ -62,6 +62,20 @@
    "book_fair": null,
    "strong": false,
    "frac": 0.03
+  },
+  "aec-cbb-portst-ore-2026-12-20": {
+   "t": "2026-12-20T22:24:01+00:00",
+   "title": "Portland State vs. Oregon: Portland State vs Oregon",
+   "qty": 4,
+   "price": 0.26,
+   "cost": 1.04,
+   "order": "EESJVWNG16TG",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.01
   }
  },
  "halted": null,
@@ -500,18 +514,23 @@
    "t": "2026-12-20T22:17:09+00:00",
    "live": true,
    "why": "BUY 8 YES @ 0.45 ($3.60): USF (W) vs. Auburn (W): USF (W) vs Auburn (W) (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T22:24:01+00:00",
+   "live": true,
+   "why": "BUY 4 YES @ 0.26 ($1.04): Portland State vs. Oregon: Portland State vs Oregon (underdog value, hold to the end)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T22:17:09+00:00",
+  "t": "2026-12-20T22:24:01+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 169,
-  "quoted_now": 35,
-  "open_bets": 5,
-  "open_cost": 11.6,
+  "quoted_now": 25,
+  "open_bets": 6,
+  "open_cost": 12.79,
   "cap": 130.0,
-  "keys": "OK: account value $120.30, buying power $109.26",
+  "keys": "OK: account value $120.25, buying power $108.21",
   "switch": "on"
  },
  "equity_log": [
@@ -1374,6 +1393,10 @@
   [
    "2026-12-20T21:49:25+00:00",
    120.68
+  ],
+  [
+   "2026-12-20T22:24:01+00:00",
+   120.3
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1723,14 +1746,14 @@
   }
  ],
  "breakdown": {
-  "cash": 109.26,
-  "positions_value": 11.04,
-  "buying_power": 109.26,
+  "cash": 108.21,
+  "positions_value": 12.04,
+  "buying_power": 108.21,
   "balance_fields": {
-   "currentBalance": 109.2574,
+   "currentBalance": 108.2074,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 109.2574,
+   "buyingPower": 108.2074,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -1742,8 +1765,8 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 109.2574,
-   "availableToWithdraw": 109.25,
+   "displayedCash": 108.2074,
+   "availableToWithdraw": 108.2,
    "bonusHold": 0,
    "bonusPositions": null
   },
@@ -1776,6 +1799,22 @@
     },
     "avgPx": {
      "value": "0.2830",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "aec-cbb-portst-ore-2026-12-20": {
+    "netPosition": "4",
+    "cashValue": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.2500",
      "currency": "USD"
     },
     "expired": false
@@ -1830,6 +1869,1551 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EESG5SEG772Y",
+     "aggressorExecution": {
+      "id": "EESG5SEG972V",
+      "order": {
+       "id": "EESG5SE016TE",
+       "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.45",
+        "currency": "USD"
+       },
+       "quantity": 8,
+       "cumQuantity": 8,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "icon": "",
+        "title": "USF (W) vs. Auburn (W)",
+        "outcome": "Bulls",
+        "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+        "teamId": 4508,
+        "team": {
+         "id": 4508,
+         "name": "USF (W)",
+         "abbreviation": "sfl",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "alias": "Bulls",
+         "safeName": "USF (W)",
+         "colorPrimary": "#006747",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "displayAbbreviation": "SFL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "77960FFD2AF6"
+          }
+         ],
+         "color": {
+          "light": "#006747",
+          "dark": "#006747"
+         }
+        },
+        "eventId": "354305"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1400",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:19:28.826594799Z",
+       "createTime": "2026-12-20T22:19:28.825255802Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.2600",
+      "lastPx": {
+       "value": "0.4500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:19:28.826594799Z",
+      "legPrices": [],
+      "tradeId": "EESG5SEG772Y",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0600",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EESG5SEG972W",
+      "order": {
+       "id": "EEQ4EX5G76ZR",
+       "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.45",
+        "currency": "USD"
+       },
+       "quantity": 10,
+       "cumQuantity": 3.26,
+       "leavesQuantity": 6.74,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+       "goodTillTime": "2026-12-21T01:54:00Z",
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "icon": "",
+        "title": "USF (W) vs. Auburn (W)",
+        "outcome": "Tigers",
+        "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+        "teamId": 4205,
+        "team": {
+         "id": 4205,
+         "name": "Auburn (W)",
+         "abbreviation": "aubrn",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "alias": "Tigers",
+         "safeName": "Auburn (W)",
+         "colorPrimary": "#E25F20",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "displayAbbreviation": "AUBRN",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db76e98b-e0a8-40ad-b711-c4db69565f9d"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "992948A13A18"
+          }
+         ],
+         "color": {
+          "light": "#E25F20",
+          "dark": "#E25F20"
+         }
+        },
+        "eventId": "354305"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4500",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T20:00:57.323324742Z",
+       "createTime": "2026-12-20T19:34:04.695997573Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.2600",
+      "lastPx": {
+       "value": "0.4500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:19:28.826594799Z",
+      "legPrices": [],
+      "tradeId": "EESG5SEG772Y",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T22:19:28.826594799Z",
+     "updateTime": "2026-12-20T22:19:28.826594799Z",
+     "price": {
+      "value": "0.4500",
+      "currency": "USD"
+     },
+     "qty": "3",
+     "cost": {
+      "value": "1.527",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EESG5SE016TE",
+      "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.45",
+       "currency": "USD"
+      },
+      "quantity": 8,
+      "cumQuantity": 8,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "icon": "",
+       "title": "USF (W) vs. Auburn (W)",
+       "outcome": "Bulls",
+       "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+       "teamId": 4508,
+       "team": {
+        "id": 4508,
+        "name": "USF (W)",
+        "abbreviation": "sfl",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "alias": "Bulls",
+        "safeName": "USF (W)",
+        "colorPrimary": "#006747",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+        "displayAbbreviation": "SFL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "77960FFD2AF6"
+         }
+        ],
+        "color": {
+         "light": "#006747",
+         "dark": "#006747"
+        }
+       },
+       "eventId": "354305"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1400",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:19:28.826594799Z",
+      "createTime": "2026-12-20T22:19:28.825255802Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EEQ4EX5G76ZR",
+      "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.45",
+       "currency": "USD"
+      },
+      "quantity": 10,
+      "cumQuantity": 3.26,
+      "leavesQuantity": 6.74,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+      "goodTillTime": "2026-12-21T01:54:00Z",
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "icon": "",
+       "title": "USF (W) vs. Auburn (W)",
+       "outcome": "Tigers",
+       "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+       "teamId": 4205,
+       "team": {
+        "id": 4205,
+        "name": "Auburn (W)",
+        "abbreviation": "aubrn",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+        "alias": "Tigers",
+        "safeName": "Auburn (W)",
+        "colorPrimary": "#E25F20",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+        "displayAbbreviation": "AUBRN",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "db76e98b-e0a8-40ad-b711-c4db69565f9d"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "992948A13A18"
+         }
+        ],
+        "color": {
+         "light": "#E25F20",
+         "dark": "#E25F20"
+        }
+       },
+       "eventId": "354305"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4500",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T20:00:57.323324742Z",
+      "createTime": "2026-12-20T19:34:04.695997573Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-21T00:00:00Z",
+     "updateTradeDate": "2026-12-21T00:00:00Z",
+     "tradeLinkId": "EESG5SHG1703",
+     "isAggressor": true,
+     "market": {
+      "id": "3268577",
+      "question": "Who will win in the upcoming basketball event USF (W) vs Auburn (W) scheduled for December 20, 2026 at 9:00PM ET?",
+      "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "endDate": "2027-01-04T02:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:02:22Z",
+      "description": "This market will settle to the winner of the USF (W) vs Auburn (W) women's college basketball game scheduled for December 20, 2026 at 9:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:02:22Z",
+      "updatedAt": "2026-12-20T18:09:34Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-21T02:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6536464",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "createdAt": "2026-12-06T05:02:22Z",
+        "updatedAt": "2026-12-06T05:02:22Z",
+        "description": "Bulls",
+        "marketId": 3268577,
+        "long": true,
+        "teamId": 4508,
+        "team": {
+         "id": 4508,
+         "name": "USF (W)",
+         "abbreviation": "sfl",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "alias": "Bulls",
+         "safeName": "USF (W)",
+         "colorPrimary": "#006747",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "displayAbbreviation": "SFL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "77960FFD2AF6"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "color": {
+          "light": "#006747",
+          "dark": "#006747"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6536465",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "createdAt": "2026-12-06T05:02:22Z",
+        "updatedAt": "2026-12-06T05:02:22Z",
+        "description": "Tigers",
+        "marketId": 3268577,
+        "long": false,
+        "teamId": 4205,
+        "team": {
+         "id": 4205,
+         "name": "Auburn (W)",
+         "abbreviation": "aubrn",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "alias": "Tigers",
+         "safeName": "Auburn (W)",
+         "colorPrimary": "#E25F20",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "displayAbbreviation": "AUBRN",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db76e98b-e0a8-40ad-b711-c4db69565f9d"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "992948A13A18"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "color": {
+          "light": "#E25F20",
+          "dark": "#E25F20"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Bulls\",\"Tigers\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:02:22Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "3.2600",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EESG5SEG772V",
+     "aggressorExecution": {
+      "id": "EESG5SEG772W",
+      "order": {
+       "id": "EESG5SE016TE",
+       "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.45",
+        "currency": "USD"
+       },
+       "quantity": 8,
+       "cumQuantity": 4.74,
+       "leavesQuantity": 3.26,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "icon": "",
+        "title": "USF (W) vs. Auburn (W)",
+        "outcome": "Bulls",
+        "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+        "teamId": 4508,
+        "team": {
+         "id": 4508,
+         "name": "USF (W)",
+         "abbreviation": "sfl",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "alias": "Bulls",
+         "safeName": "USF (W)",
+         "colorPrimary": "#006747",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "displayAbbreviation": "SFL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "77960FFD2AF6"
+          }
+         ],
+         "color": {
+          "light": "#006747",
+          "dark": "#006747"
+         }
+        },
+        "eventId": "354305"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0800",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:19:28.826594799Z",
+       "createTime": "2026-12-20T22:19:28.825255802Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.7400",
+      "lastPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:19:28.826594799Z",
+      "legPrices": [],
+      "tradeId": "EESG5SEG772V",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0600",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EESG5SEG772X",
+      "order": {
+       "id": "EES5Y60G36T9",
+       "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.44",
+        "currency": "USD"
+       },
+       "quantity": 3.74,
+       "cumQuantity": 3.74,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "icon": "",
+        "title": "USF (W) vs. Auburn (W)",
+        "outcome": "Bulls",
+        "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+        "teamId": 4508,
+        "team": {
+         "id": 4508,
+         "name": "USF (W)",
+         "abbreviation": "sfl",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "alias": "Bulls",
+         "safeName": "USF (W)",
+         "colorPrimary": "#006747",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "displayAbbreviation": "SFL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "77960FFD2AF6"
+          }
+         ],
+         "color": {
+          "light": "#006747",
+          "dark": "#006747"
+         }
+        },
+        "eventId": "354305"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T21:57:06.949294235Z",
+       "createTime": "2026-12-20T21:57:06.947767498Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.7400",
+      "lastPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:19:28.826594799Z",
+      "legPrices": [],
+      "tradeId": "EESG5SEG772V",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T22:19:28.826594799Z",
+     "updateTime": "2026-12-20T22:19:28.826594799Z",
+     "price": {
+      "value": "0.4400",
+      "currency": "USD"
+     },
+     "qty": "4",
+     "cost": {
+      "value": "1.7056",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EESG5SE016TE",
+      "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.45",
+       "currency": "USD"
+      },
+      "quantity": 8,
+      "cumQuantity": 4.74,
+      "leavesQuantity": 3.26,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "icon": "",
+       "title": "USF (W) vs. Auburn (W)",
+       "outcome": "Bulls",
+       "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+       "teamId": 4508,
+       "team": {
+        "id": 4508,
+        "name": "USF (W)",
+        "abbreviation": "sfl",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "alias": "Bulls",
+        "safeName": "USF (W)",
+        "colorPrimary": "#006747",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+        "displayAbbreviation": "SFL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "77960FFD2AF6"
+         }
+        ],
+        "color": {
+         "light": "#006747",
+         "dark": "#006747"
+        }
+       },
+       "eventId": "354305"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0800",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:19:28.826594799Z",
+      "createTime": "2026-12-20T22:19:28.825255802Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EES5Y60G36T9",
+      "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.44",
+       "currency": "USD"
+      },
+      "quantity": 3.74,
+      "cumQuantity": 3.74,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "icon": "",
+       "title": "USF (W) vs. Auburn (W)",
+       "outcome": "Bulls",
+       "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+       "teamId": 4508,
+       "team": {
+        "id": 4508,
+        "name": "USF (W)",
+        "abbreviation": "sfl",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "alias": "Bulls",
+        "safeName": "USF (W)",
+        "colorPrimary": "#006747",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+        "displayAbbreviation": "SFL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "77960FFD2AF6"
+         }
+        ],
+        "color": {
+         "light": "#006747",
+         "dark": "#006747"
+        }
+       },
+       "eventId": "354305"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T21:57:06.949294235Z",
+      "createTime": "2026-12-20T21:57:06.947767498Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-21T00:00:00Z",
+     "updateTradeDate": "2026-12-21T00:00:00Z",
+     "tradeLinkId": "EESG5SHG1703",
+     "isAggressor": true,
+     "market": {
+      "id": "3268577",
+      "question": "Who will win in the upcoming basketball event USF (W) vs Auburn (W) scheduled for December 20, 2026 at 9:00PM ET?",
+      "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "endDate": "2027-01-04T02:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:02:22Z",
+      "description": "This market will settle to the winner of the USF (W) vs Auburn (W) women's college basketball game scheduled for December 20, 2026 at 9:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:02:22Z",
+      "updatedAt": "2026-12-20T18:09:34Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-21T02:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6536464",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "createdAt": "2026-12-06T05:02:22Z",
+        "updatedAt": "2026-12-06T05:02:22Z",
+        "description": "Bulls",
+        "marketId": 3268577,
+        "long": true,
+        "teamId": 4508,
+        "team": {
+         "id": 4508,
+         "name": "USF (W)",
+         "abbreviation": "sfl",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "alias": "Bulls",
+         "safeName": "USF (W)",
+         "colorPrimary": "#006747",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "displayAbbreviation": "SFL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "77960FFD2AF6"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "color": {
+          "light": "#006747",
+          "dark": "#006747"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6536465",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "createdAt": "2026-12-06T05:02:22Z",
+        "updatedAt": "2026-12-06T05:02:22Z",
+        "description": "Tigers",
+        "marketId": 3268577,
+        "long": false,
+        "teamId": 4205,
+        "team": {
+         "id": 4205,
+         "name": "Auburn (W)",
+         "abbreviation": "aubrn",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "alias": "Tigers",
+         "safeName": "Auburn (W)",
+         "colorPrimary": "#E25F20",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "displayAbbreviation": "AUBRN",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db76e98b-e0a8-40ad-b711-c4db69565f9d"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "992948A13A18"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "color": {
+          "light": "#E25F20",
+          "dark": "#E25F20"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Bulls\",\"Tigers\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:02:22Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "3.7400",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EESG5SEG572W",
+     "aggressorExecution": {
+      "id": "EESG5SEG572X",
+      "order": {
+       "id": "EESG5SE016TE",
+       "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.45",
+        "currency": "USD"
+       },
+       "quantity": 8,
+       "cumQuantity": 1,
+       "leavesQuantity": 7,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "icon": "",
+        "title": "USF (W) vs. Auburn (W)",
+        "outcome": "Bulls",
+        "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+        "teamId": 4508,
+        "team": {
+         "id": 4508,
+         "name": "USF (W)",
+         "abbreviation": "sfl",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "alias": "Bulls",
+         "safeName": "USF (W)",
+         "colorPrimary": "#006747",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "displayAbbreviation": "SFL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "77960FFD2AF6"
+          }
+         ],
+         "color": {
+          "light": "#006747",
+          "dark": "#006747"
+         }
+        },
+        "eventId": "354305"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0200",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:19:28.826594799Z",
+       "createTime": "2026-12-20T22:19:28.825255802Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "1.0000",
+      "lastPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:19:28.826594799Z",
+      "legPrices": [],
+      "tradeId": "EESG5SEG572W",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0200",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EESG5SEG572Y",
+      "order": {
+       "id": "EEQZPV00S6TC",
+       "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.44",
+        "currency": "USD"
+       },
+       "quantity": 1,
+       "cumQuantity": 1,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_SHORT",
+       "marketMetadata": {
+        "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "icon": "",
+        "title": "USF (W) vs. Auburn (W)",
+        "outcome": "Tigers",
+        "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+        "teamId": 4205,
+        "team": {
+         "id": 4205,
+         "name": "Auburn (W)",
+         "abbreviation": "aubrn",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "alias": "Tigers",
+         "safeName": "Auburn (W)",
+         "colorPrimary": "#E25F20",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "displayAbbreviation": "AUBRN",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db76e98b-e0a8-40ad-b711-c4db69565f9d"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "992948A13A18"
+          }
+         ],
+         "color": {
+          "light": "#E25F20",
+          "dark": "#E25F20"
+         }
+        },
+        "eventId": "354305"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T21:31:17.240492178Z",
+       "createTime": "2026-12-20T20:33:36.129745362Z",
+       "outcomeSide": "OUTCOME_SIDE_NO",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "1.0000",
+      "lastPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:19:28.826594799Z",
+      "legPrices": [],
+      "tradeId": "EESG5SEG572W",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T22:19:28.826594799Z",
+     "updateTime": "2026-12-20T22:19:28.826594799Z",
+     "price": {
+      "value": "0.4400",
+      "currency": "USD"
+     },
+     "qty": "1",
+     "cost": {
+      "value": "0.46",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EESG5SE016TE",
+      "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.45",
+       "currency": "USD"
+      },
+      "quantity": 8,
+      "cumQuantity": 1,
+      "leavesQuantity": 7,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "icon": "",
+       "title": "USF (W) vs. Auburn (W)",
+       "outcome": "Bulls",
+       "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+       "teamId": 4508,
+       "team": {
+        "id": 4508,
+        "name": "USF (W)",
+        "abbreviation": "sfl",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "alias": "Bulls",
+        "safeName": "USF (W)",
+        "colorPrimary": "#006747",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+        "displayAbbreviation": "SFL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "77960FFD2AF6"
+         }
+        ],
+        "color": {
+         "light": "#006747",
+         "dark": "#006747"
+        }
+       },
+       "eventId": "354305"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0200",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:19:28.826594799Z",
+      "createTime": "2026-12-20T22:19:28.825255802Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EEQZPV00S6TC",
+      "marketSlug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.44",
+       "currency": "USD"
+      },
+      "quantity": 1,
+      "cumQuantity": 1,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_SHORT",
+      "marketMetadata": {
+       "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+       "icon": "",
+       "title": "USF (W) vs. Auburn (W)",
+       "outcome": "Tigers",
+       "eventSlug": "wcbb-sfl-aubrn-2026-12-20",
+       "teamId": 4205,
+       "team": {
+        "id": 4205,
+        "name": "Auburn (W)",
+        "abbreviation": "aubrn",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+        "alias": "Tigers",
+        "safeName": "Auburn (W)",
+        "colorPrimary": "#E25F20",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+        "displayAbbreviation": "AUBRN",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "db76e98b-e0a8-40ad-b711-c4db69565f9d"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "992948A13A18"
+         }
+        ],
+        "color": {
+         "light": "#E25F20",
+         "dark": "#E25F20"
+        }
+       },
+       "eventId": "354305"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T21:31:17.240492178Z",
+      "createTime": "2026-12-20T20:33:36.129745362Z",
+      "outcomeSide": "OUTCOME_SIDE_NO",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:19:28.826594799Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-21T00:00:00Z",
+     "updateTradeDate": "2026-12-21T00:00:00Z",
+     "tradeLinkId": "EESG5SHG1703",
+     "isAggressor": true,
+     "market": {
+      "id": "3268577",
+      "question": "Who will win in the upcoming basketball event USF (W) vs Auburn (W) scheduled for December 20, 2026 at 9:00PM ET?",
+      "slug": "aec-wcbb-sfl-aubrn-2026-12-20",
+      "endDate": "2027-01-04T02:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:02:22Z",
+      "description": "This market will settle to the winner of the USF (W) vs Auburn (W) women's college basketball game scheduled for December 20, 2026 at 9:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:02:22Z",
+      "updatedAt": "2026-12-20T18:09:34Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-21T02:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6536464",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "createdAt": "2026-12-06T05:02:22Z",
+        "updatedAt": "2026-12-06T05:02:22Z",
+        "description": "Bulls",
+        "marketId": 3268577,
+        "long": true,
+        "teamId": 4508,
+        "team": {
+         "id": 4508,
+         "name": "USF (W)",
+         "abbreviation": "sfl",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "alias": "Bulls",
+         "safeName": "USF (W)",
+         "colorPrimary": "#006747",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "displayAbbreviation": "SFL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "250a6caf-ceff-44b3-8c0f-1236fb0e5485"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "77960FFD2AF6"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SFL_R%40320x320.png",
+         "color": {
+          "light": "#006747",
+          "dark": "#006747"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6536465",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-sfl-aubrn-2026-12-20",
+        "createdAt": "2026-12-06T05:02:22Z",
+        "updatedAt": "2026-12-06T05:02:22Z",
+        "description": "Tigers",
+        "marketId": 3268577,
+        "long": false,
+        "teamId": 4205,
+        "team": {
+         "id": 4205,
+         "name": "Auburn (W)",
+         "abbreviation": "aubrn",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "alias": "Tigers",
+         "safeName": "Auburn (W)",
+         "colorPrimary": "#E25F20",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "displayAbbreviation": "AUBRN",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db76e98b-e0a8-40ad-b711-c4db69565f9d"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "992948A13A18"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_AUBRN_R%40320x320.png",
+         "color": {
+          "light": "#E25F20",
+          "dark": "#E25F20"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Bulls\",\"Tigers\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:02:22Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "1.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -7352,7 +8936,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-06T05:01:12Z",
-      "updatedAt": "2026-12-20T20:08:48Z",
+      "updatedAt": "2026-12-20T22:09:17Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T18:00:00Z",
@@ -7474,6 +9058,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -10331,7 +11928,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
-        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -10383,7 +11979,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
-        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -10430,9 +12025,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -16246,7 +17841,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-06T05:01:12Z",
-      "updatedAt": "2026-12-20T20:08:48Z",
+      "updatedAt": "2026-12-20T22:09:17Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T18:00:00Z",
@@ -16368,6 +17963,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -20996,6 +22604,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
+        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -21047,6 +22656,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
+        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -21093,9 +22703,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -21598,6 +23208,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -21649,6 +23260,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -21695,9 +23307,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -23284,7 +24896,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
-        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -23336,7 +24947,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
-        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -23383,9 +24993,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -23980,1738 +25590,6 @@
      "qtyDecimal": "10.0000",
      "comboLegDetails": []
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EE54DFNGH72V",
-     "aggressorExecution": {
-      "id": "EE54DFNGH72W",
-      "order": {
-       "id": "EE54DFNG16TP",
-       "marketSlug": "aec-nba-chi-dal-2026-12-19",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.33",
-        "currency": "USD"
-       },
-       "quantity": 9,
-       "cumQuantity": 9,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "aec-nba-chi-dal-2026-12-19",
-        "icon": "",
-        "title": "CHI Bulls vs. DAL Mavericks",
-        "outcome": "Bulls",
-        "eventSlug": "nba-chi-dal-2026-12-19",
-        "teamId": 37,
-        "team": {
-         "id": 37,
-         "name": "Chicago Bulls",
-         "abbreviation": "chi",
-         "league": "nba",
-         "record": "12-16",
-         "logo": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "alias": "Chicago Bulls",
-         "safeName": "Bulls",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "colorPrimary": "#d5021f",
-         "providerId": 11,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "displayAbbreviation": "CHI",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "11"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ec5fd-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "CA98E3A931AE"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-         "color": {
-          "light": "#d5021f",
-          "dark": "#9E2836"
-         }
-        },
-        "eventId": "350322"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.1400",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3200",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T22:35:41.399650554Z",
-       "createTime": "2026-12-19T22:35:41.398218573Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "9.0000",
-      "lastPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T22:35:41.399650554Z",
-      "legPrices": [],
-      "tradeId": "EE54DFNGH72V",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.1400",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EE54DFNGH72X",
-      "order": {
-       "id": "EE3ZSRC0571Q",
-       "marketSlug": "aec-nba-chi-dal-2026-12-19",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.32",
-        "currency": "USD"
-       },
-       "quantity": 4581,
-       "cumQuantity": 351.96,
-       "leavesQuantity": 4229.04,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-       "goodTillTime": "2026-12-20T01:00:00Z",
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "aec-nba-chi-dal-2026-12-19",
-        "icon": "",
-        "title": "CHI Bulls vs. DAL Mavericks",
-        "outcome": "Mavericks",
-        "eventSlug": "nba-chi-dal-2026-12-19",
-        "teamId": 39,
-        "team": {
-         "id": 39,
-         "name": "Dallas Mavericks",
-         "abbreviation": "dal",
-         "league": "nba",
-         "record": "16-11",
-         "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "alias": "Dallas Mavericks",
-         "safeName": "Mavericks",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "colorPrimary": "#0b6dda",
-         "providerId": 25,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "displayAbbreviation": "DAL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "25"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7165DAB9CAE4"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "color": {
-          "light": "#0b6dda",
-          "dark": "#497BBC"
-         }
-        },
-        "eventId": "350322"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-2.1400",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3200",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T21:15:42.002424457Z",
-       "createTime": "2026-12-19T21:15:42.001547796Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "9.0000",
-      "lastPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T22:35:41.399650554Z",
-      "legPrices": [],
-      "tradeId": "EE54DFNGH72V",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0500",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "marketSlug": "aec-nba-chi-dal-2026-12-19",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T22:35:41.399650554Z",
-     "updateTime": "2026-12-19T22:35:41.399650554Z",
-     "price": {
-      "value": "0.3200",
-      "currency": "USD"
-     },
-     "qty": "9",
-     "cost": {
-      "value": "3.02",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EE54DFNG16TP",
-      "marketSlug": "aec-nba-chi-dal-2026-12-19",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.33",
-       "currency": "USD"
-      },
-      "quantity": 9,
-      "cumQuantity": 9,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "aec-nba-chi-dal-2026-12-19",
-       "icon": "",
-       "title": "CHI Bulls vs. DAL Mavericks",
-       "outcome": "Bulls",
-       "eventSlug": "nba-chi-dal-2026-12-19",
-       "teamId": 37,
-       "team": {
-        "id": 37,
-        "name": "Chicago Bulls",
-        "abbreviation": "chi",
-        "league": "nba",
-        "record": "12-16",
-        "logo": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-        "alias": "Chicago Bulls",
-        "safeName": "Bulls",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-        "colorPrimary": "#d5021f",
-        "providerId": 11,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-        "displayAbbreviation": "CHI",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "11"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ec5fd-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "CA98E3A931AE"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-        "color": {
-         "light": "#d5021f",
-         "dark": "#9E2836"
-        }
-       },
-       "eventId": "350322"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.1400",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T22:35:41.399650554Z",
-      "createTime": "2026-12-19T22:35:41.398218573Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EE3ZSRC0571Q",
-      "marketSlug": "aec-nba-chi-dal-2026-12-19",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.32",
-       "currency": "USD"
-      },
-      "quantity": 4581,
-      "cumQuantity": 351.96,
-      "leavesQuantity": 4229.04,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-      "goodTillTime": "2026-12-20T01:00:00Z",
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "aec-nba-chi-dal-2026-12-19",
-       "icon": "",
-       "title": "CHI Bulls vs. DAL Mavericks",
-       "outcome": "Mavericks",
-       "eventSlug": "nba-chi-dal-2026-12-19",
-       "teamId": 39,
-       "team": {
-        "id": 39,
-        "name": "Dallas Mavericks",
-        "abbreviation": "dal",
-        "league": "nba",
-        "record": "16-11",
-        "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "alias": "Dallas Mavericks",
-        "safeName": "Mavericks",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "colorPrimary": "#0b6dda",
-        "providerId": 25,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-        "displayAbbreviation": "DAL",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "25"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "7165DAB9CAE4"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-        "color": {
-         "light": "#0b6dda",
-         "dark": "#497BBC"
-        }
-       },
-       "eventId": "350322"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-2.1400",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T21:15:42.002424457Z",
-      "createTime": "2026-12-19T21:15:42.001547796Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-12-19T22:35:41.399650554Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-20T00:00:00Z",
-     "updateTradeDate": "2026-12-20T00:00:00Z",
-     "tradeLinkId": "EE54DFR01703",
-     "isAggressor": true,
-     "market": {
-      "id": "3236023",
-      "question": "Who will win in the upcoming basketball event CHI Bulls vs DAL Mavericks scheduled for December 20, 2026 at 1:00 AM UTC?",
-      "slug": "aec-nba-chi-dal-2026-12-19",
-      "endDate": "2026-12-20T03:25:34Z",
-      "category": "sports",
-      "startDate": "2026-12-05T05:00:21Z",
-      "description": "This market will settle to the winner of the CHI Bulls vs DAL Mavericks professional basketball game scheduled for December 19, 2026 at 8:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-12-05T05:00:21Z",
-      "updatedAt": "2026-12-20T22:09:20Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-20T01:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "basketball_team_full_game_winner",
-      "marketSides": [
-       {
-        "id": "6471358",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-chi-dal-2026-12-19",
-        "createdAt": "2026-12-05T05:00:21Z",
-        "updatedAt": "2026-12-05T05:00:21Z",
-        "description": "Bulls",
-        "price": "0",
-        "marketId": 3236023,
-        "long": true,
-        "teamId": 37,
-        "team": {
-         "id": 37,
-         "name": "Chicago Bulls",
-         "abbreviation": "chi",
-         "league": "nba",
-         "record": "12-16",
-         "logo": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "alias": "Chicago Bulls",
-         "safeName": "Bulls",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "colorPrimary": "#d5021f",
-         "providerId": 11,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-chi/CHI_light_inset6.png",
-         "displayAbbreviation": "CHI",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "11"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ec5fd-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "CA98E3A931AE"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-chi/CHI_dark_inset6.png",
-         "color": {
-          "light": "#d5021f",
-          "dark": "#d5021f"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6471359",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-chi-dal-2026-12-19",
-        "createdAt": "2026-12-05T05:00:21Z",
-        "updatedAt": "2026-12-05T05:00:21Z",
-        "description": "Mavericks",
-        "price": "1",
-        "marketId": 3236023,
-        "long": false,
-        "teamId": 39,
-        "team": {
-         "id": 39,
-         "name": "Dallas Mavericks",
-         "abbreviation": "dal",
-         "league": "nba",
-         "record": "16-11",
-         "logo": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "alias": "Dallas Mavericks",
-         "safeName": "Mavericks",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "colorPrimary": "#0b6dda",
-         "providerId": 25,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-dal/DAL_light_inset6.png",
-         "displayAbbreviation": "DAL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "25"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecf50-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7165DAB9CAE4"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-dal/DAL_dark_inset6.png",
-         "color": {
-          "light": "#0b6dda",
-          "dark": "#0b6dda"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Bulls\",\"Mavericks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-20T03:25:35Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "9.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EE2FQ0QGF72Y",
-     "aggressorExecution": {
-      "id": "EE2FQ0QGH72V",
-      "order": {
-       "id": "EE2FQ0Q016TC",
-       "marketSlug": "aec-nba-orl-atl-2026-12-19",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.41",
-        "currency": "USD"
-       },
-       "quantity": 7,
-       "cumQuantity": 7,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "aec-nba-orl-atl-2026-12-19",
-        "icon": "",
-        "title": "ORL Magic vs. ATL Hawks",
-        "outcome": "Magic",
-        "eventSlug": "nba-orl-atl-2026-12-19",
-        "teamId": 28,
-        "team": {
-         "id": 28,
-         "name": "Orlando Magic",
-         "abbreviation": "orl",
-         "league": "nba",
-         "record": "14-13",
-         "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "alias": "Orlando Magic",
-         "safeName": "Magic",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "colorPrimary": "#007cc6",
-         "providerId": 5,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "displayAbbreviation": "ORL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "5"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "CC72CD00EB95"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
-         "color": {
-          "light": "#007cc6",
-          "dark": "#2C4EA9"
-         }
-        },
-        "eventId": "350320"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.1200",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.4000",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T19:30:39.326990784Z",
-       "createTime": "2026-12-19T19:30:39.325460115Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T19:30:39.326990784Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "7.0000",
-      "lastPx": {
-       "value": "0.4000",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T19:30:39.326990784Z",
-      "legPrices": [],
-      "tradeId": "EE2FQ0QGF72Y",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.1200",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.4000",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EE2FQ0QGH72W",
-      "order": {
-       "id": "EE13D26036ZR",
-       "marketSlug": "aec-nba-orl-atl-2026-12-19",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.4",
-        "currency": "USD"
-       },
-       "quantity": 21981.12,
-       "cumQuantity": 40.77,
-       "leavesQuantity": 21940.35,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "aec-nba-orl-atl-2026-12-19",
-        "icon": "",
-        "title": "ORL Magic vs. ATL Hawks",
-        "outcome": "Hawks",
-        "eventSlug": "nba-orl-atl-2026-12-19",
-        "teamId": 25,
-        "team": {
-         "id": 25,
-         "name": "Atlanta Hawks",
-         "abbreviation": "atl",
-         "league": "nba",
-         "record": "17-10",
-         "logo": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "alias": "Atlanta Hawks",
-         "safeName": "Hawks",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "colorPrimary": "#e21937",
-         "providerId": 3,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "displayAbbreviation": "ATL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "3"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecb8f-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "B59C1C735494"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
-         "color": {
-          "light": "#e21937",
-          "dark": "#A8383A"
-         }
-        },
-        "eventId": "350320"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.0700",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.4000",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T17:53:51.386101919Z",
-       "createTime": "2026-12-19T17:53:51.385178991Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-12-19T19:30:39.326990784Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "7.0000",
-      "lastPx": {
-       "value": "0.4000",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T19:30:39.326990784Z",
-      "legPrices": [],
-      "tradeId": "EE2FQ0QGF72Y",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.4000",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "marketSlug": "aec-nba-orl-atl-2026-12-19",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T19:30:39.326990784Z",
-     "updateTime": "2026-12-19T19:30:39.326990784Z",
-     "price": {
-      "value": "0.4000",
-      "currency": "USD"
-     },
-     "qty": "7",
-     "cost": {
-      "value": "2.92",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EE2FQ0Q016TC",
-      "marketSlug": "aec-nba-orl-atl-2026-12-19",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.41",
-       "currency": "USD"
-      },
-      "quantity": 7,
-      "cumQuantity": 7,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "aec-nba-orl-atl-2026-12-19",
-       "icon": "",
-       "title": "ORL Magic vs. ATL Hawks",
-       "outcome": "Magic",
-       "eventSlug": "nba-orl-atl-2026-12-19",
-       "teamId": 28,
-       "team": {
-        "id": 28,
-        "name": "Orlando Magic",
-        "abbreviation": "orl",
-        "league": "nba",
-        "record": "14-13",
-        "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-        "alias": "Orlando Magic",
-        "safeName": "Magic",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-        "colorPrimary": "#007cc6",
-        "providerId": 5,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-        "displayAbbreviation": "ORL",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "5"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "CC72CD00EB95"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
-        "color": {
-         "light": "#007cc6",
-         "dark": "#2C4EA9"
-        }
-       },
-       "eventId": "350320"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.1200",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.4000",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T19:30:39.326990784Z",
-      "createTime": "2026-12-19T19:30:39.325460115Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T19:30:39.326990784Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EE13D26036ZR",
-      "marketSlug": "aec-nba-orl-atl-2026-12-19",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.4",
-       "currency": "USD"
-      },
-      "quantity": 21981.12,
-      "cumQuantity": 40.77,
-      "leavesQuantity": 21940.35,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "aec-nba-orl-atl-2026-12-19",
-       "icon": "",
-       "title": "ORL Magic vs. ATL Hawks",
-       "outcome": "Hawks",
-       "eventSlug": "nba-orl-atl-2026-12-19",
-       "teamId": 25,
-       "team": {
-        "id": 25,
-        "name": "Atlanta Hawks",
-        "abbreviation": "atl",
-        "league": "nba",
-        "record": "17-10",
-        "logo": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-        "alias": "Atlanta Hawks",
-        "safeName": "Hawks",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-        "colorPrimary": "#e21937",
-        "providerId": 3,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-        "displayAbbreviation": "ATL",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "3"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ecb8f-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "B59C1C735494"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
-        "color": {
-         "light": "#e21937",
-         "dark": "#A8383A"
-        }
-       },
-       "eventId": "350320"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.0700",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.4000",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T17:53:51.386101919Z",
-      "createTime": "2026-12-19T17:53:51.385178991Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-12-19T19:30:39.326990784Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-19T00:00:00Z",
-     "updateTradeDate": "2026-12-19T00:00:00Z",
-     "tradeLinkId": "EE2FQ0VG1705",
-     "isAggressor": true,
-     "market": {
-      "id": "3236021",
-      "question": "Who will win in the upcoming basketball event ORL Magic vs ATL Hawks scheduled for December 20, 2026 at 12:00 AM UTC?",
-      "slug": "aec-nba-orl-atl-2026-12-19",
-      "endDate": "2026-12-20T02:33:05Z",
-      "category": "sports",
-      "startDate": "2026-12-05T05:00:20Z",
-      "description": "This market will settle to the winner of the ORL Magic vs ATL Hawks professional basketball game scheduled for December 19, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T22:09:20Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-20T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "basketball_team_full_game_winner",
-      "marketSides": [
-       {
-        "id": "6471354",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-orl-atl-2026-12-19",
-        "createdAt": "2026-12-05T05:00:20Z",
-        "updatedAt": "2026-12-05T05:00:20Z",
-        "description": "Magic",
-        "marketId": 3236021,
-        "long": true,
-        "teamId": 28,
-        "team": {
-         "id": 28,
-         "name": "Orlando Magic",
-         "abbreviation": "orl",
-         "league": "nba",
-         "record": "14-13",
-         "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "alias": "Orlando Magic",
-         "safeName": "Magic",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "colorPrimary": "#007cc6",
-         "providerId": 5,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
-         "displayAbbreviation": "ORL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "5"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "CC72CD00EB95"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
-         "color": {
-          "light": "#007cc6",
-          "dark": "#007cc6"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6471355",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-orl-atl-2026-12-19",
-        "createdAt": "2026-12-05T05:00:20Z",
-        "updatedAt": "2026-12-05T05:00:20Z",
-        "description": "Hawks",
-        "marketId": 3236021,
-        "long": false,
-        "teamId": 25,
-        "team": {
-         "id": 25,
-         "name": "Atlanta Hawks",
-         "abbreviation": "atl",
-         "league": "nba",
-         "record": "17-10",
-         "logo": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "alias": "Atlanta Hawks",
-         "safeName": "Hawks",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "colorPrimary": "#e21937",
-         "providerId": 3,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
-         "displayAbbreviation": "ATL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "3"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecb8f-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "B59C1C735494"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
-         "color": {
-          "light": "#e21937",
-          "dark": "#e21937"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-20T02:33:05Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "7.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EE2FPZA0972V",
-     "aggressorExecution": {
-      "id": "EE2FPZA0972W",
-      "order": {
-       "id": "EE2FPZ9G16T5",
-       "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.5",
-        "currency": "USD"
-       },
-       "quantity": 6,
-       "cumQuantity": 6,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "tec-cfb-champ-2027-01-25-w-uga",
-        "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
-        "title": "2027 College Football National Championship Winner",
-        "outcome": "Yes",
-        "eventSlug": "cfb-champ-2027-01-25-w",
-        "teamId": 1256,
-        "team": {
-         "id": 1256,
-         "name": "Georgia",
-         "abbreviation": "ga",
-         "league": "cfb",
-         "record": "12-1",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
-         "alias": "Bulldogs",
-         "safeName": "Georgia",
-         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
-         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
-         "colorPrimary": "#BA0C2F",
-         "providerId": 272,
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-         "displayAbbreviation": "UGA",
-         "ranking": "1",
-         "conference": "Southeastern",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "272"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "04C37B5D7034"
-          }
-         ],
-         "color": {
-          "light": "#BA0C2F",
-          "dark": "#BA0C2F"
-         }
-        },
-        "eventId": "41262"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.1000",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.4900",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T19:30:39.144601131Z",
-       "createTime": "2026-12-19T19:30:39.143515398Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T19:30:39.144601131Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "6.0000",
-      "lastPx": {
-       "value": "0.4900",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T19:30:39.144601131Z",
-      "legPrices": [],
-      "tradeId": "EE2FPZA0972V",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.1000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.4900",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EE2FPZA0972X",
-      "order": {
-       "id": "EE0GZ34G172S",
-       "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.49",
-        "currency": "USD"
-       },
-       "quantity": 29759.54,
-       "cumQuantity": 19459.43,
-       "leavesQuantity": 10300.11,
-       "tif": "TIME_IN_FORCE_DAY",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "tec-cfb-champ-2027-01-25-w-uga",
-        "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
-        "title": "2027 College Football National Championship Winner",
-        "outcome": "No",
-        "eventSlug": "cfb-champ-2027-01-25-w",
-        "teamId": 1256,
-        "team": {
-         "id": 1256,
-         "name": "Georgia",
-         "abbreviation": "ga",
-         "league": "cfb",
-         "record": "12-1",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
-         "alias": "Bulldogs",
-         "safeName": "Georgia",
-         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
-         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
-         "colorPrimary": "#BA0C2F",
-         "providerId": 272,
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-         "displayAbbreviation": "UGA",
-         "ranking": "1",
-         "conference": "Southeastern",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "272"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "04C37B5D7034"
-          }
-         ],
-         "color": {
-          "light": "#BA0C2F",
-          "dark": "#BA0C2F"
-         }
-        },
-        "eventId": "41262"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-50.5900",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.4900",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T17:13:34.868782354Z",
-       "createTime": "2026-12-19T17:13:34.867707954Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-12-19T19:30:39.144601131Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "6.0000",
-      "lastPx": {
-       "value": "0.4900",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T19:30:39.144601131Z",
-      "legPrices": [],
-      "tradeId": "EE2FPZA0972V",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0200",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.4900",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T19:30:39.144601131Z",
-     "updateTime": "2026-12-19T19:30:39.144601131Z",
-     "price": {
-      "value": "0.4900",
-      "currency": "USD"
-     },
-     "qty": "6",
-     "cost": {
-      "value": "3.04",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EE2FPZ9G16T5",
-      "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.5",
-       "currency": "USD"
-      },
-      "quantity": 6,
-      "cumQuantity": 6,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "tec-cfb-champ-2027-01-25-w-uga",
-       "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
-       "title": "2027 College Football National Championship Winner",
-       "outcome": "Yes",
-       "eventSlug": "cfb-champ-2027-01-25-w",
-       "teamId": 1256,
-       "team": {
-        "id": 1256,
-        "name": "Georgia",
-        "abbreviation": "ga",
-        "league": "cfb",
-        "record": "12-1",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
-        "alias": "Bulldogs",
-        "safeName": "Georgia",
-        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
-        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
-        "colorPrimary": "#BA0C2F",
-        "providerId": 272,
-        "ordering": "away",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-        "displayAbbreviation": "UGA",
-        "ranking": "1",
-        "conference": "Southeastern",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "272"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "04C37B5D7034"
-         }
-        ],
-        "color": {
-         "light": "#BA0C2F",
-         "dark": "#BA0C2F"
-        }
-       },
-       "eventId": "41262"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.1000",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.4900",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T19:30:39.144601131Z",
-      "createTime": "2026-12-19T19:30:39.143515398Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T19:30:39.144601131Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EE0GZ34G172S",
-      "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.49",
-       "currency": "USD"
-      },
-      "quantity": 29759.54,
-      "cumQuantity": 19459.43,
-      "leavesQuantity": 10300.11,
-      "tif": "TIME_IN_FORCE_DAY",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "tec-cfb-champ-2027-01-25-w-uga",
-       "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
-       "title": "2027 College Football National Championship Winner",
-       "outcome": "No",
-       "eventSlug": "cfb-champ-2027-01-25-w",
-       "teamId": 1256,
-       "team": {
-        "id": 1256,
-        "name": "Georgia",
-        "abbreviation": "ga",
-        "league": "cfb",
-        "record": "12-1",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
-        "alias": "Bulldogs",
-        "safeName": "Georgia",
-        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
-        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
-        "colorPrimary": "#BA0C2F",
-        "providerId": 272,
-        "ordering": "away",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-        "displayAbbreviation": "UGA",
-        "ranking": "1",
-        "conference": "Southeastern",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "272"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "04C37B5D7034"
-         }
-        ],
-        "color": {
-         "light": "#BA0C2F",
-         "dark": "#BA0C2F"
-        }
-       },
-       "eventId": "41262"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-50.5900",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.4900",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T17:13:34.868782354Z",
-      "createTime": "2026-12-19T17:13:34.867707954Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-12-19T19:30:39.144601131Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-19T00:00:00Z",
-     "updateTradeDate": "2026-12-19T00:00:00Z",
-     "tradeLinkId": "EE2FPZBG1705",
-     "isAggressor": true,
-     "market": {
-      "id": "129264",
-      "question": "College Football National Championship Winner 2027",
-      "slug": "tec-cfb-champ-2027-01-25-w-uga",
-      "endDate": "2027-02-09T04:00:00Z",
-      "category": "sports",
-      "startDate": "2026-06-23T15:56:56Z",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
-      "description": "This market will settle to Yes if Georgia wins the College Football Playoff National Championship scheduled for January 25, 2027. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "futures",
-      "closed": false,
-      "createdAt": "2026-06-23T15:56:56Z",
-      "updatedAt": "2026-12-20T17:27:47Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2027-01-26T00:30:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "258166",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-cfb-champ-2027-01-25-w-uga",
-        "createdAt": "2026-06-23T15:56:56Z",
-        "updatedAt": "2026-06-23T15:56:56Z",
-        "description": "Yes",
-        "marketId": 129264,
-        "long": true,
-        "teamId": 1256,
-        "team": {
-         "id": 1256,
-         "name": "Georgia",
-         "abbreviation": "ga",
-         "league": "cfb",
-         "record": "12-1",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
-         "alias": "Bulldogs",
-         "safeName": "Georgia",
-         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
-         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
-         "colorPrimary": "#BA0C2F",
-         "providerId": 272,
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-         "displayAbbreviation": "UGA",
-         "ranking": "1",
-         "conference": "Southeastern",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "272"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "04C37B5D7034"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-         "color": {
-          "light": "#BA0C2F",
-          "dark": "#BA0C2F"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "258167",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-cfb-champ-2027-01-25-w-uga",
-        "createdAt": "2026-06-23T15:56:56Z",
-        "updatedAt": "2026-06-23T15:56:56Z",
-        "description": "No",
-        "marketId": 129264,
-        "long": false,
-        "teamId": 1256,
-        "team": {
-         "id": 1256,
-         "name": "Georgia",
-         "abbreviation": "ga",
-         "league": "cfb",
-         "record": "12-1",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
-         "alias": "Bulldogs",
-         "safeName": "Georgia",
-         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
-         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
-         "colorPrimary": "#BA0C2F",
-         "providerId": 272,
-         "ordering": "home",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-         "displayAbbreviation": "UGA",
-         "ranking": "1",
-         "conference": "Southeastern",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "272"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "04C37B5D7034"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
-         "color": {
-          "light": "#BA0C2F",
-          "dark": "#BA0C2F"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Georgia",
-      "subtitle": "uga",
-      "color": "#BA0C2F",
-      "feeCoefficient": 0.11,
-      "titleShort": "Georgia",
-      "ep3SyncedAt": "2026-12-14T23:11:38Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "FOOTBALL",
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "6.0000",
-     "comboLegDetails": []
-    }
    }
   ]
  },
@@ -25733,7 +25611,7 @@
   },
   "realized_total": -6.49,
   "closed_bets": 12,
-  "open_bets": 5,
-  "open_cost": 11.6
+  "open_bets": 6,
+  "open_cost": 12.79
  }
 }
