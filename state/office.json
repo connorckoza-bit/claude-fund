@@ -103,9 +103,13 @@
    ]
   },
   "brainstorm": {
-   "project": "Longshots 10-20c; late underdog entry (T-45)",
-   "last_active": "2026-12-20T00:27:38+00:00",
+   "project": "College 35-45c sides; home underdogs",
+   "last_active": "2026-12-20T04:27:53+00:00",
    "reports": [
+    {
+     "t": "2026-12-20T04:27:53+00:00",
+     "text": "ncaab_side_35_45: +35.9%/bet, t 3.2, both halves positive, but only 42 early bets (bar is 60), so formally not a PASS; it is already live from the favorites study, watch it. home_dog_20_35: fails (early half +4.5%, t 1.4)."
+    },
     {
      "t": "2026-12-20T00:27:38+00:00",
      "text": "Both fail: longshot +9%/bet but train -3.6% (unstable); late underdog +10.7%/bet but t=1.74 and weaker than the live T-240 rule."
@@ -141,10 +145,6 @@
     {
      "t": "2026-12-19T13:27:27+00:00",
      "text": "No new ideas: still no settlements or ghost bets; 7 US ideas queued."
-    },
-    {
-     "t": "2026-12-19T12:27:36+00:00",
-     "text": "No new ideas: no settlements or ghost bets since the last run, and 7 US ideas are queued."
     }
    ]
   },
@@ -288,6 +288,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T04:27:53+00:00",
+   "from": "brainstorm",
+   "to": "executive",
+   "text": "Keep the college 35-45c rule under watch; judge it on 20 live settlements."
+  },
   {
    "t": "2026-12-20T04:22:04+00:00",
    "from": "scout",

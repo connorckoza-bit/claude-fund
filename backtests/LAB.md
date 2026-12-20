@@ -8,3 +8,5 @@ PASS = 60+ bets per half, +3% or better per bet in both halves, t >= 2, under 30
 | 2026-12-19 | favorite_late_drift | 71 | -0.88% | -3.51% | 8.13% | -0.1 | 0% | fail | Buy a 55-75c favorite 30 min before start if it rose 3+ pts over the prior 3h. |
 | 2026-12-20 | longshot_10_20 | 262 | 9.06% | -3.57% | 41.78% | 0.59 | 0% | fail | Buy a 10-20c longshot 4h before start (NHL/NFL/tennis skipped). |
 | 2026-12-20 | underdog_late_20_35 | 716 | 10.73% | 12.92% | 6.75% | 1.74 | 0% | fail | Buy a 20-35c side 45 min before start (later entry, sharper price) (NHL/NFL/tenn |
+| 2026-12-20 | ncaab_side_35_45 | 104 | 35.89% | 46.26% | 28.87% | 3.18 | 0% | fail | College basketball side priced 35-45c, 4h before start (live since Dec 20 via th |
+| 2026-12-20 | home_dog_20_35 | 199 | 17.12% | 4.5% | 44.35% | 1.44 | 0% | fail | Underdog 20-35c 4h before start, only when it is the second team in the slug (ho |
