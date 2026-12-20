@@ -77,21 +77,6 @@
    "strong": false,
    "frac": 0.01
   },
-  "aec-nba-pho-mem-2026-12-20": {
-   "t": "2026-12-20T22:26:26+00:00",
-   "title": "PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies",
-   "qty": 3,
-   "price": 0.36,
-   "cost": 1.1,
-   "order": "EESMAW9016TG",
-   "hold": true,
-   "rule": "underdog",
-   "sport": "nba",
-   "book_fair": null,
-   "strong": false,
-   "frac": 0.01,
-   "sell_misses": 1
-  },
   "aec-wcbb-duke-usc-2026-12-20": {
    "t": "2026-12-20T22:33:10+00:00",
    "title": "Duke (W) vs. USC (W): Duke (W) vs USC (W)",
@@ -611,18 +596,23 @@
    "t": "2026-12-20T23:10:17+00:00",
    "live": true,
    "why": "SELL NOT FILLED (take profit) at 0.97: PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies (will retry)"
+  },
+  {
+   "t": "2026-12-20T23:13:35+00:00",
+   "live": true,
+   "why": "BUY NOT FILLED (no position on the account): PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies"
   }
  ],
  "summary": {
-  "t": "2026-12-20T23:10:17+00:00",
+  "t": "2026-12-20T23:13:35+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 176,
-  "quoted_now": 34,
-  "open_bets": 10,
-  "open_cost": 21.62,
+  "quoted_now": 32,
+  "open_bets": 9,
+  "open_cost": 20.52,
   "cap": 130.0,
-  "keys": "OK: account value $129.77, buying power $102.36",
+  "keys": "OK: account value $130.40, buying power $102.36",
   "switch": "on"
  },
  "equity_log": [
@@ -1521,6 +1511,10 @@
   [
    "2026-12-20T23:10:17+00:00",
    129.77
+  ],
+  [
+   "2026-12-20T23:13:35+00:00",
+   130.4
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1871,7 +1865,7 @@
  ],
  "breakdown": {
   "cash": 102.36,
-  "positions_value": 27.41,
+  "positions_value": 28.04,
   "buying_power": 102.36,
   "balance_fields": {
    "currentBalance": 102.3574,
@@ -1914,7 +1908,7 @@
    "aec-cbb-flatl-colst-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
-     "value": "3.0000",
+     "value": "2.8000",
      "currency": "USD"
     },
     "cost": {
@@ -1946,7 +1940,7 @@
    "aec-cbb-portst-ore-2026-12-20": {
     "netPosition": "4",
     "cashValue": {
-     "value": "0.9600",
+     "value": "0.8800",
      "currency": "USD"
     },
     "cost": {
@@ -1962,7 +1956,7 @@
    "aec-nba-det-bos-2026-12-20": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.2400",
+     "value": "0.2500",
      "currency": "USD"
     },
     "cost": {
@@ -1978,7 +1972,7 @@
    "aec-nba-uta-cle-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
-     "value": "2.8000",
+     "value": "3.7000",
      "currency": "USD"
     },
     "cost": {
@@ -16531,7 +16525,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:53Z",
-      "updatedAt": "2026-12-20T22:53:38Z",
+      "updatedAt": "2026-12-20T23:08:41Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T03:00:00Z",
@@ -17119,7 +17113,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:53Z",
-      "updatedAt": "2026-12-20T22:53:38Z",
+      "updatedAt": "2026-12-20T23:08:41Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T03:00:00Z",
@@ -22257,7 +22251,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:21Z",
-      "updatedAt": "2026-12-20T22:09:20Z",
+      "updatedAt": "2026-12-20T23:08:45Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T01:00:00Z",
@@ -22383,19 +22377,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -23109,7 +23090,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:53Z",
-      "updatedAt": "2026-12-20T22:53:38Z",
+      "updatedAt": "2026-12-20T23:08:41Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T03:00:00Z",
@@ -25770,7 +25751,7 @@
   },
   "realized_total": -6.49,
   "closed_bets": 12,
-  "open_bets": 10,
-  "open_cost": 21.62
+  "open_bets": 9,
+  "open_cost": 20.52
  }
 }

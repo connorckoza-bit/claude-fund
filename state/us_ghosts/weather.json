@@ -367,33 +367,33 @@
    "event": "temp-mdwhigh-2026-12-21",
    "title": "Highest temperature in Chicago on December 21?: 50F or more",
    "end": "2026-12-22T06:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": null,
-   "ask": 0.01
+   "ask": 0.02
   },
   "tc-temp-mdwlow-2026-12-21-gte29lt30f": {
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: 29-30F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
-   "bid": 0.48,
-   "ask": 0.54
+   "last": "2026-12-20T23:15:37+00:00",
+   "bid": 0.47,
+   "ask": 0.55
   },
   "tc-temp-mdwlow-2026-12-21-gte31lt32f": {
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: 31-32F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
-   "bid": 0.21,
+   "last": "2026-12-20T23:15:37+00:00",
+   "bid": 0.23,
    "ask": 0.38
   },
   "tc-temp-mdwlow-2026-12-21-gte27lt28f": {
@@ -436,10 +436,10 @@
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: under 25F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": null,
    "ask": 0.02
   },
@@ -447,10 +447,10 @@
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 64-65F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": 0.59,
    "ask": 0.6
   },
@@ -458,12 +458,12 @@
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 62-63F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
-   "bid": 0.23,
-   "ask": 0.32
+   "last": "2026-12-20T23:15:37+00:00",
+   "bid": 0.21,
+   "ask": 0.31
   },
   "tc-temp-laxhigh-2026-12-21-gte66lt67f": {
    "event": "temp-laxhigh-2026-12-21",
@@ -547,10 +547,10 @@
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: 50-51F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 7,
+   "n": 8,
    "in_band": 5,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": 0.01,
    "ask": 0.03,
    "wide": 0.04
@@ -571,12 +571,12 @@
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: under 48F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 7,
+   "n": 8,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": null,
-   "ask": 0.03
+   "ask": 0.02
   },
   "tc-temp-phlhigh-2026-12-21-gte56f": {
    "event": "temp-phlhigh-2026-12-21",
@@ -615,10 +615,10 @@
    "event": "temp-phlhigh-2026-12-21",
    "title": "Highest temperature in Philadelphia on December 21?: 50-51F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 7,
+   "n": 8,
    "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T22:53:39+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": 0.01,
    "ask": 0.04,
    "wide": 0.04
@@ -682,13 +682,13 @@
    "event": "temp-aushigh-2026-12-21",
    "title": "Highest temperature in Austin on December 21?: under 68F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:53:39+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": 0.07,
-   "ask": 0.12,
-   "wide": 0.05
+   "ask": 0.11,
+   "wide": 0.04
   },
   "tc-temp-aushigh-2026-12-21-gte74lt75f": {
    "event": "temp-aushigh-2026-12-21",
@@ -739,13 +739,13 @@
    "event": "temp-auslow-2026-12-21",
    "title": "Lowest temperature in Austin on December 21?: 54-55F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 6,
-   "in_band": 5,
+   "n": 7,
+   "in_band": 6,
    "tight": 0,
-   "last": "2026-12-20T22:53:39+00:00",
-   "bid": 0.03,
-   "ask": 0.13,
-   "wide": 0.1
+   "last": "2026-12-20T23:15:37+00:00",
+   "bid": 0.04,
+   "ask": 0.11,
+   "wide": 0.07
   },
   "tc-temp-auslow-2026-12-21-gte52lt53f": {
    "event": "temp-auslow-2026-12-21",
@@ -774,10 +774,10 @@
    "event": "temp-auslow-2026-12-21",
    "title": "Lowest temperature in Austin on December 21?: under 50F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 5,
-   "in_band": 4,
+   "n": 6,
+   "in_band": 5,
    "tight": 0,
-   "last": "2026-12-20T22:53:39+00:00",
+   "last": "2026-12-20T23:15:37+00:00",
    "bid": null,
    "ask": 0.06,
    "wide": null
@@ -1028,13 +1028,13 @@
   }
  ],
  "quotes": {
-  "in_band": 131,
+  "in_band": 134,
   "in_band_tight": 5,
-  "calls": 369,
+  "calls": 381,
   "errors": 5
  },
  "summary": {
-  "t": "2026-12-20T23:12:25+00:00",
+  "t": "2026-12-20T23:15:37+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1045,7 +1045,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.038,
+  "tight_share": 0.037,
   "going_well": false
  }
 }
