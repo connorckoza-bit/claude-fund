@@ -123,7 +123,8 @@ Newest entries go at the top of each section. Fake money first, and real money o
   +16.4% vs +16.2% taking now, which is noise (backtests/PM_MAKER.md). (2) API fee rebate confirmed: 8 rebate credits are
   in the account. (3) Sportsbook filter can't be backtested (no historical odds); underdog bets now record book_fair, so
   test it after 30+ settle. (4) More coverage: tonight's-games slots 30 -> 45 (scan 60) and the underdog sports go first.
-## Gaps and hires (Hiring)
+## Gaps and hires
+- Dec 20 4:50 PM ET (Hiring): quote budget (~25/run) went to games too far out to buy under the 4h rule, so buyable games and the fake-bet tracker were starved. Scan now quotes buyable-now games first. Watch: buys and fake bets should appear on busy slates. (Hiring)
 - Dec 19 3:48 PM ET (Hiring) Gap: sportsbook lines refreshed only every 30 min, so line chase saw book moves late. Filled: ESPN pulls every 15 min (free API, ~4 extra calls/hour) and line chase compares Polymarket over the matching 12-36 min window.
 - Dec 19 2:48 PM ET (Hiring) Gap: the ghost reset was overwritten once by a concurrent live run. Filled: the reset now lives inside pm_live (any ghost without start_value is re-seeded from the live account in the same run), so it cannot be undone. Teams briefed in "Real bot capabilities".
 - Dec 19 2:32 PM ET (Connor: "account for the fees, reflect them in the ghosts") Ghosts now trade on real costs: buy at the ask, value and sell at the bid (YES) or 1 - ask (NO), and pay 2% on each buy and early sale (real fees seen: 1.2-3.2%). Bet size is still each ghost's own % of its balance (MAX 20%, others 10%) since that is what makes MAX different; the real bot's $3 = ~10% of $29.

@@ -149,8 +149,12 @@
    ]
   },
   "hiring": {
-   "project": "Buy-drought watch",
+   "project": "Quote coverage for buyable games",
    "reports": [
+    {
+     "t": "2026-12-20T21:49:48+00:00",
+     "text": "Scan now quotes games inside the 4h buy window first; the ~25-quote budget was going to later games."
+    },
     {
      "t": "2026-12-20T17:49:14+00:00",
      "text": "Audit now tracks hours since the last real buy; flags over 6h. Currently 12.6h (fix for the cause landed 17:15 UTC)."
@@ -186,13 +190,9 @@
     {
      "t": "2026-12-19T19:30:58+00:00",
      "text": "Ghosts now buy at the ask, mark and sell at the bid, and pay 2% fees. Their values will drop a little as open bets re-mark from mid to bid."
-    },
-    {
-     "t": "2026-12-19T18:49:10+00:00",
-     "text": "Ghosts now pay a 2% fee on buys and early sales, matching the real account's ~2-3%. Rankings will be fairer to slow, high-conviction bots."
     }
    ],
-   "last_active": "2026-12-20T17:49:14+00:00"
+   "last_active": "2026-12-20T21:49:48+00:00"
   },
   "auditor": {
    "project": "Hourly reconcile",
@@ -288,6 +288,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T21:49:48+00:00",
+   "from": "hiring",
+   "to": "executive",
+   "text": "Watch tonight: buys/fake bets should pick up on busier slates."
+  },
   {
    "t": "2026-12-20T21:37:46+00:00",
    "from": "auditor",
@@ -881,12 +887,6 @@
    "from": "hiring",
    "to": "executive",
    "text": "Hired the Research team to review fake bots every hour."
-  },
-  {
-   "t": "2026-12-19T03:50:00+00:00",
-   "from": "brainstorm",
-   "to": "research",
-   "text": "Please tag each fake bet as US-tradable or not, so we only promote ideas the live account can use."
   }
  ]
 }
