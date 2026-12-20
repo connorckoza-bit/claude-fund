@@ -281,7 +281,9 @@ import time
 from math import sqrt
 
 WEATHER = {"ask_min": 0.05, "ask_max": 0.20, "max_spread": 0.02, "hours": (24, 48), "stake": 3.0,
-           "requote_min": 20, "max_quotes": 30, "max_settles": 25, "sleep": 0.7}
+           "requote_min": 20, "requote_far_min": 60, "max_quotes": 12, "max_settles": 10, "sleep": 1.2}
+# Smoke test Dec 20: 41 quick quotes got Polymarket's rate limit (1015). The live bot runs just before this on the same
+# server, so stay small: 12 quotes a run at 1.2s, and buckets far from the 5-20c band are re-quoted hourly, not every 20 min.
 WEATHER_TITLE = re.compile(r"^\s*(highest|lowest) temperature in ", re.I)
 # Check-in bar (coordinator note, Dec 20): real-ask results still +3%/bet or better, with enough bets to mean something.
 GOOD_RET, GOOD_BETS, GOOD_DAYS = 0.03, 100, 30
@@ -307,6 +309,18 @@ def _num(a):
         return float(a)
     except (TypeError, ValueError):
         return None
+
+
+def bucket_label(slug):
+    """tc-temp-nychigh-2026-12-20-gte44lt45f -> '44-45F'; ...-lt44f -> 'under 44F'; ...-gte52f -> '52F or more'."""
+    tail = re.sub(r"^.*-\d{4}-\d{2}-\d{2}-", "", slug or "")
+    m = re.fullmatch(r"gte(-?\d+)lt(-?\d+)([fc])", tail, re.I)
+    if m:
+        return f"{m[1]}-{m[2]}{m[3].upper()}"
+    m = re.fullmatch(r"(lt|gte)(-?\d+)([fc])", tail, re.I)
+    if m:
+        return f"under {m[2]}{m[3].upper()}" if m[1].lower() == "lt" else f"{m[2]}{m[3].upper()} or more"
+    return tail or slug
 
 
 def weather_events(client, now):
@@ -344,19 +358,20 @@ def weather_step(client, now=None, state=None, save=True, sleep=time.sleep):
     # 1) settle bets whose scheduled end has passed
     n = 0
     for slug, b in W["bets"].items():
-        if b["status"] != "open" or now < _iso(b["end"]) + timedelta(hours=1) or n >= WEATHER["max_settles"]:
+        if b["status"] != "open" or now < _iso(b.get("market_end") or b["end"]) + timedelta(hours=2) or n >= WEATHER["max_settles"]:
             continue
         n += 1
         val = None
         try:
             val = _num((client.markets.settlement(slug) or {}).get("settlement"))
-        except Exception as e:  # noqa: BLE001  (not settled yet, or endpoint refused)
+        except Exception as e:  # noqa: BLE001  (not settled yet, or endpoint refused): try again next run
             b["settle_error"] = str(e)[:100]
-        if val is None:
+        # Smoke test Dec 20: /settlement returns 1 or 0 for settled temperature buckets.
+        if val is not None and val < 0.5:          # make sure a 0 really is settled: a live book means it is not
             try:
                 bb = (client.markets.bbo(slug) or {}).get("marketData", {})
-                bid, ask = _num(bb.get("bestBid")), _num(bb.get("bestAsk"))
-                val = 1.0 if bid is not None and bid >= 0.98 else 0.0 if ask is not None and ask <= 0.02 else None
+                if (_num(bb.get("bestBid")) or 0) > 0.02:
+                    val = None
             except Exception:  # noqa: BLE001
                 pass
             sleep(WEATHER["sleep"])
@@ -387,13 +402,14 @@ def weather_step(client, now=None, state=None, save=True, sleep=time.sleep):
             slug = m.get("slug")
             if not slug or m.get("closed") or slug in W["bets"]:
                 continue
-            last = W["seen"].get(slug, {}).get("last")
-            if last and now - _iso(last) < timedelta(minutes=WEATHER["requote_min"]):
+            sn = W["seen"].get(slug, {})
+            last, la = sn.get("last"), sn.get("ask")
+            far = la is not None and not (WEATHER["ask_min"] - 0.03 <= la <= WEATHER["ask_max"] + 0.05)
+            if last and now - _iso(last) < timedelta(minutes=WEATHER["requote_far_min" if far else "requote_min"]):
                 continue
-            label = m.get("question") or m.get("title") or m.get("outcome") or slug
-            cands.append((last or "", slug, e, end, hrs, label))
+            cands.append((last or "", slug, e, end, hrs, bucket_label(slug), m.get("endDate")))
     cands.sort(key=lambda c: c[0])
-    for _, slug, e, end, hrs, label in cands[:WEATHER["max_quotes"]]:
+    for _, slug, e, end, hrs, label, mend in cands[:WEATHER["max_quotes"]]:
         sleep(WEATHER["sleep"])                                # stay well under Polymarket's rate limit
         W["quotes"]["calls"] += 1
         try:
@@ -418,7 +434,8 @@ def weather_step(client, now=None, state=None, save=True, sleep=time.sleep):
         s["tight"] += 1; W["quotes"]["in_band_tight"] += 1
         qty = int(WEATHER["stake"] / ask + 1e-9)          # 3.0 // 0.1 is 29 in floats
         fee = taker_fee(ask, qty)
-        W["bets"][slug] = {"t": stamp, "title": s["title"], "event": e.get("slug"), "end": end, "hours_left": round(hrs, 1),
+        W["bets"][slug] = {"t": stamp, "title": s["title"], "event": e.get("slug"), "end": end, "market_end": mend,
+                           "hours_left": round(hrs, 1),
                            "ask": ask, "bid": bid, "spread": spread, "ask_depth": bb.get("askDepth"),
                            "bid_depth": bb.get("bidDepth"), "qty": qty, "fee": fee,
                            "cost": round(qty * ask + fee, 4), "status": "open"}

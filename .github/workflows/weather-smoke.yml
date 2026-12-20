@@ -25,7 +25,7 @@ jobs:
           print("events 24-48h out:", len(ev))
           for e in ev: print(" ", e["slug"], e["endDate"], len(e.get("markets") or []), [m.get("question") or m.get("title") for m in (e.get("markets") or [])][:6])
           if ev: print(json.dumps(ev[0]["markets"][0], default=str)[:800])
-          U.WEATHER["max_quotes"] = 200
+          pass  # defaults (12 quotes)
           W = U.weather_step(c, now, state={}, save=False)
           for k, s in W["seen"].items(): print("Q", s["title"][:70], s.get("bid"), s.get("ask"))
           print(json.dumps(W["summary"])); print(json.dumps(W["quotes"]))
