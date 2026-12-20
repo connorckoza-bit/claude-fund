@@ -256,15 +256,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T00:29:05+00:00",
+  "t": "2026-12-20T00:32:29+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 200,
-  "quoted_now": 46,
+  "quoted_now": 11,
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $26.89, buying power $4.41",
+  "keys": "OK: account value $26.78, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -591,6 +591,10 @@
   [
    "2026-12-20T00:29:05+00:00",
    26.89
+  ],
+  [
+   "2026-12-20T00:32:29+00:00",
+   26.78
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -677,7 +681,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 22.48,
+  "positions_value": 22.37,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -752,7 +756,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "2.9400",
+     "value": "2.8700",
      "currency": "USD"
     },
     "cost": {
@@ -784,7 +788,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.0600",
+     "value": "0.0200",
      "currency": "USD"
     },
     "cost": {
@@ -5863,6 +5867,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -5916,6 +5921,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -5964,9 +5970,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -6438,6 +6444,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
+        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -6491,6 +6498,7 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
+        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -6539,9 +6547,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
