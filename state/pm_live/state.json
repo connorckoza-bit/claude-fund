@@ -454,7 +454,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T19:56:13+00:00",
+  "t": "2026-12-20T20:00:56+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
@@ -462,7 +462,7 @@
   "open_bets": 4,
   "open_cost": 9.5,
   "cap": 130.0,
-  "keys": "OK: account value $121.21, buying power $117.64",
+  "keys": "OK: account value $121.20, buying power $117.64",
   "switch": "on"
  },
  "equity_log": [
@@ -1277,6 +1277,10 @@
   [
    "2026-12-20T19:50:42+00:00",
    121.21
+  ],
+  [
+   "2026-12-20T20:00:56+00:00",
+   121.2
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1591,7 +1595,7 @@
  ],
  "breakdown": {
   "cash": 117.64,
-  "positions_value": 3.57,
+  "positions_value": 3.56,
   "buying_power": 117.64,
   "balance_fields": {
    "currentBalance": 117.64,
@@ -1650,7 +1654,7 @@
    "aec-nba-det-bos-2026-12-20": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.2400",
+     "value": "0.2300",
      "currency": "USD"
     },
     "cost": {
@@ -15790,7 +15794,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T19:39:25Z",
+      "updatedAt": "2026-12-20T19:54:07Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T00:00:00Z",
@@ -19762,7 +19766,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T19:39:25Z",
+      "updatedAt": "2026-12-20T19:54:07Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T00:00:00Z",
