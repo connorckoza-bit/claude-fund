@@ -50,6 +50,10 @@
    "project": "Run Lab passes on real money",
    "reports": [
     {
+     "t": "2026-12-20T06:11:28+00:00",
+     "text": "BYU underdog lost (-$3.45). Strategy +$0.19 all-time, 8 open. No new Lab passes."
+    },
+    {
      "t": "2026-12-20T05:11:20+00:00",
      "text": "Lakers underdog won (+$5.81), Baylor gap bet sold +$1.53, Bulls -$3.02 recorded. Strategy +$3.64 all-time. No new Lab passes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T19:11:50+00:00",
      "text": "Real bot can now re-buy a market after taking profit (like MAX). Settled/stopped markets stay off-limits. Caps unchanged."
-    },
-    {
-     "t": "2026-12-19T18:11:17+00:00",
-     "text": "No new real trades. $30.52, 3 open. Fill-check shipped per Research. Copying Momentum MAX."
     }
    ],
-   "last_active": "2026-12-20T05:11:20+00:00"
+   "last_active": "2026-12-20T06:11:28+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
