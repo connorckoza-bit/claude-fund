@@ -153,12 +153,12 @@
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: 47-48F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 4,
+   "n": 5,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T21:10:09+00:00",
-   "bid": 0.01,
-   "ask": 0.03
+   "last": "2026-12-20T21:33:08+00:00",
+   "bid": 0.02,
+   "ask": 0.04
   },
   "tc-temp-nychigh-2026-12-21-lt45f": {
    "event": "temp-nychigh-2026-12-21",
@@ -356,11 +356,11 @@
    "event": "temp-mdwhigh-2026-12-21",
    "title": "Highest temperature in Chicago on December 21?: under 42F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:29:05+00:00",
-   "bid": null,
+   "last": "2026-12-20T21:33:08+00:00",
+   "bid": 0.01,
    "ask": 0.02
   },
   "tc-temp-mdwhigh-2026-12-21-gte50f": {
@@ -886,10 +886,10 @@
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: 57-58F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
-   "in_band": 3,
+   "n": 4,
+   "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T21:10:09+00:00",
+   "last": "2026-12-20T21:33:08+00:00",
    "bid": 0.01,
    "ask": 0.05,
    "wide": 0.04
@@ -898,22 +898,22 @@
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: 65F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
-   "in_band": 2,
+   "n": 4,
+   "in_band": 3,
    "tight": 0,
-   "last": "2026-12-20T21:10:09+00:00",
+   "last": "2026-12-20T21:33:08+00:00",
    "bid": 0.01,
-   "ask": 0.04,
+   "ask": 0.05,
    "wide": 0.04
   },
   "tc-temp-atlhigh-2026-12-21-lt57f": {
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: under 57F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T21:10:09+00:00",
+   "last": "2026-12-20T21:33:08+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -1011,13 +1011,13 @@
   }
  ],
  "quotes": {
-  "in_band": 72,
+  "in_band": 74,
   "in_band_tight": 5,
-  "calls": 204,
+  "calls": 209,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T21:28:32+00:00",
+  "t": "2026-12-20T21:33:08+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1028,7 +1028,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.069,
+  "tight_share": 0.068,
   "going_well": false
  }
 }
