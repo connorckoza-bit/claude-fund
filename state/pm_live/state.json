@@ -90,20 +90,6 @@
    "book_fair": null,
    "strong": false,
    "frac": 0.01
-  },
-  "aec-wcbb-utsa-smu-2026-12-20": {
-   "t": "2026-12-20T22:33:10+00:00",
-   "title": "UTSA (W) vs. SMU (W): UTSA (W) vs SMU (W)",
-   "qty": 7,
-   "price": 0.46,
-   "cost": 3.27,
-   "order": "EESQG98016T5",
-   "hold": true,
-   "rule": "underdog",
-   "sport": "ncaa-basketball",
-   "book_fair": null,
-   "strong": false,
-   "frac": 0.03
   }
  },
  "halted": null,
@@ -602,18 +588,33 @@
    "t": "2026-12-20T23:32:00+00:00",
    "live": true,
    "why": "BUY NOT FILLED (no position on the account): Bethune-Cookman vs. North Texas: Bethune-Cookman vs North Texas"
+  },
+  {
+   "t": "2026-12-20T23:38:38+00:00",
+   "live": true,
+   "why": "CLOSED/SETTLED: UTSA (W) vs. SMU (W): UTSA (W) vs SMU (W)"
+  },
+  {
+   "t": "2026-12-20T23:38:38+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled (paused) @ 0.55: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
+  },
+  {
+   "t": "2026-12-20T23:38:38+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled (paused) @ 0.39: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   }
  ],
  "summary": {
-  "t": "2026-12-20T23:32:00+00:00",
+  "t": "2026-12-20T23:38:38+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 174,
-  "quoted_now": 29,
-  "open_bets": 8,
-  "open_cost": 17.11,
+  "quoted_now": 28,
+  "open_bets": 7,
+  "open_cost": 13.84,
   "cap": 130.0,
-  "keys": "OK: account value $129.34, buying power $110.36",
+  "keys": "OK: account value $128.59, buying power $117.36",
   "switch": "on"
  },
  "equity_log": [
@@ -1528,6 +1529,10 @@
   [
    "2026-12-20T23:32:00+00:00",
    129.34
+  ],
+  [
+   "2026-12-20T23:38:38+00:00",
+   128.59
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1874,17 +1879,35 @@
    "closed_t": "2026-12-20T21:10:02+00:00",
    "payout": 0.0,
    "pnl": -3.75
+  },
+  {
+   "t": "2026-12-20T22:33:10+00:00",
+   "title": "UTSA (W) vs. SMU (W): UTSA (W) vs SMU (W)",
+   "qty": 7,
+   "price": 0.46,
+   "cost": 3.27,
+   "order": "EESQG98016T5",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.03,
+   "slug": "aec-wcbb-utsa-smu-2026-12-20",
+   "closed_t": "2026-12-20T23:38:38+00:00",
+   "payout": null,
+   "pnl": null
   }
  ],
  "breakdown": {
-  "cash": 110.36,
-  "positions_value": 18.98,
-  "buying_power": 110.36,
+  "cash": 117.36,
+  "positions_value": 11.23,
+  "buying_power": 117.36,
   "balance_fields": {
-   "currentBalance": 110.3574,
+   "currentBalance": 117.3574,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 110.3574,
+   "buyingPower": 117.3574,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -1896,8 +1919,8 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 110.3574,
-   "availableToWithdraw": 110.35,
+   "displayedCash": 117.3574,
+   "availableToWithdraw": 117.35,
    "bonusHold": 0,
    "bonusPositions": null
   },
@@ -1905,7 +1928,7 @@
    "aec-cbb-flatl-colst-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
-     "value": "1.6000",
+     "value": "0.6000",
      "currency": "USD"
     },
     "cost": {
@@ -1937,7 +1960,7 @@
    "aec-cbb-portst-ore-2026-12-20": {
     "netPosition": "4",
     "cashValue": {
-     "value": "0.1600",
+     "value": "0.0400",
      "currency": "USD"
     },
     "cost": {
@@ -1969,7 +1992,7 @@
    "aec-nba-uta-cle-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
-     "value": "4.4000",
+     "value": "4.7000",
      "currency": "USD"
     },
     "cost": {
@@ -2013,25 +2036,261 @@
      "currency": "USD"
     },
     "expired": false
-   },
-   "aec-wcbb-utsa-smu-2026-12-20": {
-    "netPosition": "7",
-    "cashValue": {
-     "value": "6.9300",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "3.2700",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.4670",
-     "currency": "USD"
-    },
-    "expired": false
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
+    "positionResolution": {
+     "marketSlug": "aec-wcbb-utsa-smu-2026-12-20",
+     "beforePosition": {
+      "netPosition": "7",
+      "qtyBought": "7",
+      "qtySold": "0",
+      "cost": {
+       "value": "3.2700",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T22:35:29.316003700Z",
+      "marketMetadata": {
+       "slug": "aec-wcbb-utsa-smu-2026-12-20",
+       "icon": "",
+       "title": "UTSA (W) vs. SMU (W)",
+       "outcome": "Roadrunners",
+       "eventSlug": "wcbb-utsa-smu-2026-12-20",
+       "teamId": 4518,
+       "team": {
+        "id": 4518,
+        "name": "UTSA (W)",
+        "abbreviation": "utsa",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_L%40320x320.png",
+        "alias": "Roadrunners",
+        "safeName": "UTSA (W)",
+        "colorPrimary": "#E35205",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_R%40320x320.png",
+        "displayAbbreviation": "UTSA",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "15301eb4-5873-4a4f-9ccc-bc5c35aca6b8"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "D21768AE3390"
+         }
+        ],
+        "color": {
+         "light": "#E35205",
+         "dark": "#E35205"
+        }
+       },
+       "eventId": "354291"
+      },
+      "cashValue": {
+       "value": "7",
+       "currency": "USD"
+      },
+      "avgPx": {
+       "value": "0.4500",
+       "currency": "USD"
+      },
+      "fees": {
+       "value": "0.1200",
+       "currency": "USD"
+      },
+      "baseCost": {
+       "value": "3.1500",
+       "currency": "USD"
+      },
+      "costPerShare": null,
+      "netPositionDecimal": "7.0000",
+      "qtyBoughtDecimal": "7.0000",
+      "qtySoldDecimal": "0.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "afterPosition": {
+      "netPosition": "0",
+      "qtyBought": "7",
+      "qtySold": "7",
+      "cost": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "3.8500",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T23:37:39.885215940Z",
+      "marketMetadata": {
+       "slug": "aec-wcbb-utsa-smu-2026-12-20",
+       "icon": "",
+       "title": "UTSA (W) vs. SMU (W)",
+       "outcome": "None",
+       "eventSlug": "wcbb-utsa-smu-2026-12-20",
+       "eventId": "354291"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": null,
+      "fees": null,
+      "baseCost": null,
+      "costPerShare": null,
+      "netPositionDecimal": "0.0000",
+      "qtyBoughtDecimal": "7.0000",
+      "qtySoldDecimal": "7.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "updateTime": "2026-12-20T23:37:39.885215940Z",
+     "tradeId": "",
+     "side": "POSITION_RESOLUTION_SIDE_LONG",
+     "market": {
+      "id": "3268530",
+      "question": "Who will win in the upcoming basketball event UTSA (W) vs SMU (W) scheduled for December 20, 2026 at 4:00PM ET?",
+      "slug": "aec-wcbb-utsa-smu-2026-12-20",
+      "endDate": "2027-01-03T21:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:02:09Z",
+      "description": "This market will settle to the winner of the UTSA (W) vs SMU (W) women's college basketball game scheduled for December 20, 2026 at 4:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:02:09Z",
+      "updatedAt": "2026-12-20T16:54:40Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T21:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6536370",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-utsa-smu-2026-12-20",
+        "createdAt": "2026-12-06T05:02:09Z",
+        "updatedAt": "2026-12-06T05:02:09Z",
+        "description": "Roadrunners",
+        "price": "1",
+        "marketId": 3268530,
+        "long": true,
+        "teamId": 4518,
+        "team": {
+         "id": 4518,
+         "name": "UTSA (W)",
+         "abbreviation": "utsa",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_L%40320x320.png",
+         "alias": "Roadrunners",
+         "safeName": "UTSA (W)",
+         "colorPrimary": "#E35205",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_R%40320x320.png",
+         "displayAbbreviation": "UTSA",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "15301eb4-5873-4a4f-9ccc-bc5c35aca6b8"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "D21768AE3390"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_UTSA_R%40320x320.png",
+         "color": {
+          "light": "#E35205",
+          "dark": "#E35205"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6536371",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-utsa-smu-2026-12-20",
+        "createdAt": "2026-12-06T05:02:09Z",
+        "updatedAt": "2026-12-06T05:02:09Z",
+        "description": "Mustangs",
+        "price": "0",
+        "marketId": 3268530,
+        "long": false,
+        "teamId": 4448,
+        "team": {
+         "id": 4448,
+         "name": "SMU (W)",
+         "abbreviation": "smu",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SMU_L%40320x320.png",
+         "alias": "Mustangs",
+         "safeName": "SMU (W)",
+         "colorPrimary": "#C8102E",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SMU_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SMU_R%40320x320.png",
+         "displayAbbreviation": "SMU",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "026d1d53-70cb-417a-9b4c-603ac098860f"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "4647C053A106"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SMU_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SMU_R%40320x320.png",
+         "color": {
+          "light": "#C8102E",
+          "dark": "#C8102E"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Roadrunners\",\"Mustangs\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:02:09Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
     "positionResolution": {
@@ -3882,6 +4141,7 @@
         "createdAt": "2026-12-06T05:02:09Z",
         "updatedAt": "2026-12-06T05:02:09Z",
         "description": "Roadrunners",
+        "price": "1",
         "marketId": 3268530,
         "long": true,
         "teamId": 4518,
@@ -3926,6 +4186,7 @@
         "createdAt": "2026-12-06T05:02:09Z",
         "updatedAt": "2026-12-06T05:02:09Z",
         "description": "Mustangs",
+        "price": "0",
         "marketId": 3268530,
         "long": false,
         "teamId": 4448,
@@ -3965,9 +4226,9 @@
        }
       ],
       "outcomes": "[\"Roadrunners\",\"Mustangs\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -25340,417 +25601,10 @@
      "qtyDecimal": "2.0000",
      "comboLegDetails": []
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EE7N9330772X",
-     "aggressorExecution": {
-      "id": "EE7N9330772Y",
-      "order": {
-       "id": "EE7N932G56T9",
-       "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.7",
-        "currency": "USD"
-       },
-       "quantity": 8,
-       "cumQuantity": 8,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_SELL_LONG",
-       "marketMetadata": {
-        "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
-        "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
-        "title": "NBA MVP",
-        "outcome": "Yes",
-        "eventSlug": "nba-mvp-2027-05-17-w",
-        "subject": {
-         "id": -1,
-         "name": "Victor Wembanyama",
-         "subjectType": "",
-         "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
-        },
-        "eventId": "40969"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.1100",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.7100",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-20T01:32:20.237137841Z",
-       "createTime": "2026-12-20T01:32:20.235973717Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_SELL",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "8.0000",
-      "lastPx": {
-       "value": "0.7100",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-20T01:32:20.237137841Z",
-      "legPrices": [],
-      "tradeId": "EE7N9330772X",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.1100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.7100",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EE7N9330972V",
-      "order": {
-       "id": "EE45ECEG1707",
-       "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.71",
-        "currency": "USD"
-       },
-       "quantity": 31,
-       "cumQuantity": 8,
-       "leavesQuantity": 23,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
-        "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
-        "title": "NBA MVP",
-        "outcome": "No",
-        "eventSlug": "nba-mvp-2027-05-17-w",
-        "subject": {
-         "id": -1,
-         "name": "Victor Wembanyama",
-         "subjectType": "",
-         "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
-        },
-        "eventId": "40969"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.7100",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T21:28:01.852437010Z",
-       "createTime": "2026-12-19T21:28:01.850878971Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "8.0000",
-      "lastPx": {
-       "value": "0.7100",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-20T01:32:20.237137841Z",
-      "legPrices": [],
-      "tradeId": "EE7N9330772X",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.7100",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-20T01:32:20.237137841Z",
-     "updateTime": "2026-12-20T01:32:20.237137841Z",
-     "price": {
-      "value": "0.7100",
-      "currency": "USD"
-     },
-     "qty": "8",
-     "cost": {
-      "value": "5.57",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EE7N932G56T9",
-      "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.7",
-       "currency": "USD"
-      },
-      "quantity": 8,
-      "cumQuantity": 8,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_SELL_LONG",
-      "marketMetadata": {
-       "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
-       "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
-       "title": "NBA MVP",
-       "outcome": "Yes",
-       "eventSlug": "nba-mvp-2027-05-17-w",
-       "subject": {
-        "id": -1,
-        "name": "Victor Wembanyama",
-        "subjectType": "",
-        "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
-       },
-       "eventId": "40969"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.1100",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.7100",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-20T01:32:20.237137841Z",
-      "createTime": "2026-12-20T01:32:20.235973717Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_SELL",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EE45ECEG1707",
-      "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.71",
-       "currency": "USD"
-      },
-      "quantity": 31,
-      "cumQuantity": 8,
-      "leavesQuantity": 23,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
-       "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
-       "title": "NBA MVP",
-       "outcome": "No",
-       "eventSlug": "nba-mvp-2027-05-17-w",
-       "subject": {
-        "id": -1,
-        "name": "Victor Wembanyama",
-        "subjectType": "",
-        "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
-       },
-       "eventId": "40969"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.7100",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T21:28:01.852437010Z",
-      "createTime": "2026-12-19T21:28:01.850878971Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-20T00:00:00Z",
-     "updateTradeDate": "2026-12-20T00:00:00Z",
-     "tradeLinkId": "EE7N936016ZX",
-     "isAggressor": true,
-     "costBasis": {
-      "value": "5.94",
-      "currency": "USD"
-     },
-     "originalPrice": {
-      "value": "0.72",
-      "currency": "USD"
-     },
-     "realizedPnl": {
-      "value": "-0.37",
-      "currency": "USD"
-     },
-     "effectiveOriginalPrice": {
-      "value": "0.72",
-      "currency": "USD"
-     },
-     "effectiveCostBasis": {
-      "value": "5.94",
-      "currency": "USD"
-     },
-     "effectiveRealizedPnl": {
-      "value": "-0.37",
-      "currency": "USD"
-     },
-     "market": {
-      "id": "125614",
-      "question": "NBA MVP",
-      "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
-      "endDate": "2027-06-01T03:00:00Z",
-      "category": "sports",
-      "startDate": "2026-06-22T22:49:59Z",
-      "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png",
-      "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
-      "description": "This market will settle to Yes if Victor Wembanyama wins the 2026-27 NBA MVP Award. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "futures",
-      "closed": false,
-      "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-20T22:12:18Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2027-04-19T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "250866",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-nba-mvp-2027-05-17-w-vicwem",
-        "createdAt": "2026-06-22T22:49:59Z",
-        "updatedAt": "2026-06-22T22:49:59Z",
-        "description": "Yes",
-        "marketId": 125614,
-        "long": true,
-        "tradable": true
-       },
-       {
-        "id": "250867",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-nba-mvp-2027-05-17-w-vicwem",
-        "createdAt": "2026-06-22T22:49:59Z",
-        "updatedAt": "2026-06-22T22:49:59Z",
-        "description": "No",
-        "marketId": 125614,
-        "long": false,
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Victor Wembanyama",
-      "subtitle": "vicwem",
-      "color": "#8492a4",
-      "darkColor": "#B1BAC0",
-      "feeCoefficient": 0.11,
-      "metadata": {
-       "playerAbbreviation": "vicwem",
-       "playerId": 1185,
-       "playerName": "Victor Wembanyama",
-       "teamId": 33
-      },
-      "titleShort": "Victor Wembanyama",
-      "ep3SyncedAt": "2026-10-29T12:04:56Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": false,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "8.0000",
-     "comboLegDetails": []
-    }
    }
   ]
  },
- "resting": {
-  "aec-nba-sa-no-2026-12-20": {
-   "t": "2026-12-20T22:46:40+00:00",
-   "title": "SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
-   "price": 0.55,
-   "qty": 2,
-   "id": "EESXK5S016T7",
-   "ref": 0.795
-  },
-  "aec-nba-ind-lac-2026-12-20": {
-   "t": "2026-12-20T23:20:08+00:00",
-   "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "price": 0.39,
-   "qty": 3,
-   "id": "EETCAQ4G16T9",
-   "ref": 0.635
-  }
- },
+ "resting": {},
  "strategy": {
   "daily": {
    "2026-12-19": {
@@ -25768,7 +25622,7 @@
   },
   "realized_total": -6.49,
   "closed_bets": 12,
-  "open_bets": 8,
-  "open_cost": 17.11
+  "open_bets": 7,
+  "open_cost": 13.84
  }
 }
