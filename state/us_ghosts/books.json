@@ -1107,6 +1107,10 @@
    {
     "t": "2026-12-20T09:34:17+00:00",
     "value": 26.08
+   },
+   {
+    "t": "2026-12-20T10:09:38+00:00",
+    "value": 26.08
    }
   ],
   "trades": 8,
@@ -1183,7 +1187,7 @@
     "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
     "side": "YES",
     "entry": 0.51,
-    "price": 0.5,
+    "price": 0.49,
     "stake": 2.55,
     "shares": 5
    }
@@ -1496,20 +1500,24 @@
    {
     "t": "2026-12-20T10:02:23+00:00",
     "value": 22.72
+   },
+   {
+    "t": "2026-12-20T10:09:38+00:00",
+    "value": 22.67
    }
   ],
   "trades": 7,
-  "value": 22.72,
+  "value": 22.67,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2363,
+  "worst_drop": -0.238,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 50%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
+   "YES @ 49%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
   ]
  },
  "pm_near_resolution": {
