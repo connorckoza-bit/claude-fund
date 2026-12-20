@@ -209,10 +209,10 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 43F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.01,
    "ask": 0.11,
    "wide": 0.1
@@ -221,22 +221,22 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 35-36F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.01,
-   "ask": 0.17,
-   "wide": 0.16
+   "ask": 0.15,
+   "wide": 0.14
   },
   "tc-temp-nyclow-2026-12-21-lt35f": {
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: under 35F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.01,
    "ask": 0.12,
    "wide": 0.11
@@ -278,12 +278,12 @@
    "event": "temp-miahigh-2026-12-21",
    "title": "Highest temperature in Miami on December 21?: 80F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 7,
+   "n": 8,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.01,
-   "ask": 0.03
+   "ask": 0.04
   },
   "tc-temp-miahigh-2026-12-21-gte72lt73f": {
    "event": "temp-miahigh-2026-12-21",
@@ -300,10 +300,10 @@
    "event": "temp-miahigh-2026-12-21",
    "title": "Highest temperature in Miami on December 21?: under 72F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:08:00+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.01,
    "ask": 0.02
   },
@@ -311,22 +311,22 @@
    "event": "temp-mdwhigh-2026-12-21",
    "title": "Highest temperature in Chicago on December 21?: 44-45F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:08:00+00:00",
-   "bid": 0.52,
-   "ask": 0.55
+   "last": "2026-12-20T23:12:25+00:00",
+   "bid": 0.5,
+   "ask": 0.53
   },
   "tc-temp-mdwhigh-2026-12-21-gte46lt47f": {
    "event": "temp-mdwhigh-2026-12-21",
    "title": "Highest temperature in Chicago on December 21?: 46-47F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:08:00+00:00",
-   "bid": 0.35,
+   "last": "2026-12-20T23:12:25+00:00",
+   "bid": 0.36,
    "ask": 0.39
   },
   "tc-temp-mdwhigh-2026-12-21-gte42lt43f": {
@@ -344,12 +344,12 @@
    "event": "temp-mdwhigh-2026-12-21",
    "title": "Highest temperature in Chicago on December 21?: 48-49F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 7,
-   "in_band": 3,
+   "n": 8,
+   "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.02,
-   "ask": 0.04,
+   "ask": 0.05,
    "wide": 0.03
   },
   "tc-temp-mdwhigh-2026-12-21-lt42f": {
@@ -400,13 +400,13 @@
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: 27-28F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
-   "bid": 0.09,
-   "ask": 0.18,
-   "wide": 0.09
+   "last": "2026-12-20T23:12:25+00:00",
+   "bid": 0.08,
+   "ask": 0.16,
+   "wide": 0.08
   },
   "tc-temp-mdwlow-2026-12-21-gte33f": {
    "event": "temp-mdwlow-2026-12-21",
@@ -424,10 +424,10 @@
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: 25-26F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.01,
    "ask": 0.06,
    "wide": 0.05
@@ -491,10 +491,10 @@
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 68-69F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 7,
+   "n": 8,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
+   "last": "2026-12-20T23:12:25+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -535,13 +535,13 @@
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: 56F or more",
    "end": "2026-12-22T08:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:48:48+00:00",
-   "bid": 0.03,
-   "ask": 0.13,
-   "wide": 0.1
+   "last": "2026-12-20T23:12:25+00:00",
+   "bid": 0.04,
+   "ask": 0.15,
+   "wide": 0.11
   },
   "tc-temp-sfohigh-2026-12-21-gte50lt51f": {
    "event": "temp-sfohigh-2026-12-21",
@@ -1028,13 +1028,13 @@
   }
  ],
  "quotes": {
-  "in_band": 124,
+  "in_band": 131,
   "in_band_tight": 5,
-  "calls": 357,
+  "calls": 369,
   "errors": 5
  },
  "summary": {
-  "t": "2026-12-20T23:05:45+00:00",
+  "t": "2026-12-20T23:12:25+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1045,7 +1045,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.04,
+  "tight_share": 0.038,
   "going_well": false
  }
 }
