@@ -1,0 +1,7493 @@
+{
+ "t": "2026-12-20T19:50:42.490330+00:00",
+ "events": 3416,
+ "game_events": 1930,
+ "game_list_market_counts": [
+  [
+   1,
+   1730
+  ],
+  [
+   3,
+   187
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   4,
+   1
+  ]
+ ],
+ "full_events_fetched": 346,
+ "types": [
+  [
+   "SPORTS_MARKET_TYPE_PROP",
+   5021
+  ],
+  [
+   "SPORTS_MARKET_TYPE_TOTAL",
+   2552
+  ],
+  [
+   "SPORTS_MARKET_TYPE_SPREAD",
+   1791
+  ],
+  [
+   "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   336
+  ],
+  [
+   "SPORTS_MARKET_TYPE_MONEYLINE",
+   229
+  ],
+  [
+   "SPORTS_MARKET_TYPE_FUTURE",
+   18
+  ]
+ ],
+ "by_series": {
+  "nfl-2025": [
+   [
+    "SPORTS_MARKET_TYPE_FUTURE",
+    18
+   ]
+  ],
+  "r6": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    2
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    1
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    1
+   ]
+  ],
+  "league-of-legends": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    2
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    1
+   ]
+  ],
+  "cs2": [
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    13
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "boxing-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ],
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    6
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    3
+   ]
+  ],
+  "nba-2025": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    2504
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    1133
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    706
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "cbb-2025": [
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    220
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    173
+   ],
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    40
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "wcbb-2026": [
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    96
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    80
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "cfb-2026": [
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    618
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    462
+   ],
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    310
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "itf-mens-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "utr-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "mysl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    12
+   ]
+  ],
+  "lal-2025": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    429
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    64
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    50
+   ],
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    12
+   ]
+  ],
+  "bun-2025": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    160
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    16
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "ligpor": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "swsl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "sea-2025": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    183
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    16
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "pdcdarts": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "thai1": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "bel1": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "epl-2025": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    372
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    96
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    72
+   ],
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "test-cr-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ],
+  "nbl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "idnsl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "tff1": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    6
+   ]
+  ],
+  "cyp1": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    6
+   ]
+  ],
+  "fbl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "btla": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "uaepl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "vtb-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    5
+   ]
+  ],
+  "bcl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "eurolg-2026": [
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    54
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    48
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "itsc": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "efl1": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "dota-2": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    6
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    6
+   ]
+  ],
+  "lpc": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "nhl-2025": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    912
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    120
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    72
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "grcup": [
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    16
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    16
+   ],
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    4
+   ]
+  ],
+  "svkbl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    2
+   ]
+  ],
+  "slr": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    6
+   ]
+  ],
+  "grsl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "ere": [
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    8
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    6
+   ],
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "lal2": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    6
+   ]
+  ],
+  "cdf": [
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    4
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    4
+   ],
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ],
+  "lng": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "spl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    6
+   ]
+  ],
+  "tsl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "bsl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ],
+  "aba-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    2
+   ]
+  ],
+  "ahl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "acb-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ],
+  "lnb-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    4
+   ]
+  ],
+  "lba-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ],
+  "gbl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ],
+  "odi-women-cr-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    4
+   ]
+  ],
+  "bblcr-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    3
+   ]
+  ],
+  "kbl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    3
+   ]
+  ],
+  "jpbl2-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "khl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "cba-2026": [
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    42
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    40
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "valorant": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    6
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    3
+   ],
+   [
+    "SPORTS_MARKET_TYPE_SPREAD",
+    1
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    1
+   ]
+  ],
+  "egpl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "snhl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "engnl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "t20i-cr-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    2
+   ]
+  ],
+  "bbl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "koris-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    2
+   ]
+  ],
+  "efl2": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "prem-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    4
+   ]
+  ],
+  "cznbl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    4
+   ]
+  ],
+  "eurocup-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "fra2-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "ebbec": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    4
+   ]
+  ],
+  "ebb": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "setka-cup-ukraine-men-2026": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    21
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "setka-cup-moldova-men-2026": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    18
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "setka-cup-czechia-men-2026": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    19
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    12
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "setka-cup-ukraine-women-2026": [
+   [
+    "SPORTS_MARKET_TYPE_PROP",
+    9
+   ],
+   [
+    "SPORTS_MARKET_TYPE_TOTAL",
+    6
+   ],
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    3
+   ]
+  ],
+  "nll-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ],
+  "czech-liga-pro-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "six-kings-slam-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    2
+   ]
+  ],
+  "ebfpl": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "ebfsa": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    18
+   ]
+  ],
+  "ppa-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    4
+   ]
+  ],
+  "itf-womens-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    6
+   ]
+  ],
+  "acle": [
+   [
+    "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+    3
+   ]
+  ],
+  "hunbl-2026": [
+   [
+    "SPORTS_MARKET_TYPE_MONEYLINE",
+    1
+   ]
+  ]
+ },
+ "sample_market": {
+  "id": "339395",
+  "question": "BAL vs CIN Regular Season Series Winner",
+  "slug": "atc-nfl-bal-cin-series-2026-bal",
+  "endDate": "2026-10-25T20:25:48Z",
+  "category": "sports",
+  "startDate": "2026-08-01T15:35:01Z",
+  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/NFL/Polymarket_NFL_BaltimoreRavens_L@320x320.png",
+  "description": "This market will settle to Yes if Baltimore wins the 2026 Pro Football regular season series against Cincinnati. The series winner is the team with the better head-to-head record in the two regular season games played between the two teams. If the season is shortened and no official series result has been determined, the market will settle to the last fair market price. If the season is shortened but an official series result has been determined by the games already played, the market will settle to the official result. Outcome sourced from the relevant governing body.",
+  "active": false,
+  "marketType": "futures",
+  "closed": true,
+  "createdAt": "2026-08-01T15:35:01Z",
+  "updatedAt": "2026-10-27T22:38:00Z",
+  "archived": false,
+  "orderPriceMinTickSize": 0.01,
+  "gameStartTime": "2026-09-10T00:00:00Z",
+  "manualActivation": false,
+  "sportsMarketType": "futures",
+  "marketSides": [
+   {
+    "id": "678316",
+    "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+    "identifier": "atc-nfl-bal-cin-series-2026-bal",
+    "createdAt": "2026-08-01T15:35:01Z",
+    "updatedAt": "2026-08-01T15:35:01Z",
+    "description": "Yes",
+    "price": "0",
+    "marketId": 339395,
+    "long": true,
+    "teamId": 50,
+    "team": {
+     "id": 50,
+     "name": "Baltimore Ravens",
+     "abbreviation": "bal",
+     "league": "nfl",
+     "record": "4-9",
+     "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/BAL.png",
+     "alias": "Ravens",
+     "safeName": "BAL Ravens",
+     "homeIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_home.png",
+     "awayIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_away.png",
+     "colorPrimary": "#241773",
+     "providerId": 3,
+     "ordering": "away",
+     "longIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_home.png",
+     "shortIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_away.png",
+     "displayAbbreviation": "BAL",
+     "conference": "",
+     "providerIds": [
+      {
+       "provider": "PROVIDER_SPORTSDATAIO",
+       "providerId": "3"
+      },
+      {
+       "provider": "PROVIDER_SPORTRADAR",
+       "providerId": "ebd87119-b331-4469-9ea6-d51fe3ce2f1c"
+      },
+      {
+       "provider": "PROVIDER_OPTICODDS",
+       "providerId": "766A226BC204"
+      }
+     ],
+     "longIconDark": "https://static.polymarket.us/images/teams/nfl-bal/BAL_home.png",
+     "shortIconDark": "https://static.polymarket.us/images/teams/nfl-bal/BAL_away.png",
+     "color": {
+      "light": "#241773",
+      "dark": "#5858B6"
+     },
+     "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+    },
+    "tradable": true
+   },
+   {
+    "id": "678317",
+    "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+    "identifier": "atc-nfl-bal-cin-series-2026-bal",
+    "createdAt": "2026-08-01T15:35:01Z",
+    "updatedAt": "2026-08-01T15:35:01Z",
+    "description": "No",
+    "price": "1",
+    "marketId": 339395,
+    "long": false,
+    "teamId": 50,
+    "team": {
+     "id": 50,
+     "name": "Baltimore Ravens",
+     "abbreviation": "bal",
+     "league": "nfl",
+     "record": "4-9",
+     "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/BAL.png",
+     "alias": "Ravens",
+     "safeName": "BAL Ravens",
+     "homeIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_home.png",
+     "awayIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_away.png",
+     "colorPrimary": "#241773",
+     "providerId": 3,
+     "ordering": "home",
+     "longIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_home.png",
+     "shortIcon": "https://static.polymarket.us/images/teams/nfl-bal/BAL_away.png",
+     "displayAbbreviation": "BAL",
+     "conference": "",
+     "providerIds": [
+      {
+       "provider": "PROVIDER_SPORTSDATAIO",
+       "providerId": "3"
+      },
+      {
+       "provider": "PROVIDER_SPORTRADAR",
+       "providerId": "ebd87119-b331-4469-9ea6-d51fe3ce2f1c"
+      },
+      {
+       "provider": "PROVIDER_OPTICODDS",
+       "providerId": "766A226BC204"
+      }
+     ],
+     "longIconDark": "https://static.polymarket.us/images/teams/nfl-bal/BAL_home.png",
+     "shortIconDark": "https://static.polymarket.us/images/teams/nfl-bal/BAL_away.png",
+     "color": {
+      "light": "#241773",
+      "dark": "#5858B6"
+     },
+     "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+    },
+    "tradable": true
+   }
+  ],
+  "outcomes": "[\"Yes\",\"No\"]",
+  "outcomePrices": "[\"0\",\"1\"]",
+  "ep3Status": "EXPIRED",
+  "status": "MARKET_STATUS_RESOLVED",
+  "assetPriceTerms": null,
+  "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
+  "hidden": false,
+  "tags": [],
+  "title": "BAL Ravens",
+  "subtitle": "4-9",
+  "color": "#241773",
+  "feeCoefficient": 0.11,
+  "sortOrder": 1,
+  "titleShort": "BAL Ravens",
+  "ep3SyncedAt": "2026-10-27T22:38:00Z",
+  "minimumTradeQty": 0.01,
+  "comboEnabled": false,
+  "politics": null,
+  "eventSubcategory": "FOOTBALL",
+  "singlesRfqConfig": {
+   "enabled": true,
+   "midpointDeviation": 0.2,
+   "minOrderValueUsd": 500,
+   "maxQuoteAgeSeconds": 30,
+   "quoteWindows": [
+    {
+     "windowMs": "400"
+    }
+   ],
+   "ruleName": "singles-rfq-half-markets",
+   "version": "singles-half-markets-v3"
+  },
+  "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
+  "protectedMarketAvailable": false
+ },
+ "sample_event_keys": [
+  "id",
+  "chatChannel",
+  "ticker",
+  "slug",
+  "title",
+  "description",
+  "startDate",
+  "endDate",
+  "image",
+  "active",
+  "closed",
+  "archived",
+  "category",
+  "createdAt",
+  "updatedAt",
+  "startTime",
+  "seriesSlug",
+  "period",
+  "live",
+  "markets",
+  "participants",
+  "hidden",
+  "tags",
+  "teams",
+  "sortType",
+  "marketGroups",
+  "primaryTag",
+  "streamProvider",
+  "streamRequiresAuth",
+  "combos",
+  "marketCounts",
+  "fixtureId",
+  "insiderTradingRules",
+  "payoutEstimateMessage",
+  "payoutEstimateTime",
+  "liveStartTime",
+  "liveEndTime"
+ ],
+ "books": [
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "BAL vs CIN Regular Season Series Winner",
+   "slug": "atc-nfl-bal-cin-series-2026-bal",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-bal-cin-series-2026-bal",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "123781.3800",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-10-25T20:34:50.429908041Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "BAL vs CIN Regular Season Series Winner",
+   "slug": "atc-nfl-bal-cin-series-2026-tie",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-bal-cin-series-2026-tie",
+    "currentPx": {
+     "value": "0.1050",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.1300",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.4500",
+     "currency": "USD"
+    },
+    "sharesTraded": "402330.1900",
+    "openInterest": "1924.7300",
+    "bestAsk": {
+     "value": "0.1100",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.1000",
+     "currency": "USD"
+    },
+    "askDepth": 6,
+    "bidDepth": 4,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1300",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.87",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:37:33.500904609Z"
+    },
+    "longQuote": {
+     "value": "0.1100",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.9",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "2500",
+    "askShares": "8400"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "BAL vs CIN Regular Season Series Winner",
+   "slug": "atc-nfl-bal-cin-series-2026-cin",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-bal-cin-series-2026-cin",
+    "currentPx": {
+     "value": "0.8300",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.8200",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.1900",
+     "currency": "USD"
+    },
+    "sharesTraded": "598566.2400",
+    "openInterest": "2522.9800",
+    "bestAsk": {
+     "value": "0.8500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.8100",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.8200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.18",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T17:59:00.029874073Z"
+    },
+    "longQuote": {
+     "value": "0.8500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.19",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "7500",
+    "askShares": "3400"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DAL vs NYG Regular Season Series Winner",
+   "slug": "atc-nfl-dal-nyg-series-2026-dal",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-dal-nyg-series-2026-dal",
+    "currentPx": {
+     "value": "0.0200",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0200",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "5114.6200",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.98",
+      "currency": "USD"
+     },
+     "ts": "2026-09-14T14:25:19.051174499Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DAL vs NYG Regular Season Series Winner",
+   "slug": "atc-nfl-dal-nyg-series-2026-tie",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-dal-nyg-series-2026-tie",
+    "currentPx": {
+     "value": "0.5850",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.6400",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "sharesTraded": "495284.8900",
+    "openInterest": "2096.8600",
+    "bestAsk": {
+     "value": "0.5900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.5800",
+     "currency": "USD"
+    },
+    "askDepth": 6,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.6400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.36",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T18:09:45.971970764Z"
+    },
+    "longQuote": {
+     "value": "0.5900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.42",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "7500",
+    "askShares": "8500"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DAL vs NYG Regular Season Series Winner",
+   "slug": "atc-nfl-dal-nyg-series-2026-nyg",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-dal-nyg-series-2026-nyg",
+    "currentPx": {
+     "value": "0.4350",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.4300",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.1500",
+     "currency": "USD"
+    },
+    "sharesTraded": "743568.8800",
+    "openInterest": "3360.1900",
+    "bestAsk": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.4300",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 4,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4300",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.57",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:32:51.946823703Z"
+    },
+    "longQuote": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.57",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "9300",
+    "askShares": "8400"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DAL vs WAS Regular Season Series Winner",
+   "slug": "atc-nfl-dal-was-series-2026-dal",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-dal-was-series-2026-dal",
+    "currentPx": {
+     "value": "0.2250",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.4000",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.3700",
+     "currency": "USD"
+    },
+    "sharesTraded": "210625.3100",
+    "openInterest": "1671.6300",
+    "bestAsk": {
+     "value": "0.4100",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0400",
+     "currency": "USD"
+    },
+    "askDepth": 7,
+    "bidDepth": 2,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.6",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:43:42.826588342Z"
+    },
+    "longQuote": {
+     "value": "0.4100",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.96",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "2500",
+    "askShares": "8600"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DAL vs WAS Regular Season Series Winner",
+   "slug": "atc-nfl-dal-was-series-2026-tie",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-dal-was-series-2026-tie",
+    "currentPx": {
+     "value": "0.6600",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.8400",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.3800",
+     "currency": "USD"
+    },
+    "sharesTraded": "297544.4900",
+    "openInterest": "1996.4800",
+    "bestAsk": {
+     "value": "0.8500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.4700",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 4,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.8400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.16",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:37:33.502351210Z"
+    },
+    "longQuote": {
+     "value": "0.8500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.53",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "7500",
+    "askShares": "3400"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DAL vs WAS Regular Season Series Winner",
+   "slug": "atc-nfl-dal-was-series-2026-was",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-dal-was-series-2026-was",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "9743.7900",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-21T02:35:02.084855017Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DET vs CHI Regular Season Series Winner",
+   "slug": "atc-nfl-det-chi-series-2026-det",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-det-chi-series-2026-det",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "149058.0200",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-11-27T01:31:26.934952596Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DET vs CHI Regular Season Series Winner",
+   "slug": "atc-nfl-det-chi-series-2026-tie",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-det-chi-series-2026-tie",
+    "currentPx": {
+     "value": "0.3950",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.3900",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "sharesTraded": "254736.9100",
+    "openInterest": "1823.8600",
+    "bestAsk": {
+     "value": "0.4000",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.3900",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 2,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.3900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.61",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:42:51.289275131Z"
+    },
+    "longQuote": {
+     "value": "0.4000",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.61",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "11000",
+    "askShares": "25000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "DET vs CHI Regular Season Series Winner",
+   "slug": "atc-nfl-det-chi-series-2026-chi",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-det-chi-series-2026-chi",
+    "currentPx": {
+     "value": "0.5750",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.6600",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.3300",
+     "currency": "USD"
+    },
+    "sharesTraded": "224356.9600",
+    "openInterest": "1752.9600",
+    "bestAsk": {
+     "value": "0.5800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.5700",
+     "currency": "USD"
+    },
+    "askDepth": 6,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.6600",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.34",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:39:39.619187446Z"
+    },
+    "longQuote": {
+     "value": "0.5800",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.43",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "11000",
+    "askShares": "26000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "GB vs CHI Regular Season Series Winner",
+   "slug": "atc-nfl-gb-chi-series-2026-gb",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-gb-chi-series-2026-gb",
+    "currentPx": {
+     "value": "0.1200",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2800",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.3000",
+     "currency": "USD"
+    },
+    "sharesTraded": "187242.9200",
+    "openInterest": "1232.3300",
+    "bestAsk": {
+     "value": "0.1400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.1000",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.72",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:38:52.051676196Z"
+    },
+    "longQuote": {
+     "value": "0.1400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.9",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "2500",
+    "askShares": "8300"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "GB vs CHI Regular Season Series Winner",
+   "slug": "atc-nfl-gb-chi-series-2026-tie",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-gb-chi-series-2026-tie",
+    "currentPx": {
+     "value": "0.7850",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.7300",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.4500",
+     "currency": "USD"
+    },
+    "sharesTraded": "149543.1700",
+    "openInterest": "1151.1500",
+    "bestAsk": {
+     "value": "0.8400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.7300",
+     "currency": "USD"
+    },
+    "askDepth": 4,
+    "bidDepth": 5,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.7300",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.27",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:43:53.804791910Z"
+    },
+    "longQuote": {
+     "value": "0.8400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.27",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "7600",
+    "askShares": "3300"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "GB vs CHI Regular Season Series Winner",
+   "slug": "atc-nfl-gb-chi-series-2026-chi",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-gb-chi-series-2026-chi",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "64907.3400",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-10-12T13:23:09.877360377Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "GB vs DET Regular Season Series Winner",
+   "slug": "atc-nfl-gb-det-series-2026-gb",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-gb-det-series-2026-gb",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "37596.9800",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-10-27T14:05:03.427959817Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "GB vs DET Regular Season Series Winner",
+   "slug": "atc-nfl-gb-det-series-2026-tie",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-gb-det-series-2026-tie",
+    "currentPx": {
+     "value": "0.4500",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.5200",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.4200",
+     "currency": "USD"
+    },
+    "sharesTraded": "132826.9800",
+    "openInterest": "1568.7000",
+    "bestAsk": {
+     "value": "0.5200",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.3800",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 4,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.48",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:37:33.508439757Z"
+    },
+    "longQuote": {
+     "value": "0.5200",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.62",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "7600",
+    "askShares": "8300"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_FUTURE",
+   "series": "nfl-2025",
+   "q": "GB vs DET Regular Season Series Winner",
+   "slug": "atc-nfl-gb-det-series-2026-det",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-nfl-gb-det-series-2026-det",
+    "currentPx": {
+     "value": "0.4850",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.4900",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.3600",
+     "currency": "USD"
+    },
+    "sharesTraded": "170871.8800",
+    "openInterest": "1793.1000",
+    "bestAsk": {
+     "value": "0.4900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.4800",
+     "currency": "USD"
+    },
+    "askDepth": 7,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.51",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:43:18.153012225Z"
+    },
+    "longQuote": {
+     "value": "0.4900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.52",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "7500",
+    "askShares": "8600"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "r6",
+   "q": "Who will win in the upcoming esports event KINGZERO eSports vs LGD Gaming scheduled for September 24, 2026 at 9:00 AM UTC?",
+   "slug": "aec-r6-kz-lgd-2026-09-24",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-r6-kz-lgd-2026-09-24",
+    "currentPx": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "25.0200",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.7500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.25",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T12:00:08.787735310Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "r6",
+   "q": "Will the KINGZERO eSports cover -1.5 vs the LGD Gaming in KINGZERO eSports vs. LGD Gaming?",
+   "slug": "asc-r6-kz-lgd-2026-09-24-hcap-neg-1pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-r6-kz-lgd-2026-09-24-hcap-neg-1pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "r6",
+   "q": "Will KINGZERO eSports win Map 1 vs LGD Gaming?",
+   "slug": "astatc-r6-kz-lgd-2026-09-24-map1",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-r6-kz-lgd-2026-09-24-map1",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "r6",
+   "q": "Will KINGZERO eSports win Map 2 vs LGD Gaming?",
+   "slug": "astatc-r6-kz-lgd-2026-09-24-map2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-r6-kz-lgd-2026-09-24-map2",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "r6",
+   "q": "Will the total in KINGZERO eSports vs. LGD Gaming be more than 2.5?",
+   "slug": "tsc-r6-kz-lgd-2026-09-24-tot-2pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-r6-kz-lgd-2026-09-24-tot-2pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "league-of-legends",
+   "q": "Who will win in the upcoming esports event Saigon Warriors vs 9Gaming scheduled for September 24, 2026 at 9:00 AM UTC?",
+   "slug": "aec-lol-sgw-9g-2026-09-24",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-lol-sgw-9g-2026-09-24",
+    "currentPx": {
+     "value": "0.6300",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.6300",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "5258.0800",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.6300",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.37",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T12:00:09.121720796Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "league-of-legends",
+   "q": "Will Saigon Warriors win Game 1 vs 9Gaming?",
+   "slug": "astatc-lol-sgw-9g-2026-09-24-game1",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-lol-sgw-9g-2026-09-24-game1",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "2388.5700",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:00:05.567058996Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "league-of-legends",
+   "q": "Will Saigon Warriors win Game 2 vs 9Gaming?",
+   "slug": "astatc-lol-sgw-9g-2026-09-24-game2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-lol-sgw-9g-2026-09-24-game2",
+    "currentPx": {
+     "value": "0.2700",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2700",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "113.3600",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2700",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.73",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T11:52:28.583404433Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "league-of-legends",
+   "q": "Will the total in Saigon Warriors vs. 9Gaming be more than 2.5?",
+   "slug": "tsc-lol-sgw-9g-2026-09-24-tot-2pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-lol-sgw-9g-2026-09-24-tot-2pt5",
+    "currentPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "1.0000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T12:00:23.819288384Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cs2",
+   "q": "Who will win in the upcoming esports event Rune Eaters vs Team Nemesis scheduled for September 24, 2026 at 9:00 AM UTC?",
+   "slug": "aec-cs2-re-nem-2026-09-24",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cs2-re-nem-2026-09-24",
+    "currentPx": {
+     "value": "0.0800",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0800",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "3424.2700",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.92",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T11:51:48.531626108Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Rune Eaters cover 1.5 vs the Team Nemesis in Rune Eaters vs. Team Nemesis?",
+   "slug": "asc-cs2-re-nem-2026-09-24-hcap-pos-1pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-re-nem-2026-09-24-hcap-pos-1pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Rune Eaters cover 3.5 vs the Team Nemesis in Rune Eaters vs. Team Nemesis - Map 1?",
+   "slug": "asc-cs2-re-nem-2026-09-24-m1rh-pos-3pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-re-nem-2026-09-24-m1rh-pos-3pt5",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "25.0000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:00:10.546948150Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Rune Eaters cover 4.5 vs the Team Nemesis in Rune Eaters vs. Team Nemesis - Map 1?",
+   "slug": "asc-cs2-re-nem-2026-09-24-m1rh-pos-4pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-re-nem-2026-09-24-m1rh-pos-4pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Rune Eaters cover 4.5 vs the Team Nemesis in Rune Eaters vs. Team Nemesis - Map 2?",
+   "slug": "asc-cs2-re-nem-2026-09-24-m2rh-pos-4pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-re-nem-2026-09-24-m2rh-pos-4pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Rune Eaters cover 5.5 vs the Team Nemesis in Rune Eaters vs. Team Nemesis - Map 2?",
+   "slug": "asc-cs2-re-nem-2026-09-24-m2rh-pos-5pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-re-nem-2026-09-24-m2rh-pos-5pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "cs2",
+   "q": "Will Rune Eaters win Map 1 vs Team Nemesis?",
+   "slug": "astatc-cs2-re-nem-2026-09-24-map1",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-cs2-re-nem-2026-09-24-map1",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "328.6000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:05:25.573851065Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "cs2",
+   "q": "Will Rune Eaters win Map 2 vs Team Nemesis?",
+   "slug": "astatc-cs2-re-nem-2026-09-24-map2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-cs2-re-nem-2026-09-24-map2",
+    "currentPx": {
+     "value": "0.2300",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2300",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "252.6600",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2300",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.77",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T11:51:49.034272031Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Rune Eaters vs. Team Nemesis - Map 1 be more than 20.5?",
+   "slug": "tsc-cs2-re-nem-2026-09-24-m1tr-20pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-re-nem-2026-09-24-m1tr-20pt5",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "2.0000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:00:10.597556806Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Rune Eaters vs. Team Nemesis - Map 1 be more than 21.5?",
+   "slug": "tsc-cs2-re-nem-2026-09-24-m1tr-21pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-re-nem-2026-09-24-m1tr-21pt5",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "2.0000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:00:10.582593138Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Rune Eaters vs. Team Nemesis - Map 2 be more than 19.5?",
+   "slug": "tsc-cs2-re-nem-2026-09-24-m2tr-19pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-re-nem-2026-09-24-m2tr-19pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Rune Eaters vs. Team Nemesis - Map 2 be more than 20.5?",
+   "slug": "tsc-cs2-re-nem-2026-09-24-m2tr-20pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-re-nem-2026-09-24-m2tr-20pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Rune Eaters vs. Team Nemesis be more than 2.5?",
+   "slug": "tsc-cs2-re-nem-2026-09-24-tot-2pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-re-nem-2026-09-24-tot-2pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cs2",
+   "q": "Who will win in the upcoming esports event Orgless vs Fruju scheduled for September 24, 2026 at 9:00 AM UTC?",
+   "slug": "aec-cs2-org-fruju-2026-09-24",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cs2-org-fruju-2026-09-24",
+    "currentPx": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "4336.1600",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.05",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T11:52:29.359886575Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Orgless cover -1.5 vs the Fruju in Orgless vs. Fruju?",
+   "slug": "asc-cs2-org-fruju-2026-09-24-hcap-neg-1pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-org-fruju-2026-09-24-hcap-neg-1pt5",
+    "currentPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "1.0000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T12:00:13.207883146Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Orgless cover -3.5 vs the Fruju in Orgless vs. Fruju - Map 1?",
+   "slug": "asc-cs2-org-fruju-2026-09-24-m1rh-neg-3pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-org-fruju-2026-09-24-m1rh-neg-3pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the Orgless cover -3.5 vs the Fruju in Orgless vs. Fruju - Map 2?",
+   "slug": "asc-cs2-org-fruju-2026-09-24-m2rh-neg-3pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-org-fruju-2026-09-24-m2rh-neg-3pt5",
+    "currentPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "1.0000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T12:00:13.206033129Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "cs2",
+   "q": "Will Orgless win Map 1 vs Fruju?",
+   "slug": "astatc-cs2-org-fruju-2026-09-24-map1",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-cs2-org-fruju-2026-09-24-map1",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "522.1500",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:05:25.611950275Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "cs2",
+   "q": "Will Orgless win Map 2 vs Fruju?",
+   "slug": "astatc-cs2-org-fruju-2026-09-24-map2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-cs2-org-fruju-2026-09-24-map2",
+    "currentPx": {
+     "value": "0.9100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "38.4500",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.09",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T11:51:53.290329115Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Orgless vs. Fruju - Map 1 be more than 21.5?",
+   "slug": "tsc-cs2-org-fruju-2026-09-24-m1tr-21pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-org-fruju-2026-09-24-m1tr-21pt5",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "4.0000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:10:20.573051085Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Orgless vs. Fruju - Map 2 be more than 20.5?",
+   "slug": "tsc-cs2-org-fruju-2026-09-24-m2tr-20pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-org-fruju-2026-09-24-m2tr-20pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Orgless vs. Fruju - Map 2 be more than 21.5?",
+   "slug": "tsc-cs2-org-fruju-2026-09-24-m2tr-21pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-org-fruju-2026-09-24-m2tr-21pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in Orgless vs. Fruju be more than 2.5?",
+   "slug": "tsc-cs2-org-fruju-2026-09-24-tot-2pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-org-fruju-2026-09-24-tot-2pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cs2",
+   "q": "Who will win in the upcoming esports event MARKandLARRY vs Arcade Esports scheduled for September 24, 2026 at 9:00 AM UTC?",
+   "slug": "aec-cs2-mandl-aer-2026-09-24",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cs2-mandl-aer-2026-09-24",
+    "currentPx": {
+     "value": "0.1100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.1100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "2143.2800",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.89",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T11:52:03.854694134Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the MARKandLARRY cover 1.5 vs the Arcade Esports in MARKandLARRY vs. Arcade Esports?",
+   "slug": "asc-cs2-mandl-aer-2026-09-24-hcap-pos-1pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-mandl-aer-2026-09-24-hcap-pos-1pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the MARKandLARRY cover 2.5 vs the Arcade Esports in MARKandLARRY vs. Arcade Esports - Map 1?",
+   "slug": "asc-cs2-mandl-aer-2026-09-24-m1rh-pos-2pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-mandl-aer-2026-09-24-m1rh-pos-2pt5",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "31.0000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T12:00:18.217377083Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "cs2",
+   "q": "Will the MARKandLARRY cover 2.5 vs the Arcade Esports in MARKandLARRY vs. Arcade Esports - Map 2?",
+   "slug": "asc-cs2-mandl-aer-2026-09-24-m2rh-pos-2pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-cs2-mandl-aer-2026-09-24-m2rh-pos-2pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "cs2",
+   "q": "Will MARKandLARRY win Map 1 vs Arcade Esports?",
+   "slug": "astatc-cs2-mandl-aer-2026-09-24-map1",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-cs2-mandl-aer-2026-09-24-map1",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "799.9800",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T10:09:35.593148812Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "cs2",
+   "q": "Will MARKandLARRY win Map 2 vs Arcade Esports?",
+   "slug": "astatc-cs2-mandl-aer-2026-09-24-map2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-cs2-mandl-aer-2026-09-24-map2",
+    "currentPx": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "8.2000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.56",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T11:51:43.714566489Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in MARKandLARRY vs. Arcade Esports - Map 1 be more than 21.5?",
+   "slug": "tsc-cs2-mandl-aer-2026-09-24-m1tr-21pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-mandl-aer-2026-09-24-m1tr-21pt5",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "4.0000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-09-24T12:00:18.242232116Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in MARKandLARRY vs. Arcade Esports - Map 2 be more than 21.5?",
+   "slug": "tsc-cs2-mandl-aer-2026-09-24-m2tr-21pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-mandl-aer-2026-09-24-m2tr-21pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "cs2",
+   "q": "Will the total in MARKandLARRY vs. Arcade Esports be more than 2.5?",
+   "slug": "tsc-cs2-mandl-aer-2026-09-24-tot-2pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-cs2-mandl-aer-2026-09-24-tot-2pt5",
+    "currentPx": null,
+    "lastTradePx": null,
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": null,
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "boxing-2026",
+   "q": "Who will win in the upcoming boxing event Jake Paul vs Cedric Doumbe scheduled for December 25, 2026 at 1:00 AM UTC?",
+   "slug": "aec-boxing-jakpau-ceddou-2026-12-25",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-boxing-jakpau-ceddou-2026-12-25",
+    "currentPx": {
+     "value": "0.7050",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.7000",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "29993.6800",
+    "openInterest": "6387.2900",
+    "bestAsk": {
+     "value": "0.7100",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.7000",
+     "currency": "USD"
+    },
+    "askDepth": 11,
+    "bidDepth": 18,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.7000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.3",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:45:30.899748670Z"
+    },
+    "longQuote": {
+     "value": "0.7100",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.3",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "53000",
+    "askShares": "32000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "boxing-2026",
+   "q": "Will Jake Paul win by KO, TKO, or DQ in Jake Paul vs Cedric Doumbe",
+   "slug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-1ko",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-1ko",
+    "currentPx": {
+     "value": "0.4700",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.7000",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.2400",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 2,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4700",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.53",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:02:48.991442493Z"
+    },
+    "longQuote": {
+     "value": "0.7000",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.76",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "280",
+    "askShares": "620"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "boxing-2026",
+   "q": "Will Cedric Doumbe win by decision in Jake Paul vs Cedric Doumbe",
+   "slug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-2dec",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-2dec",
+    "currentPx": {
+     "value": "0.1800",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.3500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.82",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:02:48.991310971Z"
+    },
+    "longQuote": {
+     "value": "0.3500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.99",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "250",
+    "askShares": "620"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "boxing-2026",
+   "q": "Will Cedric Doumbe win by KO, TKO, or DQ in Jake Paul vs Cedric Doumbe",
+   "slug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-2ko",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-2ko",
+    "currentPx": {
+     "value": "0.1800",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.3500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.82",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:02:48.992774053Z"
+    },
+    "longQuote": {
+     "value": "0.3500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.99",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "3200",
+    "askShares": "620"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "boxing-2026",
+   "q": "Will the fight go the distance in Jake Paul vs Cedric Doumbe",
+   "slug": "astatc-boxing-jakpau-ceddou-2026-12-25-gtd",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-boxing-jakpau-ceddou-2026-12-25-gtd",
+    "currentPx": {
+     "value": "0.5000",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.5",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T05:29:42.563605440Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "250",
+    "askShares": "250"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "boxing-2026",
+   "q": "Will Jake Paul win by decision in Jake Paul vs Cedric Doumbe",
+   "slug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-1dec",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-1dec",
+    "currentPx": {
+     "value": "0.3550",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.7000",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.3550",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.645",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:02:48.994558120Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "250",
+    "askShares": "620"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "boxing-2026",
+   "q": "Will Jake Paul vs. Cedric Doumbe end in a draw or no contest?",
+   "slug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-boxing-jakpau-ceddou-2026-12-25-mov-draw",
+    "currentPx": {
+     "value": "0.4950",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4950",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.505",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T18:01:59.161942494Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "250",
+    "askShares": "300"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "boxing-2026",
+   "q": "Will Jake Paul vs Cedric Doumbe last over 4.5 rounds?",
+   "slug": "tsc-boxing-jakpau-ceddou-2026-12-25-rnd-4pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-boxing-jakpau-ceddou-2026-12-25-rnd-4pt5",
+    "currentPx": {
+     "value": "0.5000",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.5",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T11:10:03.504920397Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "100",
+    "askShares": "520"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "boxing-2026",
+   "q": "Will Jake Paul vs Cedric Doumbe last over 5.5 rounds?",
+   "slug": "tsc-boxing-jakpau-ceddou-2026-12-25-rnd-5pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-boxing-jakpau-ceddou-2026-12-25-rnd-5pt5",
+    "currentPx": {
+     "value": "0.5000",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.5",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T11:10:04.124291517Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "100",
+    "askShares": "520"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "boxing-2026",
+   "q": "Will Jake Paul vs Cedric Doumbe last over 6.5 rounds?",
+   "slug": "tsc-boxing-jakpau-ceddou-2026-12-25-rnd-6pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-boxing-jakpau-ceddou-2026-12-25-rnd-6pt5",
+    "currentPx": {
+     "value": "0.5000",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.5",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T11:10:04.847992868Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "100",
+    "askShares": "520"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover 29.5 vs the BKN Nets in WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-pos-29pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-pos-29pt5",
+    "currentPx": {
+     "value": "0.9850",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "731.0100",
+    "openInterest": "31.0100",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 30,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.02",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:02.154854360Z"
+    },
+    "longQuote": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.02",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "110000",
+    "askShares": "24000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover 31.5 vs the BKN Nets in WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-pos-31pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-pos-31pt5",
+    "currentPx": {
+     "value": "0.9850",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 16,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9850",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.015",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:06.989280158Z"
+    },
+    "longQuote": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.02",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "13000",
+    "askShares": "6300"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will AJ Dybantsa record at least 2 total rebounds in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-reb-ajdyb-gte2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-reb-ajdyb-gte2",
+    "currentPx": {
+     "value": "0.9850",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 13,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9850",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.015",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:42:21.412698504Z"
+    },
+    "longQuote": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.02",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "5700",
+    "askShares": "44"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Anthony Davis record at least 4 total rebounds in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-reb-antdav-gte4",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-reb-antdav-gte4",
+    "currentPx": {
+     "value": "0.8750",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.7600",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 8,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.8750",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.125",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:40:48.747883081Z"
+    },
+    "longQuote": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.24",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "1000",
+    "askShares": "100000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Day'Ron Sharpe record at least 2 total rebounds in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-reb-daysha-gte2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-reb-daysha-gte2",
+    "currentPx": {
+     "value": "0.9850",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 13,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9850",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.015",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:31.307965499Z"
+    },
+    "longQuote": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.02",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "6100",
+    "askShares": "30"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Julius Randle record at least 2 total rebounds in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-reb-julran-gte2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-reb-julran-gte2",
+    "currentPx": {
+     "value": "0.9850",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "5.0500",
+    "openInterest": "5.0500",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 14,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:42.349069740Z"
+    },
+    "longQuote": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.02",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "5700",
+    "askShares": "44"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover 27.5 vs the BKN Nets in WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-pos-27pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-pos-27pt5",
+    "currentPx": {
+     "value": "0.9750",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "10.0100",
+    "openInterest": "10.0100",
+    "bestAsk": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 25,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9600",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.04",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:55.241474686Z"
+    },
+    "longQuote": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.03",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "85000",
+    "askShares": "38000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Alexandre Sarr record at least 2 total rebounds in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-reb-alesar-gte2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-reb-alesar-gte2",
+    "currentPx": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "0.1100",
+    "openInterest": "0.0900",
+    "bestAsk": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9400",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 11,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.02",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:56.333783779Z"
+    },
+    "longQuote": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.06",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "1200",
+    "askShares": "89000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will the fourth quarter total in WAS Wizards vs. BKN Nets be more than 51.5?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-q4-51pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-q4-51pt5",
+    "currentPx": {
+     "value": "0.5400",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.5900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.4900",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.46",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:40.782019028Z"
+    },
+    "longQuote": {
+     "value": "0.5900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.51",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "570",
+    "askShares": "540"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will BKN Nets score more than 95.5 points in WAS Wizards vs. BKN Nets?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-tt-bkn-fg-95pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-tt-bkn-fg-95pt5",
+    "currentPx": {
+     "value": "0.9750",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 27,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9750",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.025",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:34.011976362Z"
+    },
+    "longQuote": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.03",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "9200",
+    "askShares": "21000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will WAS Wizards score more than 92.5 points in WAS Wizards vs. BKN Nets?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-tt-was-fg-92pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-tt-was-fg-92pt5",
+    "currentPx": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "1.0100",
+    "openInterest": "1.0100",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 28,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9700",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.03",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:42:59.061682550Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.05",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "13000",
+    "askShares": "13000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will WAS Wizards score more than 96.5 points in WAS Wizards vs. BKN Nets?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-tt-was-fg-96pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-tt-was-fg-96pt5",
+    "currentPx": {
+     "value": "0.9750",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 29,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9750",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.025",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:42:58.757830243Z"
+    },
+    "longQuote": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.03",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "14000",
+    "askShares": "120000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover 25.5 vs the BKN Nets in WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-pos-25pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-pos-25pt5",
+    "currentPx": {
+     "value": "0.9650",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "10.0300",
+    "openInterest": "10.0300",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 25,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.05",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:14.562119109Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.04",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "97000",
+    "askShares": "38000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover +19.5 vs the BKN Nets in the second half of WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-sh-pos-19pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-sh-pos-19pt5",
+    "currentPx": {
+     "value": "0.9650",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 10,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9650",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.035",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:53.323560591Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.04",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "34000",
+    "askShares": "1300"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Anthony Davis record at least 10 points in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-pts-antdav-gte10",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-pts-antdav-gte10",
+    "currentPx": {
+     "value": "0.8950",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "1.0000",
+    "openInterest": "1.0000",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.8200",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 13,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9600",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.04",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:43.638043671Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.18",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "900",
+    "askShares": "51000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Julius Randle record at least 10 points in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-pts-julran-gte10",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-pts-julran-gte10",
+    "currentPx": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "15.0900",
+    "openInterest": "15.0200",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.8900",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 13,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9600",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.04",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:41.899302818Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.11",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "6200",
+    "askShares": "36000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Danny Wolf record at least 2 total rebounds in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-reb-danwol-gte2",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-reb-danwol-gte2",
+    "currentPx": {
+     "value": "0.9650",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 13,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9650",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.035",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:18.674899391Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.04",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "5600",
+    "askShares": "21000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will BKN Nets score more than 97.5 points in WAS Wizards vs. BKN Nets?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-tt-bkn-fg-97pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-tt-bkn-fg-97pt5",
+    "currentPx": {
+     "value": "0.9650",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 30,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9650",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.035",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:14.954808341Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.04",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "14000",
+    "askShares": "93000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will WAS Wizards score more than 94.5 points in WAS Wizards vs. BKN Nets?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-tt-was-fg-94pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-tt-was-fg-94pt5",
+    "currentPx": {
+     "value": "0.9650",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 27,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9650",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.035",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:45:43.175461760Z"
+    },
+    "longQuote": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.04",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "9000",
+    "askShares": "16000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover +19.5 vs the BKN Nets in the first half of WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-fh-pos-19pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-fh-pos-19pt5",
+    "currentPx": {
+     "value": "0.9550",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "askDepth": 4,
+    "bidDepth": 30,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9550",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.045",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:33.821339074Z"
+    },
+    "longQuote": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.05",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "55000",
+    "askShares": "26000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover 23.5 vs the BKN Nets in WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-pos-23pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-pos-23pt5",
+    "currentPx": {
+     "value": "0.9550",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "1493.0100",
+    "openInterest": "1493.0100",
+    "bestAsk": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "askDepth": 4,
+    "bidDepth": 25,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9700",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.03",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:37.321851388Z"
+    },
+    "longQuote": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.05",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "92000",
+    "askShares": "48000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover +17.5 vs the BKN Nets in the second half of WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-sh-pos-17pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-sh-pos-17pt5",
+    "currentPx": {
+     "value": "0.9550",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "1.1400",
+    "openInterest": "1.1400",
+    "bestAsk": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "askDepth": 4,
+    "bidDepth": 15,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.05",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:10.040089279Z"
+    },
+    "longQuote": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.05",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "35000",
+    "askShares": "63000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will the total in WAS Wizards vs. BKN Nets be more than 195.5?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-195pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-195pt5",
+    "currentPx": {
+     "value": "0.9550",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "askDepth": 4,
+    "bidDepth": 27,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9550",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.045",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:04.805488433Z"
+    },
+    "longQuote": {
+     "value": "0.9600",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.05",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "94000",
+    "askShares": "34000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_TOTAL",
+   "series": "nba-2025",
+   "q": "Will the fourth quarter total in WAS Wizards vs. BKN Nets be more than 43.5?",
+   "slug": "tsc-nba-was-bkn-2026-12-20-q4-43pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "tsc-nba-was-bkn-2026-12-20-q4-43pt5",
+    "currentPx": {
+     "value": "0.8500",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.8900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.8100",
+     "currency": "USD"
+    },
+    "askDepth": 4,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.8500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.15",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:46:13.118891103Z"
+    },
+    "longQuote": {
+     "value": "0.8900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.19",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "530",
+    "askShares": "550"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover +12.5 vs the BKN Nets in the fourth quarter of WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-q4-pos-12pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-q4-pos-12pt5",
+    "currentPx": {
+     "value": "0.8350",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.7200",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 5,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.8350",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.165",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:09.737981156Z"
+    },
+    "longQuote": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.28",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "1200",
+    "askShares": "680"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_PROP",
+   "series": "nba-2025",
+   "q": "Will Trae Young record at least 4 assists in WAS Wizards vs. BKN Nets?",
+   "slug": "astatc-nba-was-bkn-2026-12-20-ast-trayou-gte4",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "astatc-nba-was-bkn-2026-12-20-ast-trayou-gte4",
+    "currentPx": {
+     "value": "0.9450",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "4.0000",
+    "openInterest": "4.0000",
+    "bestAsk": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9400",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 14,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.05",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:16.718365911Z"
+    },
+    "longQuote": {
+     "value": "0.9500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.06",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "5600",
+    "askShares": "26000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover +17.5 vs the BKN Nets in the first half of WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-fh-pos-17pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-fh-pos-17pt5",
+    "currentPx": {
+     "value": "0.9350",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "askDepth": 6,
+    "bidDepth": 29,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9350",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.065",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:57.049467765Z"
+    },
+    "longQuote": {
+     "value": "0.9400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.07",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "62000",
+    "askShares": "49000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover 19.5 vs the BKN Nets in WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-pos-19pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-pos-19pt5",
+    "currentPx": {
+     "value": "0.9250",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9400",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "499.1000",
+    "openInterest": "499.0700",
+    "bestAsk": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9200",
+     "currency": "USD"
+    },
+    "askDepth": 7,
+    "bidDepth": 26,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.06",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:37.224541163Z"
+    },
+    "longQuote": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.08",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "120000",
+    "askShares": "69000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover 21.5 vs the BKN Nets in WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-pos-21pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-pos-21pt5",
+    "currentPx": {
+     "value": "0.9250",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "510.0100",
+    "openInterest": "510.0100",
+    "bestAsk": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9200",
+     "currency": "USD"
+    },
+    "askDepth": 6,
+    "bidDepth": 23,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9300",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.07",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:52.471770372Z"
+    },
+    "longQuote": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.08",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "110000",
+    "askShares": "56000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_SPREAD",
+   "series": "nba-2025",
+   "q": "Will the WAS Wizards cover +10.5 vs the BKN Nets in the first quarter of WAS Wizards vs. BKN Nets?",
+   "slug": "asc-nba-was-bkn-2026-12-20-q1-pos-10pt5",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "asc-nba-was-bkn-2026-12-20-q1-pos-10pt5",
+    "currentPx": {
+     "value": "0.9250",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9200",
+     "currency": "USD"
+    },
+    "askDepth": 7,
+    "bidDepth": 27,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9250",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.075",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:45:57.051668497Z"
+    },
+    "longQuote": {
+     "value": "0.9300",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.08",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "10000",
+    "askShares": "35000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "nba-2025",
+   "q": "Who will win in the upcoming basketball event WAS Wizards vs BKN Nets scheduled for December 20, 2026 at 8:00 PM UTC?",
+   "slug": "aec-nba-was-bkn-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-nba-was-bkn-2026-12-20",
+    "currentPx": {
+     "value": "0.4950",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.4900",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "397027.0400",
+    "openInterest": "301406.8700",
+    "bestAsk": {
+     "value": "0.5000",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.4900",
+     "currency": "USD"
+    },
+    "askDepth": 46,
+    "bidDepth": 45,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.51",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:31.502787092Z"
+    },
+    "longQuote": {
+     "value": "0.5000",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.51",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "740000",
+    "askShares": "710000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "nba-2025",
+   "q": "Who will win in the upcoming basketball event HOU Rockets vs TOR Raptors scheduled for December 20, 2026 at 8:30 PM UTC?",
+   "slug": "aec-nba-hou-tor-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-nba-hou-tor-2026-12-20",
+    "currentPx": {
+     "value": "0.7450",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "182191.9600",
+    "openInterest": "138104.6200",
+    "bestAsk": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.7400",
+     "currency": "USD"
+    },
+    "askDepth": 24,
+    "bidDepth": 63,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.7500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.25",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:08.475261384Z"
+    },
+    "longQuote": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.26",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "610000",
+    "askShares": "620000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "nba-2025",
+   "q": "Who will win in the upcoming basketball event PHO Suns vs MEM Grizzlies scheduled for December 20, 2026 at 9:00 PM UTC?",
+   "slug": "aec-nba-pho-mem-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-nba-pho-mem-2026-12-20",
+    "currentPx": {
+     "value": "0.3650",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.3600",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "17655.1700",
+    "openInterest": "11358.4700",
+    "bestAsk": {
+     "value": "0.3700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.3600",
+     "currency": "USD"
+    },
+    "askDepth": 58,
+    "bidDepth": 34,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.3600",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.64",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:30.108155004Z"
+    },
+    "longQuote": {
+     "value": "0.3700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.64",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "530000",
+    "askShares": "560000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "nba-2025",
+   "q": "Who will win in the upcoming basketball event SAC Kings vs MIA Heat scheduled for December 20, 2026 at 11:00 PM UTC?",
+   "slug": "aec-nba-sac-mia-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-nba-sac-mia-2026-12-20",
+    "currentPx": {
+     "value": "0.1450",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.1500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "50933.4500",
+    "openInterest": "41740.0700",
+    "bestAsk": {
+     "value": "0.1500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.1400",
+     "currency": "USD"
+    },
+    "askDepth": 52,
+    "bidDepth": 13,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.85",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:27.820684373Z"
+    },
+    "longQuote": {
+     "value": "0.1500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.86",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "580000",
+    "askShares": "380000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "nba-2025",
+   "q": "Who will win in the upcoming basketball event UTA Jazz vs CLE Cavaliers scheduled for December 20, 2026 at 11:00 PM UTC?",
+   "slug": "aec-nba-uta-cle-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-nba-uta-cle-2026-12-20",
+    "currentPx": {
+     "value": "0.2650",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2700",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "79559.6200",
+    "openInterest": "74505.6600",
+    "bestAsk": {
+     "value": "0.2700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.2600",
+     "currency": "USD"
+    },
+    "askDepth": 45,
+    "bidDepth": 24,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2700",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.73",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:29.499281998Z"
+    },
+    "longQuote": {
+     "value": "0.2700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.74",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "450000",
+    "askShares": "350000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "nba-2025",
+   "q": "Who will win in the upcoming basketball event SA Spurs vs NO Pelicans scheduled for December 21, 2026 at 12:00 AM UTC?",
+   "slug": "aec-nba-sa-no-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-nba-sa-no-2026-12-20",
+    "currentPx": {
+     "value": "0.7950",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.8000",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "24691.4900",
+    "openInterest": "15511.9400",
+    "bestAsk": {
+     "value": "0.8000",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.7900",
+     "currency": "USD"
+    },
+    "askDepth": 18,
+    "bidDepth": 50,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.8000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.2",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:44.478305656Z"
+    },
+    "longQuote": {
+     "value": "0.8000",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.21",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "340000",
+    "askShares": "420000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cbb-2025",
+   "q": "Who will win in the upcoming basketball event Manhattan vs New Hampshire scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-cbb-manh-nhamp-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cbb-manh-nhamp-2026-12-20",
+    "currentPx": {
+     "value": "0.9850",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "91239.5400",
+    "openInterest": "25964.5300",
+    "bestAsk": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "askDepth": 1,
+    "bidDepth": 64,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.02",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:17.874988418Z"
+    },
+    "longQuote": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.02",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "130000",
+    "askShares": "750"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cbb-2025",
+   "q": "Who will win in the upcoming basketball event Delaware vs Bryant scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-cbb-del-bryant-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cbb-del-bryant-2026-12-20",
+    "currentPx": {
+     "value": "0.5750",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.5700",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "212759.2100",
+    "openInterest": "87056.4000",
+    "bestAsk": {
+     "value": "0.5800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.5700",
+     "currency": "USD"
+    },
+    "askDepth": 40,
+    "bidDepth": 55,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5700",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.43",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:46.482330177Z"
+    },
+    "longQuote": {
+     "value": "0.5800",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.43",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "100000",
+    "askShares": "93000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cbb-2025",
+   "q": "Who will win in the upcoming basketball event Boston University vs UML scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-cbb-bostu-maslow-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cbb-bostu-maslow-2026-12-20",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "46727.7100",
+    "openInterest": "31645.6900",
+    "bestAsk": null,
+    "bestBid": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "askDepth": 0,
+    "bidDepth": 35,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:42.474236554Z"
+    },
+    "shortQuote": {
+     "value": "0.01",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "90000",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cbb-2025",
+   "q": "Who will win in the upcoming basketball event Houston vs FSU scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-cbb-hou-flst-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cbb-hou-flst-2026-12-20",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "91465.7500",
+    "openInterest": "46612.6300",
+    "bestAsk": null,
+    "bestBid": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "askDepth": 0,
+    "bidDepth": 57,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:39.973245476Z"
+    },
+    "shortQuote": {
+     "value": "0.01",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "310000",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cbb-2025",
+   "q": "Who will win in the upcoming basketball event Northwestern vs Oklahoma State scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-cbb-nw-okst-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cbb-nw-okst-2026-12-20",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "67462.9300",
+    "openInterest": "31578.1400",
+    "bestAsk": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "bestBid": null,
+    "askDepth": 59,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:47.587135314Z"
+    },
+    "longQuote": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "0",
+    "askShares": "280000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cbb-2025",
+   "q": "Who will win in the upcoming basketball event Idaho State vs North Dakota State scheduled for December 20, 2026 at 2:00PM ET?",
+   "slug": "aec-cbb-idhst-ndkst-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cbb-idhst-ndkst-2026-12-20",
+    "currentPx": {
+     "value": "0.0550",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "7675.0500",
+    "openInterest": "3021.5000",
+    "bestAsk": {
+     "value": "0.0600",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0500",
+     "currency": "USD"
+    },
+    "askDepth": 63,
+    "bidDepth": 5,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.95",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:34.756338313Z"
+    },
+    "longQuote": {
+     "value": "0.0600",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.95",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "68000",
+    "askShares": "220000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "wcbb-2026",
+   "q": "Who will win in the upcoming basketball event Wichita State (W) vs Sam Houston (W) scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-wcbb-wichst-smho-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-wcbb-wichst-smho-2026-12-20",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "6311.8300",
+    "openInterest": "3647.5100",
+    "bestAsk": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "bestBid": null,
+    "askDepth": 33,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:27.481507514Z"
+    },
+    "longQuote": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "0",
+    "askShares": "80000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "wcbb-2026",
+   "q": "Who will win in the upcoming basketball event Cornell (W) vs Monmouth (W) scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-wcbb-cornel-monm-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-wcbb-cornel-monm-2026-12-20",
+    "currentPx": {
+     "value": "0.0200",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0200",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "1569.3800",
+    "openInterest": "1519.1700",
+    "bestAsk": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "bestBid": null,
+    "askDepth": 28,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.98",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:47:06.571544640Z"
+    },
+    "longQuote": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "0",
+    "askShares": "100000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "wcbb-2026",
+   "q": "Who will win in the upcoming basketball event Valparaiso (W) vs Illinois State (W) scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-wcbb-valp-illst-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-wcbb-valp-illst-2026-12-20",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "21764.0100",
+    "openInterest": "17391.9600",
+    "bestAsk": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "bestBid": null,
+    "askDepth": 31,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:21.002079707Z"
+    },
+    "longQuote": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "0",
+    "askShares": "120000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "wcbb-2026",
+   "q": "Who will win in the upcoming basketball event Villanova (W) vs Providence (W) scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-wcbb-vill-prov-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "error": "<!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if I"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "wcbb-2026",
+   "q": "Who will win in the upcoming basketball event Mississippi State (W) vs Davidson (W) scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-wcbb-mspst-david-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-wcbb-mspst-david-2026-12-20",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "524.2100",
+    "openInterest": "514.2300",
+    "bestAsk": null,
+    "bestBid": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "askDepth": 0,
+    "bidDepth": 34,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:00.115674966Z"
+    },
+    "shortQuote": {
+     "value": "0.01",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "80000",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "wcbb-2026",
+   "q": "Who will win in the upcoming basketball event UNC Greensboro (W) vs Elon (W) scheduled for December 20, 2026 at 1:00PM ET?",
+   "slug": "aec-wcbb-ncg-elon-2026-12-20",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-wcbb-ncg-elon-2026-12-20",
+    "currentPx": {
+     "value": "0.9150",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9200",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "43866.6200",
+    "openInterest": "8895.1600",
+    "bestAsk": {
+     "value": "0.9200",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.9100",
+     "currency": "USD"
+    },
+    "askDepth": 8,
+    "bidDepth": 61,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.08",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:58.763289093Z"
+    },
+    "longQuote": {
+     "value": "0.9200",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.09",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "140000",
+    "askShares": "39000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "series": "cfb-2026",
+   "q": "Who will win in the upcoming football event Appalachian State vs Middle Tennessee scheduled for December 21, 2026 at 4:00 PM UTC?",
+   "slug": "aec-cfb-applst-mtnst-2026-12-21",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "aec-cfb-applst-mtnst-2026-12-21",
+    "currentPx": {
+     "value": "0.6975",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.6950",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "45985.7000",
+    "openInterest": "12420.8000",
+    "bestAsk": {
+     "value": "0.7000",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.6950",
+     "currency": "USD"
+    },
+    "askDepth": 30,
+    "bidDepth": 54,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.6950",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.305",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:48:05.783233587Z"
+    },
+    "longQuote": {
+     "value": "0.7000",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.305",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "110000",
+    "askShares": "150000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "mysl",
+   "q": "Will Kelantan Red Warrior FC win against Melaka FC in the Malaysia Super League match scheduled for Dec 19, 2026?",
+   "slug": "atc-mysl-kel-mel-2026-12-19-kel",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-mysl-kel-mel-2026-12-19-kel",
+    "currentPx": {
+     "value": "0.4950",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4950",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.505",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T01:01:27.298577989Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "4",
+    "askShares": "400"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "mysl",
+   "q": "Will the Malaysia Super League match Kelantan Red Warrior FC vs Melaka FC scheduled for Dec 19, 2026 end in a draw?",
+   "slug": "atc-mysl-kel-mel-2026-12-19-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-mysl-kel-mel-2026-12-19-draw",
+    "currentPx": {
+     "value": "0.4950",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 2,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4950",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.505",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T01:01:27.294196844Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "3",
+    "askShares": "400"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "mysl",
+   "q": "Will Melaka FC win against Kelantan Red Warrior FC in the Malaysia Super League match scheduled for Dec 19, 2026?",
+   "slug": "atc-mysl-kel-mel-2026-12-19-mel",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-mysl-kel-mel-2026-12-19-mel",
+    "currentPx": {
+     "value": "0.4900",
+     "currency": "USD"
+    },
+    "lastTradePx": null,
+    "settlementPx": null,
+    "sharesTraded": "0.0000",
+    "openInterest": "",
+    "bestAsk": {
+     "value": "0.9700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "askDepth": 3,
+    "bidDepth": 1,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.51",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T01:01:27.299789457Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "4",
+    "askShares": "400"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will Deportivo Alaves win against Elche CF in the La Liga match scheduled for Dec 20, 2026?",
+   "slug": "atc-lal-ala-elc-2026-12-20-ala",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-ala-elc-2026-12-20-ala",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "224058.9900",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:25:09.702812609Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will the La Liga match Deportivo Alaves vs Elche CF scheduled for Dec 20, 2026 end in a draw?",
+   "slug": "atc-lal-ala-elc-2026-12-20-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-ala-elc-2026-12-20-draw",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "58286.5100",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:25:09.565154705Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will Elche CF win against Deportivo Alaves in the La Liga match scheduled for Dec 20, 2026?",
+   "slug": "atc-lal-ala-elc-2026-12-20-elc",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-ala-elc-2026-12-20-elc",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "98295.8000",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:25:09.584603616Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will Getafe CF win against Levante UD in the La Liga match scheduled for Dec 20, 2026?",
+   "slug": "atc-lal-get-lev-2026-12-20-get",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-get-lev-2026-12-20-get",
+    "currentPx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "1.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "131973.6100",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.9900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.01",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:31:14.976709516Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will the La Liga match Getafe CF vs Levante UD scheduled for Dec 20, 2026 end in a draw?",
+   "slug": "atc-lal-get-lev-2026-12-20-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-get-lev-2026-12-20-draw",
+    "currentPx": {
+     "value": "0.0200",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0200",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "83364.8900",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.98",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:31:14.867638150Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will Levante UD win against Getafe CF in the La Liga match scheduled for Dec 20, 2026?",
+   "slug": "atc-lal-get-lev-2026-12-20-lev",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-get-lev-2026-12-20-lev",
+    "currentPx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0100",
+     "currency": "USD"
+    },
+    "settlementPx": {
+     "value": "0.0000",
+     "currency": "USD"
+    },
+    "sharesTraded": "99055.9600",
+    "openInterest": "0.0000",
+    "bestAsk": null,
+    "bestBid": null,
+    "askDepth": 0,
+    "bidDepth": 0,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.99",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:31:14.698537907Z"
+    },
+    "state": "MARKET_STATE_EXPIRED",
+    "bidShares": "0",
+    "askShares": "0"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "bun-2025",
+   "q": "Will FC Schalke 04 win against Borussia Monchengladbach in the Bundesliga match scheduled for Dec 20, 2026?",
+   "slug": "atc-bun-s04-bmg-2026-12-20-s04",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-bun-s04-bmg-2026-12-20-s04",
+    "currentPx": {
+     "value": "0.2850",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2800",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "59793.1700",
+    "openInterest": "20293.9800",
+    "bestAsk": {
+     "value": "0.2900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.2800",
+     "currency": "USD"
+    },
+    "askDepth": 43,
+    "bidDepth": 27,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.72",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:48.862857743Z"
+    },
+    "longQuote": {
+     "value": "0.2900",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.72",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "120000",
+    "askShares": "130000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "bun-2025",
+   "q": "Will the Bundesliga match FC Schalke 04 vs Borussia Monchengladbach scheduled for Dec 20, 2026 end in a draw?",
+   "slug": "atc-bun-s04-bmg-2026-12-20-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-bun-s04-bmg-2026-12-20-draw",
+    "currentPx": {
+     "value": "0.4350",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.4300",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "18027.2000",
+    "openInterest": "16707.4600",
+    "bestAsk": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.4300",
+     "currency": "USD"
+    },
+    "askDepth": 34,
+    "bidDepth": 35,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4300",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.57",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:40.890431116Z"
+    },
+    "longQuote": {
+     "value": "0.4400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.57",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "120000",
+    "askShares": "200000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "bun-2025",
+   "q": "Will Borussia Monchengladbach win against FC Schalke 04 in the Bundesliga match scheduled for Dec 20, 2026?",
+   "slug": "atc-bun-s04-bmg-2026-12-20-bmg",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-bun-s04-bmg-2026-12-20-bmg",
+    "currentPx": {
+     "value": "0.2750",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2800",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "56389.6300",
+    "openInterest": "21339.7500",
+    "bestAsk": {
+     "value": "0.2800",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.2700",
+     "currency": "USD"
+    },
+    "askDepth": 41,
+    "bidDepth": 23,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2800",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.72",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:31.095080074Z"
+    },
+    "longQuote": {
+     "value": "0.2800",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.73",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "100000",
+    "askShares": "110000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "ligpor",
+   "q": "Will Estrela Amadora win against Maritimo Madeira in the Liga Portugal match scheduled for Dec 20, 2026?",
+   "slug": "atc-ligpor-esa-csm-2026-12-20-esa",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-ligpor-esa-csm-2026-12-20-esa",
+    "currentPx": {
+     "value": "0.1000",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.1400",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "30205.2800",
+    "openInterest": "10156.4800",
+    "bestAsk": {
+     "value": "0.1500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0500",
+     "currency": "USD"
+    },
+    "askDepth": 17,
+    "bidDepth": 5,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.86",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:48.587339725Z"
+    },
+    "longQuote": {
+     "value": "0.1500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.95",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "1000",
+    "askShares": "100000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "ligpor",
+   "q": "Will the Liga Portugal match Estrela Amadora vs Maritimo Madeira scheduled for Dec 20, 2026 end in a draw?",
+   "slug": "atc-ligpor-esa-csm-2026-12-20-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-ligpor-esa-csm-2026-12-20-draw",
+    "currentPx": {
+     "value": "0.6750",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "13753.8400",
+    "openInterest": "9756.6400",
+    "bestAsk": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.6000",
+     "currency": "USD"
+    },
+    "askDepth": 18,
+    "bidDepth": 17,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.7500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.25",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:49.288284074Z"
+    },
+    "longQuote": {
+     "value": "0.7500",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.4",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "36000",
+    "askShares": "94000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "ligpor",
+   "q": "Will Maritimo Madeira win against Estrela Amadora in the Liga Portugal match scheduled for Dec 20, 2026?",
+   "slug": "atc-ligpor-esa-csm-2026-12-20-csm",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-ligpor-esa-csm-2026-12-20-csm",
+    "currentPx": {
+     "value": "0.0950",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.1100",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "9536.8900",
+    "openInterest": "2999.2400",
+    "bestAsk": {
+     "value": "0.1000",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0900",
+     "currency": "USD"
+    },
+    "askDepth": 21,
+    "bidDepth": 9,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1100",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.89",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:03.897977295Z"
+    },
+    "longQuote": {
+     "value": "0.1000",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.91",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "78000",
+    "askShares": "110000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "swsl",
+   "q": "Will FC Basel 1893 win against FC Zurich in the Swiss Super League match scheduled for Dec 19, 2026?",
+   "slug": "atc-swsl-fcb-fcz-2026-12-19-fcb",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-swsl-fcb-fcz-2026-12-19-fcb",
+    "currentPx": {
+     "value": "0.5250",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.5200",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "37812.9400",
+    "openInterest": "11329.4100",
+    "bestAsk": {
+     "value": "0.8900",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.1600",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 4,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.5200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.48",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:52.194510363Z"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "25000",
+    "askShares": "25000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "swsl",
+   "q": "Will the Swiss Super League match FC Basel 1893 vs FC Zurich scheduled for Dec 19, 2026 end in a draw?",
+   "slug": "atc-swsl-fcb-fcz-2026-12-19-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-swsl-fcb-fcz-2026-12-19-draw",
+    "currentPx": {
+     "value": "0.2650",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2400",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "11017.5600",
+    "openInterest": "4217.8600",
+    "bestAsk": {
+     "value": "0.3400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.1900",
+     "currency": "USD"
+    },
+    "askDepth": 4,
+    "bidDepth": 3,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.76",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:05.852453383Z"
+    },
+    "longQuote": {
+     "value": "0.3400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.81",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "25000",
+    "askShares": "25000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "swsl",
+   "q": "Will FC Zurich win against FC Basel 1893 in the Swiss Super League match scheduled for Dec 19, 2026?",
+   "slug": "atc-swsl-fcb-fcz-2026-12-19-fcz",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-swsl-fcb-fcz-2026-12-19-fcz",
+    "currentPx": {
+     "value": "0.1650",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0900",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "8118.0400",
+    "openInterest": "2161.0700",
+    "bestAsk": {
+     "value": "0.2400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0900",
+     "currency": "USD"
+    },
+    "askDepth": 5,
+    "bidDepth": 2,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0900",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.91",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:05.857206324Z"
+    },
+    "longQuote": {
+     "value": "0.2400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.91",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "25000",
+    "askShares": "40000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will RC Deportivo A Coruna win against Real Madrid CF in the La Liga match scheduled for Dec 20, 2026?",
+   "slug": "atc-lal-dep-rma-2026-12-20-dep",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-dep-rma-2026-12-20-dep",
+    "currentPx": {
+     "value": "0.0650",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.0700",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "52111.3900",
+    "openInterest": "36576.0000",
+    "bestAsk": {
+     "value": "0.0700",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.0600",
+     "currency": "USD"
+    },
+    "askDepth": 44,
+    "bidDepth": 6,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.0700",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.93",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:14.620662709Z"
+    },
+    "longQuote": {
+     "value": "0.0700",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.94",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "450000",
+    "askShares": "650000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will the La Liga match RC Deportivo A Coruna vs Real Madrid CF scheduled for Dec 20, 2026 end in a draw?",
+   "slug": "atc-lal-dep-rma-2026-12-20-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-dep-rma-2026-12-20-draw",
+    "currentPx": {
+     "value": "0.1150",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.1200",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "8985.0500",
+    "openInterest": "7371.1700",
+    "bestAsk": {
+     "value": "0.1200",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.1100",
+     "currency": "USD"
+    },
+    "askDepth": 41,
+    "bidDepth": 10,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.1200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.88",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:55.200036635Z"
+    },
+    "longQuote": {
+     "value": "0.1200",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.89",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "450000",
+    "askShares": "630000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "lal-2025",
+   "q": "Will Real Madrid CF win against RC Deportivo A Coruna in the La Liga match scheduled for Dec 20, 2026?",
+   "slug": "atc-lal-dep-rma-2026-12-20-rma",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-lal-dep-rma-2026-12-20-rma",
+    "currentPx": {
+     "value": "0.8250",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.8200",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "297372.2800",
+    "openInterest": "183064.8500",
+    "bestAsk": {
+     "value": "0.8300",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.8200",
+     "currency": "USD"
+    },
+    "askDepth": 15,
+    "bidDepth": 54,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.8200",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.18",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:06.097195667Z"
+    },
+    "longQuote": {
+     "value": "0.8300",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.18",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "540000",
+    "askShares": "660000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "sea-2025",
+   "q": "Will Atalanta BC win against SSC Napoli in the Serie A match scheduled for Dec 20, 2026?",
+   "slug": "atc-sea-ata-nap-2026-12-20-ata",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-sea-ata-nap-2026-12-20-ata",
+    "currentPx": {
+     "value": "0.4050",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.4000",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "31137.1000",
+    "openInterest": "19043.8600",
+    "bestAsk": {
+     "value": "0.4100",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.4000",
+     "currency": "USD"
+    },
+    "askDepth": 40,
+    "bidDepth": 34,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.4000",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.6",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:16.315675072Z"
+    },
+    "longQuote": {
+     "value": "0.4100",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.6",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "130000",
+    "askShares": "150000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "sea-2025",
+   "q": "Will the Serie A match Atalanta BC vs SSC Napoli scheduled for Dec 20, 2026 end in a draw?",
+   "slug": "atc-sea-ata-nap-2026-12-20-draw",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-sea-ata-nap-2026-12-20-draw",
+    "currentPx": {
+     "value": "0.2550",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.2600",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "23141.0100",
+    "openInterest": "20459.3200",
+    "bestAsk": {
+     "value": "0.2600",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.2500",
+     "currency": "USD"
+    },
+    "askDepth": 31,
+    "bidDepth": 25,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.2600",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.74",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:11.933985626Z"
+    },
+    "longQuote": {
+     "value": "0.2600",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.75",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "180000",
+    "askShares": "150000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "sea-2025",
+   "q": "Will SSC Napoli win against Atalanta BC in the Serie A match scheduled for Dec 20, 2026?",
+   "slug": "atc-sea-ata-nap-2026-12-20-nap",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-sea-ata-nap-2026-12-20-nap",
+    "currentPx": {
+     "value": "0.3350",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.3400",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "30383.5100",
+    "openInterest": "14252.0000",
+    "bestAsk": {
+     "value": "0.3400",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.3300",
+     "currency": "USD"
+    },
+    "askDepth": 46,
+    "bidDepth": 30,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.3400",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.66",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:50:35.404113893Z"
+    },
+    "longQuote": {
+     "value": "0.3400",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.67",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "93000",
+    "askShares": "190000"
+   }
+  },
+  {
+   "type": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
+   "series": "ligpor",
+   "q": "Will Santa Clara Azores win against Vitoria SC Guimaraes in the Liga Portugal match scheduled for Dec 20, 2026?",
+   "slug": "atc-ligpor-scl-vit-2026-12-20-scl",
+   "fee": 0.11,
+   "bbo": {
+    "marketSlug": "atc-ligpor-scl-vit-2026-12-20-scl",
+    "currentPx": {
+     "value": "0.3550",
+     "currency": "USD"
+    },
+    "lastTradePx": {
+     "value": "0.3500",
+     "currency": "USD"
+    },
+    "settlementPx": null,
+    "sharesTraded": "6288.5800",
+    "openInterest": "865.1200",
+    "bestAsk": {
+     "value": "0.3600",
+     "currency": "USD"
+    },
+    "bestBid": {
+     "value": "0.3500",
+     "currency": "USD"
+    },
+    "askDepth": 18,
+    "bidDepth": 15,
+    "lastPriceSample": {
+     "longPx": {
+      "value": "0.3500",
+      "currency": "USD"
+     },
+     "shortPx": {
+      "value": "0.65",
+      "currency": "USD"
+     },
+     "ts": "2026-12-20T19:49:58.064842022Z"
+    },
+    "longQuote": {
+     "value": "0.3600",
+     "currency": "USD"
+    },
+    "shortQuote": {
+     "value": "0.65",
+     "currency": "USD"
+    },
+    "state": "MARKET_STATE_OPEN",
+    "bidShares": "78000",
+    "askShares": "79000"
+   }
+  }
+ ]
+}
