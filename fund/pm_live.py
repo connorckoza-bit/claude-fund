@@ -722,7 +722,10 @@ def run(client, now=None, live=False):
         # (3+ points when the book-value ghost itself is the one mirrored). Same caps.
         gp = ghost_picks.get(slug)
         if STRATEGY == "backtest_v1":
-            if fair is not None and fair - ask >= BIG_EDGE and R["pmin"] <= ask <= R["pmax"]:
+            # Dec 20 2:15 PM ET (Connor: "yes make that change"): book-gap buys only in the tested underdog range
+            # (20-35c, college basketball to 45c). Favorites lost 7-31% a bet in the backtest (Baylor was 60c).
+            if (fair is not None and fair - ask >= BIG_EDGE and R["pmin"] <= ask <= R["pmax"]
+                    and DOG_MIN <= ask <= DOG_MAX_BY_SPORT.get(sport_of(slug), DOG_MAX)):
                 why_sig = f"sportsbooks say {fair:.0%}, market asks {ask:.0%}"
             if not why_sig:
                 continue

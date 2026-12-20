@@ -1446,3 +1446,11 @@ def test_forecast_simulate_moves_with_edge():
     finally:
         F.PATHS = old
     assert np.median(fg) > 100 > np.median(fb) and (dg >= 0).all()
+
+
+def test_book_gap_limited_to_underdog_range():
+    import inspect
+    from fund import pm_live as L
+    src = inspect.getsource(L)
+    assert "DOG_MIN <= ask <= DOG_MAX_BY_SPORT.get(sport_of(slug), DOG_MAX)):" in src
+    assert not (L.DOG_MIN <= 0.60 <= L.DOG_MAX_BY_SPORT.get("ncaa-basketball", L.DOG_MAX))

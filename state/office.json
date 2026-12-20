@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T18:57:48+00:00"
   },
   "executive": {
-   "project": "Watching 5 open strategy bets",
+   "project": "Book gap limited to dog range",
    "reports": [
+    {
+     "t": "2026-12-20T19:15:25+00:00",
+     "text": "Connor approved: sportsbook-gap buys now only at 20-35c (college to 45c); no favorites."
+    },
     {
      "t": "2026-12-20T19:11:24+00:00",
      "text": "19:11 UTC: no new settlements since Bethune-Cookman (already reported). Strategy -4.71 over 9. Old ghosts retired; scan now games-only."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T12:11:22+00:00",
      "text": "12:11 UTC: no settlements, runs updating, no rule changes."
-    },
-    {
-     "t": "2026-12-20T11:11:18+00:00",
-     "text": "11:11 UTC: no settlements, runs updating, no rule changes."
     }
    ],
-   "last_active": "2026-12-20T19:11:24+00:00"
+   "last_active": "2026-12-20T19:15:25+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
