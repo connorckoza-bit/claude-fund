@@ -44,7 +44,7 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--ink2);font-size:11p
   <div class="card"><h2>Strategy profit by day <small>settled bets only</small></h2><div id="daychart"></div><div id="daytable"></div></div>
 </div>
 
-<div class="card"><h2>Next 30 days <small>forecast · simulation, not a promise</small></h2><div id="fc"></div></div>
+<div class="card"><h2>Forecast <small>week · month · year · simulation, not a promise</small></h2><div id="fc"></div></div>
 
 <div class="card"><h2>Open bets <small id="opensub"></small></h2><div id="open"></div></div>
 
@@ -174,9 +174,14 @@ function forecast(F){
   const c=F.cases||{},ca=c.cautious||{},bt=c.backtest||{},e=F.start_equity,pb=F.per_bet||{};
   const T=[["Cautious case · median",`<span class="${cls(ca.median)}">${pc(ca.median)}</span>`,`${usd(e*(1+ca.median))} · ${Math.round((ca.chance_up||0)*100)}% chance of ending up`],
     ["If the backtest edge holds · median",`<span class="${cls(bt.median)}">${pc(bt.median)}</span>`,`${usd(e*(1+bt.median))} · ${Math.round((bt.chance_up||0)*100)}% chance of ending up`],
-    ["Likely range (cautious)",`${pc(ca.p10)} to ${pc(ca.p90)}`,"8 of 10 simulated months land here"],
+    ["Likely month (cautious)",`${pc(ca.p10)} to ${pc(ca.p90)}`,"8 of 10 simulated months land here"],
     ["Typical worst dip",`−${Math.round((ca.dip_median||0)*100)}%`,"from a high point during the month"]];
   let h=`<div class="tiles" style="margin-bottom:12px">${T.map(([l,v,x])=>`<div class="tile"><div class="l">${l}</div><div class="v" style="font-size:22px">${v}</div><div class="s">${x}</div></div>`).join("")}</div>`;
+  const Z=F.horizons||{};
+  if(Object.keys(Z).length){h+=`<div class="sub" style="margin-bottom:4px">From ${usd(e)} today, recalculated every run as prices and the bankroll change</div><table><thead><tr><th>Horizon</th><th class="n">Cautious · median</th><th class="n">Likely range (cautious)</th><th class="n">Chance up</th><th class="n">If the edge holds · median</th><th class="n">Chance up</th><th class="n">Typical worst dip</th></tr></thead><tbody>`+
+    [["week","Next 7 days"],["month","Next 30 days"],["year","Next 12 months"]].filter(([k])=>Z[k]).map(([k,l])=>{const a=Z[k].cautious,b=Z[k].backtest;
+      return `<tr><td>${l}</td><td class="n"><span class="${cls(a.median)}">${usd(a.equity_median)}</span> <span class="muted">${pc(a.median)}</span></td><td class="n">${usd(a.equity_p10)} to ${usd(a.equity_p90)}</td><td class="n">${Math.round(a.chance_up*100)}%</td><td class="n"><span class="${cls(b.median)}">${usd(b.equity_median)}</span> <span class="muted">${pc(b.median)}</span></td><td class="n">${Math.round(b.chance_up*100)}%</td><td class="n">−${Math.round(a.dip_median*100)}%</td></tr>`}).join("")+
+    `</tbody></table><p class="note" style="margin-bottom:12px">The year assumes today's rules and the $6 bet cap the whole way, so growth slows once bets hit the cap. Longer horizons are much less certain.</p>`}
   const H=F.hist||[],E=F.hist_edges||[];
   if(H.length){const W=640,Hh=150,L=10,R=10,Tp=8,B=22,mx=Math.max(...H),bw=(W-L-R)/H.length;
     let s=`<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Spread of simulated 30-day returns">`;

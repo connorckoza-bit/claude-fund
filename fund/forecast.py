@@ -71,27 +71,27 @@ def bets_per_day(st, now, fallback):
     return fallback
 
 
-def simulate(equity, bt, live, per_day, rng):
+def simulate(equity, bt, live, per_day, rng, days=DAYS, paths=PATHS, scale=1.0, cap=6.0):
+    """Vectorised over paths. Bets each day are sized from the morning's balance (fraction by price band x scale,
+    never over the $6 cap). Returns final balances, worst dips and the live weight."""
     bt_p = np.array([b[0] for b in bt]); bt_r = np.array([b[1] for b in bt])
     lv_p = np.array([b[0] for b in live]) if live else bt_p[:0]; lv_r = np.array([b[1] for b in live]) if live else bt_r[:0]
-    w = len(live) / (len(live) + PRIOR_WEIGHT)
-    finals, dips = np.empty(PATHS), np.empty(PATHS)
-    for k in range(PATHS):
-        eq, peak, dip = equity, equity, 0.0
-        for _ in range(DAYS):
-            n = rng.poisson(per_day)
-            if not n:
-                continue
-            from_live = rng.random(n) < w if len(lv_r) else np.zeros(n, bool)
-            idx_b = rng.integers(0, len(bt_r), n)
-            idx_l = rng.integers(0, max(len(lv_r), 1), n)
-            p = np.where(from_live, lv_p[idx_l % max(len(lv_p), 1)] if len(lv_p) else 0, bt_p[idx_b])
-            r = np.where(from_live, lv_r[idx_l % max(len(lv_r), 1)] if len(lv_r) else 0, bt_r[idx_b])
-            stake = np.minimum(6.0, np.array([base_frac(x) for x in p]) * eq)   # bets placed from the morning's balance
-            eq = max(eq + float((stake * r).sum()), 0.0)
-            peak = max(peak, eq); dip = max(dip, (peak - eq) / peak if peak else 0)
-        finals[k], dips[k] = eq, dip
-    return finals, dips, w
+    w = len(live) / (len(live) + PRIOR_WEIGHT) if len(lv_r) else 0.0
+    bt_f = np.array([base_frac(x) for x in bt_p]) * scale; lv_f = np.array([base_frac(x) for x in lv_p]) * scale
+    eq = np.full(paths, float(equity)); peak = eq.copy(); dip = np.zeros(paths)
+    for _ in range(days):
+        n = rng.poisson(per_day, paths); m = int(n.max()) if paths else 0
+        if not m:
+            continue
+        mask = np.arange(m)[None, :] < n[:, None]
+        ib = rng.integers(0, len(bt_r), (paths, m)); f, r = bt_f[ib], bt_r[ib]
+        if len(lv_r) and w:
+            use = rng.random((paths, m)) < w; il = rng.integers(0, len(lv_r), (paths, m))
+            f = np.where(use, lv_f[il], f); r = np.where(use, lv_r[il], r)
+        stake = np.minimum(cap, f * eq[:, None]) * mask
+        eq = np.maximum(eq + (stake * r).sum(1), 0.0)
+        peak = np.maximum(peak, eq); dip = np.maximum(dip, np.where(peak > 0, (peak - eq) / peak, 0))
+    return eq, dip, w
 
 
 def run(now=None, seed=7):
@@ -107,6 +107,17 @@ def run(now=None, seed=7):
     bt_mean = float(np.mean([x[1] for x in bt]))
     half = [(p, r - bt_mean / 2) for p, r in bt]
     per_day = min(per_day, len(bt) / span_days)          # never assume more bets than the backtest found
+    def summ(f, d):
+        r = f / equity - 1
+        return {"median": round(float(np.median(r)), 4), "p10": round(float(np.percentile(r, 10)), 4),
+                "p90": round(float(np.percentile(r, 90)), 4), "chance_up": round(float((r > 0).mean()), 3),
+                "dip_median": round(float(np.median(d)), 4), "equity_median": round(float(np.median(f)), 2),
+                "equity_p10": round(float(np.percentile(f, 10)), 2), "equity_p90": round(float(np.percentile(f, 90)), 2)}
+    # Dec 20 (Connor: week and year forecasts too, all updating with prices and bankroll every run)
+    horizons = {}
+    for label, days, paths in (("week", 7, 4000), ("month", 30, 4000), ("year", 365, 2000)):
+        horizons[label] = {"days": days, **{name: summ(*simulate(equity, pool, live, per_day, np.random.default_rng(seed), days, paths)[:2])
+                                            for name, pool in (("cautious", half), ("backtest", bt))}}
     cases = {}
     for name, pool in (("cautious", half), ("backtest", bt)):
         f, d, w = simulate(equity, pool, live, per_day, np.random.default_rng(seed))
@@ -132,7 +143,7 @@ def run(now=None, seed=7):
         "chance_up": round(float((ret > 0).mean()), 3),
         "worst_dip": {"median": pct(dips, 50), "p90": pct(dips, 90)},
         "hist": np.histogram(ret, bins=24)[0].tolist(), "hist_edges": [round(float(x), 4) for x in np.histogram(ret, bins=24)[1]],
-        "cases": cases, "headline": "cautious",
+        "cases": cases, "horizons": horizons, "headline": "cautious",
         "note": "Simulation, not a promise. Built from 60 days of past games plus our settled real bets; "
                 "the real results count for more as they pile up. Past edges can shrink or vanish.",
     }
