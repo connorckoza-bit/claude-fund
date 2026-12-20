@@ -1,26 +1,27 @@
 {
- "t": "2026-12-20T03:37:40+00:00",
- "cash": 106.38,
- "positions_value": 17.93,
- "equity": 124.31,
+ "t": "2026-12-20T04:37:27+00:00",
+ "cash": 99.87,
+ "positions_value": 29.74,
+ "equity": 129.61,
  "deposits": 135.34,
- "total_pnl": -11.03,
- "open_cost": 15.72,
- "unrealized_vs_cost": 2.21,
+ "total_pnl": -5.73,
+ "open_cost": 24.57,
+ "unrealized_vs_cost": 5.17,
  "strategy": {
   "daily": {
    "2026-12-19": {
-    "pnl": -0.68,
-    "bets": 2,
-    "wins": 0,
-    "staked": 0.68
+    "pnl": -2.17,
+    "bets": 4,
+    "wins": 1,
+    "staked": 9.67
    }
   },
-  "realized_total": -0.68,
-  "closed_bets": 2,
-  "open_bets": 4,
-  "open_cost": 9.75
+  "realized_total": -2.17,
+  "closed_bets": 4,
+  "open_bets": 10,
+  "open_cost": 24.57
  },
- "state_age_min": 6,
+ "blank_settlements": [],
+ "state_age_min": 8,
  "note": "no unexplained gap over $1"
 }
