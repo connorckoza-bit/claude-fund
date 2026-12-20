@@ -21,21 +21,6 @@
    "rule": "underdog",
    "sport": "nba"
   },
-  "aec-cbb-manh-nhamp-2026-12-20": {
-   "t": "2026-12-20T04:09:47+00:00",
-   "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
-   "qty": 8,
-   "price": 0.45,
-   "cost": 3.66,
-   "order": "EE9Y2ZFG16T7",
-   "hold": true,
-   "rule": "underdog",
-   "sport": "ncaa-basketball",
-   "book_fair": null,
-   "strong": false,
-   "frac": 0.03,
-   "sell_misses": 1
-  },
   "aec-cbb-idhst-ndkst-2026-12-20": {
    "t": "2026-12-20T04:15:55+00:00",
    "title": "Idaho State vs. North Dakota State: Idaho State vs North Dakota State",
@@ -461,18 +446,23 @@
    "t": "2026-12-20T19:46:01+00:00",
    "live": true,
    "why": "SELL NOT FILLED (take profit) at 0.97: Manhattan vs. New Hampshire: Manhattan vs New Hampshire (will retry)"
+  },
+  {
+   "t": "2026-12-20T19:50:42+00:00",
+   "live": true,
+   "why": "CLOSED/SETTLED: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
   }
  ],
  "summary": {
-  "t": "2026-12-20T19:46:01+00:00",
+  "t": "2026-12-20T19:50:42+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
-  "quoted_now": 4,
-  "open_bets": 5,
-  "open_cost": 13.16,
+  "quoted_now": 3,
+  "open_bets": 4,
+  "open_cost": 9.5,
   "cap": 130.0,
-  "keys": "OK: account value $121.03, buying power $117.64",
+  "keys": "OK: account value $121.21, buying power $117.64",
   "switch": "on"
  },
  "equity_log": [
@@ -1283,6 +1273,10 @@
   [
    "2026-12-20T19:46:01+00:00",
    121.03
+  ],
+  [
+   "2026-12-20T19:50:42+00:00",
+   121.21
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1574,11 +1568,30 @@
    "closed_t": "2026-12-20T18:35:45+00:00",
    "payout": 0.0,
    "pnl": -1.11
+  },
+  {
+   "t": "2026-12-20T04:09:47+00:00",
+   "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
+   "qty": 8,
+   "price": 0.45,
+   "cost": 3.66,
+   "order": "EE9Y2ZFG16T7",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.03,
+   "sell_misses": 1,
+   "slug": "aec-cbb-manh-nhamp-2026-12-20",
+   "closed_t": "2026-12-20T19:50:42+00:00",
+   "payout": null,
+   "pnl": null
   }
  ],
  "breakdown": {
   "cash": 117.64,
-  "positions_value": 3.39,
+  "positions_value": 3.57,
   "buying_power": 117.64,
   "balance_fields": {
    "currentBalance": 117.64,
@@ -1605,7 +1618,7 @@
    "aec-cbb-idhst-ndkst-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "0.3600",
+     "value": "0.5400",
      "currency": "USD"
     },
     "cost": {
@@ -2932,7 +2945,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:22Z",
-      "updatedAt": "2026-12-20T19:09:13Z",
+      "updatedAt": "2026-12-20T19:24:25Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T04:00:00Z",
@@ -3044,6 +3057,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -5608,7 +5634,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:22Z",
-      "updatedAt": "2026-12-20T19:09:13Z",
+      "updatedAt": "2026-12-20T19:24:25Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T04:00:00Z",
@@ -5720,6 +5746,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15175,7 +15214,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:16Z",
-      "updatedAt": "2026-12-20T18:39:48Z",
+      "updatedAt": "2026-12-20T19:39:28Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -16367,6 +16406,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -16418,6 +16458,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -16464,9 +16505,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -16882,7 +16923,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:16Z",
-      "updatedAt": "2026-12-20T18:39:48Z",
+      "updatedAt": "2026-12-20T19:39:28Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -23832,6 +23873,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -23883,6 +23925,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -23929,9 +23972,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -24397,6 +24440,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -24448,6 +24492,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -24494,9 +24539,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -25064,7 +25109,7 @@
   },
   "realized_total": -4.71,
   "closed_bets": 9,
-  "open_bets": 5,
-  "open_cost": 13.16
+  "open_bets": 4,
+  "open_cost": 9.5
  }
 }
