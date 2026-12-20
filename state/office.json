@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T18:57:48+00:00"
   },
   "executive": {
-   "project": "Book gap limited to dog range",
+   "project": "Watch tonight's dogs",
    "reports": [
+    {
+     "t": "2026-12-20T20:11:24+00:00",
+     "text": "Manhattan underdog won +$4.34. Strategy -$0.37 all-time; 4 open. No new Lab PASS to add; rules unchanged."
+    },
     {
      "t": "2026-12-20T19:15:25+00:00",
      "text": "Connor approved: sportsbook-gap buys now only at 20-35c (college to 45c); no favorites."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T13:11:24+00:00",
      "text": "13:11 UTC: no settlements, runs updating, no new Lab PASS, no rule changes."
-    },
-    {
-     "t": "2026-12-20T12:11:22+00:00",
-     "text": "12:11 UTC: no settlements, runs updating, no rule changes."
     }
    ],
-   "last_active": "2026-12-20T19:15:25+00:00"
+   "last_active": "2026-12-20T20:11:24+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
