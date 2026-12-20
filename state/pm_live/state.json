@@ -85,14 +85,6 @@
    "rule": "underdog",
    "sport": "ncaa-basketball",
    "book_fair": null
-  },
-  "aec-nba-por-cha-2026-12-19": {
-   "t": "2026-12-19T23:56:26+00:00",
-   "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "qty": 8,
-   "price": 0.645,
-   "cost": 5.16,
-   "order": "adopted from account"
   }
  },
  "halted": null,
@@ -251,18 +243,23 @@
    "t": "2026-12-19T23:56:26+00:00",
    "live": true,
    "why": "ADOPTED untracked position: 8 YES aec-nba-por-cha-2026-12-19 (cost $5.16)"
+  },
+  {
+   "t": "2026-12-20T00:03:55+00:00",
+   "live": true,
+   "why": "SOLD (stop loss) 8 YES @ 0.40 ($3.20): POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets P&L -1.96"
   }
  ],
  "summary": {
-  "t": "2026-12-19T23:56:26+00:00",
+  "t": "2026-12-20T00:03:55+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 198,
-  "quoted_now": 46,
-  "open_bets": 10,
-  "open_cost": 28.62,
+  "quoted_now": 21,
+  "open_bets": 9,
+  "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $27.92, buying power $1.34",
+  "keys": "OK: account value $27.45, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -569,6 +566,10 @@
   [
    "2026-12-19T23:56:26+00:00",
    27.92
+  ],
+  [
+   "2026-12-20T00:03:55+00:00",
+   27.47
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -637,17 +638,31 @@
    "pnl": -0.96,
    "exit": "stop loss",
    "order_sell": "EE1YHV8G16TE"
+  },
+  {
+   "t": "2026-12-19T23:56:26+00:00",
+   "title": "POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "qty": 8,
+   "price": 0.645,
+   "cost": 5.16,
+   "order": "adopted from account",
+   "slug": "aec-nba-por-cha-2026-12-19",
+   "closed_t": "2026-12-20T00:03:55+00:00",
+   "payout": 3.2,
+   "pnl": -1.96,
+   "exit": "stop loss",
+   "order_sell": "EE6DA93G16TC"
   }
  ],
  "breakdown": {
-  "cash": 1.34,
-  "positions_value": 26.58,
-  "buying_power": 1.34,
+  "cash": 4.41,
+  "positions_value": 23.04,
+  "buying_power": 4.41,
   "balance_fields": {
-   "currentBalance": 1.34,
+   "currentBalance": 4.41,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 1.34,
+   "buyingPower": 4.41,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -659,8 +674,8 @@
    "bonusReservation": 0.984,
    "displayedBonus": 0.984,
    "displayedAvailableSoon": 0,
-   "displayedCash": 0.356,
-   "availableToWithdraw": 0.35,
+   "displayedCash": 3.426,
+   "availableToWithdraw": 3.42,
    "bonusHold": 0.984
   },
   "positions": {
@@ -728,22 +743,6 @@
     },
     "expired": false
    },
-   "aec-nba-por-cha-2026-12-19": {
-    "netPosition": "8",
-    "cashValue": {
-     "value": "3.5200",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "5.1600",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.6450",
-     "currency": "USD"
-    },
-    "expired": false
-   },
    "aec-nba-uta-cle-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
@@ -763,7 +762,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.6400",
+     "value": "0.6200",
      "currency": "USD"
     },
     "cost": {
@@ -826,6 +825,608 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE6DA940H72V",
+     "aggressorExecution": {
+      "id": "EE6DA940H72W",
+      "order": {
+       "id": "EE6DA93G16TC",
+       "marketSlug": "aec-nba-por-cha-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.39",
+        "currency": "USD"
+       },
+       "quantity": 8,
+       "cumQuantity": 8,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "aec-nba-por-cha-2026-12-19",
+        "icon": "",
+        "title": "POR Trail Blazers vs. CHA Hornets",
+        "outcome": "Trail Blazers",
+        "eventSlug": "nba-por-cha-2026-12-19",
+        "teamId": 31,
+        "team": {
+         "id": 31,
+         "name": "Portland Trail Blazers",
+         "abbreviation": "por",
+         "league": "nba",
+         "record": "16-11",
+         "logo": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "alias": "Portland Trail Blazers",
+         "safeName": "Trail Blazers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "colorPrimary": "#d02131",
+         "providerId": 19,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "displayAbbreviation": "POR",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "19"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ed056-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "0054C2679F77"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-por/POR_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-por/POR_dark_inset6.png",
+         "color": {
+          "light": "#d02131",
+          "dark": "#D3493F"
+         }
+        },
+        "eventId": "350319"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1300",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4000",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T00:05:02.225239622Z",
+       "createTime": "2026-12-20T00:05:02.223906331Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T00:05:02.225239622Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "8.0000",
+      "lastPx": {
+       "value": "0.4000",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T00:05:02.225239622Z",
+      "legPrices": [],
+      "tradeId": "EE6DA940H72V",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4000",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE6DA940H72X",
+      "order": {
+       "id": "EE6CVTDG172S",
+       "marketSlug": "aec-nba-por-cha-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.4",
+        "currency": "USD"
+       },
+       "quantity": 249.65,
+       "cumQuantity": 184.67,
+       "leavesQuantity": 64.98,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-nba-por-cha-2026-12-19",
+        "icon": "",
+        "title": "POR Trail Blazers vs. CHA Hornets",
+        "outcome": "Hornets",
+        "eventSlug": "nba-por-cha-2026-12-19",
+        "teamId": 16,
+        "team": {
+         "id": 16,
+         "name": "Charlotte Hornets",
+         "abbreviation": "cha",
+         "league": "nba",
+         "record": "9-17",
+         "logo": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "alias": "Charlotte Hornets",
+         "safeName": "Hornets",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "colorPrimary": "#1d98b9",
+         "providerId": 2,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "displayAbbreviation": "CHA",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "2"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ec97e-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "C65360931346"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-cha/CHA_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-cha/CHA_dark_inset6.png",
+         "color": {
+          "light": "#1d98b9",
+          "dark": "#00788C"
+         }
+        },
+        "eventId": "350319"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.4600",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4000",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T00:04:03.002371751Z",
+       "createTime": "2026-12-20T00:04:02.999816241Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T00:05:02.225239622Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "8.0000",
+      "lastPx": {
+       "value": "0.4000",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T00:05:02.225239622Z",
+      "legPrices": [],
+      "tradeId": "EE6DA940H72V",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0200",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4000",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-nba-por-cha-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T00:05:02.225239622Z",
+     "updateTime": "2026-12-20T00:05:02.225239622Z",
+     "price": {
+      "value": "0.4000",
+      "currency": "USD"
+     },
+     "qty": "8",
+     "cost": {
+      "value": "3.07",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE6DA93G16TC",
+      "marketSlug": "aec-nba-por-cha-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.39",
+       "currency": "USD"
+      },
+      "quantity": 8,
+      "cumQuantity": 8,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "aec-nba-por-cha-2026-12-19",
+       "icon": "",
+       "title": "POR Trail Blazers vs. CHA Hornets",
+       "outcome": "Trail Blazers",
+       "eventSlug": "nba-por-cha-2026-12-19",
+       "teamId": 31,
+       "team": {
+        "id": 31,
+        "name": "Portland Trail Blazers",
+        "abbreviation": "por",
+        "league": "nba",
+        "record": "16-11",
+        "logo": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+        "alias": "Portland Trail Blazers",
+        "safeName": "Trail Blazers",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+        "colorPrimary": "#d02131",
+        "providerId": 19,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+        "displayAbbreviation": "POR",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "19"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ed056-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "0054C2679F77"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-por/POR_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-por/POR_dark_inset6.png",
+        "color": {
+         "light": "#d02131",
+         "dark": "#D3493F"
+        }
+       },
+       "eventId": "350319"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4000",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T00:05:02.225239622Z",
+      "createTime": "2026-12-20T00:05:02.223906331Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T00:05:02.225239622Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE6CVTDG172S",
+      "marketSlug": "aec-nba-por-cha-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.4",
+       "currency": "USD"
+      },
+      "quantity": 249.65,
+      "cumQuantity": 184.67,
+      "leavesQuantity": 64.98,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-nba-por-cha-2026-12-19",
+       "icon": "",
+       "title": "POR Trail Blazers vs. CHA Hornets",
+       "outcome": "Hornets",
+       "eventSlug": "nba-por-cha-2026-12-19",
+       "teamId": 16,
+       "team": {
+        "id": 16,
+        "name": "Charlotte Hornets",
+        "abbreviation": "cha",
+        "league": "nba",
+        "record": "9-17",
+        "logo": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+        "alias": "Charlotte Hornets",
+        "safeName": "Hornets",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+        "colorPrimary": "#1d98b9",
+        "providerId": 2,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+        "displayAbbreviation": "CHA",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "2"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ec97e-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "C65360931346"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-cha/CHA_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-cha/CHA_dark_inset6.png",
+        "color": {
+         "light": "#1d98b9",
+         "dark": "#00788C"
+        }
+       },
+       "eventId": "350319"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.4600",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4000",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T00:04:03.002371751Z",
+      "createTime": "2026-12-20T00:04:02.999816241Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T00:05:02.225239622Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE6DA97016ZX",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "5.16",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.63",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "-2.09",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.63",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "5.16",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "-2.09",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "3236020",
+      "question": "Who will win in the upcoming basketball event POR Trail Blazers vs CHA Hornets scheduled for December 19, 2026 at 11:00 PM UTC?",
+      "slug": "aec-nba-por-cha-2026-12-19",
+      "endDate": "2027-01-02T23:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:00:20Z",
+      "description": "This market will settle to the winner of the POR Trail Blazers vs CHA Hornets professional basketball game scheduled for December 19, 2026 at 6:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:00:20Z",
+      "updatedAt": "2026-12-19T13:08:49Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-19T23:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6471352",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-por-cha-2026-12-19",
+        "createdAt": "2026-12-05T05:00:20Z",
+        "updatedAt": "2026-12-05T05:00:20Z",
+        "description": "Trail Blazers",
+        "marketId": 3236020,
+        "long": true,
+        "teamId": 31,
+        "team": {
+         "id": 31,
+         "name": "Portland Trail Blazers",
+         "abbreviation": "por",
+         "league": "nba",
+         "record": "16-11",
+         "logo": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "alias": "Portland Trail Blazers",
+         "safeName": "Trail Blazers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "colorPrimary": "#d02131",
+         "providerId": 19,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-por/POR_light_inset6.png",
+         "displayAbbreviation": "POR",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "19"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ed056-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "0054C2679F77"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-por/POR_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-por/POR_dark_inset6.png",
+         "color": {
+          "light": "#d02131",
+          "dark": "#d02131"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6471353",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-por-cha-2026-12-19",
+        "createdAt": "2026-12-05T05:00:20Z",
+        "updatedAt": "2026-12-05T05:00:20Z",
+        "description": "Hornets",
+        "marketId": 3236020,
+        "long": false,
+        "teamId": 16,
+        "team": {
+         "id": 16,
+         "name": "Charlotte Hornets",
+         "abbreviation": "cha",
+         "league": "nba",
+         "record": "9-17",
+         "logo": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "alias": "Charlotte Hornets",
+         "safeName": "Hornets",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "colorPrimary": "#1d98b9",
+         "providerId": 2,
+         "ordering": "home",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-cha/CHA_light_inset6.png",
+         "displayAbbreviation": "CHA",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "2"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ec97e-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "C65360931346"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-cha/CHA_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-cha/CHA_dark_inset6.png",
+         "color": {
+          "light": "#1d98b9",
+          "dark": "#1d98b9"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:00:20Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "8.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -6376,6 +6977,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
+        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -6420,6 +7022,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
+        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -6459,9 +7062,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -6891,6 +7494,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
+        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -6935,6 +7539,7 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
+        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -6974,9 +7579,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -7389,7 +7994,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T23:40:40Z",
+      "updatedAt": "2026-12-19T23:56:28Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -7494,6 +8099,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11006,7 +11624,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T23:40:40Z",
+      "updatedAt": "2026-12-19T23:56:28Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -11111,6 +11729,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -16494,57 +17125,6 @@
      },
      "qtyDecimal": "9.0000",
      "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_ACCOUNT_DEPOSIT",
-    "accountBalanceChange": {
-     "transactionId": "96N90H5QYKDQ",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-     "amount": {
-      "value": "10",
-      "currency": "USD"
-     },
-     "updateTime": "2026-04-12T22:40:23.385262450Z",
-     "paymentMethod": null,
-     "createTime": "2026-04-12T22:40:21.519156616Z",
-     "transactions": [
-      {
-       "transactionId": "96N90H5QYKDQ",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-       "amount": {
-        "value": "10",
-        "currency": "USD"
-       },
-       "updateTime": "2026-04-12T22:40:23.385262450Z",
-       "paymentMethod": null,
-       "createTime": "2026-04-12T22:40:21.519156616Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {},
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {},
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
     }
    }
   ]

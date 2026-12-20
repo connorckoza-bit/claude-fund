@@ -360,7 +360,7 @@
     "title": "CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
     "side": "YES",
     "entry": 0.35,
-    "price": 0.35,
+    "price": 0.34,
     "stake": 2.8,
     "shares": 8
    }
@@ -477,13 +477,17 @@
    {
     "t": "2026-12-19T23:56:26+00:00",
     "value": 27.39
+   },
+   {
+    "t": "2026-12-20T00:03:55+00:00",
+    "value": 27.31
    }
   ],
   "trades": 4,
-  "value": 27.39,
+  "value": 27.31,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.0677,
+  "worst_drop": -0.0705,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -492,7 +496,7 @@
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
-   "YES @ 35%: CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks"
+   "YES @ 34%: CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks"
   ]
  },
  "pm_momentum_strict": {
