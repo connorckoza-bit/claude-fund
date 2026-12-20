@@ -163,6 +163,7 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - Lab summary (2026-12-20): 4 ideas tested, 1 passed (underdog_20_35, live), 3 failed and removed (favorite_late_drift, longshot_10_20, underdog_late_20_35). No ghost has 20+ settled bets yet, so none retired.
 
 ## Real-money decisions
+- 2026-12-20 03:15 UTC (Executive): first sportsbook-gap buy (Baylor 10 @ 0.60, books 74%) had no rule tag, so the pre-strategy sell-off would have sold it. Fixed: gap buys tagged 'book gap' and counted in the strategy ledger; only bets opened before 22:30 UTC Dec 19 count as pre-strategy.
 - 2026-12-20 02:06 UTC (Connor deposited $100): CAP 36 -> 130, per-bet max $3 -> $6 so 1-5% sizing works on ~$123. Strategy ledger keeps counting realized P&L; account start for the strategy is now ~$123.57.
 - 2026-12-20 02:05 UTC (Connor: pass on no-edge sports): 20-25c underdogs skipped in NBA, CFB, EPL, UFC (all negative in that band). NFL/NHL/tennis stay skipped. Table: backtests/PM_BYSPORT.txt.
 - 2026-12-20 01:50 UTC (Connor, optimal slider): base size by price band 1%/2%/3% (20-25/25-30/30-35c, ~1/3 Kelly of backtested edge) + 0.5% per point of sportsbook gap, max 5%, $3 max. Beat flat 2% in both data halves.

@@ -497,6 +497,9 @@ def run(client, now=None, live=False):
 
     # Dec 19 11:20 AM ET (Connor: "you can bet and take out of things that are not settled"): sell open bets early.
     # Take profit when the bid is 15+ points above what we paid (or 95c+); cut the loss when it is 15+ points below.
+    for b in st["bets"].values():          # Dec 20: the first sportsbook-gap buy was recorded before rule tags existed
+        if not b.get("rule") and (b.get("t") or "") >= STRATEGY_START:
+            b["rule"] = "book gap"
     if live:
         for slug in list(st["bets"]):
             q = quotes.get(slug) or exit_quotes.get(slug)

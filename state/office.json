@@ -50,6 +50,10 @@
    "project": "Run Lab passes on real money",
    "reports": [
     {
+     "t": "2026-12-20T03:11:59+00:00",
+     "text": "Fixed: sportsbook-gap buys now tagged and kept (Baylor $6). No settlements this hour; no new Lab passes."
+    },
+    {
      "t": "2026-12-20T02:11:26+00:00",
      "text": "Deposit landed: $123.02, $115.80 free. 5 open bets, strategy -$0.44 all-time. No new Lab passes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T17:11:27+00:00",
      "text": "No new real trades. $29.40, 4 open bets. No rule changes: no ghost has a settled bet yet."
-    },
-    {
-     "t": "2026-12-19T16:18:39+00:00",
-     "text": "Real bot: copies whichever US ghost leads (now including book value) and always takes a 6+ point sportsbook edge pre-game. Caps unchanged."
     }
    ],
-   "last_active": "2026-12-20T02:11:26+00:00"
+   "last_active": "2026-12-20T03:11:59+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
