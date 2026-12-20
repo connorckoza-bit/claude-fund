@@ -198,6 +198,10 @@
    "project": "Hourly reconciliation",
    "reports": [
     {
+     "t": "2026-12-20T08:37:47+00:00",
+     "text": "Books reconcile; runs healthy."
+    },
+    {
      "t": "2026-12-20T07:37:49+00:00",
      "text": "Books reconcile; runs healthy."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-19T23:37:54+00:00",
      "text": "Real account $29.22, up $0.45 since last audit; books reconcile, no gap over $1. 6 ghosts idle 6h+."
-    },
-    {
-     "t": "2026-12-19T22:38:19+00:00",
-     "text": "Equity matches cash + positions. The 3 underdog buys filled (cash down to $2.12). No gap."
     }
    ],
-   "last_active": "2026-12-20T07:37:49+00:00"
+   "last_active": "2026-12-20T08:37:47+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",

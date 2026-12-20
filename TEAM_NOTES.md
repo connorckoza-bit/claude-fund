@@ -149,6 +149,7 @@ One roster change at a time: add OR retire one bot per daily run. New bots only 
 Polymarket is the main project. Stocks are a small side project: the stock bots run every 30 minutes in market hours, have their own dashboard tab, and get no team work unless something breaks. All teams spend their runs on Polymarket.
 
 ## Audit
+- 2026-12-20 08:37 UTC: equity $122.31, total -13.03; strategy -2.44; blank settlements 0; state 4 min old.
 - 2026-12-20 07:37 UTC: equity $122.26, total -13.08; strategy -2.44; blank settlements 0; state 6 min old.
 - 2026-12-20 06:37 UTC: equity $124.66, total -10.68; strategy +0.19; blank settlements 0; state 31 min old.
 - 2026-12-20 05:37 UTC: equity $122.76, total -12.58 vs $135.34 in; strategy realized +3.64; blank settlements 0; state 4 min old.
