@@ -103,9 +103,13 @@
    ]
   },
   "brainstorm": {
-   "project": "Earlier underdog entry (12h before); drifted-down dogs",
-   "last_active": "2026-12-20T08:27:39+00:00",
+   "project": "Dog steam + coin-flip sides",
+   "last_active": "2026-12-20T12:28:35+00:00",
    "reports": [
+    {
+     "t": "2026-12-20T12:28:35+00:00",
+     "text": "Both fail: dog_steamed_up only 26 bets (train +94%, test -5%); soft_fav_40_50 +1.1%/bet, t 0.3."
+    },
     {
      "t": "2026-12-20T08:27:39+00:00",
      "text": "underdog_early_20_35 PASSES: +12.4%/bet, 719 bets, early +11.9% late +13.2%, t 2.0. It is the live underdog rule bought 12h earlier, so the same games, not new edge. dog_drifted_down fails (23 bets)."
@@ -141,10 +145,6 @@
     {
      "t": "2026-12-19T15:27:30+00:00",
      "text": "No new ideas: the 2-6h game ghost just started betting; next step is its results, not more ideas."
-    },
-    {
-     "t": "2026-12-19T14:27:34+00:00",
-     "text": "Added pm_us_game_momentum_3h: 4+ point rise over 2-6h on pre-game markets within 36h. Built on data we already record; replaces pm_warmup_ghost."
     }
    ]
   },
