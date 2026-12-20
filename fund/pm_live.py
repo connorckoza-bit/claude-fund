@@ -26,6 +26,9 @@ BIG_EDGE = 0.06                       # sportsbook-vs-market gap that always jus
 TAKE_PROFIT, STOP_LOSS = 0.10, 0.15
 COPY_SLIP = 0.03   # copy a mirrored ghost's open pick only within 3 points of its entry   # per-bet early exits (points of price)
 LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
+# Dec 19 8:38 PM ET (Connor, decision card): measure the 40% stop from the strategy's start ($23.57 after the old
+# positions were sold), not the original $35.34. Stop level: $14.14.
+STOP_BASELINE = 23.57
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
 CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.06, 0.30, 0.80, 10_000, 60, 0.03
@@ -510,6 +513,8 @@ def run(client, now=None, live=False):
         st["equity_log"] = hist[-3000:]
     if st["baseline"] is None and live:
         st["baseline"] = eq
+    if STOP_BASELINE and st["baseline"] != STOP_BASELINE and not st["halted"]:
+        st["baseline"] = STOP_BASELINE
     if live and st["baseline"] is not None and eq <= st["baseline"] * (1 - LOSS_STOP) and not st["halted"]:
         st["halted"] = {"t": stamp, "why": f"equity ${eq:.2f} is down {LOSS_STOP:.0%}+ from the start (${st['baseline']:.2f})"}
         log(f"HALTED: {st['halted']['why']}")

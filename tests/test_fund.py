@@ -608,6 +608,8 @@ def _isolate_us_ghosts(tmp_path_factory, monkeypatch):
 def autouse_nosleep(monkeypatch, request):
     import fund.pm_live as _L
     monkeypatch.setattr(_L.time, "sleep", lambda s: None)
+    if "stop_baseline" not in request.node.name:
+        monkeypatch.setattr(_L, "STOP_BASELINE", None)
     if "backtest_v1" not in request.node.name:     # older tests cover the momentum-mirroring mode
         monkeypatch.setattr(_L, "STRATEGY", "momentum")
         monkeypatch.setattr(_L, "LIQUIDATE_LEGACY", False)
@@ -1308,3 +1310,8 @@ def test_backtest_v1_strategy_ledger_counts_only_strategy_bets():
 def test_backtest_v1_liquidates_pre_strategy_bets(monkeypatch):
     from fund import pm_live as L
     assert L.LIQUIDATE_LEGACY and "underdog" in L.STRATEGY_RULES
+
+
+def test_pm_live_stop_baseline_is_strategy_start():
+    from fund import pm_live as L
+    assert L.STOP_BASELINE == 23.57 and round(L.STOP_BASELINE * (1 - L.LOSS_STOP), 2) == 14.14
