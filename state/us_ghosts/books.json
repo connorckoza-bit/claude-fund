@@ -269,7 +269,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.33,
-    "price": 0.29,
+    "price": 0.24,
     "stake": 2.97,
     "shares": 9
    }
@@ -466,13 +466,17 @@
    {
     "t": "2026-12-20T02:22:14+00:00",
     "value": 24.26
+   },
+   {
+    "t": "2026-12-20T02:27:22+00:00",
+    "value": 23.81
    }
   ],
   "trades": 6,
-  "value": 24.26,
+  "value": 23.81,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1845,
+  "worst_drop": -0.1997,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -481,7 +485,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 33%: 49ers",
-   "YES @ 29%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
+   "YES @ 24%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  },
  "pm_momentum_fast": {
@@ -533,7 +537,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.31,
-    "price": 0.29,
+    "price": 0.24,
     "stake": 2.79,
     "shares": 9
    },
@@ -769,19 +773,23 @@
    {
     "t": "2026-12-20T02:22:14+00:00",
     "value": 24.49
+   },
+   {
+    "t": "2026-12-20T02:27:22+00:00",
+    "value": 24.04
    }
   ],
   "trades": 6,
-  "value": 24.49,
+  "value": 24.04,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1671,
+  "worst_drop": -0.1818,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
-   "YES @ 29%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "YES @ 24%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah"
@@ -1604,7 +1612,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.33,
-    "price": 0.29,
+    "price": 0.24,
     "stake": 2.97,
     "shares": 9
    },
@@ -1613,7 +1621,7 @@
     "title": "Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount",
     "side": "YES",
     "entry": 0.32,
-    "price": 0.32,
+    "price": 0.38,
     "stake": 2.88,
     "shares": 9
    }
@@ -1814,10 +1822,14 @@
    {
     "t": "2026-12-20T02:22:14+00:00",
     "value": 24.33
+   },
+   {
+    "t": "2026-12-20T02:27:22+00:00",
+    "value": 24.42
    }
   ],
   "trades": 6,
-  "value": 24.33,
+  "value": 24.42,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1822,
@@ -1828,8 +1840,8 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 29%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
-   "YES @ 32%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount"
+   "YES @ 24%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "YES @ 38%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount"
   ]
  },
  "pm_us_book_value": {
@@ -1872,7 +1884,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.3,
-    "price": 0.29,
+    "price": 0.24,
     "stake": 3.0,
     "shares": 10
    }
@@ -2031,24 +2043,28 @@
    {
     "t": "2026-12-20T02:22:14+00:00",
     "value": 26.57
+   },
+   {
+    "t": "2026-12-20T02:27:22+00:00",
+    "value": 26.07
    }
   ],
   "trades": 1,
-  "value": 26.57,
+  "value": 26.07,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1051,
+  "worst_drop": -0.1219,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 29%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
+   "YES @ 24%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  },
  "pm_us_quick_tp": {
   "started": "2026-12-19T20:35:50+00:00",
   "start_value": 29.02,
-  "cash": 1.1057999999999968,
+  "cash": 1.5300999999999965,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -2112,18 +2128,18 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.33,
-    "price": 0.29,
+    "price": 0.24,
     "stake": 2.97,
     "shares": 9
    },
    "aec-cbb-csu-loymry-2026-12-19": {
-    "t": "2026-12-20T02:06:32+00:00",
+    "t": "2026-12-20T02:27:22+00:00",
     "title": "Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount",
     "side": "YES",
-    "entry": 0.32,
-    "price": 0.32,
-    "stake": 2.88,
-    "shares": 9
+    "entry": 0.39,
+    "price": 0.39,
+    "stake": 2.73,
+    "shares": 7
    }
   },
   "log": [
@@ -2186,6 +2202,16 @@
     "t": "2026-12-20T02:06:32+00:00",
     "value": 24.82,
     "why": "BET $2.88 on YES at 32%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount (moved +5% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T02:27:22+00:00",
+    "value": 24.42,
+    "why": "SOLD (take profit): Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount (YES) $3.27 on $2.88"
+   },
+   {
+    "t": "2026-12-20T02:27:22+00:00",
+    "value": 24.36,
+    "why": "BET $2.73 on YES at 39%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount (moved +12% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -2320,13 +2346,17 @@
    {
     "t": "2026-12-20T02:22:14+00:00",
     "value": 24.42
+   },
+   {
+    "t": "2026-12-20T02:27:22+00:00",
+    "value": 24.24
    }
   ],
-  "trades": 7,
-  "value": 24.42,
+  "trades": 8,
+  "value": 24.24,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1792,
+  "worst_drop": -0.1852,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -2334,8 +2364,8 @@
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 29%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
-   "YES @ 32%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount"
+   "YES @ 24%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "YES @ 39%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount"
   ]
  },
  "pm_us_line_chase": {
