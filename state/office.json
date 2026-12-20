@@ -50,6 +50,10 @@
    "project": "Watching 7 open strategy bets",
    "reports": [
     {
+     "t": "2026-12-20T11:11:18+00:00",
+     "text": "11:11 UTC: no settlements, runs updating, no rule changes."
+    },
+    {
      "t": "2026-12-20T10:11:23+00:00",
      "text": "10:11 UTC: no settlements since last run, runs updating, no rule changes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T02:11:26+00:00",
      "text": "Deposit landed: $123.02, $115.80 free. 5 open bets, strategy -$0.44 all-time. No new Lab passes."
-    },
-    {
-     "t": "2026-12-20T01:11:15+00:00",
-     "text": "No settlements this hour; $26.06, 9 open bets. No new Lab passes (longshot and late-underdog failed)."
     }
    ],
-   "last_active": "2026-12-20T10:11:23+00:00"
+   "last_active": "2026-12-20T11:11:18+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
