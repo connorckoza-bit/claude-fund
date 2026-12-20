@@ -1,30 +1,5 @@
 {
  "bets": {
-  "tec-nba-mvp-2027-05-17-w-vicwem": {
-   "t": "2026-12-19T00:14:24+00:00",
-   "title": "Victor Wembanyama",
-   "qty": 8,
-   "price": 0.72,
-   "cost": 5.94,
-   "order": "EDJ09MRG16TE"
-  },
-  "tec-nfl-nfcsouth-2027-01-10-w-car": {
-   "t": "2026-12-19T00:26:09+00:00",
-   "title": "Panthers",
-   "qty": 2,
-   "price": 0.89,
-   "cost": 1.8,
-   "order": "EDJ5TPSG16TP",
-   "test": true
-  },
-  "tec-cfb-champ-2027-01-25-w-uga": {
-   "t": "2026-12-19T19:29:16+00:00",
-   "title": "Georgia",
-   "qty": 6,
-   "price": 0.5,
-   "cost": 3.04,
-   "order": "EE2FPZ9G16T5"
-  },
   "aec-nba-uta-cle-2026-12-20": {
    "t": "2026-12-19T22:33:12+00:00",
    "title": "UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers",
@@ -65,18 +40,6 @@
    "hold": true,
    "rule": "underdog",
    "sport": "nba"
-  },
-  "aec-wcbb-duke-tx-2026-12-19": {
-   "t": "2026-12-19T23:27:58+00:00",
-   "title": "Duke (W) vs. Texas (W): Duke (W) vs Texas (W)",
-   "qty": 2,
-   "price": 0.24,
-   "cost": 0.44,
-   "order": "EE5XQ7EG16TG",
-   "hold": true,
-   "rule": "underdog",
-   "sport": "ncaa-basketball",
-   "book_fair": null
   }
  },
  "halted": null,
@@ -275,18 +238,38 @@
    "t": "2026-12-20T01:26:04+00:00",
    "live": true,
    "why": "CRASH BID cancelled @ 0.46: HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
+  },
+  {
+   "t": "2026-12-20T01:30:58+00:00",
+   "live": true,
+   "why": "CLOSED/SETTLED: Duke (W) vs. Texas (W): Duke (W) vs Texas (W) P&L -0.44"
+  },
+  {
+   "t": "2026-12-20T01:30:58+00:00",
+   "live": true,
+   "why": "SOLD (sold: taken before the strategy) 8 YES @ 0.71 ($5.68): Victor Wembanyama P&L -0.26"
+  },
+  {
+   "t": "2026-12-20T01:30:58+00:00",
+   "live": true,
+   "why": "SOLD (sold: taken before the strategy) 2 YES @ 0.88 ($1.76): Panthers P&L -0.04"
+  },
+  {
+   "t": "2026-12-20T01:30:58+00:00",
+   "live": true,
+   "why": "SOLD (sold: taken before the strategy) 6 YES @ 0.47 ($2.82): Georgia P&L -0.22"
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:26:04+00:00",
+  "t": "2026-12-20T01:30:58+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 202,
-  "quoted_now": 6,
-  "open_bets": 8,
-  "open_cost": 20.54,
+  "quoted_now": 24,
+  "open_bets": 4,
+  "open_cost": 9.32,
   "cap": 36.0,
-  "keys": "OK: account value $23.88, buying power $6.00",
+  "keys": "OK: account value $23.57, buying power $16.04",
   "switch": "on"
  },
  "equity_log": [
@@ -649,6 +632,10 @@
   [
    "2026-12-20T01:26:04+00:00",
    23.88
+  ],
+  [
+   "2026-12-20T01:30:58+00:00",
+   25.35
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -745,17 +732,76 @@
    "pnl": -1.24,
    "exit": "stop loss",
    "order_sell": "EE7CG98016TG"
+  },
+  {
+   "t": "2026-12-19T23:27:58+00:00",
+   "title": "Duke (W) vs. Texas (W): Duke (W) vs Texas (W)",
+   "qty": 2,
+   "price": 0.24,
+   "cost": 0.44,
+   "order": "EE5XQ7EG16TG",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "slug": "aec-wcbb-duke-tx-2026-12-19",
+   "closed_t": "2026-12-20T01:30:58+00:00",
+   "payout": 0.0,
+   "pnl": -0.44
+  },
+  {
+   "t": "2026-12-19T00:14:24+00:00",
+   "title": "Victor Wembanyama",
+   "qty": 8,
+   "price": 0.72,
+   "cost": 5.94,
+   "order": "EDJ09MRG16TE",
+   "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
+   "closed_t": "2026-12-20T01:30:58+00:00",
+   "payout": 5.68,
+   "pnl": -0.26,
+   "exit": "sold: taken before the strategy",
+   "order_sell": "EE7N932G56T9"
+  },
+  {
+   "t": "2026-12-19T00:26:09+00:00",
+   "title": "Panthers",
+   "qty": 2,
+   "price": 0.89,
+   "cost": 1.8,
+   "order": "EDJ5TPSG16TP",
+   "test": true,
+   "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+   "closed_t": "2026-12-20T01:30:58+00:00",
+   "payout": 1.76,
+   "pnl": -0.04,
+   "exit": "sold: taken before the strategy",
+   "order_sell": "EE7N93N016T5"
+  },
+  {
+   "t": "2026-12-19T19:29:16+00:00",
+   "title": "Georgia",
+   "qty": 6,
+   "price": 0.5,
+   "cost": 3.04,
+   "order": "EE2FPZ9G16T5",
+   "slug": "tec-cfb-champ-2027-01-25-w-uga",
+   "closed_t": "2026-12-20T01:30:58+00:00",
+   "payout": 2.82,
+   "pnl": -0.22,
+   "exit": "sold: taken before the strategy",
+   "order_sell": "EE7N949016T5"
   }
  ],
  "breakdown": {
-  "cash": 6.0,
-  "positions_value": 17.88,
-  "buying_power": 6.0,
+  "cash": 16.04,
+  "positions_value": 7.53,
+  "buying_power": 16.04,
   "balance_fields": {
-   "currentBalance": 6,
+   "currentBalance": 16.04,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 6,
+   "buyingPower": 16.04,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -767,8 +813,8 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 6,
-   "availableToWithdraw": 6,
+   "displayedCash": 16.04,
+   "availableToWithdraw": 16.04,
    "bonusHold": 0,
    "bonusPositions": null
   },
@@ -776,7 +822,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "1.4400",
+     "value": "1.5300",
      "currency": "USD"
     },
     "cost": {
@@ -836,73 +882,664 @@
      "currency": "USD"
     },
     "expired": false
-   },
-   "aec-wcbb-duke-tx-2026-12-19": {
-    "netPosition": "2",
-    "cashValue": {
-     "value": "0.0200",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "0.4400",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.2200",
-     "currency": "USD"
-    },
-    "expired": false
-   },
-   "tec-cfb-champ-2027-01-25-w-uga": {
-    "netPosition": "6",
-    "cashValue": {
-     "value": "2.8800",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "3.0400",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.5070",
-     "currency": "USD"
-    },
-    "expired": false
-   },
-   "tec-nba-mvp-2027-05-17-w-vicwem": {
-    "netPosition": "8",
-    "cashValue": {
-     "value": "5.7600",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "5.9400",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.7430",
-     "currency": "USD"
-    },
-    "expired": false
-   },
-   "tec-nfl-nfcsouth-2027-01-10-w-car": {
-    "netPosition": "2",
-    "cashValue": {
-     "value": "1.7800",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "1.8000",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.9000",
-     "currency": "USD"
-    },
-    "expired": false
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE7N9330772X",
+     "aggressorExecution": {
+      "id": "EE7N9330772Y",
+      "order": {
+       "id": "EE7N932G56T9",
+       "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.7",
+        "currency": "USD"
+       },
+       "quantity": 8,
+       "cumQuantity": 8,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
+        "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
+        "title": "NBA MVP",
+        "outcome": "Yes",
+        "eventSlug": "nba-mvp-2027-05-17-w",
+        "subject": {
+         "id": -1,
+         "name": "Victor Wembanyama",
+         "subjectType": "",
+         "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
+        },
+        "eventId": "40969"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.7100",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T01:32:20.237137841Z",
+       "createTime": "2026-12-20T01:32:20.235973717Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "8.0000",
+      "lastPx": {
+       "value": "0.7100",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:32:20.237137841Z",
+      "legPrices": [],
+      "tradeId": "EE7N9330772X",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.1100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.7100",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE7N9330972V",
+      "order": {
+       "id": "EE45ECEG1707",
+       "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.71",
+        "currency": "USD"
+       },
+       "quantity": 31,
+       "cumQuantity": 8,
+       "leavesQuantity": 23,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
+        "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
+        "title": "NBA MVP",
+        "outcome": "No",
+        "eventSlug": "nba-mvp-2027-05-17-w",
+        "subject": {
+         "id": -1,
+         "name": "Victor Wembanyama",
+         "subjectType": "",
+         "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
+        },
+        "eventId": "40969"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.7100",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T21:28:01.852437010Z",
+       "createTime": "2026-12-19T21:28:01.850878971Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "8.0000",
+      "lastPx": {
+       "value": "0.7100",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:32:20.237137841Z",
+      "legPrices": [],
+      "tradeId": "EE7N9330772X",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.7100",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T01:32:20.237137841Z",
+     "updateTime": "2026-12-20T01:32:20.237137841Z",
+     "price": {
+      "value": "0.7100",
+      "currency": "USD"
+     },
+     "qty": "8",
+     "cost": {
+      "value": "5.57",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE7N932G56T9",
+      "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.7",
+       "currency": "USD"
+      },
+      "quantity": 8,
+      "cumQuantity": 8,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
+       "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
+       "title": "NBA MVP",
+       "outcome": "Yes",
+       "eventSlug": "nba-mvp-2027-05-17-w",
+       "subject": {
+        "id": -1,
+        "name": "Victor Wembanyama",
+        "subjectType": "",
+        "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
+       },
+       "eventId": "40969"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.7100",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T01:32:20.237137841Z",
+      "createTime": "2026-12-20T01:32:20.235973717Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE45ECEG1707",
+      "marketSlug": "tec-nba-mvp-2027-05-17-w-vicwem",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.71",
+       "currency": "USD"
+      },
+      "quantity": 31,
+      "cumQuantity": 8,
+      "leavesQuantity": 23,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
+       "icon": "https://static.polymarket.us/images/NBA/NBA-MVP.png",
+       "title": "NBA MVP",
+       "outcome": "No",
+       "eventSlug": "nba-mvp-2027-05-17-w",
+       "subject": {
+        "id": -1,
+        "name": "Victor Wembanyama",
+        "subjectType": "",
+        "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png"
+       },
+       "eventId": "40969"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.7100",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T21:28:01.852437010Z",
+      "createTime": "2026-12-19T21:28:01.850878971Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T01:32:20.237137841Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE7N936016ZX",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "5.94",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.72",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "-0.37",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.72",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "5.94",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "-0.37",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "125614",
+      "question": "NBA MVP",
+      "slug": "tec-nba-mvp-2027-05-17-w-vicwem",
+      "endDate": "2027-06-01T03:00:00Z",
+      "category": "sports",
+      "startDate": "2026-06-22T22:49:59Z",
+      "image": "https://static.polymarket.us/images/teams/basketball/nba/sas/headshots/victor-wembanyama-59696ac56144fdd1-1024x845.png",
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
+      "description": "This market will settle to Yes if Victor Wembanyama wins the 2026-27 NBA MVP Award. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "futures",
+      "closed": false,
+      "createdAt": "2026-06-22T22:49:59Z",
+      "updatedAt": "2026-12-20T00:42:48Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2027-04-19T00:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "futures",
+      "marketSides": [
+       {
+        "id": "250866",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "tec-nba-mvp-2027-05-17-w-vicwem",
+        "createdAt": "2026-06-22T22:49:59Z",
+        "updatedAt": "2026-06-22T22:49:59Z",
+        "description": "Yes",
+        "marketId": 125614,
+        "long": true,
+        "tradable": true
+       },
+       {
+        "id": "250867",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "tec-nba-mvp-2027-05-17-w-vicwem",
+        "createdAt": "2026-06-22T22:49:59Z",
+        "updatedAt": "2026-06-22T22:49:59Z",
+        "description": "No",
+        "marketId": 125614,
+        "long": false,
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Yes\",\"No\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
+      "hidden": false,
+      "tags": [],
+      "title": "Victor Wembanyama",
+      "subtitle": "vicwem",
+      "color": "#8492a4",
+      "darkColor": "#B1BAC0",
+      "feeCoefficient": 0.11,
+      "metadata": {
+       "playerAbbreviation": "vicwem",
+       "playerId": 1185,
+       "playerName": "Victor Wembanyama",
+       "teamId": 33
+      },
+      "titleShort": "Victor Wembanyama",
+      "ep3SyncedAt": "2026-10-29T12:04:56Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": false,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "8.0000",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
+    "positionResolution": {
+     "marketSlug": "aec-wcbb-duke-tx-2026-12-19",
+     "beforePosition": {
+      "netPosition": "2",
+      "qtyBought": "2",
+      "qtySold": "0",
+      "cost": {
+       "value": "0.4400",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-19T23:30:58.108966356Z",
+      "marketMetadata": {
+       "slug": "aec-wcbb-duke-tx-2026-12-19",
+       "icon": "",
+       "title": "Duke (W) vs. Texas (W)",
+       "outcome": "Blue Devils",
+       "eventSlug": "wcbb-duke-tx-2026-12-19",
+       "teamId": 4261,
+       "team": {
+        "id": 4261,
+        "name": "Duke (W)",
+        "abbreviation": "duke",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+        "alias": "Blue Devils",
+        "safeName": "Duke (W)",
+        "colorPrimary": "#003087",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+        "displayAbbreviation": "DUKE",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "160DB264C829"
+         }
+        ],
+        "color": {
+         "light": "#003087",
+         "dark": "#003087"
+        }
+       },
+       "eventId": "350438"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": {
+       "value": "0.2100",
+       "currency": "USD"
+      },
+      "fees": {
+       "value": "0.0200",
+       "currency": "USD"
+      },
+      "baseCost": {
+       "value": "0.4200",
+       "currency": "USD"
+      },
+      "costPerShare": null,
+      "netPositionDecimal": "2.0000",
+      "qtyBoughtDecimal": "2.0000",
+      "qtySoldDecimal": "0.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "afterPosition": {
+      "netPosition": "0",
+      "qtyBought": "2",
+      "qtySold": "2",
+      "cost": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "-0.4200",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T01:26:52.952427513Z",
+      "marketMetadata": {
+       "slug": "aec-wcbb-duke-tx-2026-12-19",
+       "icon": "",
+       "title": "Duke (W) vs. Texas (W)",
+       "outcome": "None",
+       "eventSlug": "wcbb-duke-tx-2026-12-19",
+       "eventId": "350438"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": null,
+      "fees": null,
+      "baseCost": null,
+      "costPerShare": null,
+      "netPositionDecimal": "0.0000",
+      "qtyBoughtDecimal": "2.0000",
+      "qtySoldDecimal": "2.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "updateTime": "2026-12-20T01:26:52.952427513Z",
+     "tradeId": "",
+     "side": "POSITION_RESOLUTION_SIDE_SHORT",
+     "market": {
+      "id": "3236434",
+      "question": "Who will win in the upcoming basketball event Duke (W) vs Texas (W) scheduled for December 19, 2026 at 6:00PM ET?",
+      "slug": "aec-wcbb-duke-tx-2026-12-19",
+      "endDate": "2027-01-02T23:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:02:16Z",
+      "description": "This market will settle to the winner of the Duke (W) vs Texas (W) women's college basketball game scheduled for December 19, 2026 at 6:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:02:16Z",
+      "updatedAt": "2026-12-19T23:09:14Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-19T23:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6472180",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-duke-tx-2026-12-19",
+        "createdAt": "2026-12-05T05:02:16Z",
+        "updatedAt": "2026-12-05T05:02:16Z",
+        "description": "Blue Devils",
+        "price": "0",
+        "marketId": 3236434,
+        "long": true,
+        "teamId": 4261,
+        "team": {
+         "id": 4261,
+         "name": "Duke (W)",
+         "abbreviation": "duke",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "alias": "Blue Devils",
+         "safeName": "Duke (W)",
+         "colorPrimary": "#003087",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "displayAbbreviation": "DUKE",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "160DB264C829"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "color": {
+          "light": "#003087",
+          "dark": "#003087"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6472181",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-duke-tx-2026-12-19",
+        "createdAt": "2026-12-05T05:02:16Z",
+        "updatedAt": "2026-12-05T05:02:16Z",
+        "description": "Longhorns",
+        "price": "1",
+        "marketId": 3236434,
+        "long": false,
+        "teamId": 4461,
+        "team": {
+         "id": 4461,
+         "name": "Texas (W)",
+         "abbreviation": "tx",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "alias": "Longhorns",
+         "safeName": "Texas (W)",
+         "colorPrimary": "#BF5700",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
+         "displayAbbreviation": "TX",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "b2ebc67e-bd54-4eb3-b0eb-eb2b769999dc"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "4C320F8239A2"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
+         "color": {
+          "light": "#BF5700",
+          "dark": "#BF5700"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Blue Devils\",\"Longhorns\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:02:16Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -2506,6 +3143,7 @@
         "createdAt": "2026-12-05T05:02:16Z",
         "updatedAt": "2026-12-05T05:02:16Z",
         "description": "Blue Devils",
+        "price": "0",
         "marketId": 3236434,
         "long": true,
         "teamId": 4261,
@@ -2550,6 +3188,7 @@
         "createdAt": "2026-12-05T05:02:16Z",
         "updatedAt": "2026-12-05T05:02:16Z",
         "description": "Longhorns",
+        "price": "1",
         "marketId": 3236434,
         "long": false,
         "teamId": 4461,
@@ -2589,9 +3228,9 @@
        }
       ],
       "outcomes": "[\"Blue Devils\",\"Longhorns\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -8657,7 +9296,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T00:56:08Z",
+      "updatedAt": "2026-12-20T01:26:40Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -12274,7 +12913,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T00:56:08Z",
+      "updatedAt": "2026-12-20T01:26:40Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -16060,19 +16699,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -16638,19 +17264,6 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -17167,239 +17780,22 @@
      "checkMessage": null,
      "parentTransactionId": ""
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
-    "positionResolution": {
-     "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-     "beforePosition": {
-      "netPosition": "9",
-      "qtyBought": "56",
-      "qtySold": "47",
-      "cost": {
-       "value": "0.7320",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "-5.1090",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-04-12T22:40:50.607861796Z",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-scosch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "Yes",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Scottie Scheffler",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": {
-       "value": "0.0780",
-       "currency": "USD"
-      },
-      "fees": {
-       "value": "0.0300",
-       "currency": "USD"
-      },
-      "baseCost": {
-       "value": "0.7020",
-       "currency": "USD"
-      },
-      "costPerShare": null,
-      "netPositionDecimal": "9.0000",
-      "qtyBoughtDecimal": "56.0000",
-      "qtySoldDecimal": "47.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "afterPosition": {
-      "netPosition": "0",
-      "qtyBought": "56",
-      "qtySold": "56",
-      "cost": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "-5.8110",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-04-12T23:16:05.397738904Z",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-scosch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "None",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Scottie Scheffler",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": null,
-      "fees": null,
-      "baseCost": null,
-      "costPerShare": null,
-      "netPositionDecimal": "0.0000",
-      "qtyBoughtDecimal": "56.0000",
-      "qtySoldDecimal": "56.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "updateTime": "2026-04-12T23:16:05.397738904Z",
-     "tradeId": "",
-     "side": "POSITION_RESOLUTION_SIDE_SHORT",
-     "market": {
-      "id": "6948",
-      "question": "2026 Masters Tournament Winner",
-      "slug": "tec-masters-winner-2026-04-12-scosch",
-      "endDate": "2026-04-20T20:20:09Z",
-      "category": "sports",
-      "startDate": "2026-03-13T19:26:16Z",
-      "description": "Will Scottie Scheffler win the 2026 Masters Tournament, scheduled for April 6-12, 2026? If the event is postponed, delayed, or rescheduled, the expiration date will be amended to align with the new event date. If the event is not rescheduled within two weeks of the originally scheduled date, the instrument may settle at last fair market prices. If the event is canceled, the instrument may settle at last fair market prices. If the event concludes early, or the participant retires mid-event, the outcome shall be the declared official result. If the participant is eliminated from contention, the instrument will settle to $0.00. In the case of a withdrawal, no-contest, or removal of the participant before the event commences, the instrument will settle to $0.00. If multiple participants are declared as having attained the result, holders receive $1.00 divided by the number of such participants, rounded down to the nearest tick.",
-      "active": false,
-      "marketType": "futures",
-      "closed": true,
-      "createdAt": "2026-03-13T19:31:50Z",
-      "updatedAt": "2026-09-24T23:43:10Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.001,
-      "gameStartTime": "2026-04-06T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "13895",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-scosch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "Yes",
-        "price": "0",
-        "marketId": 6948,
-        "long": true,
-        "tradable": true
-       },
-       {
-        "id": "13896",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-scosch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "No",
-        "price": "1",
-        "marketId": 6948,
-        "long": false,
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"No\",\"Yes\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Scottie Scheffler",
-      "feeCoefficient": 0.11,
-      "titleShort": "Scottie Scheffler",
-      "ep3SyncedAt": "2026-09-24T23:43:10Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": false,
-      "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_ACCOUNT_DEPOSIT",
-    "accountBalanceChange": {
-     "transactionId": "96N90H5T4KDQ",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-     "amount": {
-      "value": "10",
-      "currency": "USD"
-     },
-     "updateTime": "2026-04-12T22:41:53.206685516Z",
-     "paymentMethod": null,
-     "createTime": "2026-04-12T22:41:51.376868969Z",
-     "transactions": [
-      {
-       "transactionId": "96N90H5T4KDQ",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-       "amount": {
-        "value": "10",
-        "currency": "USD"
-       },
-       "updateTime": "2026-04-12T22:41:53.206685516Z",
-       "paymentMethod": null,
-       "createTime": "2026-04-12T22:41:51.376868969Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {},
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {},
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
    }
   ]
  },
- "resting": {}
+ "resting": {},
+ "strategy": {
+  "daily": {
+   "2026-12-19": {
+    "pnl": -0.44,
+    "bets": 1,
+    "wins": 0,
+    "staked": 0.44
+   }
+  },
+  "realized_total": -0.44,
+  "closed_bets": 1,
+  "open_bets": 4,
+  "open_cost": 9.32
+ }
 }
