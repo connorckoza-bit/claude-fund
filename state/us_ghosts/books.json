@@ -236,6 +236,10 @@
    {
     "t": "2026-12-20T10:34:33+00:00",
     "value": 26.79
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
+    "value": 26.79
    }
   ],
   "trades": 0,
@@ -329,7 +333,7 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.43,
+    "price": 0.42,
     "stake": 2.64,
     "shares": 6
    }
@@ -712,10 +716,14 @@
    {
     "t": "2026-12-20T11:03:39+00:00",
     "value": 23.41
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
+    "value": 23.35
    }
   ],
   "trades": 11,
-  "value": 23.41,
+  "value": 23.35,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2165,
@@ -727,7 +735,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 32%: 49ers",
-   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
+   "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
  "pm_momentum_fast": {
@@ -1903,6 +1911,10 @@
    {
     "t": "2026-12-20T10:34:33+00:00",
     "value": 26.91
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
+    "value": 26.91
    }
   ],
   "trades": 7,
@@ -2260,6 +2272,10 @@
    {
     "t": "2026-12-20T10:34:33+00:00",
     "value": 21.96
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
+    "value": 21.96
    }
   ],
   "trades": 8,
@@ -2344,7 +2360,7 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.43,
+    "price": 0.42,
     "stake": 2.64,
     "shares": 6
    },
@@ -2770,10 +2786,14 @@
    {
     "t": "2026-12-20T11:03:39+00:00",
     "value": 23.38
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
+    "value": 23.32
    }
   ],
   "trades": 14,
-  "value": 23.38,
+  "value": 23.32,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2175,
@@ -2784,7 +2804,7 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
+   "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
    "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
@@ -3097,6 +3117,10 @@
    {
     "t": "2026-12-20T10:34:33+00:00",
     "value": 28.35
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
+    "value": 28.35
    }
   ],
   "trades": 2,
@@ -3177,7 +3201,7 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.43,
+    "price": 0.42,
     "stake": 2.64,
     "shares": 6
    },
@@ -3633,10 +3657,14 @@
    {
     "t": "2026-12-20T11:03:39+00:00",
     "value": 23.11
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
+    "value": 23.05
    }
   ],
   "trades": 19,
-  "value": 23.11,
+  "value": 23.05,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2266,
@@ -3647,7 +3675,7 @@
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
+   "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
    "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
@@ -3871,6 +3899,10 @@
    },
    {
     "t": "2026-12-20T10:34:33+00:00",
+    "value": 26.99
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
     "value": 26.99
    }
   ],
@@ -4113,6 +4145,10 @@
    },
    {
     "t": "2026-12-20T10:34:33+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
     "value": 26.79
    }
   ],
@@ -4411,6 +4447,10 @@
    },
    {
     "t": "2026-12-20T10:34:33+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T11:09:17+00:00",
     "value": 26.79
    }
   ],
