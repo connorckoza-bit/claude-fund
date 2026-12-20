@@ -595,18 +595,28 @@
    "t": "2026-12-20T22:33:10+00:00",
    "live": true,
    "why": "BUY 7 YES @ 0.46 ($3.22): UTSA (W) vs. SMU (W): UTSA (W) vs SMU (W) (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T22:46:40+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 2 YES @ 0.55 (calm price 0.80): SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
+  },
+  {
+   "t": "2026-12-20T22:46:40+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 3 YES @ 0.35 (calm price 0.60): GS Warriors vs. MIL Bucks: Golden State Warriors vs Milwaukee Bucks"
   }
  ],
  "summary": {
-  "t": "2026-12-20T22:40:01+00:00",
+  "t": "2026-12-20T22:46:40+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 173,
-  "quoted_now": 37,
+  "quoted_now": 35,
   "open_bets": 10,
   "open_cost": 21.62,
   "cap": 130.0,
-  "keys": "OK: account value $120.73, buying power $99.39",
+  "keys": "OK: account value $123.38, buying power $99.39",
   "switch": "on"
  },
  "equity_log": [
@@ -1485,6 +1495,10 @@
   [
    "2026-12-20T22:40:01+00:00",
    120.73
+  ],
+  [
+   "2026-12-20T22:46:40+00:00",
+   123.38
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1835,7 +1849,7 @@
  ],
  "breakdown": {
   "cash": 99.39,
-  "positions_value": 21.34,
+  "positions_value": 23.99,
   "buying_power": 99.39,
   "balance_fields": {
    "currentBalance": 99.3874,
@@ -1862,7 +1876,7 @@
    "aec-cbb-bcook-ntx-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
-     "value": "3.6800",
+     "value": "5.0400",
      "currency": "USD"
     },
     "cost": {
@@ -1910,7 +1924,7 @@
    "aec-cbb-portst-ore-2026-12-20": {
     "netPosition": "4",
     "cashValue": {
-     "value": "0.7600",
+     "value": "1.1200",
      "currency": "USD"
     },
     "cost": {
@@ -1942,7 +1956,7 @@
    "aec-nba-pho-mem-2026-12-20": {
     "netPosition": "3",
     "cashValue": {
-     "value": "1.6800",
+     "value": "2.1900",
      "currency": "USD"
     },
     "cost": {
@@ -2006,7 +2020,7 @@
    "aec-wcbb-utsa-smu-2026-12-20": {
     "netPosition": "7",
     "cashValue": {
-     "value": "3.2200",
+     "value": "3.6400",
      "currency": "USD"
     },
     "cost": {
@@ -25624,7 +25638,24 @@
    }
   ]
  },
- "resting": {},
+ "resting": {
+  "aec-nba-sa-no-2026-12-20": {
+   "t": "2026-12-20T22:46:40+00:00",
+   "title": "SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
+   "price": 0.55,
+   "qty": 2,
+   "id": "EESXK5S016T7",
+   "ref": 0.795
+  },
+  "aec-nba-gs-mil-2026-12-20": {
+   "t": "2026-12-20T22:46:40+00:00",
+   "title": "GS Warriors vs. MIL Bucks: Golden State Warriors vs Milwaukee Bucks",
+   "price": 0.35,
+   "qty": 3,
+   "id": "EESXK69016TR",
+   "ref": 0.605
+  }
+ },
  "strategy": {
   "daily": {
    "2026-12-19": {
