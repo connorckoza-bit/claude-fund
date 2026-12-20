@@ -738,10 +738,10 @@
    "event": "temp-auslow-2026-12-21",
    "title": "Lowest temperature in Austin on December 21?: 54-55F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 2,
-   "in_band": 2,
+   "n": 3,
+   "in_band": 3,
    "tight": 0,
-   "last": "2026-12-20T20:44:14+00:00",
+   "last": "2026-12-20T21:05:31+00:00",
    "bid": null,
    "ask": 0.19,
    "wide": null
@@ -750,13 +750,13 @@
    "event": "temp-auslow-2026-12-21",
    "title": "Lowest temperature in Austin on December 21?: 52-53F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 2,
-   "in_band": 2,
+   "n": 3,
+   "in_band": 3,
    "tight": 0,
-   "last": "2026-12-20T20:44:14+00:00",
+   "last": "2026-12-20T21:05:31+00:00",
    "bid": 0.02,
-   "ask": 0.12,
-   "wide": 0.1
+   "ask": 0.11,
+   "wide": 0.09
   },
   "tc-temp-auslow-2026-12-21-gte50lt51f": {
    "event": "temp-auslow-2026-12-21",
@@ -795,21 +795,21 @@
    "event": "temp-seahigh-2026-12-21",
    "title": "Highest temperature in Seattle on December 21?: 42F or more",
    "end": "2026-12-22T08:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:44:14+00:00",
-   "bid": 0.16,
+   "last": "2026-12-20T21:05:31+00:00",
+   "bid": 0.17,
    "ask": 0.23
   },
   "tc-temp-seahigh-2026-12-21-gte36lt37f": {
    "event": "temp-seahigh-2026-12-21",
    "title": "Highest temperature in Seattle on December 21?: 36-37F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 2,
-   "in_band": 2,
+   "n": 3,
+   "in_band": 3,
    "tight": 0,
-   "last": "2026-12-20T20:44:14+00:00",
+   "last": "2026-12-20T21:05:31+00:00",
    "bid": null,
    "ask": 0.08,
    "wide": null
@@ -1010,13 +1010,13 @@
   }
  ],
  "quotes": {
-  "in_band": 54,
+  "in_band": 57,
   "in_band_tight": 5,
-  "calls": 143,
+  "calls": 147,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T21:03:07+00:00",
+  "t": "2026-12-20T21:05:31+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1027,7 +1027,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.093,
+  "tight_share": 0.088,
   "going_well": false
  }
 }
