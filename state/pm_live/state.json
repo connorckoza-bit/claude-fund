@@ -454,15 +454,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T05:20:09+00:00",
+  "t": "2026-12-20T05:25:49+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 221,
-  "quoted_now": 22,
+  "quoted_now": 35,
   "open_bets": 9,
   "open_cost": 21.51,
   "cap": 130.0,
-  "keys": "OK: account value $122.96, buying power $107.66",
+  "keys": "OK: account value $123.46, buying power $107.66",
   "switch": "on"
  },
  "equity_log": [
@@ -969,6 +969,10 @@
   [
    "2026-12-20T05:20:09+00:00",
    122.96
+  ],
+  [
+   "2026-12-20T05:25:49+00:00",
+   123.46
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1192,7 +1196,7 @@
  ],
  "breakdown": {
   "cash": 107.66,
-  "positions_value": 15.3,
+  "positions_value": 15.8,
   "buying_power": 107.66,
   "balance_fields": {
    "currentBalance": 107.66,
@@ -1347,7 +1351,7 @@
    "aec-wcbb-nd-usc-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "0.7000",
+     "value": "1.2000",
      "currency": "USD"
     },
     "cost": {
@@ -5348,7 +5352,7 @@
       "marketType": "moneyline",
       "closed": false,
       "createdAt": "2026-12-06T05:01:22Z",
-      "updatedAt": "2026-12-06T05:23:33Z",
+      "updatedAt": "2026-12-20T04:38:18Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T19:00:00Z",
@@ -13278,19 +13282,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -13769,7 +13760,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -13821,7 +13811,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -13868,9 +13857,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -15000,19 +14989,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -17758,7 +17734,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -17810,7 +17785,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -17857,9 +17831,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -20047,7 +20021,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:18Z",
-      "updatedAt": "2026-12-19T22:09:45Z",
+      "updatedAt": "2026-12-20T05:08:12Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T17:00:00Z",
@@ -20562,7 +20536,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:18Z",
-      "updatedAt": "2026-12-19T22:09:45Z",
+      "updatedAt": "2026-12-20T05:08:12Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T17:00:00Z",
@@ -21074,7 +21048,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T04:54:48Z",
+      "updatedAt": "2026-12-20T05:10:03Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -21302,7 +21276,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T04:54:48Z",
+      "updatedAt": "2026-12-20T05:10:03Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -21349,19 +21323,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -23910,7 +23871,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T04:54:48Z",
+      "updatedAt": "2026-12-20T05:10:03Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -23957,19 +23918,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -24255,7 +24203,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T04:54:48Z",
+      "updatedAt": "2026-12-20T05:10:03Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -24302,19 +24250,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -24704,7 +24639,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T04:54:48Z",
+      "updatedAt": "2026-12-20T05:10:03Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
