@@ -1,0 +1,26 @@
+name: pm-props
+# Research only (Dec 20, Connor: "research if there is value in the player prop or any other markets on polymarket").
+# Pulls settled game markets (props, spreads, totals, halves...) + price history and lists what Polymarket US offers.
+# No orders, no keys. Bump the run marker below to re-run on push.
+# run: 1
+on:
+  workflow_dispatch: { inputs: { days: { default: "45" } } }
+  push: { branches: [ "claude/project-thread-r9qbi7" ], paths: [ ".github/workflows/pm-props.yml" ] }
+permissions: { contents: write }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy: { fail-fast: false, matrix: { tag: [us-only, nba, nfl, nhl, ncaa-basketball, cfb, soccer, tennis, ufc] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q polymarket-us
+      - run: |
+          if [ "${{ matrix.tag }}" = "us-only" ]; then python -m fund.pm_props us; else python -m fund.pm_props fetch ${{ inputs.days || '45' }} ${{ matrix.tag }}; fi
+      - run: |
+          git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
+          git add backtests/pm_props_*
+          git commit -qm "props research data ${{ matrix.tag }}" || exit 0
+          for j in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && break; sleep $((RANDOM % 20 + 5)); done
