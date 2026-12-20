@@ -610,6 +610,7 @@ def autouse_nosleep(monkeypatch, request):
     monkeypatch.setattr(_L.time, "sleep", lambda s: None)
     if "backtest_v1" not in request.node.name:     # older tests cover the momentum-mirroring mode
         monkeypatch.setattr(_L, "STRATEGY", "momentum")
+        monkeypatch.setattr(_L, "LIQUIDATE_LEGACY", False)
 
 
 class _FakePMUS:
@@ -1291,3 +1292,19 @@ def test_lab_pass_bar(monkeypatch):
     assert r["n"] == 200 and r["PASS"]
     r2 = lab.evaluate(lambda s: None, name="none")
     assert r2["n"] == 0 and not r2["PASS"]
+
+
+def test_backtest_v1_strategy_ledger_counts_only_strategy_bets():
+    from fund import pm_live as L
+    st = {"closed": [{"rule": "underdog", "pnl": 6.0, "cost": 3.0, "closed_t": "2026-12-20T03:00:00+00:00"},
+                     {"rule": None, "pnl": -2.0, "cost": 5.0, "closed_t": "2026-12-20T03:00:00+00:00"},
+                     {"rule": "crash bid", "pnl": -0.5, "cost": 1.0, "closed_t": "2026-12-20T18:00:00+00:00"}],
+          "bets": {"a": {"rule": "underdog", "cost": 3.0}, "b": {"rule": None, "cost": 2.0}}}
+    r = L.strategy_ledger(st)
+    assert r["daily"]["2026-12-19"]["pnl"] == 6.0 and r["daily"]["2026-12-20"]["pnl"] == -0.5
+    assert r["realized_total"] == 5.5 and r["open_bets"] == 1 and r["open_cost"] == 3.0
+
+
+def test_backtest_v1_liquidates_pre_strategy_bets(monkeypatch):
+    from fund import pm_live as L
+    assert L.LIQUIDATE_LEGACY and "underdog" in L.STRATEGY_RULES

@@ -159,4 +159,5 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - 2026-12-19T22:38 UTC: equity $28.77 (cash $2.12 + positions $26.65); realized +0.65, unrealized vs cost -1.06; 3 underdog buys filled; ghosts not checked for activity (no longer drive real money).
 
 ## Real-money decisions
+- 2026-12-20 01:35 UTC (Connor): sell every position taken before the backtest strategy (Wembanyama MVP, Panthers NFC South, Georgia CFB) at the best bid, retrying each run until gone (LIQUIDATE_LEGACY). Track the strategy alone: state.json 'strategy' = daily P&L of underdog + crash-bid bets only, shown on the Real Money Desk.
 - 2026-12-20 00:11 UTC (Executive): Portland (old momentum-era bet) was stopped out for -$1.96 real after a sell that didn't fill got re-adopted without its hold flag. Fix: adopted positions now always hold to settlement (backtest: holding beats stops in the NBA). Lab: only PASS is underdog_20_35, already live. Account $27.45.

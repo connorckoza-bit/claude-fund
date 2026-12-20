@@ -52,6 +52,10 @@ INDEPENDENT = {"move": 0.06, "pmin": PMIN, "pmax": PMAX, "max_bets": MAX_BETS, "
 #   2. Crash bids: a resting GTC bid 25c below a calm price (last hour's median, range <= 6c); filled only if the price
 #      crashes into it (maker, no fee); exits +10/-15 (+23% train, +25% test per bet).
 STRATEGY = "backtest_v1"
+STRATEGY_RULES = ("underdog", "crash bid")   # bets made by the backtested strategy (Dec 19 5:33 PM ET onward)
+# Dec 19 8:24 PM ET (Connor: "Sell all positions that were taken before employing this strategy"): any open bet that the
+# strategy did not make is sold at the best bid, every run, until none are left.
+LIQUIDATE_LEGACY = True
 DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 5
 CRASH_GAP, CRASH_CALM, CRASH_MAX = 0.25, 0.06, 2
 GAME_PREFIXES = ("aec-", "atc-")
@@ -336,6 +340,23 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
     return open_cost, buying_power
 
 
+def strategy_ledger(st):
+    """Connor, Dec 19: track only the strategy's own trades, with money made or lost per day (Eastern time)."""
+    from zoneinfo import ZoneInfo
+    days = {}
+    for c in st.get("closed", []):
+        if c.get("rule") not in STRATEGY_RULES or c.get("pnl") is None:
+            continue
+        d = datetime.fromisoformat(c["closed_t"]).astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+        x = days.setdefault(d, {"pnl": 0.0, "bets": 0, "wins": 0, "staked": 0.0})
+        x["pnl"] = round(x["pnl"] + c["pnl"], 2); x["bets"] += 1; x["wins"] += c["pnl"] > 0
+        x["staked"] = round(x["staked"] + c["cost"], 2)
+    open_ = [b for b in st.get("bets", {}).values() if b.get("rule") in STRATEGY_RULES]
+    total = round(sum(x["pnl"] for x in days.values()), 2)
+    return {"daily": dict(sorted(days.items())), "realized_total": total, "closed_bets": sum(x["bets"] for x in days.values()),
+            "open_bets": len(open_), "open_cost": round(sum(b["cost"] for b in open_), 2)}
+
+
 def run(client, now=None, live=False):
     now = now or datetime.now(timezone.utc)
     stamp = now.isoformat(timespec="seconds")
@@ -456,6 +477,9 @@ def run(client, now=None, live=False):
             elif b.get("rule") in ("underdog", "crash bid"):     # per-category exits from the Dec 19 exit backtest
                 tp_, sl_ = b.get("tp", 9.0), b.get("sl", 9.0)
             why = "take profit" if (bid >= paid + tp_ or bid >= 0.95) else ("stop loss" if bid <= paid - sl_ else None)
+            legacy = LIQUIDATE_LEGACY and b.get("rule") not in STRATEGY_RULES
+            if legacy:
+                why = "sold: taken before the strategy"
             # Dec 19 2:00 PM ET: Iowa was stopped out at a thin 0.40 bid while the market traded ~0.65 (wide spread).
             # A wide-spread quote may only trigger a take-profit (selling into a high bid); stops need a tight market.
             if why == "stop loss" and slug not in quotes:
@@ -490,6 +514,7 @@ def run(client, now=None, live=False):
         st["halted"] = {"t": stamp, "why": f"equity ${eq:.2f} is down {LOSS_STOP:.0%}+ from the start (${st['baseline']:.2f})"}
         log(f"HALTED: {st['halted']['why']}")
     if st["halted"]:
+        st["strategy"] = strategy_ledger(st)
         (DIR / "state.json").write_text(json.dumps(st, indent=1)); return st
 
     shadow_update(quotes, prices, now, stamp, R)
@@ -643,6 +668,7 @@ def run(client, now=None, live=False):
     st["log"] = st["log"][-300:]
     st["summary"] = {"t": stamp, "live": live, "mirroring": mirror, "markets_tracked": len(prices), "quoted_now": len(quotes),
                      "open_bets": len(book), "open_cost": round(open_cost, 2), "cap": CAP}
+    st["strategy"] = strategy_ledger(st)
     (DIR / "state.json").write_text(json.dumps(st, indent=1))
     return st
 
@@ -667,6 +693,7 @@ def main():
             st.setdefault("summary", {})["keys"] = "no keys"
         st.setdefault("summary", {})["switch"] = "on" if live else ("set but not 'true'" if flag else "not set")
         st["summary"].pop("last_error", None)
+        st["strategy"] = strategy_ledger(st)
         (DIR / "state.json").write_text(json.dumps(st, indent=1))
         print(json.dumps(st.get("summary", {})))
     except Exception as e:
@@ -678,6 +705,7 @@ def main():
         st = _load("state.json", {"bets": {}, "halted": None, "baseline": None, "log": []})
         st.setdefault("summary", {}).update({"last_error": {"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "why": why},
                                              "switch": "on" if live else "off"})
+        st["strategy"] = strategy_ledger(st)
         (DIR / "state.json").write_text(json.dumps(st, indent=1))
     finally:
         client.close()
