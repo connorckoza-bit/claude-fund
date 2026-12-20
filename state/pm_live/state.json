@@ -251,15 +251,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T00:03:55+00:00",
+  "t": "2026-12-20T00:09:35+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 198,
-  "quoted_now": 21,
+  "quoted_now": 48,
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $27.45, buying power $4.41",
+  "keys": "OK: account value $26.92, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -570,6 +570,10 @@
   [
    "2026-12-20T00:03:55+00:00",
    27.47
+  ],
+  [
+   "2026-12-20T00:09:35+00:00",
+   26.92
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -656,7 +660,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 23.04,
+  "positions_value": 22.51,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -669,14 +673,15 @@
    "openOrders": 0,
    "unsettledFunds": 0,
    "marginRequirement": 0,
-   "balanceReservation": 0.984,
+   "balanceReservation": 0,
    "depositReservation": 0,
-   "bonusReservation": 0.984,
-   "displayedBonus": 0.984,
+   "bonusReservation": 0,
+   "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 3.426,
-   "availableToWithdraw": 3.42,
-   "bonusHold": 0.984
+   "displayedCash": 4.41,
+   "availableToWithdraw": 4.41,
+   "bonusHold": 0,
+   "bonusPositions": null
   },
   "positions": {
    "aec-nba-chi-dal-2026-12-19": {
@@ -730,7 +735,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "2.9400",
+     "value": "2.5900",
      "currency": "USD"
     },
     "cost": {
@@ -762,7 +767,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.6200",
+     "value": "0.4400",
      "currency": "USD"
     },
     "cost": {
@@ -6977,7 +6982,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
-        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -7022,7 +7026,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
-        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -7062,9 +7065,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -7494,7 +7497,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Spartans",
-        "price": "1",
         "marketId": 3236175,
         "long": true,
         "teamId": 4429,
@@ -7539,7 +7541,6 @@
         "createdAt": "2026-12-05T05:01:18Z",
         "updatedAt": "2026-12-05T05:01:18Z",
         "description": "Fighting Camels",
-        "price": "0",
         "marketId": 3236175,
         "long": false,
         "teamId": 4223,
@@ -7579,9 +7580,9 @@
        }
       ],
       "outcomes": "[\"Spartans\",\"Fighting Camels\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -14794,7 +14795,7 @@
       "value": "10",
       "currency": "USD"
      },
-     "updateTime": "2026-12-19T18:53:11.312760544Z",
+     "updateTime": "2026-12-20T00:05:08.932370343Z",
      "paymentMethod": null,
      "createTime": "2026-12-18T22:06:20.866125994Z",
      "transactions": [
@@ -14805,7 +14806,7 @@
         "value": "10",
         "currency": "USD"
        },
-       "updateTime": "2026-12-19T18:53:11.312760544Z",
+       "updateTime": "2026-12-20T00:05:08.932370343Z",
        "paymentMethod": null,
        "createTime": "2026-12-18T22:06:20.866125994Z",
        "externalId": "",
