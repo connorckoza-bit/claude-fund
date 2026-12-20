@@ -54,6 +54,14 @@
    "book_fair": null,
    "strong": false,
    "frac": 0.02
+  },
+  "aec-cbb-bayl-wash-2026-12-19": {
+   "t": "2026-12-20T03:04:51+00:00",
+   "title": "Baylor vs. Washington: Baylor vs Washington",
+   "qty": 10,
+   "price": 0.6,
+   "cost": 6.0,
+   "order": "EE90Z8E016T9"
   }
  },
  "halted": null,
@@ -287,18 +295,23 @@
    "t": "2026-12-20T02:14:53+00:00",
    "live": true,
    "why": "CRASH BID posted: 4 YES @ 0.54 (calm price 0.79): SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
+  },
+  {
+   "t": "2026-12-20T03:04:51+00:00",
+   "live": true,
+   "why": "BUY 10 YES @ 0.60 ($6.00): Baylor vs. Washington: Baylor vs Washington (sportsbooks say 74%, market asks 63%)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T02:57:23+00:00",
+  "t": "2026-12-20T03:04:51+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 212,
-  "quoted_now": 44,
-  "open_bets": 5,
-  "open_cost": 9.56,
+  "quoted_now": 41,
+  "open_bets": 6,
+  "open_cost": 15.56,
   "cap": 130.0,
-  "keys": "OK: account value $123.56, buying power $115.80",
+  "keys": "OK: account value $123.34, buying power $109.83",
   "switch": "on"
  },
  "equity_log": [
@@ -717,6 +730,10 @@
   [
    "2026-12-20T02:57:23+00:00",
    123.56
+  ],
+  [
+   "2026-12-20T03:04:51+00:00",
+   123.61
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -875,14 +892,14 @@
   }
  ],
  "breakdown": {
-  "cash": 115.8,
-  "positions_value": 7.76,
-  "buying_power": 115.8,
+  "cash": 109.83,
+  "positions_value": 13.51,
+  "buying_power": 109.83,
   "balance_fields": {
-   "currentBalance": 115.8,
+   "currentBalance": 109.83,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 115.8,
+   "buyingPower": 109.83,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -894,16 +911,32 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 115.8,
-   "availableToWithdraw": 115.8,
+   "displayedCash": 109.83,
+   "availableToWithdraw": 109.83,
    "bonusHold": 0,
    "bonusPositions": null
   },
   "positions": {
+   "aec-cbb-bayl-wash-2026-12-19": {
+    "netPosition": "10",
+    "cashValue": {
+     "value": "5.7000",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "5.9700",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.5970",
+     "currency": "USD"
+    },
+    "expired": false
+   },
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.0500",
+     "value": "0.0100",
      "currency": "USD"
     },
     "cost": {
@@ -919,7 +952,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "0.1800",
+     "value": "0.0900",
      "currency": "USD"
     },
     "cost": {
@@ -951,7 +984,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "4.4100",
+     "value": "4.5900",
      "currency": "USD"
     },
     "cost": {
@@ -3921,7 +3954,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -3973,7 +4005,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -4020,9 +4051,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -4512,6 +4543,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -4563,6 +4595,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -4609,9 +4642,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -7893,7 +7926,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -7945,7 +7977,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -7992,9 +8023,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11938,6 +11969,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -11989,6 +12021,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -12035,9 +12068,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12516,6 +12549,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -12567,6 +12601,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -12613,9 +12648,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -13611,6 +13646,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -13662,6 +13698,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -13708,9 +13745,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
