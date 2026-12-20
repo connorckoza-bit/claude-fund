@@ -384,7 +384,7 @@
     "title": "49ers",
     "side": "YES",
     "entry": 0.34,
-    "price": 0.3,
+    "price": 0.32,
     "stake": 2.72,
     "shares": 8
    },
@@ -848,10 +848,14 @@
    {
     "t": "2026-12-20T18:46:20+00:00",
     "value": 23.43
+   },
+   {
+    "t": "2026-12-20T19:04:58+00:00",
+    "value": 23.59
    }
   ],
   "trades": 11,
-  "value": 23.43,
+  "value": 23.59,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2178,
@@ -862,7 +866,7 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 30%: 49ers",
+   "YES @ 32%: 49ers",
    "YES @ 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
@@ -3311,6 +3315,10 @@
    {
     "t": "2026-12-20T18:27:57+00:00",
     "value": 23.56
+   },
+   {
+    "t": "2026-12-20T19:04:58+00:00",
+    "value": 23.56
    }
   ],
   "trades": 14,
@@ -4325,6 +4333,10 @@
    },
    {
     "t": "2026-12-20T18:27:57+00:00",
+    "value": 23.29
+   },
+   {
+    "t": "2026-12-20T19:04:58+00:00",
     "value": 23.29
    }
   ],
