@@ -50,6 +50,10 @@
    "project": "Watching 7 open strategy bets",
    "reports": [
     {
+     "t": "2026-12-20T15:11:19+00:00",
+     "text": "15:11 UTC: no settlements, runs updating, no rule changes."
+    },
+    {
      "t": "2026-12-20T14:11:20+00:00",
      "text": "14:11 UTC: no settlements, runs updating, no new Lab PASS, no rule changes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T07:11:31+00:00",
      "text": "Notre Dame (W) underdog lost (-$2.63). Strategy -$2.44 all-time on 7 settled. No new Lab passes."
-    },
-    {
-     "t": "2026-12-20T06:11:28+00:00",
-     "text": "BYU underdog lost (-$3.45). Strategy +$0.19 all-time, 8 open. No new Lab passes."
     }
    ],
-   "last_active": "2026-12-20T14:11:20+00:00"
+   "last_active": "2026-12-20T15:11:19+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
