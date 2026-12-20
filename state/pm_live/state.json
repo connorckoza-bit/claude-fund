@@ -467,7 +467,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T17:57:19+00:00",
+  "t": "2026-12-20T18:05:08+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 145,
@@ -475,7 +475,7 @@
   "open_bets": 6,
   "open_cost": 14.27,
   "cap": 130.0,
-  "keys": "OK: account value $122.77, buying power $109.81",
+  "keys": "OK: account value $122.13, buying power $109.81",
   "switch": "on"
  },
  "equity_log": [
@@ -1214,6 +1214,10 @@
   [
    "2026-12-20T17:57:19+00:00",
    122.77
+  ],
+  [
+   "2026-12-20T18:05:08+00:00",
+   122.13
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1491,7 +1495,7 @@
  ],
  "breakdown": {
   "cash": 109.81,
-  "positions_value": 12.96,
+  "positions_value": 12.32,
   "buying_power": 109.81,
   "balance_fields": {
    "currentBalance": 109.81,
@@ -1534,7 +1538,7 @@
    "aec-cbb-manh-nhamp-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
-     "value": "3.7600",
+     "value": "3.1200",
      "currency": "USD"
     },
     "cost": {
@@ -4233,7 +4237,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
-        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -4285,7 +4288,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
-        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -4332,9 +4334,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11487,6 +11489,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12666,6 +12681,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15574,7 +15602,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -15626,7 +15653,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -15673,9 +15699,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -17236,7 +17262,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
-        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -17288,7 +17313,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
-        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -17335,9 +17359,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -22576,6 +22600,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -23030,7 +23067,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -23082,7 +23118,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -23129,9 +23164,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -23597,7 +23632,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -23649,7 +23683,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -23696,9 +23729,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -24694,7 +24727,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -24746,7 +24778,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -24793,9 +24824,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -25138,6 +25169,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
