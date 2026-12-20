@@ -1402,3 +1402,9 @@ def test_weather_bucket_labels_and_unsettled_zero():
     c.bbo_px["b1"] = (0.0, 0.01)
     W = U.weather_step(c, now + timedelta(hours=34), state=W, save=False, sleep=lambda s: None)
     assert W["bets"]["b1"]["status"] == "lost" and W["bets"]["b1"]["ret"] < -0.99
+
+
+def test_backtest_v1_limits_and_college_range():
+    from fund import pm_live as L
+    assert L.MAX_BETS == 30 and L.DOG_MAX_BETS == 25
+    assert L.DOG_MAX_BY_SPORT.get(L.sport_of("aec-cbb-a-b-2026-12-20")) == 0.45 and L.DOG_MAX_BY_SPORT.get("nba") is None

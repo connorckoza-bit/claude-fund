@@ -31,7 +31,7 @@ LOSS_STOP = None   # Dec 19 8:39 PM ET (Connor: "Take the stop out completely"):
 STOP_BASELINE = 23.57
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 130.0, 6.0, 10, 0.06, 0.30, 0.80, 10_000, 60, 0.03
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 130.0, 6.0, 30, 0.06, 0.30, 0.80, 10_000, 60, 0.03
 # Dec 19 9:04 PM ET (Connor deposited $100: "now that this is getting real backing"): CAP 36 -> 130 (about the new
 # ~$123 balance; buying power is still checked on every order) and the per-bet max $3 -> $6 so the 1-5% sizing
 # isn't cut off (5% of $123 = $6.15).
@@ -63,7 +63,12 @@ STRATEGY_START = "2026-12-19T22:30:00+00:00"   # only bets opened before this co
 # Dec 19 8:24 PM ET (Connor: "Sell all positions that were taken before employing this strategy"): any open bet that the
 # strategy did not make is sold at the best bid, every run, until none are left.
 LIQUIDATE_LEGACY = True
-DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 5
+DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 25   # Dec 19 11 PM ET (Connor: "raise it to as many as you can"): 5 -> 25
+# Dec 19 11 PM ET favorites backtest: buying 55-85c favorites loses 7-9% a bet (t -2.5 to -3.6), so no favorite rule.
+# The one strong exception: college basketball sides at 35-45c won 58% vs 40% priced (+37%/bet, t=3.2, both halves),
+# so college basketball underdogs are bought up to 45c.
+DOG_MAX_BY_SPORT = {"ncaa-basketball": 0.45}
+DOG_MAX_ANY = max([DOG_MAX, *DOG_MAX_BY_SPORT.values()])
 CRASH_GAP, CRASH_CALM, CRASH_MAX = 0.25, 0.06, 2
 GAME_PREFIXES = ("aec-", "atc-")
 # Dec 19 6:15 PM ET (Connor: "test it across everything we will be betting and create rules for each betting category"):
@@ -254,7 +259,7 @@ CHEAP_DOG_SKIP = {"nba", "cfb", "epl", "ufc"}
 
 
 def base_frac(price):
-    return 0.01 if price < 0.25 else (0.02 if price < 0.30 else 0.03)
+    return 0.01 if price < 0.25 else (0.02 if price < 0.30 else 0.03)   # 35-45c college dogs also get 3%
 
 
 def edge_frac(book_fair, price):
@@ -278,7 +283,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
             break
         ev = title.split(":")[0].strip()
         if (not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in closed
-                or not (DOG_MIN <= ask <= DOG_MAX) or (":" in title and ev in events)):
+                or not (DOG_MIN <= ask <= DOG_MAX_BY_SPORT.get(sport_of(slug), DOG_MAX)) or (":" in title and ev in events)):
             continue
         sp = sport_of(slug)
         if sp in DOG_RULES and DOG_RULES[sp] is None:          # sport where underdogs lost in the backtest
@@ -288,7 +293,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
             try:
                 fb = client.markets.bbo(slug).get("marketData", {})
                 fbid, fask = _amt(fb.get("bestBid")), _amt(fb.get("bestAsk"))
-                if fask is None or fbid is None or fask - fbid > MAX_SPREAD or not (DOG_MIN <= fask <= DOG_MAX):
+                if fask is None or fbid is None or fask - fbid > MAX_SPREAD or not (DOG_MIN <= fask <= DOG_MAX_BY_SPORT.get(sp, DOG_MAX)):
                     continue
                 ask = round(fask + 0.01, 2)
             except Exception:
@@ -495,8 +500,22 @@ def run(client, now=None, live=False):
     except Exception as e:
         print(f"positions check failed (ignored): {e}")
 
+    # Dec 20: a settlement lookup can fail (Bulls, Dec 19), leaving P&L blank and the bet out of the strategy ledger.
+    # Retry blank settlements from the last 3 days.
+    if live:
+        for c in st.get("closed", [])[-40:]:
+            if c.get("pnl") is None and c.get("slug") and c.get("closed_t", "") >= (now - timedelta(days=3)).isoformat():
+                try:
+                    v = float(client.markets.settlement(c["slug"]).get("settlement"))
+                    c["payout"] = round(v * c["qty"], 2); c["pnl"] = round(c["payout"] - c["cost"], 2)
+                    log(f"SETTLEMENT FOUND: {c.get('title', c['slug'])} P&L {c['pnl']:+.2f}")
+                except Exception:
+                    pass
     # Dec 19 11:20 AM ET (Connor: "you can bet and take out of things that are not settled"): sell open bets early.
     # Take profit when the bid is 15+ points above what we paid (or 95c+); cut the loss when it is 15+ points below.
+    fix = st["bets"].get("aec-cbb-bayl-wash-2026-12-19")   # Dec 20: re-adopted after a sell that didn't fill
+    if fix and fix.get("rule") == "adopted":
+        fix["rule"] = "book gap"; fix.pop("hold", None)
     for b in st["bets"].values():          # Dec 20: the first sportsbook-gap buy was recorded before rule tags existed
         if not b.get("rule") and (b.get("t") or "") >= STRATEGY_START:
             b["rule"] = "book gap"
@@ -604,9 +623,16 @@ def run(client, now=None, live=False):
                 real_cost = _amt(hp.get("cost")) or 0.0
                 if hs not in book:
                     cl = st.get("closed", [])
-                    if cl and any(x.get("slug") == hs and x.get("exit") for x in cl):   # an early sale that didn't fill
+                    failed = [x for x in cl if x.get("slug") == hs and x.get("exit")]
+                    if failed:   # an early sale that didn't fill: put the original bet back (keeps its rule and exits)
                         st["closed"] = [x for x in cl if not (x.get("slug") == hs and x.get("exit"))]
-                        log(f"SELL DID NOT FILL, still holding {hs}")
+                        orig = {k: v for k, v in failed[-1].items()
+                                if k not in ("slug", "closed_t", "payout", "pnl", "exit", "order_sell")}
+                        orig.update({"qty": int(float(hp["netPosition"])), "cost": round(real_cost, 2),
+                                     "sell_misses": orig.get("sell_misses", 0) + 1})
+                        book[hs] = orig
+                        log(f"SELL DID NOT FILL, still holding {hs} (kept as {orig.get('rule')}; will retry)")
+                        continue
                     book[hs] = {"t": stamp, "title": quotes.get(hs, (0, 0, hs))[2], "qty": int(float(hp["netPosition"])),
                                 "price": _amt(hp.get("avgPx")), "cost": round(real_cost, 2), "order": "adopted from account",
                                 "hold": True, "rule": "adopted"}  # backtest: holding beats stops; never stop out an adopted bet
