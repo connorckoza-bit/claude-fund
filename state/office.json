@@ -143,8 +143,12 @@
    ]
   },
   "hiring": {
-   "project": "Backtest Analyst hired",
+   "project": "Sportsbook prices for college games",
    "reports": [
+    {
+     "t": "2026-12-20T01:49:26+00:00",
+     "text": "ESPN odds now cover every D-I basketball and FBS football game, matched to Polymarket college slugs."
+    },
     {
      "t": "2026-12-19T22:37:23+00:00",
      "text": "Filled the biggest gap (no historical data): fund/pm_backtest.py downloads price history in Actions, and fund/pm_analyze.py replays strategies with real fees. Analyst desk on the Real Money Desk page."
@@ -180,13 +184,9 @@
     {
      "t": "2026-12-19T14:49:39+00:00",
      "text": "Hired pm_us_game_momentum_3h (fake money): 4+ point rise over 2-6h on tonight's markets. It catches tonight's games, which the 12-24h bots never see."
-    },
-    {
-     "t": "2026-12-19T13:49:12+00:00",
-     "text": "Coverage of tonight's NBA is complete (4 of 4). Widened the scan window from 24h to 36h so NHL and Sunday's 12 NFL games build price history before game time."
     }
    ],
-   "last_active": "2026-12-19T22:37:23+00:00"
+   "last_active": "2026-12-20T01:49:26+00:00"
   },
   "auditor": {
    "project": "Hourly reconciliation",
@@ -278,6 +278,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T01:49:26+00:00",
+   "from": "hiring",
+   "to": "executive",
+   "text": "College underdogs can now get book-gap sizing and the book filter data."
+  },
   {
    "t": "2026-12-20T00:22:09+00:00",
    "from": "scout",

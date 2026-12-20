@@ -7,7 +7,32 @@ import json
 from pathlib import Path
 
 ODDS = Path(__file__).resolve().parent.parent / "state" / "espn_odds.json"
-LEAGUES = {"nba": "nba", "nfl": "nfl", "nhl": "nhl"}
+LEAGUES = {"nba": "nba", "nfl": "nfl", "nhl": "nhl", "cbb": "ncaab", "cfb": "ncaaf"}
+# Hiring, Dec 20: college slugs use Polymarket's own team codes (iowast, stan, pepp), not ESPN abbreviations, so a code
+# also matches when ESPN's team name, squashed to letters, starts with it. A game counts only if exactly one ESPN game
+# matches both teams.
+
+
+def _team_ok(code, abbr, name):
+    code = code.lower()
+    if code == (abbr or "").lower():
+        return True
+    n = "".join(ch for ch in (name or "").lower() if ch.isalpha())
+    n2 = n.replace("state", "st")
+    return len(code) >= 4 and (n.startswith(code) or n2.startswith(code))
+
+
+def _match(lg, t1, t2, games):
+    hits = []
+    for g in games:
+        if g.get("league") != lg or g.get("status") not in (None, "pre"):
+            continue
+        h, a = g.get("home_abbr"), g.get("away_abbr")
+        if _team_ok(t1, h, g.get("home")) and _team_ok(t2, a, g.get("away")):
+            hits.append((g, True))
+        elif _team_ok(t1, a, g.get("away")) and _team_ok(t2, h, g.get("home")):
+            hits.append((g, False))
+    return hits[0] if len(hits) == 1 else (None, None)
 
 
 MAX_AGE_MIN = 16   # Dec 19 (research: a public de-vig bot died on stale odds). Our free ESPN feed refreshes every 15
@@ -36,28 +61,17 @@ def fair_yes(slug, games):
     parts = (slug or "").split("-")
     if len(parts) < 7 or parts[0] != "aec" or parts[1] not in LEAGUES:
         return None
-    lg, t1, t2 = LEAGUES[parts[1]], parts[2].upper(), parts[3].upper()
-    for g in games:
-        if g.get("league") != lg or g.get("status") not in (None, "pre"):
-            continue
-        h, a = (g.get("home_abbr") or "").upper(), (g.get("away_abbr") or "").upper()
-        if {h, a} == {t1, t2}:
-            return g["home_p"] if t1 == h else g["away_p"]
-    return None
+    g, t1_home = _match(LEAGUES[parts[1]], parts[2], parts[3], games)
+    if g is None:
+        return None
+    return g["home_p"] if t1_home else g["away_p"]
 
 
 def _game(slug, games):
     parts = (slug or "").split("-")
     if len(parts) < 7 or parts[0] != "aec" or parts[1] not in LEAGUES:
         return None, None
-    lg, t1, t2 = LEAGUES[parts[1]], parts[2].upper(), parts[3].upper()
-    for g in games:
-        if g.get("league") != lg or g.get("status") not in (None, "pre"):
-            continue
-        h, a = (g.get("home_abbr") or "").upper(), (g.get("away_abbr") or "").upper()
-        if {h, a} == {t1, t2}:
-            return g, t1 == h
-    return None, None
+    return _match(LEAGUES[parts[1]], parts[2], parts[3], games)
 
 
 def line_move(slug, games):

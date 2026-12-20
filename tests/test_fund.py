@@ -1318,3 +1318,15 @@ def test_pm_live_stop_baseline_is_strategy_start():
     assert L.edge_frac(None, 0.22) == 0.01 and L.edge_frac(None, 0.27) == 0.02 and L.edge_frac(None, 0.32) == 0.03
     assert L.edge_frac(0.31, 0.27) == 0.04 and L.edge_frac(0.45, 0.30) == 0.05 and L.edge_frac(0.20, 0.27) == 0.02
     assert L._stake(20, 0.3) == 0.4 and L._stake(20, 0.3, L.STRONG_FRAC) == 1.0 and L._stake(200, 0.3, L.STRONG_FRAC) == 3.0
+
+
+def test_game_match_college_codes():
+    from fund import game_match as G
+    games = [{"league": "ncaab", "status": "pre", "home": "Stanford Cardinal", "home_abbr": "STAN", "away": "Iowa State Cyclones",
+              "away_abbr": "ISU", "home_p": 0.4, "away_p": 0.6},
+             {"league": "ncaab", "status": "pre", "home": "Montana Grizzlies", "home_abbr": "MONT", "away": "Pepperdine Waves",
+              "away_abbr": "PEPP", "home_p": 0.7, "away_p": 0.3}]
+    assert G.fair_yes("aec-cbb-iowast-stan-2026-12-19", games) == 0.6
+    assert G.fair_yes("aec-cbb-pepp-mont-2026-12-18", games) == 0.3
+    assert G.fair_yes("aec-cbb-zzzz-stan-2026-12-19", games) is None
+    assert G.fair_yes("aec-nba-lal-den-2026-12-19", games) is None

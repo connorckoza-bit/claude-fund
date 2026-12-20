@@ -67,7 +67,10 @@ def update(now=None, fetch=None, out=OUT):
     for lg, path in LEAGUES.items():
         for day in days:
             try:
-                board = fetch(URL.format(path) + f"?dates={day}")
+                # Hiring, Dec 20: the plain college scoreboard lists only ranked games (5 a night); groups=50 (all of
+                # Division I basketball) / groups=80 (FBS football) with limit=400 returns every game with odds.
+                extra = {"ncaab": "&groups=50&limit=400", "ncaaf": "&groups=80&limit=400"}.get(lg, "")
+                board = fetch(URL.format(path) + f"?dates={day}" + extra)
                 seen += len(board.get("events", []) or [])
                 games += parse(board, lg)
                 if sample is None:                      # keep one raw odds object so an empty feed can be diagnosed
