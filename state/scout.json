@@ -1,67 +1,67 @@
 {
- "t": "2026-12-20T00:22:04+00:00",
+ "t": "2026-12-20T04:22:00+00:00",
  "candidates": [
   {
-   "slug": "aec-nba-orl-atl-2026-12-19",
-   "price": 0.395,
-   "fair": 0.417,
-   "gap": 0.022,
-   "move_4h": 0.0,
-   "held": false
-  },
-  {
-   "slug": "aec-nfl-chi-buf-2026-12-19",
-   "price": 0.3762,
-   "fair": 0.3874,
-   "gap": 0.011,
-   "move_4h": 0.005,
-   "held": false
-  },
-  {
-   "slug": "aec-nba-chi-dal-2026-12-19",
-   "price": 0.345,
-   "fair": 0.3544,
-   "gap": 0.009,
-   "move_4h": 0.01,
-   "held": false
-  },
-  {
-   "slug": "aec-wcbb-colg-lemyn-2026-12-19",
-   "price": 0.22,
-   "fair": null,
-   "gap": null,
-   "move_4h": -0.11,
-   "held": false
-  },
-  {
-   "slug": "aec-nba-uta-cle-2026-12-20",
-   "price": 0.285,
-   "fair": null,
-   "gap": null,
-   "move_4h": 0.0,
-   "held": false
-  },
-  {
    "slug": "aec-nba-det-bos-2026-12-20",
-   "price": 0.315,
-   "fair": null,
-   "gap": null,
+   "price": 0.285,
+   "fair": 0.3013,
+   "gap": 0.016,
+   "move_4h": -0.03,
+   "held": true
+  },
+  {
+   "slug": "aec-nba-sac-mia-2026-12-20",
+   "price": 0.155,
+   "fair": 0.1656,
+   "gap": 0.011,
+   "move_4h": -0.02,
+   "held": false
+  },
+  {
+   "slug": "aec-cbb-siena-colg-2026-12-20",
+   "price": 0.595,
+   "fair": 0.6012,
+   "gap": 0.006,
    "move_4h": 0.0,
    "held": false
   },
   {
-   "slug": "aec-wcbb-iowast-kanst-2026-12-19",
-   "price": 0.245,
-   "fair": null,
-   "gap": null,
-   "move_4h": -0.69,
+   "slug": "aec-cbb-sacred-dart-2026-12-20",
+   "price": 0.395,
+   "fair": 0.3855,
+   "gap": -0.01,
+   "move_4h": 0.005,
+   "held": true
+  },
+  {
+   "slug": "aec-nba-hou-tor-2026-12-20",
+   "price": 0.715,
+   "fair": 0.6991,
+   "gap": -0.016,
+   "move_4h": 0.0,
    "held": false
   },
   {
-   "slug": "aec-wcbb-ballst-oregst-2026-12-19",
-   "price": 0.32,
-   "fair": null,
-   "gap": null,
+   "slug": "aec-nba-sa-no-2026-12-20",
+   "price": 0.795,
+   "fair": 0.7766,
+   "gap": -0.018,
+   "move_4h": -0.03,
+   "held": false
+  },
+  {
+   "slug": "aec-nba-okc-atl-2026-12-20",
+   "price": 0.545,
+   "fair": 0.5273,
+   "gap": -0.018,
+   "move_4h": 0.0,
+   "held": false
+  },
+  {
+   "slug": "aec-cbb-del-bryant-2026-12-20",
+   "price": 0.555,
+   "fair": 0.5363,
+   "gap": -0.019,
    "move_4h": 0.0,
    "held": false
   }
