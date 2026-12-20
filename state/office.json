@@ -50,6 +50,10 @@
    "project": "Run Lab passes on real money",
    "reports": [
     {
+     "t": "2026-12-20T08:11:40+00:00",
+     "text": "Quiet hour: no settlements, 2 crash bids resting. Strategy -$2.44."
+    },
+    {
      "t": "2026-12-20T07:11:31+00:00",
      "text": "Notre Dame (W) underdog lost (-$2.63). Strategy -$2.44 all-time on 7 settled. No new Lab passes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T20:11:20+00:00",
      "text": "No real trades since 2:29 PM. $29.10. Ghosts all within $0.22 of the reset; at 4 PM the real bot follows #1 only if it's above its start, else keeps its own rules."
-    },
-    {
-     "t": "2026-12-19T19:49:51+00:00",
-     "text": "New setup: ghosts reset to the real account with real limits; real trades on its own rules until 4 PM ET, then mirrors the #1 ghost. No forced sells on a leader change."
     }
    ],
-   "last_active": "2026-12-20T07:11:31+00:00"
+   "last_active": "2026-12-20T08:11:40+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
