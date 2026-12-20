@@ -1,0 +1,38 @@
+name: weather-smoke (temporary)
+on:
+  push:
+    branches: [claude/project-thread-uzk1cf]
+    paths: [".github/workflows/weather-smoke.yml"]
+permissions: { contents: read }
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "polymarket-us>=2.4"
+      - run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from polymarket_us import PolymarketUS
+          from fund import us_ghosts as U
+          c = PolymarketUS()
+          now = datetime.now(timezone.utc)
+          ev = U.weather_events(c, now)
+          print("events 24-48h out:", len(ev))
+          for e in ev: print(" ", e["slug"], e["endDate"], len(e.get("markets") or []), [m.get("question") or m.get("title") for m in (e.get("markets") or [])][:6])
+          if ev: print(json.dumps(ev[0]["markets"][0], default=str)[:800])
+          U.WEATHER["max_quotes"] = 200
+          W = U.weather_step(c, now, state={}, save=False)
+          for k, s in W["seen"].items(): print("Q", s["title"][:70], s.get("bid"), s.get("ask"))
+          print(json.dumps(W["summary"])); print(json.dumps(W["quotes"]))
+          print("try settlement endpoint on a Dec 19 bucket:")
+          d = c.events.retrieve_by_slug("temp-nychigh-2026-12-18")
+          for m in (d.get("event") or {}).get("markets") or []:
+              try: print(m["slug"], c.markets.settlement(m["slug"]))
+              except Exception as x: print(m["slug"], "ERR", str(x)[:150])
+          c.close()
+          PY

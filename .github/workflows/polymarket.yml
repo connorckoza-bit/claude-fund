@@ -25,12 +25,16 @@ jobs:
             git rebase --abort 2>/dev/null || true
             git fetch -q origin main && git checkout -q -B main origin/main
             timeout 240 python -m fund.pm_live || echo "pm_live failed or timed out (continuing)"
+            # Weather longshot ghost (fake money, keyless client, own file). Its time comes out of the sleep below.
+            t0=$(date +%s)
+            timeout 90 python -m fund.us_ghosts weather || echo "weather ghost failed or timed out (continuing)"
+            wt=$(( $(date +%s) - t0 ))
             if git add state && git commit -qm "polymarket $(date -u +%FT%TZ)"; then
               for j in 1 2 3 4 5; do
                 git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && break
                 git rebase --abort 2>/dev/null || true; sleep 10
               done
             fi
-            [ "$i" -lt 8 ] && sleep 270
+            [ "$i" -lt 8 ] && sleep $(( wt < 240 ? 270 - wt : 30 ))
           done
           exit 0
