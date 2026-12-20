@@ -261,11 +261,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:30:58+00:00",
+  "t": "2026-12-20T01:36:52+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 202,
-  "quoted_now": 24,
+  "quoted_now": 9,
   "open_bets": 4,
   "open_cost": 9.32,
   "cap": 36.0,
@@ -636,6 +636,10 @@
   [
    "2026-12-20T01:30:58+00:00",
    25.35
+  ],
+  [
+   "2026-12-20T01:36:52+00:00",
+   23.57
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -885,6 +889,1204 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE7N94A0F72V",
+     "aggressorExecution": {
+      "id": "EE7N94A0F72W",
+      "order": {
+       "id": "EE7N949016T5",
+       "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.46",
+        "currency": "USD"
+       },
+       "quantity": 6,
+       "cumQuantity": 6,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "tec-cfb-champ-2027-01-25-w-uga",
+        "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
+        "title": "2027 College Football National Championship Winner",
+        "outcome": "Yes",
+        "eventSlug": "cfb-champ-2027-01-25-w",
+        "teamId": 1256,
+        "team": {
+         "id": 1256,
+         "name": "Georgia",
+         "abbreviation": "ga",
+         "league": "cfb",
+         "record": "12-1",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
+         "alias": "Bulldogs",
+         "safeName": "Georgia",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
+         "colorPrimary": "#BA0C2F",
+         "providerId": 272,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+         "displayAbbreviation": "UGA",
+         "ranking": "1",
+         "conference": "Southeastern",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "272"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "04C37B5D7034"
+          }
+         ],
+         "color": {
+          "light": "#BA0C2F",
+          "dark": "#BA0C2F"
+         }
+        },
+        "eventId": "41262"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4700",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T01:32:20.392412377Z",
+       "createTime": "2026-12-20T01:32:20.389305649Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T01:32:20.392412377Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "6.0000",
+      "lastPx": {
+       "value": "0.4700",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:32:20.392412377Z",
+      "legPrices": [],
+      "tradeId": "EE7N94A0F72V",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.1000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4700",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE7N94A0F72X",
+      "order": {
+       "id": "EDMX9W4G16T7",
+       "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.47",
+        "currency": "USD"
+       },
+       "quantity": 4917.81,
+       "cumQuantity": 870.39,
+       "leavesQuantity": 4047.42,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+       "goodTillTime": "2027-01-26T00:30:00Z",
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "tec-cfb-champ-2027-01-25-w-uga",
+        "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
+        "title": "2027 College Football National Championship Winner",
+        "outcome": "Yes",
+        "eventSlug": "cfb-champ-2027-01-25-w",
+        "teamId": 1256,
+        "team": {
+         "id": 1256,
+         "name": "Georgia",
+         "abbreviation": "ga",
+         "league": "cfb",
+         "record": "12-1",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
+         "alias": "Bulldogs",
+         "safeName": "Georgia",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
+         "colorPrimary": "#BA0C2F",
+         "providerId": 272,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+         "displayAbbreviation": "UGA",
+         "ranking": "1",
+         "conference": "Southeastern",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "272"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "04C37B5D7034"
+          }
+         ],
+         "color": {
+          "light": "#BA0C2F",
+          "dark": "#BA0C2F"
+         }
+        },
+        "eventId": "41262"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.4700",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-19T13:24:33.242947127Z",
+       "createTime": "2026-12-19T03:41:40.242960945Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
+       "lastTransactTime": "2026-12-20T01:32:20.392412377Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "6.0000",
+      "lastPx": {
+       "value": "0.4700",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:32:20.392412377Z",
+      "legPrices": [],
+      "tradeId": "EE7N94A0F72V",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.4700",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T01:32:20.392412377Z",
+     "updateTime": "2026-12-20T01:32:20.392412377Z",
+     "price": {
+      "value": "0.4700",
+      "currency": "USD"
+     },
+     "qty": "6",
+     "cost": {
+      "value": "2.72",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE7N949016T5",
+      "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.46",
+       "currency": "USD"
+      },
+      "quantity": 6,
+      "cumQuantity": 6,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "tec-cfb-champ-2027-01-25-w-uga",
+       "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
+       "title": "2027 College Football National Championship Winner",
+       "outcome": "Yes",
+       "eventSlug": "cfb-champ-2027-01-25-w",
+       "teamId": 1256,
+       "team": {
+        "id": 1256,
+        "name": "Georgia",
+        "abbreviation": "ga",
+        "league": "cfb",
+        "record": "12-1",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
+        "alias": "Bulldogs",
+        "safeName": "Georgia",
+        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
+        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
+        "colorPrimary": "#BA0C2F",
+        "providerId": 272,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+        "displayAbbreviation": "UGA",
+        "ranking": "1",
+        "conference": "Southeastern",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "272"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "04C37B5D7034"
+         }
+        ],
+        "color": {
+         "light": "#BA0C2F",
+         "dark": "#BA0C2F"
+        }
+       },
+       "eventId": "41262"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4700",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T01:32:20.392412377Z",
+      "createTime": "2026-12-20T01:32:20.389305649Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T01:32:20.392412377Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EDMX9W4G16T7",
+      "marketSlug": "tec-cfb-champ-2027-01-25-w-uga",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.47",
+       "currency": "USD"
+      },
+      "quantity": 4917.81,
+      "cumQuantity": 870.39,
+      "leavesQuantity": 4047.42,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
+      "goodTillTime": "2027-01-26T00:30:00Z",
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "tec-cfb-champ-2027-01-25-w-uga",
+       "icon": "https://static.polymarket.us/images/Random/2027-College-Football-National-Championship-Winner.png",
+       "title": "2027 College Football National Championship Winner",
+       "outcome": "Yes",
+       "eventSlug": "cfb-champ-2027-01-25-w",
+       "teamId": 1256,
+       "team": {
+        "id": 1256,
+        "name": "Georgia",
+        "abbreviation": "ga",
+        "league": "cfb",
+        "record": "12-1",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
+        "alias": "Bulldogs",
+        "safeName": "Georgia",
+        "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
+        "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
+        "colorPrimary": "#BA0C2F",
+        "providerId": 272,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+        "displayAbbreviation": "UGA",
+        "ranking": "1",
+        "conference": "Southeastern",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "272"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "04C37B5D7034"
+         }
+        ],
+        "color": {
+         "light": "#BA0C2F",
+         "dark": "#BA0C2F"
+        }
+       },
+       "eventId": "41262"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.4700",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-19T13:24:33.242947127Z",
+      "createTime": "2026-12-19T03:41:40.242960945Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
+      "lastTransactTime": "2026-12-20T01:32:20.392412377Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE7N94BG1705",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "3.04",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.49",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "-0.32",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.49",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "3.04",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "-0.32",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "129264",
+      "question": "College Football National Championship Winner 2027",
+      "slug": "tec-cfb-champ-2027-01-25-w-uga",
+      "endDate": "2027-02-09T04:00:00Z",
+      "category": "sports",
+      "startDate": "2026-06-23T15:56:56Z",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
+      "description": "This market will settle to Yes if Georgia wins the College Football Playoff National Championship scheduled for January 25, 2027. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "futures",
+      "closed": false,
+      "createdAt": "2026-06-23T15:56:56Z",
+      "updatedAt": "2026-12-19T22:28:11Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2027-01-26T00:30:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "futures",
+      "marketSides": [
+       {
+        "id": "258166",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "tec-cfb-champ-2027-01-25-w-uga",
+        "createdAt": "2026-06-23T15:56:56Z",
+        "updatedAt": "2026-06-23T15:56:56Z",
+        "description": "Yes",
+        "marketId": 129264,
+        "long": true,
+        "teamId": 1256,
+        "team": {
+         "id": 1256,
+         "name": "Georgia",
+         "abbreviation": "ga",
+         "league": "cfb",
+         "record": "12-1",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
+         "alias": "Bulldogs",
+         "safeName": "Georgia",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
+         "colorPrimary": "#BA0C2F",
+         "providerId": 272,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+         "displayAbbreviation": "UGA",
+         "ranking": "1",
+         "conference": "Southeastern",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "272"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "04C37B5D7034"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+         "color": {
+          "light": "#BA0C2F",
+          "dark": "#BA0C2F"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "258167",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "tec-cfb-champ-2027-01-25-w-uga",
+        "createdAt": "2026-06-23T15:56:56Z",
+        "updatedAt": "2026-06-23T15:56:56Z",
+        "description": "No",
+        "marketId": 129264,
+        "long": false,
+        "teamId": 1256,
+        "team": {
+         "id": 1256,
+         "name": "Georgia",
+         "abbreviation": "ga",
+         "league": "cfb",
+         "record": "12-1",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cfb/_ga_50000272.png",
+         "alias": "Bulldogs",
+         "safeName": "Georgia",
+         "homeIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_R%40160x160.png",
+         "awayIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us/ncaa/Polymarket_Georgia+Bulldogs_L%40160x160.png",
+         "colorPrimary": "#BA0C2F",
+         "providerId": 272,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+         "displayAbbreviation": "UGA",
+         "ranking": "1",
+         "conference": "Southeastern",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "272"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "2eef738d-c637-4b12-b8df-4b79efcce71e"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "04C37B5D7034"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_L@320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CFB/Polymarket_CFB_Georgia-Bulldogs_R@320x320.png",
+         "color": {
+          "light": "#BA0C2F",
+          "dark": "#BA0C2F"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Yes\",\"No\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
+      "hidden": false,
+      "tags": [],
+      "title": "Georgia",
+      "subtitle": "uga",
+      "color": "#BA0C2F",
+      "feeCoefficient": 0.11,
+      "titleShort": "Georgia",
+      "ep3SyncedAt": "2026-12-14T23:11:38Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "FOOTBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "6.0000",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE7N93N1K72X",
+     "aggressorExecution": {
+      "id": "EE7N93N1K72Y",
+      "order": {
+       "id": "EE7N93N016T5",
+       "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.87",
+        "currency": "USD"
+       },
+       "quantity": 2,
+       "cumQuantity": 2,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+        "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
+        "title": "NFC South Division Winner",
+        "outcome": "Yes",
+        "eventSlug": "nfl-nfcsouth-2027-01-10-w",
+        "teamId": 52,
+        "team": {
+         "id": 52,
+         "name": "Carolina Panthers",
+         "abbreviation": "car",
+         "league": "nfl",
+         "record": "7-6",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
+         "alias": "Panthers",
+         "safeName": "CAR Panthers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "colorPrimary": "#0085CA",
+         "providerId": 5,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "displayAbbreviation": "CAR",
+         "conference": "",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "5"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "EB5E972AB475"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "color": {
+          "light": "#0085CA",
+          "dark": "#0085CA"
+         }
+        },
+        "eventId": "17680"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8800",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T01:32:20.309292115Z",
+       "createTime": "2026-12-20T01:32:20.308220839Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T01:32:20.309292115Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "2.0000",
+      "lastPx": {
+       "value": "0.8800",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:32:20.309292115Z",
+      "legPrices": [],
+      "tradeId": "EE7N93N1K72X",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8800",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE7N93N1N72V",
+      "order": {
+       "id": "EDFSBP4016T9",
+       "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.88",
+        "currency": "USD"
+       },
+       "quantity": 82.11,
+       "cumQuantity": 10.42,
+       "leavesQuantity": 71.69,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+        "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
+        "title": "NFC South Division Winner",
+        "outcome": "Yes",
+        "eventSlug": "nfl-nfcsouth-2027-01-10-w",
+        "teamId": 52,
+        "team": {
+         "id": 52,
+         "name": "Carolina Panthers",
+         "abbreviation": "car",
+         "league": "nfl",
+         "record": "7-6",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
+         "alias": "Panthers",
+         "safeName": "CAR Panthers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "colorPrimary": "#0085CA",
+         "providerId": 5,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "displayAbbreviation": "CAR",
+         "conference": "",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "5"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "EB5E972AB475"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "color": {
+          "light": "#0085CA",
+          "dark": "#0085CA"
+         }
+        },
+        "eventId": "17680"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8800",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-18T21:43:31.858903233Z",
+       "createTime": "2026-12-18T21:43:31.857820553Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T01:32:20.309292115Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "2.0000",
+      "lastPx": {
+       "value": "0.8800",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:32:20.309292115Z",
+      "legPrices": [],
+      "tradeId": "EE7N93N1K72X",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8800",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T01:32:20.309292115Z",
+     "updateTime": "2026-12-20T01:32:20.309292115Z",
+     "price": {
+      "value": "0.8800",
+      "currency": "USD"
+     },
+     "qty": "2",
+     "cost": {
+      "value": "1.75",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE7N93N016T5",
+      "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.87",
+       "currency": "USD"
+      },
+      "quantity": 2,
+      "cumQuantity": 2,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+       "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
+       "title": "NFC South Division Winner",
+       "outcome": "Yes",
+       "eventSlug": "nfl-nfcsouth-2027-01-10-w",
+       "teamId": 52,
+       "team": {
+        "id": 52,
+        "name": "Carolina Panthers",
+        "abbreviation": "car",
+        "league": "nfl",
+        "record": "7-6",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
+        "alias": "Panthers",
+        "safeName": "CAR Panthers",
+        "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+        "colorPrimary": "#0085CA",
+        "providerId": 5,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+        "displayAbbreviation": "CAR",
+        "conference": "",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "5"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "EB5E972AB475"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+        "color": {
+         "light": "#0085CA",
+         "dark": "#0085CA"
+        }
+       },
+       "eventId": "17680"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8800",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T01:32:20.309292115Z",
+      "createTime": "2026-12-20T01:32:20.308220839Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T01:32:20.309292115Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EDFSBP4016T9",
+      "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.88",
+       "currency": "USD"
+      },
+      "quantity": 82.11,
+      "cumQuantity": 10.42,
+      "leavesQuantity": 71.69,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+       "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
+       "title": "NFC South Division Winner",
+       "outcome": "Yes",
+       "eventSlug": "nfl-nfcsouth-2027-01-10-w",
+       "teamId": 52,
+       "team": {
+        "id": 52,
+        "name": "Carolina Panthers",
+        "abbreviation": "car",
+        "league": "nfl",
+        "record": "7-6",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
+        "alias": "Panthers",
+        "safeName": "CAR Panthers",
+        "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+        "colorPrimary": "#0085CA",
+        "providerId": 5,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+        "displayAbbreviation": "CAR",
+        "conference": "",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "5"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "EB5E972AB475"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+        "color": {
+         "light": "#0085CA",
+         "dark": "#0085CA"
+        }
+       },
+       "eventId": "17680"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8800",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-18T21:43:31.858903233Z",
+      "createTime": "2026-12-18T21:43:31.857820553Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T01:32:20.309292115Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE7N93T01705",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "1.80",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.89",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "-0.05",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.89",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "1.80",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "-0.05",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "54446",
+      "question": "NFC South Division Winner",
+      "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
+      "endDate": "2027-01-25T04:00:00Z",
+      "category": "sports",
+      "startDate": "2026-06-09T00:41:30Z",
+      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/NFL/Polymarket_NFL_CarolinaPanthers_L@320x320.png",
+      "description": "If the Carolina Panthers are the 2026 NFC South Division Champions, this market will settle to Yes. Outcome sourced from the relevant governing body or event organizer. If the conclusion of the regular season is postponed or delayed within two weeks of the original date, the market will remain open and will settle once the champion is officially determined. Cancellation or rescheduling beyond the two-week window results in resolution at the last fair market price. If the Carolina Panthers are eliminated from contention, this market will settle to No.",
+      "active": true,
+      "marketType": "futures",
+      "closed": false,
+      "createdAt": "2026-06-09T00:50:02Z",
+      "updatedAt": "2026-12-20T00:42:49Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-09-10T00:20:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "futures",
+      "marketSides": [
+       {
+        "id": "108856",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "tec-nfl-nfcsouth-2027-01-10-w-car",
+        "createdAt": "2026-06-09T00:50:02Z",
+        "updatedAt": "2026-06-09T00:50:02Z",
+        "description": "Yes",
+        "marketId": 54446,
+        "long": true,
+        "teamId": 52,
+        "team": {
+         "id": 52,
+         "name": "Carolina Panthers",
+         "abbreviation": "car",
+         "league": "nfl",
+         "record": "7-6",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
+         "alias": "Panthers",
+         "safeName": "CAR Panthers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "colorPrimary": "#0085CA",
+         "providerId": 5,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "displayAbbreviation": "CAR",
+         "conference": "",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "5"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "EB5E972AB475"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "color": {
+          "light": "#0085CA",
+          "dark": "#0085CA"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "108857",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "tec-nfl-nfcsouth-2027-01-10-w-car",
+        "createdAt": "2026-06-09T00:50:02Z",
+        "updatedAt": "2026-06-09T00:50:02Z",
+        "description": "No",
+        "marketId": 54446,
+        "long": false,
+        "teamId": 52,
+        "team": {
+         "id": 52,
+         "name": "Carolina Panthers",
+         "abbreviation": "car",
+         "league": "nfl",
+         "record": "7-6",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
+         "alias": "Panthers",
+         "safeName": "CAR Panthers",
+         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "colorPrimary": "#0085CA",
+         "providerId": 5,
+         "ordering": "home",
+         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "displayAbbreviation": "CAR",
+         "conference": "",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "5"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "EB5E972AB475"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
+         "color": {
+          "light": "#0085CA",
+          "dark": "#0085CA"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Yes\",\"No\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
+      "hidden": false,
+      "tags": [],
+      "title": "Panthers",
+      "subtitle": "8-9-0",
+      "color": "#0994d6",
+      "feeCoefficient": 0.11,
+      "titleShort": "Panthers",
+      "ep3SyncedAt": "2026-12-12T06:22:33Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": false,
+      "politics": null,
+      "eventSubcategory": "FOOTBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "2.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -17651,108 +18853,6 @@
        "updateTime": "2026-04-16T01:09:23.434571944Z",
        "paymentMethod": null,
        "createTime": "2026-04-16T01:09:21.467158385Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {},
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {},
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TAKER_FEE_REBATE",
-    "accountBalanceChange": {
-     "transactionId": "9EBS01BG2JM2",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-     "amount": {
-      "value": "0.29",
-      "currency": "USD"
-     },
-     "updateTime": "2026-04-16T00:29:10.528377410Z",
-     "paymentMethod": null,
-     "createTime": "2026-04-16T00:29:10.528377410Z",
-     "transactions": [
-      {
-       "transactionId": "9EBS01BG2JM2",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-       "amount": {
-        "value": "0.29",
-        "currency": "USD"
-       },
-       "updateTime": "2026-04-16T00:29:10.528377410Z",
-       "paymentMethod": null,
-       "createTime": "2026-04-16T00:29:10.528377410Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {},
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {},
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TAKER_FEE_REBATE",
-    "accountBalanceChange": {
-     "transactionId": "9E1687J00JM2",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-     "amount": {
-      "value": "0.13",
-      "currency": "USD"
-     },
-     "updateTime": "2026-04-15T21:11:12.673182106Z",
-     "paymentMethod": null,
-     "createTime": "2026-04-15T21:11:12.673182106Z",
-     "transactions": [
-      {
-       "transactionId": "9E1687J00JM2",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-       "amount": {
-        "value": "0.13",
-        "currency": "USD"
-       },
-       "updateTime": "2026-04-15T21:11:12.673182106Z",
-       "paymentMethod": null,
-       "createTime": "2026-04-15T21:11:12.673182106Z",
        "externalId": "",
        "description": "",
        "metadata": {},
