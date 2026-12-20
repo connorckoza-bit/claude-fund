@@ -198,6 +198,10 @@
    "project": "Hourly money check",
    "reports": [
     {
+     "t": "2026-12-20T11:37:56+00:00",
+     "text": "Hourly reconcile done; see state/audit.json. No gap."
+    },
+    {
      "t": "2026-12-20T10:37:55+00:00",
      "text": "Equity $122.70, total -$12.64 = realized -$12.25 + open -$0.39. No gap; runs updating (last 10:34 UTC)."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-20T02:37:51+00:00",
      "text": "Deposit reconciled: $135.34 total in, account $122.5ish. No gap; runs healthy."
-    },
-    {
-     "t": "2026-12-20T01:37:42+00:00",
-     "text": "Old positions sold cleanly; strategy ledger starts at $23.57. Books reconcile."
     }
    ],
-   "last_active": "2026-12-20T10:37:55+00:00"
+   "last_active": "2026-12-20T11:37:56+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
