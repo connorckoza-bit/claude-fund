@@ -1175,7 +1175,7 @@
     "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
     "side": "YES",
     "entry": 0.51,
-    "price": 0.51,
+    "price": 0.52,
     "stake": 2.55,
     "shares": 5
    }
@@ -1480,10 +1480,14 @@
    {
     "t": "2026-12-20T09:41:08+00:00",
     "value": 22.77
+   },
+   {
+    "t": "2026-12-20T09:48:53+00:00",
+    "value": 22.82
    }
   ],
   "trades": 7,
-  "value": 22.77,
+  "value": 22.82,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2346,
@@ -1493,7 +1497,7 @@
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 51%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
+   "YES @ 52%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
   ]
  },
  "pm_near_resolution": {
