@@ -285,11 +285,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T02:06:32+00:00",
+  "t": "2026-12-20T02:09:48+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 210,
-  "quoted_now": 44,
+  "quoted_now": 10,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 130.0,
