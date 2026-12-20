@@ -243,6 +243,12 @@ STRONG_FRAC, STRONG_GAP = 0.05, 0.05   # max bet fraction; gap counted as "heavy
 # 20-25c dogs +1.7 pts (Kelly 2.3%), 25-30c +2.4 pts (3.4%), 30-35c +6.9 pts (10.1%). Base size ~1/3 Kelly by band:
 # 1% / 2% / 3%. That beat a flat 2% in both halves of the data ($100 -> $167 vs $127 over 60 days).
 # The sportsbook gap adds 0.5% per point (about 1/3 Kelly of the gap at these prices), capped at 5%.
+# Dec 19 9:05 PM ET (Connor: "sports with little to no edge we should pass on"): by sport x price band, the 20-25c
+# underdogs lost in the NBA (-10%), college football (-27%), EPL (-14%) and UFC (-34%), and the pooled 20-25c edge is
+# the weakest band. Those sports now buy only 25-35c dogs. College basketball (+32%/bet) and other soccer (+29%) keep all.
+CHEAP_DOG_SKIP = {"nba", "cfb", "epl", "ufc"}
+
+
 def base_frac(price):
     return 0.01 if price < 0.25 else (0.02 if price < 0.30 else 0.03)
 
@@ -283,6 +289,8 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
                 ask = round(fask + 0.01, 2)
             except Exception:
                 continue
+        if sp in CHEAP_DOG_SKIP and ask < 0.25:                # no edge in 20-25c dogs for these sports
+            continue
         try:   # sportsbook view (NBA/NFL/NHL where ESPN has odds); also sizes up the heavy-edge bets
             from .game_match import fair_yes, load as _lg, fresh as _fr
             book_fair = fair_yes(slug, _lg() if _fr(now) else [])

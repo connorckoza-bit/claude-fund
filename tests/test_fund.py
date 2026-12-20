@@ -1330,3 +1330,8 @@ def test_game_match_college_codes():
     assert G.fair_yes("aec-cbb-pepp-mont-2026-12-18", games) == 0.3
     assert G.fair_yes("aec-cbb-zzzz-stan-2026-12-19", games) is None
     assert G.fair_yes("aec-nba-lal-den-2026-12-19", games) is None
+
+
+def test_backtest_v1_cheap_dog_skip_sports():
+    from fund import pm_live as L
+    assert L.CHEAP_DOG_SKIP == {"nba", "cfb", "epl", "ufc"} and L.sport_of("aec-cbb-a-b-2026-12-19") not in L.CHEAP_DOG_SKIP
