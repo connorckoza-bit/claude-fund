@@ -1,14 +1,27 @@
 {
- "t": "2026-12-20T00:37:50+00:00",
- "cash": 4.41,
- "positions_value": 22.37,
- "equity": 26.78,
+ "t": "2026-12-20T01:37:42+00:00",
+ "cash": 16.04,
+ "positions_value": 7.53,
+ "equity": 23.57,
  "start": 35.34,
- "total_pnl": -8.56,
- "realized_pnl": -1.31,
- "open_cost": 23.46,
- "unrealized_vs_cost": -1.09,
- "state_age_min": 5,
+ "total_pnl": -11.77,
+ "open_cost": 9.32,
+ "unrealized_vs_cost": -1.79,
+ "strategy": {
+  "daily": {
+   "2026-12-19": {
+    "pnl": -0.44,
+    "bets": 1,
+    "wins": 0,
+    "staked": 0.44
+   }
+  },
+  "realized_total": -0.44,
+  "closed_bets": 1,
+  "open_bets": 4,
+  "open_cost": 9.32
+ },
+ "strategy_start": 23.57,
  "ghosts_idle_6h": [
   "pm_momentum_max",
   "pm_momentum_strict",
@@ -17,5 +30,5 @@
   "pm_us_line_chase",
   "pm_us_tipoff_drift"
  ],
- "note": "Portland stop-out -1.96 realized since last audit; no unexplained gap over $1"
+ "note": "old positions sold 01:30 UTC (-0.52 vs cost); no unexplained gap over $1"
 }
