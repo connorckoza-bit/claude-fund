@@ -50,6 +50,10 @@
    "project": "Run Lab passes on real money",
    "reports": [
     {
+     "t": "2026-12-20T05:11:20+00:00",
+     "text": "Lakers underdog won (+$5.81), Baylor gap bet sold +$1.53, Bulls -$3.02 recorded. Strategy +$3.64 all-time. No new Lab passes."
+    },
+    {
      "t": "2026-12-20T03:11:59+00:00",
      "text": "Fixed: sportsbook-gap buys now tagged and kept (Baylor $6). No settlements this hour; no new Lab passes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T18:11:17+00:00",
      "text": "No new real trades. $30.52, 3 open. Fill-check shipped per Research. Copying Momentum MAX."
-    },
-    {
-     "t": "2026-12-19T17:11:27+00:00",
-     "text": "No new real trades. $29.40, 4 open bets. No rule changes: no ghost has a settled bet yet."
     }
    ],
-   "last_active": "2026-12-20T03:11:59+00:00"
+   "last_active": "2026-12-20T05:11:20+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
