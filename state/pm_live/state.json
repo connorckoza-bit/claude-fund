@@ -458,15 +458,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T19:22:38+00:00",
+  "t": "2026-12-20T19:27:19+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
-  "quoted_now": 5,
+  "quoted_now": 4,
   "open_bets": 5,
   "open_cost": 13.16,
   "cap": 130.0,
-  "keys": "OK: account value $123.96, buying power $109.81",
+  "keys": "OK: account value $124.27, buying power $109.81",
   "switch": "on"
  },
  "equity_log": [
@@ -1257,6 +1257,10 @@
   [
    "2026-12-20T19:22:38+00:00",
    123.72
+  ],
+  [
+   "2026-12-20T19:27:19+00:00",
+   124.27
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1552,7 +1556,7 @@
  ],
  "breakdown": {
   "cash": 109.81,
-  "positions_value": 14.15,
+  "positions_value": 14.46,
   "buying_power": 109.81,
   "balance_fields": {
    "currentBalance": 109.81,
@@ -1579,7 +1583,7 @@
    "aec-cbb-idhst-ndkst-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.2500",
+     "value": "1.8900",
      "currency": "USD"
     },
     "cost": {
@@ -1595,7 +1599,7 @@
    "aec-cbb-manh-nhamp-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
-     "value": "6.0800",
+     "value": "7.1200",
      "currency": "USD"
     },
     "cost": {
@@ -1611,7 +1615,7 @@
    "aec-cbb-sacred-dart-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.8800",
+     "value": "2.5200",
      "currency": "USD"
     },
     "cost": {
@@ -1627,7 +1631,7 @@
    "aec-nba-det-bos-2026-12-20": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.2400",
+     "value": "0.2300",
      "currency": "USD"
     },
     "cost": {
@@ -20368,7 +20372,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-20T19:09:16Z",
+      "updatedAt": "2026-12-20T19:24:27Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -20943,7 +20947,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-20T19:09:16Z",
+      "updatedAt": "2026-12-20T19:24:27Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
