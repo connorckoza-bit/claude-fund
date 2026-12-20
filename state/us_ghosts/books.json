@@ -188,7 +188,7 @@
  "pm_momentum_max": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 10.880299999999998,
+  "cash": 12.010299999999997,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -219,15 +219,6 @@
     "stake": 3.04,
     "shares": 6,
     "inherited": true
-   },
-   "aec-nba-chi-dal-2026-12-19": {
-    "t": "2026-12-20T00:54:18+00:00",
-    "title": "CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
-    "side": "YES",
-    "entry": 0.35,
-    "price": 0.32,
-    "stake": 2.8,
-    "shares": 8
    },
    "aec-nba-por-cha-2026-12-19": {
     "t": "2026-12-20T01:12:03+00:00",
@@ -264,6 +255,11 @@
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.36,
     "why": "BET $2.60 on YES at 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets (moved +5% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 26.3,
+    "why": "SOLD (stop loss): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (YES) $1.13 on $2.80"
    }
   ],
   "history": [
@@ -382,25 +378,28 @@
    {
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.3
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 24.87
    }
   ],
   "trades": 2,
-  "value": 26.3,
+  "value": 24.87,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.116,
+  "worst_drop": -0.164,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 32%: CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
    "YES @ 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
   ]
  },
  "pm_momentum_fast": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 2.7495000000000003,
+  "cash": 3.8795,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -446,7 +445,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.31,
-    "price": 0.3,
+    "price": 0.31,
     "stake": 2.79,
     "shares": 9
    },
@@ -458,15 +457,6 @@
     "price": 0.713,
     "stake": 2.31,
     "shares": 3
-   },
-   "aec-nba-chi-dal-2026-12-19": {
-    "t": "2026-12-19T23:56:26+00:00",
-    "title": "CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
-    "side": "YES",
-    "entry": 0.35,
-    "price": 0.32,
-    "stake": 2.8,
-    "shares": 8
    },
    "aec-nba-por-cha-2026-12-19": {
     "t": "2026-12-20T01:12:03+00:00",
@@ -518,6 +508,11 @@
     "t": "2026-12-20T01:12:03+00:00",
     "value": 25.87,
     "why": "BET $2.60 on YES at 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets (moved +4% vs ~1-3h ago)"
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 25.81,
+    "why": "SOLD (stop loss): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (YES) $1.13 on $2.80"
    }
   ],
   "history": [
@@ -652,21 +647,24 @@
    {
     "t": "2026-12-20T01:12:03+00:00",
     "value": 25.81
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 24.47
    }
   ],
   "trades": 5,
-  "value": 25.81,
+  "value": 24.47,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1215,
+  "worst_drop": -0.1671,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
-   "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "YES @ 31%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
-   "YES @ 32%: CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
    "YES @ 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
   ]
  },
@@ -1316,7 +1314,7 @@
  "pm_us_game_momentum_3h": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 10.880299999999998,
+  "cash": 12.010299999999997,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1347,15 +1345,6 @@
     "stake": 3.04,
     "shares": 6,
     "inherited": true
-   },
-   "aec-nba-chi-dal-2026-12-19": {
-    "t": "2026-12-20T00:54:18+00:00",
-    "title": "CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
-    "side": "YES",
-    "entry": 0.35,
-    "price": 0.32,
-    "stake": 2.8,
-    "shares": 8
    },
    "aec-nba-por-cha-2026-12-19": {
     "t": "2026-12-20T01:12:03+00:00",
@@ -1392,6 +1381,11 @@
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.36,
     "why": "BET $2.60 on YES at 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets (moved +5% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 26.3,
+    "why": "SOLD (stop loss): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (YES) $1.13 on $2.80"
    }
   ],
   "history": [
@@ -1510,18 +1504,21 @@
    {
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.3
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 24.87
    }
   ],
   "trades": 2,
-  "value": 26.3,
+  "value": 24.87,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.116,
+  "worst_drop": -0.164,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 32%: CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
    "YES @ 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
   ]
  },
@@ -1565,7 +1562,7 @@
     "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
     "side": "YES",
     "entry": 0.3,
-    "price": 0.3,
+    "price": 0.31,
     "stake": 3.0,
     "shares": 10
    }
@@ -1712,10 +1709,14 @@
    {
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.67
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 26.77
    }
   ],
   "trades": 1,
-  "value": 26.67,
+  "value": 26.77,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1017,
@@ -1723,13 +1724,13 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
+   "YES @ 31%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  },
  "pm_us_quick_tp": {
   "started": "2026-12-19T20:35:50+00:00",
   "start_value": 29.02,
-  "cash": 11.080299999999998,
+  "cash": 12.210299999999997,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1760,15 +1761,6 @@
     "stake": 3.04,
     "shares": 6,
     "inherited": true
-   },
-   "aec-nba-chi-dal-2026-12-19": {
-    "t": "2026-12-20T00:54:18+00:00",
-    "title": "CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
-    "side": "YES",
-    "entry": 0.35,
-    "price": 0.32,
-    "stake": 2.8,
-    "shares": 8
    },
    "aec-nba-por-cha-2026-12-19": {
     "t": "2026-12-20T01:12:03+00:00",
@@ -1805,6 +1797,11 @@
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.56,
     "why": "BET $2.60 on YES at 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets (moved +5% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 26.5,
+    "why": "SOLD (stop loss): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (YES) $1.13 on $2.80"
    }
   ],
   "history": [
@@ -1911,18 +1908,21 @@
    {
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.5
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
+    "value": 25.07
    }
   ],
   "trades": 2,
-  "value": 26.5,
+  "value": 25.07,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1092,
+  "worst_drop": -0.1573,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 32%: CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks",
    "YES @ 65%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
   ]
  },
@@ -2074,6 +2074,10 @@
    },
    {
     "t": "2026-12-20T00:54:18+00:00",
+    "value": 26.93
+   },
+   {
+    "t": "2026-12-20T01:26:04+00:00",
     "value": 26.93
    }
   ],

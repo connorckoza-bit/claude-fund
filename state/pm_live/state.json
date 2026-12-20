@@ -270,18 +270,23 @@
    "t": "2026-12-20T01:12:03+00:00",
    "live": true,
    "why": "CRASH BID posted: 1 YES @ 0.46 (calm price 0.71): HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
+  },
+  {
+   "t": "2026-12-20T01:26:04+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled @ 0.46: HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:12:03+00:00",
+  "t": "2026-12-20T01:26:04+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 202,
-  "quoted_now": 20,
+  "quoted_now": 6,
   "open_bets": 8,
   "open_cost": 20.54,
   "cap": 36.0,
-  "keys": "OK: account value $24.87, buying power $6.00",
+  "keys": "OK: account value $23.88, buying power $6.00",
   "switch": "on"
  },
  "equity_log": [
@@ -640,6 +645,10 @@
   [
    "2026-12-20T01:12:03+00:00",
    24.87
+  ],
+  [
+   "2026-12-20T01:26:04+00:00",
+   23.88
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -740,7 +749,7 @@
  ],
  "breakdown": {
   "cash": 6.0,
-  "positions_value": 18.87,
+  "positions_value": 17.88,
   "buying_power": 6.0,
   "balance_fields": {
    "currentBalance": 6,
@@ -767,7 +776,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.5200",
+     "value": "1.4400",
      "currency": "USD"
     },
     "cost": {
@@ -799,7 +808,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.7900",
+     "value": "2.8800",
      "currency": "USD"
     },
     "cost": {
@@ -4190,7 +4199,7 @@
       "marketType": "moneyline",
       "closed": false,
       "createdAt": "2026-12-06T05:00:28Z",
-      "updatedAt": "2026-12-19T22:09:40Z",
+      "updatedAt": "2026-12-20T01:09:15Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T23:00:00Z",
@@ -8753,19 +8762,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12383,19 +12379,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -17418,14 +17401,5 @@
    }
   ]
  },
- "resting": {
-  "aec-nba-hou-tor-2026-12-20": {
-   "t": "2026-12-20T01:12:03+00:00",
-   "title": "HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors",
-   "price": 0.46,
-   "qty": 1,
-   "id": "EE7CGD3016T7",
-   "ref": 0.715
-  }
- }
+ "resting": {}
 }
