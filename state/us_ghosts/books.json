@@ -277,7 +277,7 @@
     "title": "Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)",
     "side": "YES",
     "entry": 0.41,
-    "price": 0.41,
+    "price": 0.28,
     "stake": 2.87,
     "shares": 7
    }
@@ -558,10 +558,14 @@
    {
     "t": "2026-12-20T03:31:46+00:00",
     "value": 24.8
+   },
+   {
+    "t": "2026-12-20T03:37:10+00:00",
+    "value": 23.89
    }
   ],
   "trades": 10,
-  "value": 24.8,
+  "value": 23.89,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2054,
@@ -573,7 +577,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 31%: 49ers",
-   "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
+   "YES @ 28%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
   ]
  },
  "pm_momentum_fast": {
@@ -980,7 +984,7 @@
     "title": "Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)",
     "side": "YES",
     "entry": 0.41,
-    "price": 0.41,
+    "price": 0.28,
     "stake": 2.87,
     "shares": 7
    }
@@ -1188,19 +1192,23 @@
    {
     "t": "2026-12-20T03:31:46+00:00",
     "value": 25.58
+   },
+   {
+    "t": "2026-12-20T03:37:10+00:00",
+    "value": 24.67
    }
   ],
   "trades": 4,
-  "value": 25.58,
+  "value": 24.67,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1402,
+  "worst_drop": -0.1708,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
+   "YES @ 28%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
   ]
  },
  "pm_near_resolution": {
@@ -1862,7 +1870,7 @@
     "title": "Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)",
     "side": "YES",
     "entry": 0.41,
-    "price": 0.41,
+    "price": 0.28,
     "stake": 2.87,
     "shares": 7
    }
@@ -2158,10 +2166,14 @@
    {
     "t": "2026-12-20T03:31:46+00:00",
     "value": 26.22
+   },
+   {
+    "t": "2026-12-20T03:37:10+00:00",
+    "value": 25.31
    }
   ],
   "trades": 11,
-  "value": 26.22,
+  "value": 25.31,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1822,
@@ -2172,7 +2184,7 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
+   "YES @ 28%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
   ]
  },
  "pm_us_book_value": {
@@ -2215,7 +2227,7 @@
     "title": "Baylor vs. Washington: Baylor vs Washington",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.66,
+    "price": 0.67,
     "stake": 2.52,
     "shares": 4
    }
@@ -2424,10 +2436,14 @@
    {
     "t": "2026-12-20T03:31:46+00:00",
     "value": 28.06
+   },
+   {
+    "t": "2026-12-20T03:37:10+00:00",
+    "value": 28.1
    }
   ],
   "trades": 2,
-  "value": 28.06,
+  "value": 28.1,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1253,
@@ -2435,13 +2451,13 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 66%: Baylor vs. Washington: Baylor vs Washington"
+   "YES @ 67%: Baylor vs. Washington: Baylor vs Washington"
   ]
  },
  "pm_us_quick_tp": {
   "started": "2026-12-19T20:35:50+00:00",
   "start_value": 29.02,
-  "cash": 5.840999999999998,
+  "cash": 7.700999999999999,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -2499,15 +2515,6 @@
     "price": 0.6,
     "stake": 2.44,
     "shares": 4
-   },
-   "aec-wcbb-ballst-oregst-2026-12-19": {
-    "t": "2026-12-20T03:19:39+00:00",
-    "title": "Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)",
-    "side": "YES",
-    "entry": 0.41,
-    "price": 0.41,
-    "stake": 2.87,
-    "shares": 7
    }
   },
   "log": [
@@ -2655,6 +2662,11 @@
     "t": "2026-12-20T03:31:46+00:00",
     "value": 27.44,
     "why": "SOLD (stop loss): LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (YES) $1.97 on $2.96"
+   },
+   {
+    "t": "2026-12-20T03:37:10+00:00",
+    "value": 26.53,
+    "why": "SOLD (stop loss): Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W) (YES) $1.86 on $2.87"
    }
   ],
   "history": [
@@ -2825,10 +2837,14 @@
    {
     "t": "2026-12-20T03:31:46+00:00",
     "value": 26.53
+   },
+   {
+    "t": "2026-12-20T03:37:10+00:00",
+    "value": 25.52
    }
   ],
   "trades": 15,
-  "value": 26.53,
+  "value": 25.52,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1852,
@@ -2838,8 +2854,7 @@
    "YES @ 47%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_us_line_chase": {
@@ -3006,6 +3021,10 @@
    },
    {
     "t": "2026-12-20T03:04:51+00:00",
+    "value": 26.93
+   },
+   {
+    "t": "2026-12-20T03:37:10+00:00",
     "value": 26.93
    }
   ],
