@@ -93,8 +93,14 @@
    "last_active": "2026-12-20T02:11:26+00:00"
   },
   "create_destroy": {
-   "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
-   "last_active": "2026-12-19T03:50:00+00:00"
+   "project": "Daily cleanup",
+   "last_active": "2026-12-20T02:27:54+00:00",
+   "reports": [
+    {
+     "t": "2026-12-20T02:27:54+00:00",
+     "text": "Removed 3 failed Lab ideas; no ghost has 20+ settled bets, so none retired."
+    }
+   ]
   },
   "brainstorm": {
    "project": "Longshots 10-20c; late underdog entry (T-45)",

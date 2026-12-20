@@ -159,6 +159,8 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - Dec 19 11:37 AM ET (Auditor) Real account $29.50 = cash $14.00 + positions $15.50. Realized -$5.46 (duplicate JEF tie buy, untracked SF women's game), unrealized -$0.38. Unexplained gap $0.00. Live bot ran 11:32 AM. 7 of 8 US ghosts bet within 6h; book_value has not (no 3-pt edge yet, expected).
 - 2026-12-19T22:38 UTC: equity $28.77 (cash $2.12 + positions $26.65); realized +0.65, unrealized vs cost -1.06; 3 underdog buys filled; ghosts not checked for activity (no longer drive real money).
 
+- Lab summary (2026-12-20): 4 ideas tested, 1 passed (underdog_20_35, live), 3 failed and removed (favorite_late_drift, longshot_10_20, underdog_late_20_35). No ghost has 20+ settled bets yet, so none retired.
+
 ## Real-money decisions
 - 2026-12-20 02:06 UTC (Connor deposited $100): CAP 36 -> 130, per-bet max $3 -> $6 so 1-5% sizing works on ~$123. Strategy ledger keeps counting realized P&L; account start for the strategy is now ~$123.57.
 - 2026-12-20 02:05 UTC (Connor: pass on no-edge sports): 20-25c underdogs skipped in NBA, CFB, EPL, UFC (all negative in that band). NFL/NHL/tennis stay skipped. Table: backtests/PM_BYSPORT.txt.
