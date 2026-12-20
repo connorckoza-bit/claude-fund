@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T18:57:48+00:00"
   },
   "executive": {
-   "project": "Watch tonight's dogs",
+   "project": "Fix tonight's game list",
    "reports": [
+    {
+     "t": "2026-12-20T22:12:45+00:00",
+     "text": "Bug: tonight's 45-game list filled with later games, so tonight's dogs (Utah) fell out; no buys or fake bets. Now soonest games first. Strategy -$6.49 all-time, 2 open."
+    },
     {
      "t": "2026-12-20T21:11:23+00:00",
      "text": "Idaho St -$2.37 and Sacred Heart -$3.75 settled (both bought Dec 19 under the old rules). Strategy -$10.13 today, -$6.49 all-time; Utah and Detroit open. Rules unchanged."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T15:11:19+00:00",
      "text": "15:11 UTC: no settlements, runs updating, no rule changes."
-    },
-    {
-     "t": "2026-12-20T14:11:20+00:00",
-     "text": "14:11 UTC: no settlements, runs updating, no new Lab PASS, no rule changes."
     }
    ],
-   "last_active": "2026-12-20T21:11:23+00:00"
+   "last_active": "2026-12-20T22:12:45+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",

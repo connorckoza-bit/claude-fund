@@ -50,6 +50,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19: active fake Polymarket bots are pm_momentum, pm_momentum_max, pm_momentum_fast, pm_momentum_strict and pm_objective. Active stock bots are aggressive_5, regime_switcher and day_trader.
 
 ## Real-money decisions
+- Dec 20 5:15 PM ET (Executive): bug fix, the 45-game 'tonight' list was filled with later games, so tonight's games (Utah) fell out and no buys or fake bets could fire. Now soonest-ending games first. No rule or limit change.
 - Dec 20 2:32 PM ET (Connor, card): per-bet cap $6 -> $25 (binds past ~$400). Sizing unchanged (half-size). $130 open-cost CAP unchanged.
 - Dec 20 2:24 PM ET (Connor, card): underdogs now 25-35c (college to 45c), bought ~4h before start, EPL skipped (plus NHL/NFL/tennis). Both data halves +20%/bet. Site forecast: backtest-case median +10% -> +22%, cautious -8% -> +2%.
 - Dec 20 2:20 PM ET (Connor approved on a card): half-size bets. Underdogs 0.5/1/1.5% of the account by price band, +0.5% per point of sportsbook gap up to 4%, other buys 1%, still max $6 a bet.

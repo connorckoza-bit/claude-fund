@@ -475,7 +475,9 @@ def run(client, now=None, live=False):
     # Dec 19 6:55 PM ET: put the games the underdog rule bets on first (NBA, college, soccer); NHL/NFL/tennis underdogs
     # lost in the backtest, so their games go last.
     pro = lambda m: 1 if sport_of(m.get("slug") or "") in ("nhl", "nfl", "tennis") else 0
-    markets.sort(key=pro)
+    # Executive, Dec 20 5:15 PM ET: the 45 "tonight" slots filled with tomorrow's games, so tonight's Utah game was
+    # dropped and nothing could be bought or fake-bet. Soonest-ending games first (pro/NHL ordering kept as a tiebreak).
+    markets.sort(key=lambda m: (str(GAME_END.get(m.get("slug")) or "9999"), pro(m)))
     markets = markets[:SOON]
     soon = {m["slug"] for m in markets}
     for mk in client.markets.list({"active": True, "closed": False, "liquidityMin": R["min_liq"], "limit": SCAN,
