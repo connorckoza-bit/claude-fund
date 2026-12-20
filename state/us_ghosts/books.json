@@ -344,7 +344,7 @@
     "title": "49ers",
     "side": "YES",
     "entry": 0.34,
-    "price": 0.32,
+    "price": 0.31,
     "stake": 2.72,
     "shares": 8
    },
@@ -760,13 +760,17 @@
    {
     "t": "2026-12-20T13:52:15+00:00",
     "value": 23.35
+   },
+   {
+    "t": "2026-12-20T13:58:10+00:00",
+    "value": 23.27
    }
   ],
   "trades": 11,
-  "value": 23.35,
+  "value": 23.27,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2165,
+  "worst_drop": -0.2178,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -774,7 +778,7 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 32%: 49ers",
+   "YES @ 31%: 49ers",
    "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
@@ -1271,7 +1275,7 @@
     "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
     "side": "YES",
     "entry": 0.51,
-    "price": 0.47,
+    "price": 0.46,
     "stake": 2.55,
     "shares": 5
    }
@@ -1620,20 +1624,24 @@
    {
     "t": "2026-12-20T13:52:15+00:00",
     "value": 22.57
+   },
+   {
+    "t": "2026-12-20T13:58:10+00:00",
+    "value": 22.52
    }
   ],
   "trades": 7,
-  "value": 22.57,
+  "value": 22.52,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2413,
+  "worst_drop": -0.243,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 47%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
+   "YES @ 46%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
   ]
  },
  "pm_near_resolution": {
@@ -2942,6 +2950,10 @@
    {
     "t": "2026-12-20T13:22:36+00:00",
     "value": 23.32
+   },
+   {
+    "t": "2026-12-20T13:58:10+00:00",
+    "value": 23.32
    }
   ],
   "trades": 14,
@@ -3852,6 +3864,10 @@
    },
    {
     "t": "2026-12-20T13:22:36+00:00",
+    "value": 23.05
+   },
+   {
+    "t": "2026-12-20T13:58:10+00:00",
     "value": 23.05
    }
   ],
