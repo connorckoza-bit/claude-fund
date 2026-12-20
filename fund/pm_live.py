@@ -283,6 +283,9 @@ def edge_frac(book_fair, price, sport=None):
 # Dec 20 (Brainstorm Lab PASS, underdog_early_20_35: +12.4%/bet over 719 games): underdogs are bought from
 # 12 hours before the game, not earlier. Games end ~3h after they start, so the window is "ends within 15h".
 OLD_GHOSTS = False
+# Dec 20 6:34 PM ET (Connor: "burn it all down", yes to pausing): no new real orders; resting bids are cancelled.
+# Open bets ride to settlement. Price tracking and the fake-bet tracker keep running.
+PAUSED = True
 GAME_END = {}
 DOG_EARLY_HOURS = 7   # Dec 20 2:24 PM ET (Connor, card): buy ~4h before start (games end ~3h after), was 12h
 
@@ -317,6 +320,16 @@ def _stake(eq, price, frac=None):
 
 def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp, log, live, open_cost, buying_power, eq=None):
     """Backtest rules 1 and 2 (see STRATEGY). Same $3 stake, CAP, MAX_BETS and one-outcome-per-event limits."""
+    if PAUSED:
+        for slug, r in list(st.get("resting", {}).items()):
+            if live:
+                try:
+                    client.orders.cancel(r["id"], {"marketSlug": slug})
+                except Exception as e:
+                    print(f"cancel failed {slug}: {str(e)[:100]}"); continue
+            st["resting"].pop(slug)
+            log(f"CRASH BID cancelled (paused) @ {r['price']:.2f}: {r['title']}")
+        return open_cost, buying_power
     events = {b.get("title", "").split(":")[0].strip() for b in book.values() if ":" in b.get("title", "")}
     closed = {x.get("slug") for x in st.get("closed", [])}
     # --- 1. underdog value ---
@@ -718,6 +731,8 @@ def run(client, now=None, live=False):
     if STRATEGY == "backtest_v1":
         open_cost, buying_power = _underdogs_and_crash_bids(client, st, book, quotes_to_scan, prices, soon, now, stamp,
                                                             log, live, open_cost, buying_power, eq)
+    if PAUSED:
+        quotes_to_scan = {}
     for slug, (mid, ask, title) in sorted(quotes_to_scan.items(), key=lambda kv: -kv[1][0]):
         if len(book) >= R["max_bets"] or slug in book or not (R["pmin"] <= ask <= R["pmax"]):
             continue
