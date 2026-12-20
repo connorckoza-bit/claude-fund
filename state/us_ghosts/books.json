@@ -200,6 +200,10 @@
    {
     "t": "2026-12-20T05:25:49+00:00",
     "value": 26.79
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 26.79
    }
   ],
   "trades": 0,
@@ -275,7 +279,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.6,
+    "price": 0.61,
     "stake": 2.44,
     "shares": 4
    },
@@ -616,10 +620,14 @@
    {
     "t": "2026-12-20T05:33:22+00:00",
     "value": 23.37
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 23.41
    }
   ],
   "trades": 11,
-  "value": 23.37,
+  "value": 23.41,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2145,
@@ -629,7 +637,7 @@
    "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 32%: 49ers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
@@ -710,7 +718,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.6,
+    "price": 0.61,
     "stake": 2.44,
     "shares": 4
    }
@@ -991,10 +999,14 @@
    {
     "t": "2026-12-20T05:33:22+00:00",
     "value": 26.04
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 26.08
    }
   ],
   "trades": 8,
-  "value": 26.04,
+  "value": 26.08,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1848,
@@ -1006,7 +1018,7 @@
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_momentum_strict": {
@@ -1058,7 +1070,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.62,
-    "price": 0.6,
+    "price": 0.61,
     "stake": 2.48,
     "shares": 4
    }
@@ -1322,10 +1334,14 @@
    {
     "t": "2026-12-20T05:33:22+00:00",
     "value": 22.82
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 22.86
    }
   ],
   "trades": 6,
-  "value": 22.82,
+  "value": 22.86,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2329,
@@ -1334,7 +1350,7 @@
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_near_resolution": {
@@ -1664,6 +1680,10 @@
    {
     "t": "2026-12-20T05:25:49+00:00",
     "value": 26.91
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 26.91
    }
   ],
   "trades": 7,
@@ -1985,6 +2005,10 @@
    {
     "t": "2026-12-20T05:25:49+00:00",
     "value": 21.96
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 21.96
    }
   ],
   "trades": 8,
@@ -2060,7 +2084,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.6,
+    "price": 0.61,
     "stake": 2.44,
     "shares": 4
    },
@@ -2421,10 +2445,14 @@
    {
     "t": "2026-12-20T05:33:22+00:00",
     "value": 23.45
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 23.49
    }
   ],
   "trades": 13,
-  "value": 23.45,
+  "value": 23.49,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2118,
@@ -2434,7 +2462,7 @@
    "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
@@ -2711,6 +2739,10 @@
    {
     "t": "2026-12-20T05:25:49+00:00",
     "value": 28.35
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 28.35
    }
   ],
   "trades": 2,
@@ -2782,7 +2814,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.6,
+    "price": 0.61,
     "stake": 2.44,
     "shares": 4
    },
@@ -3173,10 +3205,14 @@
    {
     "t": "2026-12-20T05:33:22+00:00",
     "value": 23.17
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
+    "value": 23.21
    }
   ],
   "trades": 18,
-  "value": 23.17,
+  "value": 23.21,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2212,
@@ -3186,7 +3222,7 @@
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
@@ -3374,6 +3410,10 @@
    },
    {
     "t": "2026-12-20T05:25:49+00:00",
+    "value": 26.99
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
     "value": 26.99
    }
   ],
@@ -3580,6 +3620,10 @@
    },
    {
     "t": "2026-12-20T05:25:49+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
     "value": 26.79
    }
   ],
@@ -3822,6 +3866,10 @@
    },
    {
     "t": "2026-12-20T05:25:49+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T05:59:14+00:00",
     "value": 26.79
    }
   ],
