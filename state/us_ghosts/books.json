@@ -962,6 +962,10 @@
    {
     "t": "2026-12-20T01:30:58+00:00",
     "value": 26.67
+   },
+   {
+    "t": "2026-12-20T02:06:32+00:00",
+    "value": 26.67
    }
   ],
   "trades": 1,
@@ -1226,7 +1230,7 @@
  "pm_fade_spike": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 3.2268999999999983,
+  "cash": 0.09689999999999843,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1293,6 +1297,15 @@
     "price": 0.25,
     "stake": 3.0,
     "shares": 12
+   },
+   "aec-cbb-utahst-tulsa-2026-12-19": {
+    "t": "2026-12-20T02:06:32+00:00",
+    "title": "Utah State vs. Tulsa: Utah State vs Tulsa",
+    "side": "NO",
+    "entry": 0.07,
+    "price": 0.07,
+    "stake": 2.94,
+    "shares": 42
    }
   },
   "log": [
@@ -1360,6 +1373,11 @@
     "t": "2026-12-20T01:41:58+00:00",
     "value": 25.18,
     "why": "BET $3.00 on NO at 25%: Sam Houston vs. Utah: Sam Houston vs Utah (moved +42% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-20T02:06:32+00:00",
+    "value": 25.03,
+    "why": "BET $2.94 on NO at 7%: Utah State vs. Tulsa: Utah State vs Tulsa (moved +7% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -1486,10 +1504,14 @@
    {
     "t": "2026-12-20T01:41:58+00:00",
     "value": 25.03
+   },
+   {
+    "t": "2026-12-20T02:06:32+00:00",
+    "value": 24.84
    }
   ],
-  "trades": 7,
-  "value": 25.03,
+  "trades": 8,
+  "value": 24.84,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1879,
@@ -1500,13 +1522,14 @@
    "NO @ 46%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "NO @ 32%: San Francisco vs. George Washington: San Francisco vs George Washington",
    "NO @ 29%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "NO @ 25%: Sam Houston vs. Utah: Sam Houston vs Utah"
+   "NO @ 25%: Sam Houston vs. Utah: Sam Houston vs Utah",
+   "NO @ 7%: Utah State vs. Tulsa: Utah State vs Tulsa"
   ]
  },
  "pm_us_game_momentum_3h": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 4.077899999999998,
+  "cash": 1.061799999999998,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1573,6 +1596,15 @@
     "price": 0.32,
     "stake": 2.97,
     "shares": 9
+   },
+   "aec-cbb-csu-loymry-2026-12-19": {
+    "t": "2026-12-20T02:06:32+00:00",
+    "title": "Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount",
+    "side": "YES",
+    "entry": 0.32,
+    "price": 0.32,
+    "stake": 2.88,
+    "shares": 9
    }
   },
   "log": [
@@ -1620,6 +1652,11 @@
     "t": "2026-12-20T01:54:08+00:00",
     "value": 25.01,
     "why": "BET $2.97 on YES at 33%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (moved +5% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T02:06:32+00:00",
+    "value": 24.74,
+    "why": "BET $2.88 on YES at 32%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount (moved +5% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -1758,13 +1795,17 @@
    {
     "t": "2026-12-20T01:59:46+00:00",
     "value": 24.74
+   },
+   {
+    "t": "2026-12-20T02:06:32+00:00",
+    "value": 24.6
    }
   ],
-  "trades": 5,
-  "value": 24.74,
+  "trades": 6,
+  "value": 24.6,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1684,
+  "worst_drop": -0.1731,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -1772,7 +1813,8 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 32%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
+   "YES @ 32%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "YES @ 32%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount"
   ]
  },
  "pm_us_book_value": {
@@ -1987,7 +2029,7 @@
  "pm_us_quick_tp": {
   "started": "2026-12-19T20:35:50+00:00",
   "start_value": 29.02,
-  "cash": 4.121899999999997,
+  "cash": 1.1057999999999968,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -2054,6 +2096,15 @@
     "price": 0.32,
     "stake": 2.97,
     "shares": 9
+   },
+   "aec-cbb-csu-loymry-2026-12-19": {
+    "t": "2026-12-20T02:06:32+00:00",
+    "title": "Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount",
+    "side": "YES",
+    "entry": 0.32,
+    "price": 0.32,
+    "stake": 2.88,
+    "shares": 9
    }
   },
   "log": [
@@ -2111,6 +2162,11 @@
     "t": "2026-12-20T01:54:08+00:00",
     "value": 25.09,
     "why": "BET $2.97 on YES at 33%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (moved +5% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T02:06:32+00:00",
+    "value": 24.82,
+    "why": "BET $2.88 on YES at 32%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount (moved +5% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -2237,13 +2293,17 @@
    {
     "t": "2026-12-20T01:59:46+00:00",
     "value": 24.82
+   },
+   {
+    "t": "2026-12-20T02:06:32+00:00",
+    "value": 24.69
    }
   ],
-  "trades": 6,
-  "value": 24.82,
+  "trades": 7,
+  "value": 24.69,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1657,
+  "worst_drop": -0.1701,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -2251,7 +2311,8 @@
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 32%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
+   "YES @ 32%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "YES @ 32%: Cal State Bakersfield vs. Loyola Marymount: Cal State Bakersfield vs Loyola Marymount"
   ]
  },
  "pm_us_line_chase": {

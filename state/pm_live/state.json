@@ -277,18 +277,23 @@
    "t": "2026-12-20T01:41:58+00:00",
    "live": true,
    "why": "BUY 1 YES @ 0.24 ($0.24): Villanova vs. Creighton: Villanova vs Creighton (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T02:06:32+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 5 YES @ 0.46 (calm price 0.71): HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:59:46+00:00",
+  "t": "2026-12-20T02:06:32+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 210,
-  "quoted_now": 40,
+  "quoted_now": 44,
   "open_bets": 5,
   "open_cost": 9.56,
-  "cap": 36.0,
-  "keys": "OK: account value $23.65, buying power $15.80",
+  "cap": 130.0,
+  "keys": "OK: account value $123.02, buying power $115.80",
   "switch": "on"
  },
  "equity_log": [
@@ -671,6 +676,10 @@
   [
    "2026-12-20T01:59:46+00:00",
    23.65
+  ],
+  [
+   "2026-12-20T02:06:32+00:00",
+   123.02
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -829,14 +838,14 @@
   }
  ],
  "breakdown": {
-  "cash": 15.8,
-  "positions_value": 7.85,
-  "buying_power": 15.8,
+  "cash": 115.8,
+  "positions_value": 7.22,
+  "buying_power": 115.8,
   "balance_fields": {
-   "currentBalance": 15.8,
+   "currentBalance": 115.8,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 15.8,
+   "buyingPower": 115.8,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -848,8 +857,8 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 15.8,
-   "availableToWithdraw": 15.8,
+   "displayedCash": 115.8,
+   "availableToWithdraw": 115.8,
    "bonusHold": 0,
    "bonusPositions": null
   },
@@ -873,7 +882,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "1.6200",
+     "value": "0.9900",
      "currency": "USD"
     },
     "cost": {
@@ -936,6 +945,66 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_ACCOUNT_DEPOSIT",
+    "accountBalanceChange": {
+     "transactionId": "EE83GHBG001R",
+     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_PENDING",
+     "amount": {
+      "value": "100",
+      "currency": "USD"
+     },
+     "updateTime": "2026-12-20T02:03:28.935053115Z",
+     "paymentMethod": null,
+     "createTime": "2026-12-20T02:03:25.744536549Z",
+     "transactions": [
+      {
+       "transactionId": "EE83GHBG001R",
+       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_PENDING",
+       "amount": {
+        "value": "100",
+        "currency": "USD"
+       },
+       "updateTime": "2026-12-20T02:03:28.935053115Z",
+       "paymentMethod": null,
+       "createTime": "2026-12-20T02:03:25.744536549Z",
+       "externalId": "bfmd9fzk",
+       "description": "",
+       "metadata": {
+        "fee_amount": "0.00",
+        "net_amount": "100.00"
+       },
+       "failureReason": "",
+       "failureCode": "",
+       "failureAction": null,
+       "paypal": null,
+       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
+       "cancelable": false,
+       "advancedAmount": {
+        "value": "100",
+        "currency": "USD"
+       },
+       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
+       "promoCode": "",
+       "checkMessage": null,
+       "instantWithdrawal": true
+      }
+     ],
+     "externalId": "bfmd9fzk",
+     "description": "",
+     "metadata": {
+      "fee_amount": "0.00",
+      "net_amount": "100.00"
+     },
+     "failureReason": "",
+     "failureCode": "",
+     "failureAction": null,
+     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
+     "promoCode": "",
+     "checkMessage": null,
+     "parentTransactionId": ""
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -4404,6 +4473,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -4455,6 +4525,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -4501,9 +4572,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11841,6 +11912,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -11892,6 +11964,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -11938,9 +12011,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12419,6 +12492,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -12470,6 +12544,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -12516,9 +12591,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -13527,6 +13602,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -13578,6 +13654,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -13624,9 +13701,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -19431,61 +19508,19 @@
      "checkMessage": null,
      "parentTransactionId": ""
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_ACCOUNT_DEPOSIT",
-    "accountBalanceChange": {
-     "transactionId": "99WF8HWG0KDQ",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-     "amount": {
-      "value": "15",
-      "currency": "USD"
-     },
-     "updateTime": "2026-04-16T01:10:18.996434337Z",
-     "paymentMethod": null,
-     "createTime": "2026-04-16T01:10:16.977105884Z",
-     "transactions": [
-      {
-       "transactionId": "99WF8HWG0KDQ",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-       "amount": {
-        "value": "15",
-        "currency": "USD"
-       },
-       "updateTime": "2026-04-16T01:10:18.996434337Z",
-       "paymentMethod": null,
-       "createTime": "2026-04-16T01:10:16.977105884Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {},
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {},
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
    }
   ]
  },
- "resting": {},
+ "resting": {
+  "aec-nba-hou-tor-2026-12-20": {
+   "t": "2026-12-20T02:06:32+00:00",
+   "title": "HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors",
+   "price": 0.46,
+   "qty": 5,
+   "id": "EE864VQG16T7",
+   "ref": 0.715
+  }
+ },
  "strategy": {
   "daily": {
    "2026-12-19": {
