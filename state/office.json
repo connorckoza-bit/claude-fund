@@ -50,6 +50,10 @@
    "project": "Run Lab passes on real money",
    "reports": [
     {
+     "t": "2026-12-20T02:11:26+00:00",
+     "text": "Deposit landed: $123.02, $115.80 free. 5 open bets, strategy -$0.44 all-time. No new Lab passes."
+    },
+    {
      "t": "2026-12-20T01:11:15+00:00",
      "text": "No settlements this hour; $26.06, 9 open bets. No new Lab passes (longshot and late-underdog failed)."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T16:18:39+00:00",
      "text": "Real bot: copies whichever US ghost leads (now including book value) and always takes a 6+ point sportsbook edge pre-game. Caps unchanged."
-    },
-    {
-     "t": "2026-12-19T16:14:51+00:00",
-     "text": "Real bot now chooses among all 6 YES-buying US ghosts (best by value, 3+ settled or 5+ placed), within live caps."
     }
    ],
-   "last_active": "2026-12-20T01:11:15+00:00"
+   "last_active": "2026-12-20T02:11:26+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
