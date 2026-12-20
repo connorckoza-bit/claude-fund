@@ -2079,6 +2079,10 @@
    {
     "t": "2026-12-20T14:16:58+00:00",
     "value": 26.91
+   },
+   {
+    "t": "2026-12-20T14:53:50+00:00",
+    "value": 26.91
    }
   ],
   "trades": 7,
@@ -2557,7 +2561,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.62,
+    "price": 0.61,
     "stake": 2.52,
     "shares": 4
    }
@@ -3022,10 +3026,14 @@
    {
     "t": "2026-12-20T14:46:27+00:00",
     "value": 23.44
+   },
+   {
+    "t": "2026-12-20T14:53:50+00:00",
+    "value": 23.4
    }
   ],
   "trades": 14,
-  "value": 23.44,
+  "value": 23.4,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2175,
@@ -3037,7 +3045,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_book_value": {
@@ -3466,7 +3474,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.62,
+    "price": 0.61,
     "stake": 2.52,
     "shares": 4
    }
@@ -3961,10 +3969,14 @@
    {
     "t": "2026-12-20T14:46:27+00:00",
     "value": 23.17
+   },
+   {
+    "t": "2026-12-20T14:53:50+00:00",
+    "value": 23.13
    }
   ],
   "trades": 19,
-  "value": 23.17,
+  "value": 23.13,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2266,
@@ -3976,7 +3988,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_line_chase": {
