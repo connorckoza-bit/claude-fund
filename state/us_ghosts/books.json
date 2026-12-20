@@ -283,7 +283,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    },
@@ -636,10 +636,14 @@
    {
     "t": "2026-12-20T06:45:22+00:00",
     "value": 23.41
+   },
+   {
+    "t": "2026-12-20T07:05:33+00:00",
+    "value": 23.37
    }
   ],
   "trades": 11,
-  "value": 23.41,
+  "value": 23.37,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2145,
@@ -649,7 +653,7 @@
    "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 32%: 49ers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
@@ -730,7 +734,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    }
@@ -1019,10 +1023,14 @@
    {
     "t": "2026-12-20T06:39:29+00:00",
     "value": 26.08
+   },
+   {
+    "t": "2026-12-20T07:05:33+00:00",
+    "value": 26.04
    }
   ],
   "trades": 8,
-  "value": 26.08,
+  "value": 26.04,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1848,
@@ -1034,7 +1042,7 @@
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_momentum_strict": {
@@ -1086,7 +1094,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.62,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.48,
     "shares": 4
    }
@@ -1358,10 +1366,14 @@
    {
     "t": "2026-12-20T06:39:29+00:00",
     "value": 22.86
+   },
+   {
+    "t": "2026-12-20T07:05:33+00:00",
+    "value": 22.82
    }
   ],
   "trades": 6,
-  "value": 22.86,
+  "value": 22.82,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2329,
@@ -1370,7 +1382,7 @@
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_near_resolution": {
@@ -2112,7 +2124,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    },
@@ -2130,7 +2142,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.63,
+    "price": 0.61,
     "stake": 2.52,
     "shares": 4
    }
@@ -2499,22 +2511,26 @@
    {
     "t": "2026-12-20T06:45:22+00:00",
     "value": 23.42
+   },
+   {
+    "t": "2026-12-20T07:05:33+00:00",
+    "value": 23.3
    }
   ],
   "trades": 14,
-  "value": 23.42,
+  "value": 23.3,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2128,
+  "worst_drop": -0.2168,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 63%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_book_value": {
@@ -2869,7 +2885,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    },
@@ -2887,7 +2903,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.63,
+    "price": 0.61,
     "stake": 2.52,
     "shares": 4
    }
@@ -3286,22 +3302,26 @@
    {
     "t": "2026-12-20T06:45:22+00:00",
     "value": 23.15
+   },
+   {
+    "t": "2026-12-20T07:05:33+00:00",
+    "value": 23.03
    }
   ],
   "trades": 19,
-  "value": 23.15,
+  "value": 23.03,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2218,
+  "worst_drop": -0.2259,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 63%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_line_chase": {
