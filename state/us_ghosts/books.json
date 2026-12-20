@@ -301,7 +301,7 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.44,
+    "price": 0.43,
     "stake": 2.64,
     "shares": 6
    }
@@ -632,10 +632,14 @@
    {
     "t": "2026-12-20T06:39:29+00:00",
     "value": 23.47
+   },
+   {
+    "t": "2026-12-20T06:45:22+00:00",
+    "value": 23.41
    }
   ],
   "trades": 11,
-  "value": 23.47,
+  "value": 23.41,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2145,
@@ -647,7 +651,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 32%: 49ers",
-   "YES @ 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
+   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
  "pm_momentum_fast": {
@@ -2053,7 +2057,7 @@
  "pm_us_game_momentum_3h": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 3.0256999999999987,
+  "cash": 0.44089999999999874,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -2117,9 +2121,18 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.44,
+    "price": 0.43,
     "stake": 2.64,
     "shares": 6
+   },
+   "aec-cbb-siena-colg-2026-12-20": {
+    "t": "2026-12-20T06:45:22+00:00",
+    "title": "Siena vs. Colgate: Siena vs Colgate",
+    "side": "YES",
+    "entry": 0.63,
+    "price": 0.63,
+    "stake": 2.52,
+    "shares": 4
    }
   },
   "log": [
@@ -2247,6 +2260,11 @@
     "t": "2026-12-20T05:25:49+00:00",
     "value": 23.65,
     "why": "BET $2.64 on YES at 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets (moved +3% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T06:45:22+00:00",
+    "value": 23.49,
+    "why": "BET $2.52 on YES at 63%: Siena vs. Colgate: Siena vs Colgate (moved +3% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -2477,13 +2495,17 @@
    {
     "t": "2026-12-20T06:39:29+00:00",
     "value": 23.55
+   },
+   {
+    "t": "2026-12-20T06:45:22+00:00",
+    "value": 23.42
    }
   ],
-  "trades": 13,
-  "value": 23.55,
+  "trades": 14,
+  "value": 23.42,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2118,
+  "worst_drop": -0.2128,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -2491,7 +2513,8 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
+   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
+   "YES @ 63%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_book_value": {
@@ -2791,7 +2814,7 @@
  "pm_us_quick_tp": {
   "started": "2026-12-19T20:35:50+00:00",
   "start_value": 29.02,
-  "cash": 2.711999999999999,
+  "cash": 0.12719999999999887,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -2855,9 +2878,18 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.44,
+    "price": 0.43,
     "stake": 2.64,
     "shares": 6
+   },
+   "aec-cbb-siena-colg-2026-12-20": {
+    "t": "2026-12-20T06:45:22+00:00",
+    "title": "Siena vs. Colgate: Siena vs Colgate",
+    "side": "YES",
+    "entry": 0.63,
+    "price": 0.63,
+    "stake": 2.52,
+    "shares": 4
    }
   },
   "log": [
@@ -3035,6 +3067,11 @@
     "t": "2026-12-20T05:25:49+00:00",
     "value": 23.37,
     "why": "BET $2.64 on YES at 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets (moved +3% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T06:45:22+00:00",
+    "value": 23.21,
+    "why": "BET $2.52 on YES at 63%: Siena vs. Colgate: Siena vs Colgate (moved +3% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -3245,13 +3282,17 @@
    {
     "t": "2026-12-20T06:39:29+00:00",
     "value": 23.27
+   },
+   {
+    "t": "2026-12-20T06:45:22+00:00",
+    "value": 23.15
    }
   ],
-  "trades": 18,
-  "value": 23.27,
+  "trades": 19,
+  "value": 23.15,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2212,
+  "worst_drop": -0.2218,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -3259,7 +3300,8 @@
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
+   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
+   "YES @ 63%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_line_chase": {
