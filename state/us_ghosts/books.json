@@ -1763,7 +1763,7 @@
  "pm_near_resolution": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 9.8018,
+  "cash": 6.749700000000001,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1821,6 +1821,15 @@
     "price": 0.79,
     "stake": 2.4,
     "shares": 3
+   },
+   "aec-nba-hou-tor-2026-12-20": {
+    "t": "2026-12-20T16:54:05+00:00",
+    "title": "HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors",
+    "side": "YES",
+    "entry": 0.75,
+    "price": 0.75,
+    "stake": 3.0,
+    "shares": 4
    }
   },
   "log": [
@@ -1893,6 +1902,11 @@
     "t": "2026-12-20T05:02:10+00:00",
     "value": 26.91,
     "why": "BET $2.40 on YES at 80%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans (moved +0% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-20T16:54:05+00:00",
+    "value": 26.91,
+    "why": "BET $3.00 on YES at 75%: HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors (moved +2% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -2179,10 +2193,14 @@
    {
     "t": "2026-12-20T16:40:14+00:00",
     "value": 26.91
+   },
+   {
+    "t": "2026-12-20T16:54:05+00:00",
+    "value": 26.86
    }
   ],
-  "trades": 7,
-  "value": 26.91,
+  "trades": 8,
+  "value": 26.86,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1163,
@@ -2192,7 +2210,8 @@
    "YES @ 48%: Georgia",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 79%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
+   "YES @ 79%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
+   "YES @ 75%: HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
   ]
  },
  "pm_fade_spike": {
