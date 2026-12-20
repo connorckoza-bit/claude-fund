@@ -59,22 +59,12 @@
    "strong": false,
    "frac": 0.03
   },
-  "aec-cbb-bayl-wash-2026-12-19": {
-   "t": "2026-12-20T03:25:35+00:00",
-   "title": "Baylor vs. Washington: Baylor vs Washington",
-   "qty": 10,
-   "price": 0.597,
-   "cost": 5.97,
-   "order": "adopted from account",
-   "rule": "book gap",
-   "sell_misses": 1
-  },
   "aec-wcbb-mrcy-robms-2026-12-20": {
    "t": "2026-12-20T04:15:55+00:00",
    "title": "Mercyhurst (W) vs. Robert Morris (W): Mercyhurst (W) vs Robert Morris (W)",
    "qty": 5,
    "price": 0.23,
-   "cost": 1.15,
+   "cost": 1.16,
    "order": "EEA1FWJG36TG",
    "hold": true,
    "rule": "underdog",
@@ -88,7 +78,7 @@
    "title": "Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)",
    "qty": 5,
    "price": 0.24,
-   "cost": 1.2,
+   "cost": 1.25,
    "order": "EEA1FXB016T9",
    "hold": true,
    "rule": "underdog",
@@ -102,7 +92,7 @@
    "title": "Idaho State vs. North Dakota State: Idaho State vs North Dakota State",
    "qty": 9,
    "price": 0.26,
-   "cost": 2.34,
+   "cost": 2.37,
    "order": "EEA1JCSG16TP",
    "hold": true,
    "rule": "underdog",
@@ -116,7 +106,7 @@
    "title": "Sacred Heart vs. Dartmouth: Sacred Heart vs Dartmouth",
    "qty": 9,
    "price": 0.41,
-   "cost": 3.69,
+   "cost": 3.75,
    "order": "EEA1JDPG16T5",
    "hold": true,
    "rule": "underdog",
@@ -124,6 +114,20 @@
    "book_fair": 0.3855,
    "strong": false,
    "frac": 0.03
+  },
+  "aec-wcbb-nd-usc-2026-12-19": {
+   "t": "2026-12-20T04:23:31+00:00",
+   "title": "Notre Dame (W) vs. USC (W): Notre Dame (W) vs USC (W)",
+   "qty": 10,
+   "price": 0.26,
+   "cost": 2.6,
+   "order": "EEA4G57G16T5",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.02
   }
  },
  "halted": null,
@@ -432,18 +436,28 @@
    "t": "2026-12-20T04:15:55+00:00",
    "live": true,
    "why": "BUY 9 YES @ 0.41 ($3.69): Sacred Heart vs. Dartmouth: Sacred Heart vs Dartmouth (underdog value, books say 0.39, betting 3.0%, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T04:23:31+00:00",
+   "live": true,
+   "why": "SOLD (take profit) 10 YES @ 0.75 ($7.50): Baylor vs. Washington: Baylor vs Washington P&L +1.53"
+  },
+  {
+   "t": "2026-12-20T04:23:31+00:00",
+   "live": true,
+   "why": "BUY 10 YES @ 0.26 ($2.60): Notre Dame (W) vs. USC (W): Notre Dame (W) vs USC (W) (underdog value, hold to the end)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T04:15:55+00:00",
+  "t": "2026-12-20T04:23:31+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 219,
-  "quoted_now": 43,
+  "quoted_now": 36,
   "open_bets": 10,
-  "open_cost": 27.76,
+  "open_cost": 24.54,
   "cap": 130.0,
-  "keys": "OK: account value $123.87, buying power $94.19",
+  "keys": "OK: account value $128.27, buying power $99.87",
   "switch": "on"
  },
  "equity_log": [
@@ -906,6 +920,10 @@
   [
    "2026-12-20T04:15:55+00:00",
    124.79
+  ],
+  [
+   "2026-12-20T04:23:31+00:00",
+   136.9
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1093,17 +1111,33 @@
    "closed_t": "2026-12-20T03:25:35+00:00",
    "payout": 0.0,
    "pnl": -0.24
+  },
+  {
+   "t": "2026-12-20T03:25:35+00:00",
+   "title": "Baylor vs. Washington: Baylor vs Washington",
+   "qty": 10,
+   "price": 0.597,
+   "cost": 5.97,
+   "order": "adopted from account",
+   "rule": "book gap",
+   "sell_misses": 1,
+   "slug": "aec-cbb-bayl-wash-2026-12-19",
+   "closed_t": "2026-12-20T04:23:31+00:00",
+   "payout": 7.5,
+   "pnl": 1.53,
+   "exit": "take profit",
+   "order_sell": "EEA4G2F016T5"
   }
  ],
  "breakdown": {
-  "cash": 94.19,
-  "positions_value": 29.68,
-  "buying_power": 94.19,
+  "cash": 99.87,
+  "positions_value": 28.4,
+  "buying_power": 99.87,
   "balance_fields": {
-   "currentBalance": 94.19,
+   "currentBalance": 99.87,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 94.19,
+   "buyingPower": 99.87,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -1115,32 +1149,16 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 94.19,
-   "availableToWithdraw": 94.19,
+   "displayedCash": 99.87,
+   "availableToWithdraw": 99.87,
    "bonusHold": 0,
    "bonusPositions": null
   },
   "positions": {
-   "aec-cbb-bayl-wash-2026-12-19": {
-    "netPosition": "10",
-    "cashValue": {
-     "value": "6.3000",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "5.9700",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.5970",
-     "currency": "USD"
-    },
-    "expired": false
-   },
    "aec-cbb-byu-sdst-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "6.3000",
+     "value": "7.1000",
      "currency": "USD"
     },
     "cost": {
@@ -1192,11 +1210,11 @@
      "currency": "USD"
     },
     "cost": {
-     "value": "3.6000",
+     "value": "3.7500",
      "currency": "USD"
     },
     "avgPx": {
-     "value": "0.4000",
+     "value": "0.4170",
      "currency": "USD"
     },
     "expired": false
@@ -1220,7 +1238,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.4300",
+     "value": "4.5000",
      "currency": "USD"
     },
     "cost": {
@@ -1252,7 +1270,7 @@
    "aec-wcbb-ballst-oregst-2026-12-19": {
     "netPosition": "5",
     "cashValue": {
-     "value": "1.1500",
+     "value": "0.8000",
      "currency": "USD"
     },
     "cost": {
@@ -1280,9 +1298,1175 @@
      "currency": "USD"
     },
     "expired": false
+   },
+   "aec-wcbb-nd-usc-2026-12-19": {
+    "netPosition": "10",
+    "cashValue": {
+     "value": "2.5000",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "2.6300",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.2630",
+     "currency": "USD"
+    },
+    "expired": false
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EEA4G2FGK72V",
+     "aggressorExecution": {
+      "id": "EEA4G2FGK72W",
+      "order": {
+       "id": "EEA4G2F016T5",
+       "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.74",
+        "currency": "USD"
+       },
+       "quantity": 10,
+       "cumQuantity": 10,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "aec-cbb-bayl-wash-2026-12-19",
+        "icon": "",
+        "title": "Baylor vs. Washington",
+        "outcome": "Bears",
+        "eventSlug": "cbb-bayl-wash-2026-12-19",
+        "teamId": 1767,
+        "team": {
+         "id": 1767,
+         "name": "Baylor",
+         "abbreviation": "bayl",
+         "league": "cbb",
+         "record": "16-16",
+         "logo": "",
+         "alias": "Bears",
+         "safeName": "Baylor",
+         "colorPrimary": "#154734",
+         "providerId": 108,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+         "displayAbbreviation": "BAY",
+         "conference": "Big 12",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "108"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db6e1cab-3fa3-4a93-a673-8b2a358ff4bf"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "FFA6EB6B2189"
+          }
+         ],
+         "color": {
+          "light": "#154734",
+          "dark": "#154734"
+         }
+        },
+        "eventId": "350481"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0900",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T04:25:23.518581103Z",
+       "createTime": "2026-12-20T04:25:23.517456891Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "7.8100",
+      "lastPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T04:25:23.518581103Z",
+      "legPrices": [],
+      "tradeId": "EEA4G2FGK72V",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0700",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EEA4G2FGK72X",
+      "order": {
+       "id": "EEA451C0172A",
+       "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.84",
+        "currency": "USD"
+       },
+       "quantity": 286.36,
+       "cumQuantity": 7.81,
+       "leavesQuantity": 278.55,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-cbb-bayl-wash-2026-12-19",
+        "icon": "",
+        "title": "Baylor vs. Washington",
+        "outcome": "Huskies",
+        "eventSlug": "cbb-bayl-wash-2026-12-19",
+        "teamId": 1906,
+        "team": {
+         "id": 1906,
+         "name": "Washington",
+         "abbreviation": "wash",
+         "league": "cbb",
+         "record": "16-17",
+         "logo": "",
+         "alias": "Huskies",
+         "safeName": "Washington",
+         "colorPrimary": "#4B2E83",
+         "providerId": 249,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+         "displayAbbreviation": "WASH",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "249"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "e52c9644-717a-46f4-bf16-aeca000b3b44"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "6B9031DF0583"
+          }
+         ],
+         "color": {
+          "light": "#4B2E83",
+          "dark": "#4B2E83"
+         }
+        },
+        "eventId": "350481"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.0100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T04:24:38.321240864Z",
+       "createTime": "2026-12-20T04:24:38.320116062Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "7.8100",
+      "lastPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T04:25:23.518581103Z",
+      "legPrices": [],
+      "tradeId": "EEA4G2FGK72V",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T04:25:23.518581103Z",
+     "updateTime": "2026-12-20T04:25:23.518581103Z",
+     "price": {
+      "value": "0.8400",
+      "currency": "USD"
+     },
+     "qty": "8",
+     "cost": {
+      "value": "6.4904",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EEA4G2F016T5",
+      "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.74",
+       "currency": "USD"
+      },
+      "quantity": 10,
+      "cumQuantity": 10,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "aec-cbb-bayl-wash-2026-12-19",
+       "icon": "",
+       "title": "Baylor vs. Washington",
+       "outcome": "Bears",
+       "eventSlug": "cbb-bayl-wash-2026-12-19",
+       "teamId": 1767,
+       "team": {
+        "id": 1767,
+        "name": "Baylor",
+        "abbreviation": "bayl",
+        "league": "cbb",
+        "record": "16-16",
+        "logo": "",
+        "alias": "Bears",
+        "safeName": "Baylor",
+        "colorPrimary": "#154734",
+        "providerId": 108,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+        "displayAbbreviation": "BAY",
+        "conference": "Big 12",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "108"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "db6e1cab-3fa3-4a93-a673-8b2a358ff4bf"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "FFA6EB6B2189"
+         }
+        ],
+        "color": {
+         "light": "#154734",
+         "dark": "#154734"
+        }
+       },
+       "eventId": "350481"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0900",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T04:25:23.518581103Z",
+      "createTime": "2026-12-20T04:25:23.517456891Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EEA451C0172A",
+      "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.84",
+       "currency": "USD"
+      },
+      "quantity": 286.36,
+      "cumQuantity": 7.81,
+      "leavesQuantity": 278.55,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-cbb-bayl-wash-2026-12-19",
+       "icon": "",
+       "title": "Baylor vs. Washington",
+       "outcome": "Huskies",
+       "eventSlug": "cbb-bayl-wash-2026-12-19",
+       "teamId": 1906,
+       "team": {
+        "id": 1906,
+        "name": "Washington",
+        "abbreviation": "wash",
+        "league": "cbb",
+        "record": "16-17",
+        "logo": "",
+        "alias": "Huskies",
+        "safeName": "Washington",
+        "colorPrimary": "#4B2E83",
+        "providerId": 249,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+        "displayAbbreviation": "WASH",
+        "conference": "Big Ten",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "249"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "e52c9644-717a-46f4-bf16-aeca000b3b44"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "6B9031DF0583"
+         }
+        ],
+        "color": {
+         "light": "#4B2E83",
+         "dark": "#4B2E83"
+        }
+       },
+       "eventId": "350481"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T04:24:38.321240864Z",
+      "createTime": "2026-12-20T04:24:38.320116062Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EEA4G2HG16ZX",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "4.66",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.58",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "1.83",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.58",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "4.66",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "1.83",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "3236514",
+      "question": "Who will win in the upcoming basketball event Baylor vs Washington scheduled for December 19, 2026 at 10:00PM ET?",
+      "slug": "aec-cbb-bayl-wash-2026-12-19",
+      "endDate": "2027-01-03T03:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:02:52Z",
+      "description": "This market will settle to the winner of the Baylor vs Washington men's college basketball game scheduled for December 19, 2026 at 10:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:02:53Z",
+      "updatedAt": "2026-12-20T02:09:00Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T03:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6472340",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-bayl-wash-2026-12-19",
+        "createdAt": "2026-12-05T05:02:53Z",
+        "updatedAt": "2026-12-05T05:02:53Z",
+        "description": "Bears",
+        "marketId": 3236514,
+        "long": true,
+        "teamId": 1767,
+        "team": {
+         "id": 1767,
+         "name": "Baylor",
+         "abbreviation": "bayl",
+         "league": "cbb",
+         "record": "16-16",
+         "logo": "",
+         "alias": "Bears",
+         "safeName": "Baylor",
+         "colorPrimary": "#154734",
+         "providerId": 108,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+         "displayAbbreviation": "BAY",
+         "conference": "Big 12",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "108"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db6e1cab-3fa3-4a93-a673-8b2a358ff4bf"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "FFA6EB6B2189"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+         "color": {
+          "light": "#154734",
+          "dark": "#154734"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6472341",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-bayl-wash-2026-12-19",
+        "createdAt": "2026-12-05T05:02:53Z",
+        "updatedAt": "2026-12-05T05:02:53Z",
+        "description": "Huskies",
+        "marketId": 3236514,
+        "long": false,
+        "teamId": 1906,
+        "team": {
+         "id": 1906,
+         "name": "Washington",
+         "abbreviation": "wash",
+         "league": "cbb",
+         "record": "16-17",
+         "logo": "",
+         "alias": "Huskies",
+         "safeName": "Washington",
+         "colorPrimary": "#4B2E83",
+         "providerId": 249,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+         "displayAbbreviation": "WASH",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "249"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "e52c9644-717a-46f4-bf16-aeca000b3b44"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "6B9031DF0583"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+         "color": {
+          "light": "#4B2E83",
+          "dark": "#4B2E83"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Bears\",\"Huskies\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:02:53Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "7.8100",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EEA4G2FGH72W",
+     "aggressorExecution": {
+      "id": "EEA4G2FGH72X",
+      "order": {
+       "id": "EEA4G2F016T5",
+       "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.74",
+        "currency": "USD"
+       },
+       "quantity": 10,
+       "cumQuantity": 2.19,
+       "leavesQuantity": 7.81,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "aec-cbb-bayl-wash-2026-12-19",
+        "icon": "",
+        "title": "Baylor vs. Washington",
+        "outcome": "Bears",
+        "eventSlug": "cbb-bayl-wash-2026-12-19",
+        "teamId": 1767,
+        "team": {
+         "id": 1767,
+         "name": "Baylor",
+         "abbreviation": "bayl",
+         "league": "cbb",
+         "record": "16-16",
+         "logo": "",
+         "alias": "Bears",
+         "safeName": "Baylor",
+         "colorPrimary": "#154734",
+         "providerId": 108,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+         "displayAbbreviation": "BAY",
+         "conference": "Big 12",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "108"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db6e1cab-3fa3-4a93-a673-8b2a358ff4bf"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "FFA6EB6B2189"
+          }
+         ],
+         "color": {
+          "light": "#154734",
+          "dark": "#154734"
+         }
+        },
+        "eventId": "350481"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0200",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T04:25:23.518581103Z",
+       "createTime": "2026-12-20T04:25:23.517456891Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "2.1900",
+      "lastPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T04:25:23.518581103Z",
+      "legPrices": [],
+      "tradeId": "EEA4G2FGH72W",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0200",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EEA4G2FGH72Y",
+      "order": {
+       "id": "EEA42QB0171Q",
+       "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.84",
+        "currency": "USD"
+       },
+       "quantity": 31,
+       "cumQuantity": 31,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-cbb-bayl-wash-2026-12-19",
+        "icon": "",
+        "title": "Baylor vs. Washington",
+        "outcome": "Huskies",
+        "eventSlug": "cbb-bayl-wash-2026-12-19",
+        "teamId": 1906,
+        "team": {
+         "id": 1906,
+         "name": "Washington",
+         "abbreviation": "wash",
+         "league": "cbb",
+         "record": "16-17",
+         "logo": "",
+         "alias": "Huskies",
+         "safeName": "Washington",
+         "colorPrimary": "#4B2E83",
+         "providerId": 249,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+         "displayAbbreviation": "WASH",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "249"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "e52c9644-717a-46f4-bf16-aeca000b3b44"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "6B9031DF0583"
+          }
+         ],
+         "color": {
+          "light": "#4B2E83",
+          "dark": "#4B2E83"
+         }
+        },
+        "eventId": "350481"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.1200",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.8400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T04:24:28.846097560Z",
+       "createTime": "2026-12-20T04:24:28.845258883Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "2.1900",
+      "lastPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T04:25:23.518581103Z",
+      "legPrices": [],
+      "tradeId": "EEA4G2FGH72W",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T04:25:23.518581103Z",
+     "updateTime": "2026-12-20T04:25:23.518581103Z",
+     "price": {
+      "value": "0.8400",
+      "currency": "USD"
+     },
+     "qty": "2",
+     "cost": {
+      "value": "1.8196",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EEA4G2F016T5",
+      "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.74",
+       "currency": "USD"
+      },
+      "quantity": 10,
+      "cumQuantity": 2.19,
+      "leavesQuantity": 7.81,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "aec-cbb-bayl-wash-2026-12-19",
+       "icon": "",
+       "title": "Baylor vs. Washington",
+       "outcome": "Bears",
+       "eventSlug": "cbb-bayl-wash-2026-12-19",
+       "teamId": 1767,
+       "team": {
+        "id": 1767,
+        "name": "Baylor",
+        "abbreviation": "bayl",
+        "league": "cbb",
+        "record": "16-16",
+        "logo": "",
+        "alias": "Bears",
+        "safeName": "Baylor",
+        "colorPrimary": "#154734",
+        "providerId": 108,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+        "displayAbbreviation": "BAY",
+        "conference": "Big 12",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "108"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "db6e1cab-3fa3-4a93-a673-8b2a358ff4bf"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "FFA6EB6B2189"
+         }
+        ],
+        "color": {
+         "light": "#154734",
+         "dark": "#154734"
+        }
+       },
+       "eventId": "350481"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0200",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T04:25:23.518581103Z",
+      "createTime": "2026-12-20T04:25:23.517456891Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EEA42QB0171Q",
+      "marketSlug": "aec-cbb-bayl-wash-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.84",
+       "currency": "USD"
+      },
+      "quantity": 31,
+      "cumQuantity": 31,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-cbb-bayl-wash-2026-12-19",
+       "icon": "",
+       "title": "Baylor vs. Washington",
+       "outcome": "Huskies",
+       "eventSlug": "cbb-bayl-wash-2026-12-19",
+       "teamId": 1906,
+       "team": {
+        "id": 1906,
+        "name": "Washington",
+        "abbreviation": "wash",
+        "league": "cbb",
+        "record": "16-17",
+        "logo": "",
+        "alias": "Huskies",
+        "safeName": "Washington",
+        "colorPrimary": "#4B2E83",
+        "providerId": 249,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+        "displayAbbreviation": "WASH",
+        "conference": "Big Ten",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "249"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "e52c9644-717a-46f4-bf16-aeca000b3b44"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "6B9031DF0583"
+         }
+        ],
+        "color": {
+         "light": "#4B2E83",
+         "dark": "#4B2E83"
+        }
+       },
+       "eventId": "350481"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.1200",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.8400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T04:24:28.846097560Z",
+      "createTime": "2026-12-20T04:24:28.845258883Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T04:25:23.518581103Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EEA4G2HG16ZX",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "1.31",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.58",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "0.51",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.58",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "1.31",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "0.51",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "3236514",
+      "question": "Who will win in the upcoming basketball event Baylor vs Washington scheduled for December 19, 2026 at 10:00PM ET?",
+      "slug": "aec-cbb-bayl-wash-2026-12-19",
+      "endDate": "2027-01-03T03:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:02:52Z",
+      "description": "This market will settle to the winner of the Baylor vs Washington men's college basketball game scheduled for December 19, 2026 at 10:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:02:53Z",
+      "updatedAt": "2026-12-20T02:09:00Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T03:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6472340",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-bayl-wash-2026-12-19",
+        "createdAt": "2026-12-05T05:02:53Z",
+        "updatedAt": "2026-12-05T05:02:53Z",
+        "description": "Bears",
+        "marketId": 3236514,
+        "long": true,
+        "teamId": 1767,
+        "team": {
+         "id": 1767,
+         "name": "Baylor",
+         "abbreviation": "bayl",
+         "league": "cbb",
+         "record": "16-16",
+         "logo": "",
+         "alias": "Bears",
+         "safeName": "Baylor",
+         "colorPrimary": "#154734",
+         "providerId": 108,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+         "displayAbbreviation": "BAY",
+         "conference": "Big 12",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "108"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "db6e1cab-3fa3-4a93-a673-8b2a358ff4bf"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "FFA6EB6B2189"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BAYL_R%40320x320.png",
+         "color": {
+          "light": "#154734",
+          "dark": "#154734"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6472341",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-bayl-wash-2026-12-19",
+        "createdAt": "2026-12-05T05:02:53Z",
+        "updatedAt": "2026-12-05T05:02:53Z",
+        "description": "Huskies",
+        "marketId": 3236514,
+        "long": false,
+        "teamId": 1906,
+        "team": {
+         "id": 1906,
+         "name": "Washington",
+         "abbreviation": "wash",
+         "league": "cbb",
+         "record": "16-17",
+         "logo": "",
+         "alias": "Huskies",
+         "safeName": "Washington",
+         "colorPrimary": "#4B2E83",
+         "providerId": 249,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+         "displayAbbreviation": "WASH",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "249"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "e52c9644-717a-46f4-bf16-aeca000b3b44"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "6B9031DF0583"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_WASH_R%40320x320.png",
+         "color": {
+          "light": "#4B2E83",
+          "dark": "#4B2E83"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Bears\",\"Huskies\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:02:53Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "2.1900",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -10698,6 +11882,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -10749,6 +11934,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -10795,9 +11981,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -17410,7 +18596,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T03:54:50Z",
+      "updatedAt": "2026-12-20T04:09:23Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -17638,7 +18824,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T03:54:50Z",
+      "updatedAt": "2026-12-20T04:09:23Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -17685,6 +18871,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -18139,6 +19338,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -18190,6 +19390,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -18236,9 +19437,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -18717,6 +19918,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -18768,6 +19970,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -18814,9 +20017,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -19825,6 +21028,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -19876,6 +21080,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -19922,9 +21127,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -20233,7 +21438,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T03:54:50Z",
+      "updatedAt": "2026-12-20T04:09:23Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -20280,6 +21485,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -20565,7 +21783,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T03:54:50Z",
+      "updatedAt": "2026-12-20T04:09:23Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -20612,6 +21830,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -21001,7 +22232,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T03:54:50Z",
+      "updatedAt": "2026-12-20T04:09:23Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -24216,117 +25447,6 @@
      "checkMessage": null,
      "parentTransactionId": ""
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_ACCOUNT_DEPOSIT",
-    "accountBalanceChange": {
-     "transactionId": "EDG3QSWG001R",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_PENDING",
-     "amount": {
-      "value": "25",
-      "currency": "USD"
-     },
-     "updateTime": "2026-12-18T22:06:15.353871379Z",
-     "paymentMethod": null,
-     "createTime": "2026-12-18T22:06:12.212789398Z",
-     "transactions": [
-      {
-       "transactionId": "EDG3QSWG001R",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_PENDING",
-       "amount": {
-        "value": "25",
-        "currency": "USD"
-       },
-       "updateTime": "2026-12-18T22:06:15.353871379Z",
-       "paymentMethod": null,
-       "createTime": "2026-12-18T22:06:12.212789398Z",
-       "externalId": "ppdbzr37",
-       "description": "",
-       "metadata": {
-        "fee_amount": "0.00",
-        "net_amount": "25.00"
-       },
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": {
-        "value": "25",
-        "currency": "USD"
-       },
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": true
-      }
-     ],
-     "externalId": "ppdbzr37",
-     "description": "",
-     "metadata": {
-      "fee_amount": "0.00",
-      "net_amount": "25.00"
-     },
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRANSFER",
-    "accountBalanceChange": {
-     "transactionId": "CNY10WWG000V",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-     "amount": {
-      "value": "-5",
-      "currency": "USD"
-     },
-     "updateTime": "2026-09-23T18:09:52.402149949Z",
-     "paymentMethod": null,
-     "createTime": "2026-09-23T18:09:52.402149949Z",
-     "transactions": [
-      {
-       "transactionId": "CNY10WWG000V",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-       "amount": {
-        "value": "-5",
-        "currency": "USD"
-       },
-       "updateTime": "2026-09-23T18:09:52.402149949Z",
-       "paymentMethod": null,
-       "createTime": "2026-09-23T18:09:52.402149949Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {},
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {},
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
    }
   ]
  },
@@ -24351,15 +25471,15 @@
  "strategy": {
   "daily": {
    "2026-12-19": {
-    "pnl": -3.7,
-    "bets": 3,
-    "wins": 0,
-    "staked": 3.7
+    "pnl": -2.17,
+    "bets": 4,
+    "wins": 1,
+    "staked": 9.67
    }
   },
-  "realized_total": -3.7,
-  "closed_bets": 3,
+  "realized_total": -2.17,
+  "closed_bets": 4,
   "open_bets": 10,
-  "open_cost": 27.76
+  "open_cost": 24.54
  }
 }
