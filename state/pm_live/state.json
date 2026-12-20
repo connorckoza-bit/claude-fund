@@ -290,15 +290,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T02:41:07+00:00",
+  "t": "2026-12-20T02:46:31+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 212,
-  "quoted_now": 14,
+  "quoted_now": 45,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 130.0,
-  "keys": "OK: account value $122.16, buying power $115.80",
+  "keys": "OK: account value $122.37, buying power $115.80",
   "switch": "on"
  },
  "equity_log": [
@@ -705,6 +705,10 @@
   [
    "2026-12-20T02:41:07+00:00",
    122.16
+  ],
+  [
+   "2026-12-20T02:46:31+00:00",
+   122.37
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -864,7 +868,7 @@
  ],
  "breakdown": {
   "cash": 115.8,
-  "positions_value": 6.36,
+  "positions_value": 6.57,
   "buying_power": 115.8,
   "balance_fields": {
    "currentBalance": 115.8,
@@ -891,7 +895,7 @@
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.1800",
+     "value": "0.1200",
      "currency": "USD"
     },
     "cost": {
@@ -907,7 +911,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "0.8100",
+     "value": "0.4500",
      "currency": "USD"
     },
     "cost": {
@@ -939,7 +943,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.2500",
+     "value": "2.8800",
      "currency": "USD"
     },
     "cost": {
@@ -3909,7 +3913,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -3961,7 +3964,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -4008,9 +4010,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -7881,7 +7883,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -7933,7 +7934,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -7980,9 +7980,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -10936,7 +10936,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-19T23:24:11Z",
+      "updatedAt": "2026-12-20T02:38:52Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -11472,6 +11472,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -13032,7 +13045,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-19T23:24:11Z",
+      "updatedAt": "2026-12-20T02:38:52Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -14067,6 +14080,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14399,6 +14425,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
