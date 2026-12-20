@@ -267,3 +267,248 @@ def reset_to_real(real_state, prices, now, books=None, save=True, only=None):
         DIR.mkdir(parents=True, exist_ok=True)
         (DIR / "books.json").write_text(json.dumps(out, indent=1))
     return out
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Weather longshot ghost (Dec 20, Connor: "Sure make a ghost"). Research: backtests/PM_NONSPORTS_FINDINGS.md on branch
+# claude/project-thread-b8bf2p. Buying 5-20c "Highest/Lowest temperature in <city>" buckets 24-48h before the scheduled
+# end returned +35%/bet on history, but history only had last-trade prices and the edge is gone at last+3c. This ghost
+# records REAL Polymarket US asks to find out whether the edge survives the actual spread.
+# FAKE MONEY ONLY. It runs as its own step (python -m fund.us_ghosts weather) with a keyless client, which cannot place
+# orders. It keeps its own file (weather.json) and is NOT in PROFILES or books.json, so the live bot can never mirror it.
+import re
+import time
+from math import sqrt
+
+WEATHER = {"ask_min": 0.05, "ask_max": 0.20, "max_spread": 0.02, "hours": (24, 48), "stake": 3.0,
+           "requote_min": 20, "requote_far_min": 60, "max_quotes": 12, "max_settles": 10, "sleep": 1.2}
+# Smoke test Dec 20: 41 quick quotes got Polymarket's rate limit (1015). The live bot runs just before this on the same
+# server, so stay small: 12 quotes a run at 1.2s, and buckets far from the 5-20c band are re-quoted hourly, not every 20 min.
+WEATHER_TITLE = re.compile(r"^\s*(highest|lowest) temperature in ", re.I)
+# Check-in bar (coordinator note, Dec 20): real-ask results still +3%/bet or better, with enough bets to mean something.
+GOOD_RET, GOOD_BETS, GOOD_DAYS = 0.03, 100, 30
+
+
+def _w_load():
+    try:
+        return json.loads((DIR / "weather.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def _iso(s):
+    return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+
+
+def _num(a):
+    if a is None:
+        return None
+    if isinstance(a, dict):
+        a = a.get("value", a.get("amount"))
+    try:
+        return float(a)
+    except (TypeError, ValueError):
+        return None
+
+
+def bucket_label(slug):
+    """tc-temp-nychigh-2026-12-20-gte44lt45f -> '44-45F'; ...-lt44f -> 'under 44F'; ...-gte52f -> '52F or more'."""
+    tail = re.sub(r"^.*-\d{4}-\d{2}-\d{2}-", "", slug or "")
+    m = re.fullmatch(r"gte(-?\d+)lt(-?\d+)([fc])", tail, re.I)
+    if m:
+        return f"{m[1]}-{m[2]}{m[3].upper()}"
+    m = re.fullmatch(r"(lt|gte)(-?\d+)([fc])", tail, re.I)
+    if m:
+        return f"under {m[2]}{m[3].upper()}" if m[1].lower() == "lt" else f"{m[2]}{m[3].upper()} or more"
+    return tail or slug
+
+
+def weather_events(client, now):
+    """Temperature events whose scheduled end is 24-48h away: [(event, markets)]."""
+    lo, hi = WEATHER["hours"]
+    q = {"active": True, "closed": False, "limit": 100,
+         "endDateMin": (now + timedelta(hours=lo)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+         "endDateMax": (now + timedelta(hours=hi)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    out = []
+    for extra in ({"categories": ["climate"]}, {}):          # category filter first; fall back to a full scan
+        seen = set()
+        for off in range(0, 1000, 100):
+            page = (client.events.list({**q, **extra, "offset": off}) or {}).get("events") or []
+            for e in page:
+                if e.get("slug") not in seen and WEATHER_TITLE.search(e.get("title") or ""):
+                    seen.add(e.get("slug")); out.append(e)
+            if len(page) < 100:
+                break
+        if out:
+            break
+    return out
+
+
+def weather_step(client, now=None, state=None, save=True, sleep=time.sleep):
+    now = now or datetime.now(timezone.utc)
+    stamp = now.isoformat(timespec="seconds")
+    W = state if state is not None else _w_load()
+    W.setdefault("started", stamp)
+    W["rules"] = {**WEATHER, "note": "fake money; buy YES at the real ask, hold to settlement, taker fee on the buy"}
+    for k in ("bets", "seen"):
+        W.setdefault(k, {})
+    W.setdefault("log", []); W.setdefault("quotes", {"in_band": 0, "in_band_tight": 0, "calls": 0, "errors": 0})
+    log = lambda why: W["log"].append({"t": stamp, "why": why}) or print("weather:", why)
+
+    # 1) settle bets whose scheduled end has passed
+    n = 0
+    for slug, b in W["bets"].items():
+        if b["status"] != "open" or now < _iso(b.get("market_end") or b["end"]) + timedelta(hours=2) or n >= WEATHER["max_settles"]:
+            continue
+        n += 1
+        val = None
+        try:
+            val = _num((client.markets.settlement(slug) or {}).get("settlement"))
+        except Exception as e:  # noqa: BLE001  (not settled yet, or endpoint refused): try again next run
+            b["settle_error"] = str(e)[:100]
+        # Smoke test Dec 20: /settlement returns 1 or 0 for settled temperature buckets.
+        if val is not None and val < 0.5:          # make sure a 0 really is settled: a live book means it is not
+            try:
+                bb = (client.markets.bbo(slug) or {}).get("marketData", {})
+                if (_num(bb.get("bestBid")) or 0) > 0.02:
+                    val = None
+            except Exception:  # noqa: BLE001
+                pass
+            sleep(WEATHER["sleep"])
+        if val is None:
+            if now > _iso(b["end"]) + timedelta(days=7):
+                b["status"] = "unresolved"; log(f"UNRESOLVED after 7 days (left out of results): {b['title']}")
+            continue
+        b["payout"] = round(b["qty"] * val, 4)
+        b["pnl"] = round(b["payout"] - b["cost"], 4)
+        b["ret"] = round(b["pnl"] / b["cost"], 4)
+        b["status"], b["settled_t"], b["settlement"] = ("won" if val >= 0.5 else "lost"), stamp, val
+        log(f"{b['status'].upper()}: {b['title']} bought @ {b['ask']:.2f}, {b['ret']:+.0%}")
+
+    # 2) find buckets 24-48h from their scheduled end and quote them (fewest-recent quotes first, capped per run)
+    try:
+        events = weather_events(client, now)
+    except Exception as e:  # noqa: BLE001
+        events = []; log(f"event scan failed: {str(e)[:120]}")
+    cands = []
+    for e in events:
+        end = e.get("endDate")
+        if not end:
+            continue
+        hrs = (_iso(end) - now).total_seconds() / 3600
+        if not (WEATHER["hours"][0] <= hrs <= WEATHER["hours"][1]):
+            continue
+        for m in e.get("markets") or []:
+            slug = m.get("slug")
+            if not slug or m.get("closed") or slug in W["bets"]:
+                continue
+            sn = W["seen"].get(slug, {})
+            last, la = sn.get("last"), sn.get("ask")
+            far = la is not None and not (WEATHER["ask_min"] - 0.03 <= la <= WEATHER["ask_max"] + 0.05)
+            if last and now - _iso(last) < timedelta(minutes=WEATHER["requote_far_min" if far else "requote_min"]):
+                continue
+            cands.append((last or "", slug, e, end, hrs, bucket_label(slug), m.get("endDate")))
+    cands.sort(key=lambda c: c[0])
+    for _, slug, e, end, hrs, label, mend in cands[:WEATHER["max_quotes"]]:
+        sleep(WEATHER["sleep"])                                # stay well under Polymarket's rate limit
+        W["quotes"]["calls"] += 1
+        try:
+            bb = (client.markets.bbo(slug) or {}).get("marketData", {})
+        except Exception as ex:  # noqa: BLE001
+            W["quotes"]["errors"] += 1
+            if "1015" in str(ex) or "rate limit" in str(ex).lower():
+                log("rate limited; stopping quotes for this run"); break
+            continue
+        bid, ask = _num(bb.get("bestBid")), _num(bb.get("bestAsk"))
+        s = W["seen"].setdefault(slug, {"event": e.get("slug"), "title": f"{e.get('title')}: {label}", "end": end,
+                                        "n": 0, "in_band": 0, "tight": 0})
+        s["last"], s["n"] = stamp, s["n"] + 1
+        s["bid"], s["ask"] = bid, ask
+        if ask is None or not (WEATHER["ask_min"] <= ask <= WEATHER["ask_max"]):
+            continue
+        spread = round(ask - bid, 4) if bid is not None else None
+        s["in_band"] += 1; W["quotes"]["in_band"] += 1
+        if spread is None or spread > WEATHER["max_spread"] + 1e-9:
+            s["wide"] = spread
+            continue
+        s["tight"] += 1; W["quotes"]["in_band_tight"] += 1
+        qty = int(WEATHER["stake"] / ask + 1e-9)          # 3.0 // 0.1 is 29 in floats
+        fee = taker_fee(ask, qty)
+        W["bets"][slug] = {"t": stamp, "title": s["title"], "event": e.get("slug"), "end": end, "market_end": mend,
+                           "hours_left": round(hrs, 1),
+                           "ask": ask, "bid": bid, "spread": spread, "ask_depth": bb.get("askDepth"),
+                           "bid_depth": bb.get("bidDepth"), "qty": qty, "fee": fee,
+                           "cost": round(qty * ask + fee, 4), "status": "open"}
+        log(f"FAKE BUY {qty} YES @ {ask:.2f} (bid {bid:.2f}, {hrs:.0f}h left): {s['title']}")
+
+    # 3) forget quotes for markets that ended 3+ days ago (bets are kept forever)
+    W["seen"] = {k: v for k, v in W["seen"].items() if now - _iso(v["end"]) < timedelta(days=3)}
+    W["log"] = W["log"][-500:]
+    W["summary"] = weather_summary(W, now)
+    if save:
+        DIR.mkdir(parents=True, exist_ok=True)
+        (DIR / "weather.json").write_text(json.dumps(W, indent=1))
+        (DIR / "WEATHER.md").write_text(weather_report(W))
+    return W
+
+
+def weather_summary(W, now=None):
+    done = [b for b in W["bets"].values() if b["status"] in ("won", "lost")]
+    by_day = {}
+    for b in done:
+        by_day.setdefault(b["event"], []).append(b["ret"])
+    avgs = [sum(v) / len(v) for v in by_day.values()]
+    k = len(avgs)
+    mean = sum(avgs) / k if k else 0.0
+    sd = sqrt(sum((a - mean) ** 2 for a in avgs) / (k - 1)) if k > 1 else 0.0
+    cost = sum(b["cost"] for b in done)
+    pnl = sum(b["pnl"] for b in done)
+    avg = sum(b["ret"] for b in done) / len(done) if done else 0.0
+    q = W.get("quotes", {})
+    s = {"t": (now or datetime.now(timezone.utc)).isoformat(timespec="seconds"), "settled": len(done),
+         "won": sum(b["status"] == "won" for b in done), "open": sum(b["status"] == "open" for b in W["bets"].values()),
+         "city_days": k, "avg_ret_per_bet": round(avg, 4), "staked": round(cost, 2), "pnl": round(pnl, 2),
+         "roi": round(pnl / cost, 4) if cost else 0.0, "t_stat": round(mean / (sd / sqrt(k)), 2) if k > 1 and sd else None,
+         "avg_spread": round(sum(b["spread"] for b in W["bets"].values()) / len(W["bets"]), 4) if W["bets"] else None,
+         "tight_share": round(q.get("in_band_tight", 0) / q["in_band"], 3) if q.get("in_band") else None}
+    s["going_well"] = bool(avg >= GOOD_RET and len(done) >= GOOD_BETS and k >= GOOD_DAYS)
+    return s
+
+
+def weather_report(W):
+    s = W["summary"]
+    rows = sorted(W["bets"].values(), key=lambda b: b["t"], reverse=True)[:40]
+    lines = ["# Weather longshot ghost (fake money)", "",
+             f"Updated {s['t']}. Started {W.get('started')}. Rules: buy YES on Polymarket US \"Highest/Lowest temperature\" "
+             f"buckets 24-48h before the scheduled end when the real ask is 5-20c and the spread is 2c or less; "
+             f"${WEATHER['stake']:.0f} per bet, taker fee on the buy, hold to settlement.", "",
+             f"- Settled bets: {s['settled']} ({s['won']} won) over {s['city_days']} city-days; open: {s['open']}",
+             f"- Average return per bet: {s['avg_ret_per_bet']:+.1%}; P&L ${s['pnl']:+.2f} on ${s['staked']:.2f} staked "
+             f"({s['roi']:+.1%}); t-stat by city-day: {s['t_stat']}",
+             f"- Average spread paid: {s['avg_spread']}; share of 5-20c quotes with a spread of 2c or less: {s['tight_share']}",
+             f"- Going well (avg +{GOOD_RET:.0%}/bet or better, {GOOD_BETS}+ settled bets, {GOOD_DAYS}+ city-days): "
+             f"{'YES' if s['going_well'] else 'not yet'}", "",
+             "| Bought (UTC) | Market | Ask | Bid | Spread | Hours left | Result | Return |", "|---|---|---|---|---|---|---|---|"]
+    for b in rows:
+        lines.append(f"| {b['t'][:16]} | {b['title']} | {b['ask']:.2f} | {b['bid']:.2f} | {b['spread']:.2f} | "
+                     f"{b['hours_left']} | {b['status']} | {'' if 'ret' not in b else format(b['ret'], '+.0%')} |")
+    return "\n".join(lines) + "\n"
+
+
+def _weather_main():
+    from polymarket_us import PolymarketUS
+    client = PolymarketUS()          # no keys on purpose: this client cannot trade
+    try:
+        s = weather_step(client)["summary"]
+        print("weather:", json.dumps(s))
+    except Exception as e:  # noqa: BLE001
+        print(f"weather ghost failed (ignored): {type(e).__name__}: {str(e)[:150]}")
+    finally:
+        client.close()
+    return 0
+
+
+if __name__ == "__main__":
+    import sys
+    if sys.argv[1:2] == ["weather"]:
+        raise SystemExit(_weather_main())

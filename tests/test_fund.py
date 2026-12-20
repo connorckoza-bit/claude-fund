@@ -1342,6 +1342,68 @@ def test_backtest_v1_caps_after_deposit():
     assert L.CAP == 130.0 and L.STAKE == 6.0
 
 
+class _WeatherClient:
+    """Fake Polymarket US client for the weather ghost: one NYC high event 30h out with three buckets."""
+    def __init__(self, now, settle=None):
+        from types import SimpleNamespace as NS
+        end = (now + __import__("datetime").timedelta(hours=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        self.ev = {"slug": "temp-nychigh-x", "title": "Highest temperature in NYC on December 21?", "endDate": end,
+                   "markets": [{"slug": "b1"}, {"slug": "b2"},
+                               {"slug": "b3"}]}
+        self.bbo_px = {"b1": (0.09, 0.10), "b2": (0.06, 0.10), "b3": (0.40, 0.41)}   # tight longshot, wide longshot, favorite
+        self.settle = settle or {}
+        self.events = NS(list=lambda q: {"events": [self.ev, {"slug": "x", "title": "Will it snow?", "endDate": end}]})
+        amt = lambda v: {"value": str(v)}
+        self.markets = NS(bbo=lambda s: {"marketData": {"bestBid": amt(self.bbo_px[s][0]), "bestAsk": amt(self.bbo_px[s][1]),
+                                                        "askDepth": 50, "bidDepth": 20}},
+                          settlement=lambda s: {"slug": s, "settlement": self.settle[s]})
+
+
+def test_weather_ghost_buys_only_tight_longshots_and_settles():
+    from datetime import datetime, timedelta, timezone
+    from fund import us_ghosts as U
+    now = datetime(2026, 12, 20, 4, tzinfo=timezone.utc)
+    c = _WeatherClient(now)
+    W = U.weather_step(c, now, state={}, save=False, sleep=lambda s: None)
+    assert list(W["bets"]) == ["b1"]                                   # b2 spread 4c, b3 not a longshot
+    b = W["bets"]["b1"]
+    assert (b["ask"], b["bid"], b["spread"], b["qty"]) == (0.10, 0.09, 0.01, 30) and b["status"] == "open"
+    assert W["quotes"]["in_band"] == 2 and W["quotes"]["in_band_tight"] == 1
+    # no double buy, and wide bucket re-quoted only after 20 min
+    W = U.weather_step(c, now + timedelta(minutes=5), state=W, save=False, sleep=lambda s: None)
+    assert list(W["bets"]) == ["b1"] and W["seen"]["b2"]["n"] == 1
+    # settles after the scheduled end: 30 shares x $1 vs $3 + fee
+    c.settle = {"b1": 1.0}
+    W = U.weather_step(c, now + timedelta(hours=32), state=W, save=False, sleep=lambda s: None)
+    b = W["bets"]["b1"]
+    assert b["status"] == "won" and b["payout"] == 30 and abs(b["ret"] - (30 - b["cost"]) / b["cost"]) < 1e-3
+    assert W["summary"]["settled"] == 1 and W["summary"]["going_well"] is False   # far too few bets to call it
+
+
+def test_weather_ghost_never_trades_for_real():
+    import inspect
+    from fund import us_ghosts as U, pm_live as L
+    src = inspect.getsource(U.weather_step) + inspect.getsource(U._weather_main)
+    assert "orders" not in src and "key_id" not in src                       # keyless client, no order calls
+    assert not any("weather" in n for n in U.PROFILES)                       # live bot can never mirror it
+
+
+def test_weather_bucket_labels_and_unsettled_zero():
+    from datetime import datetime, timedelta, timezone
+    from fund import us_ghosts as U
+    assert U.bucket_label("tc-temp-nychigh-2026-12-20-gte44lt45f") == "44-45F"
+    assert U.bucket_label("tc-temp-nychigh-2026-12-18-lt44f") == "under 44F"
+    assert U.bucket_label("tc-temp-nychigh-2026-12-18-gte52f") == "52F or more"
+    now = datetime(2026, 12, 20, 4, tzinfo=timezone.utc)
+    c = _WeatherClient(now, settle={"b1": 0})
+    W = U.weather_step(c, now, state={}, save=False, sleep=lambda s: None)
+    W = U.weather_step(c, now + timedelta(hours=33), state=W, save=False, sleep=lambda s: None)
+    assert W["bets"]["b1"]["status"] == "open"            # says 0 but the book still has a 9c bid: not settled yet
+    c.bbo_px["b1"] = (0.0, 0.01)
+    W = U.weather_step(c, now + timedelta(hours=34), state=W, save=False, sleep=lambda s: None)
+    assert W["bets"]["b1"]["status"] == "lost" and W["bets"]["b1"]["ret"] < -0.99
+
+
 def test_backtest_v1_limits_and_college_range():
     from fund import pm_live as L
     assert L.MAX_BETS == 30 and L.DOG_MAX_BETS == 25
