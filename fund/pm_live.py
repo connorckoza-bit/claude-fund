@@ -542,7 +542,8 @@ def run(client, now=None, live=False):
                         st["closed"] = [x for x in cl if not (x.get("slug") == hs and x.get("exit"))]
                         log(f"SELL DID NOT FILL, still holding {hs}")
                     book[hs] = {"t": stamp, "title": quotes.get(hs, (0, 0, hs))[2], "qty": int(float(hp["netPosition"])),
-                                "price": _amt(hp.get("avgPx")), "cost": round(real_cost, 2), "order": "adopted from account"}
+                                "price": _amt(hp.get("avgPx")), "cost": round(real_cost, 2), "order": "adopted from account",
+                                "hold": True, "rule": "adopted"}  # backtest: holding beats stops; never stop out an adopted bet
                     log(f"ADOPTED untracked position: {book[hs]['qty']} YES {hs} (cost ${real_cost:.2f})")
                 elif abs(book[hs]["cost"] - real_cost) > 0.01:
                     book[hs]["qty"], book[hs]["cost"] = int(float(hp["netPosition"])), round(real_cost, 2)

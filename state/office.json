@@ -47,8 +47,12 @@
    "last_active": "2026-12-19T22:57:39+00:00"
   },
   "executive": {
-   "project": "Real bot on backtest_v1",
+   "project": "Run Lab passes on real money",
    "reports": [
+    {
+     "t": "2026-12-20T00:12:01+00:00",
+     "text": "Portland stop-out -$1.96; fixed adopted bets to hold. No new Lab passes to deploy."
+    },
     {
      "t": "2026-12-19T22:37:23+00:00",
      "text": "Momentum copying is off. Live: underdog value (20-35c, hold to the end) plus up to 2 crash bids. First 3 underdog bets: Jazz 0.30, Lakers 0.32, Bulls 0.33."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T16:13:06+00:00",
      "text": "Connor: early sells are optional, use them for quick profits or failing positions. Added a 'Real bot capabilities' section to TEAM_NOTES.md; ghosts now use the same exits as the real bot."
-    },
-    {
-     "t": "2026-12-19T16:11:44+00:00",
-     "text": "Added early exits to the live bot: take profit at +15 pts or 95c, stop loss at -15 pts. Caps unchanged."
     }
    ],
-   "last_active": "2026-12-19T22:37:23+00:00"
+   "last_active": "2026-12-20T00:12:01+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",

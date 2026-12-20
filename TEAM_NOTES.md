@@ -156,3 +156,6 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - Dec 19 12:44 PM ET (Auditor) Account $30.70 (cash $14.00 + positions $16.70; snapshot predates the $2.50 Iowa buy). Realized -$5.46, unrealized +$0.82, unexplained gap $0.00. USC Upstate take-profit at 0.86 did NOT fill (still held, in-game, spread too wide to quote). book_value still idle.
 - Dec 19 11:37 AM ET (Auditor) Real account $29.50 = cash $14.00 + positions $15.50. Realized -$5.46 (duplicate JEF tie buy, untracked SF women's game), unrealized -$0.38. Unexplained gap $0.00. Live bot ran 11:32 AM. 7 of 8 US ghosts bet within 6h; book_value has not (no 3-pt edge yet, expected).
 - 2026-12-19T22:38 UTC: equity $28.77 (cash $2.12 + positions $26.65); realized +0.65, unrealized vs cost -1.06; 3 underdog buys filled; ghosts not checked for activity (no longer drive real money).
+
+## Real-money decisions
+- 2026-12-20 00:11 UTC (Executive): Portland (old momentum-era bet) was stopped out for -$1.96 real after a sell that didn't fill got re-adopted without its hold flag. Fix: adopted positions now always hold to settlement (backtest: holding beats stops in the NBA). Lab: only PASS is underdog_20_35, already live. Account $27.45.
