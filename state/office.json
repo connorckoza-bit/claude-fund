@@ -195,8 +195,12 @@
    "last_active": "2026-12-20T17:49:14+00:00"
   },
   "auditor": {
-   "project": "Hourly money check",
+   "project": "Hourly reconcile",
    "reports": [
+    {
+     "t": "2026-12-20T19:37:56+00:00",
+     "text": "Equity $123.52, total -$11.82 (realized -$12.37, unrealized +$0.55); no unexplained gap. Bot ran 19:36 UTC; no buys for 14h because the 5 underdogs are still held. Fixed a bug in audit.py that dropped the equity fields."
+    },
     {
      "t": "2026-12-20T18:38:13+00:00",
      "text": "Equity $122.92, no gap. Correction: no buy outage today; tonight's dogs were already held from last night. Drought flag now ignores gaps while 3+ bets are open."
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-20T11:37:56+00:00",
      "text": "Hourly reconcile done; see state/audit.json. No gap."
-    },
-    {
-     "t": "2026-12-20T10:37:55+00:00",
-     "text": "Equity $122.70, total -$12.64 = realized -$12.25 + open -$0.39. No gap; runs updating (last 10:34 UTC)."
     }
    ],
-   "last_active": "2026-12-20T18:38:13+00:00"
+   "last_active": "2026-12-20T19:37:56+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
