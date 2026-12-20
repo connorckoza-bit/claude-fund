@@ -198,6 +198,10 @@
    "project": "Hourly money check",
    "reports": [
     {
+     "t": "2026-12-20T10:37:55+00:00",
+     "text": "Equity $122.70, total -$12.64 = realized -$12.25 + open -$0.39. No gap; runs updating (last 10:34 UTC)."
+    },
+    {
      "t": "2026-12-20T09:38:09+00:00",
      "text": "Equity $122.54, total -$12.80, fully explained (unrealized +$0.?; realized unchanged). Runs healthy."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-20T01:37:42+00:00",
      "text": "Old positions sold cleanly; strategy ledger starts at $23.57. Books reconcile."
-    },
-    {
-     "t": "2026-12-20T00:37:56+00:00",
-     "text": "Real $26.78; drop since last audit is the Portland stop-out plus live game marks. Books reconcile, runs healthy."
     }
    ],
-   "last_active": "2026-12-20T09:38:09+00:00"
+   "last_active": "2026-12-20T10:37:55+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
