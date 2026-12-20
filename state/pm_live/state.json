@@ -25,14 +25,6 @@
    "cost": 3.04,
    "order": "EE2FPZ9G16T5"
   },
-  "aec-nba-orl-atl-2026-12-19": {
-   "t": "2026-12-19T19:29:16+00:00",
-   "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
-   "qty": 7,
-   "price": 0.41000000000000003,
-   "cost": 2.92,
-   "order": "EE2FQ0Q016TC"
-  },
   "aec-nba-uta-cle-2026-12-20": {
    "t": "2026-12-19T22:33:12+00:00",
    "title": "UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers",
@@ -268,18 +260,28 @@
    "t": "2026-12-20T01:01:49+00:00",
    "live": true,
    "why": "CRASH BID cancelled @ 0.64: South Carolina (W) vs. UCLA (W): South Carolina (W) vs UCLA (W)"
+  },
+  {
+   "t": "2026-12-20T01:12:03+00:00",
+   "live": true,
+   "why": "SOLD (stop loss) 7 YES @ 0.24 ($1.68): ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks P&L -1.24"
+  },
+  {
+   "t": "2026-12-20T01:12:03+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 1 YES @ 0.46 (calm price 0.71): HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:06:41+00:00",
+  "t": "2026-12-20T01:12:03+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 202,
-  "quoted_now": 14,
-  "open_bets": 9,
-  "open_cost": 23.46,
+  "quoted_now": 20,
+  "open_bets": 8,
+  "open_cost": 20.54,
   "cap": 36.0,
-  "keys": "OK: account value $26.06, buying power $4.41",
+  "keys": "OK: account value $24.87, buying power $6.00",
   "switch": "on"
  },
  "equity_log": [
@@ -634,6 +636,10 @@
   [
    "2026-12-20T01:06:41+00:00",
    26.06
+  ],
+  [
+   "2026-12-20T01:12:03+00:00",
+   24.87
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -716,17 +722,31 @@
    "pnl": -1.96,
    "exit": "stop loss",
    "order_sell": "EE6DA93G16TC"
+  },
+  {
+   "t": "2026-12-19T19:29:16+00:00",
+   "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "qty": 7,
+   "price": 0.41000000000000003,
+   "cost": 2.92,
+   "order": "EE2FQ0Q016TC",
+   "slug": "aec-nba-orl-atl-2026-12-19",
+   "closed_t": "2026-12-20T01:12:03+00:00",
+   "payout": 1.68,
+   "pnl": -1.24,
+   "exit": "stop loss",
+   "order_sell": "EE7CG98016TG"
   }
  ],
  "breakdown": {
-  "cash": 4.41,
-  "positions_value": 21.65,
-  "buying_power": 4.41,
+  "cash": 6.0,
+  "positions_value": 18.87,
+  "buying_power": 6.0,
   "balance_fields": {
-   "currentBalance": 4.41,
+   "currentBalance": 6,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 4.41,
+   "buyingPower": 6,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -738,8 +758,8 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 4.41,
-   "availableToWithdraw": 4.41,
+   "displayedCash": 6,
+   "availableToWithdraw": 6,
    "bonusHold": 0,
    "bonusPositions": null
   },
@@ -747,7 +767,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "3.0600",
+     "value": "2.5200",
      "currency": "USD"
     },
     "cost": {
@@ -792,22 +812,6 @@
     },
     "expired": false
    },
-   "aec-nba-orl-atl-2026-12-19": {
-    "netPosition": "7",
-    "cashValue": {
-     "value": "2.1000",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "2.9200",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.4170",
-     "currency": "USD"
-    },
-    "expired": false
-   },
    "aec-nba-uta-cle-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
@@ -827,7 +831,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.1600",
+     "value": "0.0200",
      "currency": "USD"
     },
     "cost": {
@@ -890,6 +894,595 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE7CG98GH72Y",
+     "aggressorExecution": {
+      "id": "EE7CG98GK72V",
+      "order": {
+       "id": "EE7CG98016TG",
+       "marketSlug": "aec-nba-orl-atl-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.23",
+        "currency": "USD"
+       },
+       "quantity": 7,
+       "cumQuantity": 7,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_SELL_LONG",
+       "marketMetadata": {
+        "slug": "aec-nba-orl-atl-2026-12-19",
+        "icon": "",
+        "title": "ORL Magic vs. ATL Hawks",
+        "outcome": "Magic",
+        "eventSlug": "nba-orl-atl-2026-12-19",
+        "teamId": 28,
+        "team": {
+         "id": 28,
+         "name": "Orlando Magic",
+         "abbreviation": "orl",
+         "league": "nba",
+         "record": "14-12",
+         "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "alias": "Orlando Magic",
+         "safeName": "Magic",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "colorPrimary": "#007cc6",
+         "providerId": 5,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "displayAbbreviation": "ORL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "5"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "CC72CD00EB95"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+         "color": {
+          "light": "#007cc6",
+          "dark": "#2C4EA9"
+         }
+        },
+        "eventId": "350320"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0900",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T01:13:10.050553204Z",
+       "createTime": "2026-12-20T01:13:10.049031634Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_SELL",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T01:13:10.050553204Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "7.0000",
+      "lastPx": {
+       "value": "0.2400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:13:10.050553204Z",
+      "legPrices": [],
+      "tradeId": "EE7CG98GH72Y",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0900",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE7CG98GK72W",
+      "order": {
+       "id": "EE7AEK2G172K",
+       "marketSlug": "aec-nba-orl-atl-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.24",
+        "currency": "USD"
+       },
+       "quantity": 217.09,
+       "cumQuantity": 44.11,
+       "leavesQuantity": 172.98,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-nba-orl-atl-2026-12-19",
+        "icon": "",
+        "title": "ORL Magic vs. ATL Hawks",
+        "outcome": "Hawks",
+        "eventSlug": "nba-orl-atl-2026-12-19",
+        "teamId": 25,
+        "team": {
+         "id": 25,
+         "name": "Atlanta Hawks",
+         "abbreviation": "atl",
+         "league": "nba",
+         "record": "16-10",
+         "logo": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "alias": "Atlanta Hawks",
+         "safeName": "Hawks",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "colorPrimary": "#e21937",
+         "providerId": 3,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "displayAbbreviation": "ATL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "3"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecb8f-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "B59C1C735494"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
+         "color": {
+          "light": "#e21937",
+          "dark": "#A8383A"
+         }
+        },
+        "eventId": "350320"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.0700",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2400",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T01:08:40.972136962Z",
+       "createTime": "2026-12-20T01:08:40.970136491Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T01:13:10.050553204Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "7.0000",
+      "lastPx": {
+       "value": "0.2400",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:13:10.050553204Z",
+      "legPrices": [],
+      "tradeId": "EE7CG98GH72Y",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2400",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-nba-orl-atl-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T01:13:10.050553204Z",
+     "updateTime": "2026-12-20T01:13:10.050553204Z",
+     "price": {
+      "value": "0.2400",
+      "currency": "USD"
+     },
+     "qty": "7",
+     "cost": {
+      "value": "1.59",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE7CG98016TG",
+      "marketSlug": "aec-nba-orl-atl-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.23",
+       "currency": "USD"
+      },
+      "quantity": 7,
+      "cumQuantity": 7,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_SELL_LONG",
+      "marketMetadata": {
+       "slug": "aec-nba-orl-atl-2026-12-19",
+       "icon": "",
+       "title": "ORL Magic vs. ATL Hawks",
+       "outcome": "Magic",
+       "eventSlug": "nba-orl-atl-2026-12-19",
+       "teamId": 28,
+       "team": {
+        "id": 28,
+        "name": "Orlando Magic",
+        "abbreviation": "orl",
+        "league": "nba",
+        "record": "14-12",
+        "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+        "alias": "Orlando Magic",
+        "safeName": "Magic",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+        "colorPrimary": "#007cc6",
+        "providerId": 5,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+        "displayAbbreviation": "ORL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "5"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "CC72CD00EB95"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+        "color": {
+         "light": "#007cc6",
+         "dark": "#2C4EA9"
+        }
+       },
+       "eventId": "350320"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0900",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T01:13:10.050553204Z",
+      "createTime": "2026-12-20T01:13:10.049031634Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_SELL",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T01:13:10.050553204Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE7AEK2G172K",
+      "marketSlug": "aec-nba-orl-atl-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.24",
+       "currency": "USD"
+      },
+      "quantity": 217.09,
+      "cumQuantity": 44.11,
+      "leavesQuantity": 172.98,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-nba-orl-atl-2026-12-19",
+       "icon": "",
+       "title": "ORL Magic vs. ATL Hawks",
+       "outcome": "Hawks",
+       "eventSlug": "nba-orl-atl-2026-12-19",
+       "teamId": 25,
+       "team": {
+        "id": 25,
+        "name": "Atlanta Hawks",
+        "abbreviation": "atl",
+        "league": "nba",
+        "record": "16-10",
+        "logo": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+        "alias": "Atlanta Hawks",
+        "safeName": "Hawks",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+        "colorPrimary": "#e21937",
+        "providerId": 3,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+        "displayAbbreviation": "ATL",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "3"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ecb8f-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "B59C1C735494"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
+        "color": {
+         "light": "#e21937",
+         "dark": "#A8383A"
+        }
+       },
+       "eventId": "350320"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.0700",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2400",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T01:08:40.972136962Z",
+      "createTime": "2026-12-20T01:08:40.970136491Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T01:13:10.050553204Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE7CG9AG1705",
+     "isAggressor": true,
+     "costBasis": {
+      "value": "2.92",
+      "currency": "USD"
+     },
+     "originalPrice": {
+      "value": "0.40",
+      "currency": "USD"
+     },
+     "realizedPnl": {
+      "value": "-1.33",
+      "currency": "USD"
+     },
+     "effectiveOriginalPrice": {
+      "value": "0.40",
+      "currency": "USD"
+     },
+     "effectiveCostBasis": {
+      "value": "2.92",
+      "currency": "USD"
+     },
+     "effectiveRealizedPnl": {
+      "value": "-1.33",
+      "currency": "USD"
+     },
+     "market": {
+      "id": "3236021",
+      "question": "Who will win in the upcoming basketball event ORL Magic vs ATL Hawks scheduled for December 20, 2026 at 12:00 AM UTC?",
+      "slug": "aec-nba-orl-atl-2026-12-19",
+      "endDate": "2027-01-03T00:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:00:20Z",
+      "description": "This market will settle to the winner of the ORL Magic vs ATL Hawks professional basketball game scheduled for December 19, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:00:20Z",
+      "updatedAt": "2026-12-19T22:39:07Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T00:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6471354",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-orl-atl-2026-12-19",
+        "createdAt": "2026-12-05T05:00:20Z",
+        "updatedAt": "2026-12-05T05:00:20Z",
+        "description": "Magic",
+        "marketId": 3236021,
+        "long": true,
+        "teamId": 28,
+        "team": {
+         "id": 28,
+         "name": "Orlando Magic",
+         "abbreviation": "orl",
+         "league": "nba",
+         "record": "14-12",
+         "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "alias": "Orlando Magic",
+         "safeName": "Magic",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "colorPrimary": "#007cc6",
+         "providerId": 5,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+         "displayAbbreviation": "ORL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "5"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "CC72CD00EB95"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+         "color": {
+          "light": "#007cc6",
+          "dark": "#007cc6"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6471355",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-orl-atl-2026-12-19",
+        "createdAt": "2026-12-05T05:00:20Z",
+        "updatedAt": "2026-12-05T05:00:20Z",
+        "description": "Hawks",
+        "marketId": 3236021,
+        "long": false,
+        "teamId": 25,
+        "team": {
+         "id": 25,
+         "name": "Atlanta Hawks",
+         "abbreviation": "atl",
+         "league": "nba",
+         "record": "16-10",
+         "logo": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "alias": "Atlanta Hawks",
+         "safeName": "Hawks",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "colorPrimary": "#e21937",
+         "providerId": 3,
+         "ordering": "home",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-atl/ATL_light_inset6.png",
+         "displayAbbreviation": "ATL",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "3"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecb8f-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "B59C1C735494"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-atl/ATL_dark_inset6.png",
+         "color": {
+          "light": "#e21937",
+          "dark": "#e21937"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Magic\",\"Hawks\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:00:20Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "7.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -8283,7 +8876,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T00:11:13Z",
+      "updatedAt": "2026-12-20T00:56:08Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -10891,7 +11484,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T00:11:13Z",
+      "updatedAt": "2026-12-20T00:56:08Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -11236,7 +11829,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T00:11:13Z",
+      "updatedAt": "2026-12-20T00:56:08Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -16822,373 +17415,17 @@
      "checkMessage": null,
      "parentTransactionId": ""
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "9CJNDYA000AE",
-     "aggressorExecution": {
-      "id": "9CJNDYB000AE",
-      "order": {
-       "id": "9C7W9EC020AA",
-       "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.078",
-        "currency": "USD"
-       },
-       "quantity": 9,
-       "cumQuantity": 9,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-scosch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "Yes",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Scottie Scheffler",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0300",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0780",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T22:40:50.607861796Z",
-       "createTime": "2026-04-12T22:40:50.600709543Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-       "lastTransactTime": "2026-04-12T22:40:50.607861796Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "9.0000",
-      "lastPx": {
-       "value": "0.0780",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T22:40:50.607861796Z",
-      "legPrices": [],
-      "tradeId": "9CJNDYA000AE",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0300",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.0780",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-13T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "9CJNDYC000AE",
-      "order": {
-       "id": "9C7VT1E000AM",
-       "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.078",
-        "currency": "USD"
-       },
-       "quantity": 6375,
-       "cumQuantity": 4227,
-       "leavesQuantity": 2148,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "tec-masters-winner-2026-04-12-scosch",
-        "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-        "title": "Masters Tournament Champion",
-        "outcome": "No",
-        "eventSlug": "masters-winner-2026-04-12",
-        "subject": {
-         "id": -1,
-         "name": "Scottie Scheffler",
-         "subjectType": ""
-        },
-        "eventId": "6201"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-3.7800",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.0780",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-04-12T22:40:39.505866606Z",
-       "createTime": "2026-04-12T22:40:31.919400318Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-04-12T22:40:50.607861796Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "9.0000",
-      "lastPx": {
-       "value": "0.0780",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-04-12T22:40:50.607861796Z",
-      "legPrices": [],
-      "tradeId": "9CJNDYA000AE",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.9220",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-04-13T00:00:00Z"
-     },
-     "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-04-12T22:40:50.607861796Z",
-     "updateTime": "2026-04-12T22:40:50.607861796Z",
-     "price": {
-      "value": "0.0780",
-      "currency": "USD"
-     },
-     "qty": "9",
-     "cost": {
-      "value": "0.732",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "9C7W9EC020AA",
-      "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.078",
-       "currency": "USD"
-      },
-      "quantity": 9,
-      "cumQuantity": 9,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-scosch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "Yes",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Scottie Scheffler",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0300",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0780",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T22:40:50.607861796Z",
-      "createTime": "2026-04-12T22:40:50.600709543Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_MANUAL",
-      "lastTransactTime": "2026-04-12T22:40:50.607861796Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "9C7VT1E000AM",
-      "marketSlug": "tec-masters-winner-2026-04-12-scosch",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.078",
-       "currency": "USD"
-      },
-      "quantity": 6375,
-      "cumQuantity": 4227,
-      "leavesQuantity": 2148,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "tec-masters-winner-2026-04-12-scosch",
-       "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/event-images/masters.png",
-       "title": "Masters Tournament Champion",
-       "outcome": "No",
-       "eventSlug": "masters-winner-2026-04-12",
-       "subject": {
-        "id": -1,
-        "name": "Scottie Scheffler",
-        "subjectType": ""
-       },
-       "eventId": "6201"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-3.7800",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.0780",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-04-12T22:40:39.505866606Z",
-      "createTime": "2026-04-12T22:40:31.919400318Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-04-12T22:40:50.607861796Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-04-13T00:00:00Z",
-     "updateTradeDate": "2026-04-13T00:00:00Z",
-     "tradeLinkId": "99Y6FBQ0002Z",
-     "isAggressor": true,
-     "market": {
-      "id": "6948",
-      "question": "2026 Masters Tournament Winner",
-      "slug": "tec-masters-winner-2026-04-12-scosch",
-      "endDate": "2026-04-20T20:20:09Z",
-      "category": "sports",
-      "startDate": "2026-03-13T19:26:16Z",
-      "description": "Will Scottie Scheffler win the 2026 Masters Tournament, scheduled for April 6-12, 2026? If the event is postponed, delayed, or rescheduled, the expiration date will be amended to align with the new event date. If the event is not rescheduled within two weeks of the originally scheduled date, the instrument may settle at last fair market prices. If the event is canceled, the instrument may settle at last fair market prices. If the event concludes early, or the participant retires mid-event, the outcome shall be the declared official result. If the participant is eliminated from contention, the instrument will settle to $0.00. In the case of a withdrawal, no-contest, or removal of the participant before the event commences, the instrument will settle to $0.00. If multiple participants are declared as having attained the result, holders receive $1.00 divided by the number of such participants, rounded down to the nearest tick.",
-      "active": false,
-      "marketType": "futures",
-      "closed": true,
-      "createdAt": "2026-03-13T19:31:50Z",
-      "updatedAt": "2026-09-24T23:43:10Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.001,
-      "gameStartTime": "2026-04-06T00:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "13895",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-scosch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "Yes",
-        "price": "0",
-        "marketId": 6948,
-        "long": true,
-        "tradable": true
-       },
-       {
-        "id": "13896",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-masters-winner-2026-04-12-scosch",
-        "createdAt": "2026-03-13T19:31:50Z",
-        "updatedAt": "2026-03-13T19:31:50Z",
-        "description": "No",
-        "price": "1",
-        "marketId": 6948,
-        "long": false,
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"No\",\"Yes\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Scottie Scheffler",
-      "feeCoefficient": 0.11,
-      "titleShort": "Scottie Scheffler",
-      "ep3SyncedAt": "2026-09-24T23:43:10Z",
-      "minimumTradeQty": 1,
-      "comboEnabled": false,
-      "politics": null,
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "9.0000",
-     "comboLegDetails": []
-    }
    }
   ]
  },
- "resting": {}
+ "resting": {
+  "aec-nba-hou-tor-2026-12-20": {
+   "t": "2026-12-20T01:12:03+00:00",
+   "title": "HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors",
+   "price": 0.46,
+   "qty": 1,
+   "id": "EE7CGD3016T7",
+   "ref": 0.715
+  }
+ }
 }
