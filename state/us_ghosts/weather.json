@@ -142,10 +142,10 @@
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: 45-46F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
+   "last": "2026-12-20T21:14:44+00:00",
    "bid": null,
    "ask": 0.03
   },
@@ -164,10 +164,10 @@
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: under 45F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
+   "last": "2026-12-20T21:14:44+00:00",
    "bid": null,
    "ask": 0.03
   },
@@ -197,22 +197,22 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 37-38F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
-   "in_band": 3,
+   "n": 4,
+   "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
-   "bid": 0.08,
+   "last": "2026-12-20T21:14:44+00:00",
+   "bid": 0.05,
    "ask": 0.19,
-   "wide": 0.11
+   "wide": 0.14
   },
   "tc-temp-nyclow-2026-12-21-gte43f": {
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 43F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
-   "in_band": 3,
+   "n": 4,
+   "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
+   "last": "2026-12-20T21:14:44+00:00",
    "bid": 0.01,
    "ask": 0.14,
    "wide": 0.13
@@ -221,10 +221,10 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 35-36F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
-   "in_band": 3,
+   "n": 4,
+   "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
+   "last": "2026-12-20T21:14:44+00:00",
    "bid": 0.01,
    "ask": 0.13,
    "wide": 0.12
@@ -233,10 +233,10 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: under 35F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
-   "in_band": 3,
+   "n": 4,
+   "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
+   "last": "2026-12-20T21:14:44+00:00",
    "bid": null,
    "ask": 0.07,
    "wide": null
@@ -278,10 +278,10 @@
    "event": "temp-miahigh-2026-12-21",
    "title": "Highest temperature in Miami on December 21?: 80F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
+   "last": "2026-12-20T21:14:44+00:00",
    "bid": 0.01,
    "ask": 0.04
   },
@@ -344,12 +344,12 @@
    "event": "temp-mdwhigh-2026-12-21",
    "title": "Highest temperature in Chicago on December 21?: 48-49F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 3,
    "tight": 0,
-   "last": "2026-12-20T20:53:35+00:00",
+   "last": "2026-12-20T21:14:44+00:00",
    "bid": 0.02,
-   "ask": 0.05,
+   "ask": 0.04,
    "wide": 0.03
   },
   "tc-temp-mdwhigh-2026-12-21-lt42f": {
@@ -513,23 +513,23 @@
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: 52-53F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
-   "bid": 0.44,
-   "ask": 0.53
+   "last": "2026-12-20T21:14:44+00:00",
+   "bid": 0.35,
+   "ask": 0.44
   },
   "tc-temp-sfohigh-2026-12-21-gte54lt55f": {
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: 54-55F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
-   "bid": 0.34,
-   "ask": 0.35
+   "last": "2026-12-20T21:14:44+00:00",
+   "bid": 0.47,
+   "ask": 0.58
   },
   "tc-temp-sfohigh-2026-12-21-gte56f": {
    "event": "temp-sfohigh-2026-12-21",
@@ -581,23 +581,23 @@
    "event": "temp-phlhigh-2026-12-21",
    "title": "Highest temperature in Philadelphia on December 21?: 56F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
-   "bid": 0.49,
-   "ask": 0.5
+   "last": "2026-12-20T21:14:44+00:00",
+   "bid": 0.36,
+   "ask": 0.37
   },
   "tc-temp-phlhigh-2026-12-21-gte54lt55f": {
    "event": "temp-phlhigh-2026-12-21",
    "title": "Highest temperature in Philadelphia on December 21?: 54-55F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
-   "bid": 0.42,
-   "ask": 0.44
+   "last": "2026-12-20T21:14:44+00:00",
+   "bid": 0.47,
+   "ask": 0.51
   },
   "tc-temp-phlhigh-2026-12-21-gte52lt53f": {
    "event": "temp-phlhigh-2026-12-21",
@@ -1010,13 +1010,13 @@
   }
  ],
  "quotes": {
-  "in_band": 58,
+  "in_band": 62,
   "in_band_tight": 5,
-  "calls": 157,
+  "calls": 169,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T21:10:09+00:00",
+  "t": "2026-12-20T21:14:44+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1027,7 +1027,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.086,
+  "tight_share": 0.081,
   "going_well": false
  }
 }
