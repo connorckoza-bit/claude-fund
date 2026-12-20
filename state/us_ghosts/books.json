@@ -2154,7 +2154,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.61,
+    "price": 0.62,
     "stake": 2.52,
     "shares": 4
    }
@@ -2527,10 +2527,14 @@
    {
     "t": "2026-12-20T07:05:33+00:00",
     "value": 23.3
+   },
+   {
+    "t": "2026-12-20T07:22:50+00:00",
+    "value": 23.34
    }
   ],
   "trades": 14,
-  "value": 23.3,
+  "value": 23.34,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2168,
@@ -2542,7 +2546,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_book_value": {
@@ -2919,7 +2923,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.61,
+    "price": 0.62,
     "stake": 2.52,
     "shares": 4
    }
@@ -3322,10 +3326,14 @@
    {
     "t": "2026-12-20T07:05:33+00:00",
     "value": 23.03
+   },
+   {
+    "t": "2026-12-20T07:22:50+00:00",
+    "value": 23.07
    }
   ],
   "trades": 19,
-  "value": 23.03,
+  "value": 23.07,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2259,
@@ -3337,7 +3345,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_line_chase": {
