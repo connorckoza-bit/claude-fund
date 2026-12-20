@@ -45,6 +45,7 @@ svg{display:block;width:100%;height:auto}svg text{fill:var(--ink2);font-size:11p
   <div class="card"><h2>Strategy profit by day <small>settled bets only</small></h2><div id="daychart"></div><div id="daytable"></div></div>
 </div>
 
+<div class="card"><h2>Proof <small>is the edge real? three tests</small></h2><div id="proof"></div></div>
 <div class="card"><h2>Forecast <small>week · month · year · simulation, not a promise</small></h2><div id="fc"></div></div>
 
 <div class="card"><h2>Open bets <small id="opensub"></small></h2><div id="open"></div></div>
@@ -188,6 +189,17 @@ function fan(k,z,e){
     showTip(ev,`${k=="year"?"Day "+i+" (~month "+(i/30.4).toFixed(1)+")":lab(i)}<br>Cautious median <b>${usd(a[i][1])}</b><br>Range ${usd(a[i][0])} to ${usd(a[i][2])}<br>If the edge holds <b>${usd(b[i][1])}</b>`)});
   el.querySelector(".hit").addEventListener("mouseleave",()=>{hideTip();xh.setAttribute("opacity",0)});
 }
+function proofPanel(P){
+  const el=$("proof");if(!P||!P.summary){el.innerHTML='<p class="muted">The proof tracker starts with the next bot run.</p>';return}
+  const S=P.summary,pc=v=>v==null?"—":(v>0?"+":v<0?"−":"")+Math.abs(v*100).toFixed(1)+"%";
+  const bar=(n,need)=>{const f=Math.min(1,n/(need||1));return `<div style="height:6px;background:#252c3a;border-radius:4px;margin:8px 0 4px"><div style="width:${(f*100).toFixed(0)}%;height:6px;border-radius:4px;background:#6ea8fe"></div></div><div class="s">${n} of ~${need} needed</div>`};
+  const verdict=(t,n,need)=>n<10?"Too early to tell":t==null?"—":t>=2?"✅ Edge looks real":t<=-2?"❌ Losing beyond luck":n>=need?"No clear edge":"Still within luck";
+  const r=S.real,f=S.fake,c=S.clv;
+  const T=[["1 · Real bets",`<span class="${cls(r.avg)}">${pc(r.avg)}</span> <span class="muted" style="font-size:13px">per bet</span>`,`${verdict(r.t,r.n,r.needed)}${r.t!=null?` · t ${r.t}`:""}`,bar(r.n,r.needed),"Settled real-money bets. Wins about 1 in 3, so it needs many bets."],
+    ["2 · Fake-bet tracker",`<span class="${cls(f.avg)}">${pc(f.avg)}</span> <span class="muted" style="font-size:13px">per bet</span>`,`${verdict(f.t,f.n,f.needed)}${f.t!=null?` · t ${f.t}`:""} · ${S.fake_open} waiting`,bar(f.n,f.needed),"Every underdog that fits the rules, paper-bought at the real price with no cash limits."],
+    ["3 · Beating the close",`<span class="${cls(c.avg_cents)}">${c.avg_cents==null?"—":(c.avg_cents>0?"+":"")+c.avg_cents+"¢"}</span> <span class="muted" style="font-size:13px">vs pre-game price</span>`,`${c.beat_share==null?"Too early to tell":Math.round(c.beat_share*100)+"% of bets beat it"}${c.t!=null&&c.n>=10?` · t ${c.t}`:""}`,bar(c.n,c.needed),"Did the price move our way before tip-off? Positive on average is the earliest sign of a real edge."]];
+  el.innerHTML=`<div class="tiles">${T.map(([l,v,x,b,h])=>`<div class="tile"><div class="l">${l}</div><div class="v" style="font-size:22px">${v}</div><div class="s">${x}</div>${b}<div class="s muted" style="margin-top:6px">${h}</div></div>`).join("")}</div><p class="note">"t" measures how sure we are: 2 or more means the result is very unlikely to be luck. Needed counts assume a +${Math.round(S.edge_assumed*100)}% edge. Updated ${et(S.t)}.</p>`;
+}
 function forecast(F){
   if(!F){$("fc").innerHTML='<p class="muted">The first forecast appears after the next bot run.</p>';return}
   const pc=v=>v==null?"—":(v>0?"+":v<0?"−":"")+Math.abs(v*100).toFixed(0)+"%";
@@ -217,10 +229,10 @@ function forecast(F){
   $("fc").querySelectorAll("rect").forEach(r=>{r.addEventListener("mousemove",e=>showTip(e,r.dataset.t));r.addEventListener("mouseleave",hideTip)});
 }
 async function load(){
-  const [S,P,W,O,F]=await Promise.all([get("state/pm_live/state.json"),get("state/pm_live/prices.json"),get("state/us_ghosts/weather.json"),get("state/office.json"),get("state/forecast.json")]);
+  const [S,P,W,O,F,PR]=await Promise.all([get("state/pm_live/state.json"),get("state/pm_live/prices.json"),get("state/us_ghosts/weather.json"),get("state/office.json"),get("state/forecast.json"),get("state/pm_live/proof.json")]);
   if(!S){$("upd").textContent="couldn't load data, retrying";return}
   $("upd").textContent="last bot run "+et((S.summary||{}).t);
-  tiles(S);eqChart(S);dayChart(S);openBets(S,P||{});closedBets(S);rules(S);weather(W);feed(O);forecast(F);
+  tiles(S);eqChart(S);dayChart(S);openBets(S,P||{});closedBets(S);rules(S);weather(W);feed(O);forecast(F);proofPanel(PR);
 }
 load();setInterval(load,60000);
 </script>

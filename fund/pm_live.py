@@ -790,6 +790,12 @@ def run(client, now=None, live=False):
         open_cost += cost
         buying_power -= cost
         log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} ({why_sig if why_sig != "history" else f"up {mid - _base(prices[slug], now):+.0%} since ~{12 if _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)) is None else 24}h ago"})")
+    try:   # Dec 20 (Connor: "how do we prove the edge"): fake-bet tracker + closing-price check, no trading
+        import sys
+        from . import proof
+        proof.update(client, st, book, quotes, soon, now, stamp, live, sys.modules[__name__], DIR / "proof.json")
+    except Exception as e:
+        print(f"proof tracker failed (ignored): {str(e)[:120]}")
     st["log"] = st["log"][-300:]
     st["summary"] = {"t": stamp, "live": live, "mirroring": mirror, "markets_tracked": len(prices), "quoted_now": len(quotes),
                      "open_bets": len(book), "open_cost": round(open_cost, 2), "cap": CAP}

@@ -1454,3 +1454,24 @@ def test_book_gap_limited_to_underdog_range():
     src = inspect.getsource(L)
     assert "DOG_MIN <= ask <= DOG_MAX_BY_SPORT.get(sport_of(slug), DOG_MAX)):" in src
     assert not (L.DOG_MIN <= 0.60 <= L.DOG_MAX_BY_SPORT.get("ncaa-basketball", L.DOG_MAX))
+
+
+def test_proof_tracker(tmp_path):
+    from datetime import datetime, timezone, timedelta
+    from fund import pm_live as L, proof
+    now = datetime(2026, 12, 20, 18, tzinfo=timezone.utc)
+    slug = "aec-cbb-aaa-bbb-2026-12-20"
+    L.GAME_END[slug] = (now + timedelta(hours=5)).isoformat()
+    class C:
+        class markets:
+            @staticmethod
+            def settlement(s): return {"settlement": 1}
+    st = {"closed": [{"rule": "underdog", "pnl": 2.0, "cost": 1.0}, {"rule": "underdog", "pnl": -1.0, "cost": 1.0}]}
+    book = {}
+    pf = proof.update(C, st, book, {slug: (0.29, 0.30, "A vs B: A")}, {slug}, now, now.isoformat(), True, L, tmp_path / "p.json")
+    assert slug in pf["fake"] and pf["fake"][slug]["paid"] == 0.30 and pf["fake"][slug]["close"] == 0.29
+    later = now + timedelta(hours=8)
+    pf = proof.update(C, st, book, {}, set(), later, later.isoformat(), True, L, tmp_path / "p.json")
+    s = pf["summary"]
+    assert pf["fake"][slug]["won"] == 1.0 and s["fake"]["n"] == 1 and s["real"]["n"] == 2 and s["clv"]["n"] == 1
+    assert s["clv"]["avg_cents"] == -1.0
