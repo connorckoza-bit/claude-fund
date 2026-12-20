@@ -282,18 +282,23 @@
    "t": "2026-12-20T02:06:32+00:00",
    "live": true,
    "why": "CRASH BID posted: 5 YES @ 0.46 (calm price 0.71): HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
+  },
+  {
+   "t": "2026-12-20T02:14:53+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 4 YES @ 0.54 (calm price 0.79): SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
   }
  ],
  "summary": {
-  "t": "2026-12-20T02:09:48+00:00",
+  "t": "2026-12-20T02:14:53+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 210,
-  "quoted_now": 10,
+  "markets_tracked": 211,
+  "quoted_now": 45,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 130.0,
-  "keys": "OK: account value $123.02, buying power $115.80",
+  "keys": "OK: account value $122.90, buying power $115.80",
   "switch": "on"
  },
  "equity_log": [
@@ -680,6 +685,10 @@
   [
    "2026-12-20T02:06:32+00:00",
    123.02
+  ],
+  [
+   "2026-12-20T02:14:53+00:00",
+   122.9
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -839,7 +848,7 @@
  ],
  "breakdown": {
   "cash": 115.8,
-  "positions_value": 7.22,
+  "positions_value": 7.1,
   "buying_power": 115.8,
   "balance_fields": {
    "currentBalance": 115.8,
@@ -866,7 +875,7 @@
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.1400",
+     "value": "0.2000",
      "currency": "USD"
     },
     "cost": {
@@ -914,7 +923,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.9700",
+     "value": "2.7900",
      "currency": "USD"
     },
     "cost": {
@@ -4473,7 +4482,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -4525,7 +4533,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -4572,9 +4579,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11912,7 +11919,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -11964,7 +11970,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -12011,9 +12016,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12492,7 +12497,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -12544,7 +12548,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -12591,9 +12594,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -13602,7 +13605,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -13654,7 +13656,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -13701,9 +13702,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -19519,6 +19520,14 @@
    "qty": 5,
    "id": "EE864VQG16T7",
    "ref": 0.715
+  },
+  "aec-nba-sa-no-2026-12-20": {
+   "t": "2026-12-20T02:14:53+00:00",
+   "title": "SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
+   "price": 0.54,
+   "qty": 4,
+   "id": "EE8A1HAG16T7",
+   "ref": 0.785
   }
  },
  "strategy": {

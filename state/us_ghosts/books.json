@@ -1297,15 +1297,6 @@
     "price": 0.25,
     "stake": 3.0,
     "shares": 12
-   },
-   "aec-cbb-utahst-tulsa-2026-12-19": {
-    "t": "2026-12-20T02:06:32+00:00",
-    "title": "Utah State vs. Tulsa: Utah State vs Tulsa",
-    "side": "NO",
-    "entry": 0.07,
-    "price": 0.07,
-    "stake": 2.94,
-    "shares": 42
    }
   },
   "log": [
@@ -1378,6 +1369,11 @@
     "t": "2026-12-20T02:06:32+00:00",
     "value": 25.03,
     "why": "BET $2.94 on NO at 7%: Utah State vs. Tulsa: Utah State vs Tulsa (moved +7% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-20T02:14:53+00:00",
+    "value": 24.84,
+    "why": "LOST: Utah State vs. Tulsa: Utah State vs Tulsa (NO) paid $0.00 on $2.94"
    }
   ],
   "history": [
@@ -1508,13 +1504,17 @@
    {
     "t": "2026-12-20T02:06:32+00:00",
     "value": 24.84
+   },
+   {
+    "t": "2026-12-20T02:14:53+00:00",
+    "value": 21.9
    }
   ],
   "trades": 8,
-  "value": 24.84,
+  "value": 21.9,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1879,
+  "worst_drop": -0.2624,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
@@ -1522,8 +1522,7 @@
    "NO @ 46%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "NO @ 32%: San Francisco vs. George Washington: San Francisco vs George Washington",
    "NO @ 29%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "NO @ 25%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "NO @ 7%: Utah State vs. Tulsa: Utah State vs Tulsa"
+   "NO @ 25%: Sam Houston vs. Utah: Sam Houston vs Utah"
   ]
  },
  "pm_us_game_momentum_3h": {
