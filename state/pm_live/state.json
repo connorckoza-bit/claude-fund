@@ -601,18 +601,28 @@
    "t": "2026-12-20T23:13:35+00:00",
    "live": true,
    "why": "BUY NOT FILLED (no position on the account): PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies"
+  },
+  {
+   "t": "2026-12-20T23:20:08+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled @ 0.35: GS Warriors vs. MIL Bucks: Golden State Warriors vs Milwaukee Bucks"
+  },
+  {
+   "t": "2026-12-20T23:20:08+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 3 YES @ 0.39 (calm price 0.64): IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   }
  ],
  "summary": {
-  "t": "2026-12-20T23:13:35+00:00",
+  "t": "2026-12-20T23:20:08+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 176,
-  "quoted_now": 32,
+  "quoted_now": 12,
   "open_bets": 9,
   "open_cost": 20.52,
   "cap": 130.0,
-  "keys": "OK: account value $130.40, buying power $102.36",
+  "keys": "OK: account value $130.12, buying power $102.36",
   "switch": "on"
  },
  "equity_log": [
@@ -1515,6 +1525,10 @@
   [
    "2026-12-20T23:13:35+00:00",
    130.4
+  ],
+  [
+   "2026-12-20T23:20:08+00:00",
+   130.12
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1865,7 +1879,7 @@
  ],
  "breakdown": {
   "cash": 102.36,
-  "positions_value": 28.04,
+  "positions_value": 27.76,
   "buying_power": 102.36,
   "balance_fields": {
    "currentBalance": 102.3574,
@@ -1940,7 +1954,7 @@
    "aec-cbb-portst-ore-2026-12-20": {
     "netPosition": "4",
     "cashValue": {
-     "value": "0.8800",
+     "value": "0.8000",
      "currency": "USD"
     },
     "cost": {
@@ -1972,7 +1986,7 @@
    "aec-nba-uta-cle-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
-     "value": "3.7000",
+     "value": "3.5000",
      "currency": "USD"
     },
     "cost": {
@@ -4101,7 +4115,7 @@
       "marketType": "moneyline",
       "closed": false,
       "createdAt": "2026-12-06T05:02:23Z",
-      "updatedAt": "2026-12-20T18:24:43Z",
+      "updatedAt": "2026-12-20T23:08:48Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-21T03:00:00Z",
@@ -22524,7 +22538,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:47Z",
-      "updatedAt": "2026-12-20T22:53:40Z",
+      "updatedAt": "2026-12-20T23:08:42Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T01:00:00Z",
@@ -23716,7 +23730,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:47Z",
-      "updatedAt": "2026-12-20T22:53:40Z",
+      "updatedAt": "2026-12-20T23:08:42Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T01:00:00Z",
@@ -25583,7 +25597,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:16Z",
-      "updatedAt": "2026-12-20T22:53:46Z",
+      "updatedAt": "2026-12-20T23:08:48Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -25695,19 +25709,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -25725,13 +25726,13 @@
    "id": "EESXK5S016T7",
    "ref": 0.795
   },
-  "aec-nba-gs-mil-2026-12-20": {
-   "t": "2026-12-20T22:46:40+00:00",
-   "title": "GS Warriors vs. MIL Bucks: Golden State Warriors vs Milwaukee Bucks",
-   "price": 0.35,
+  "aec-nba-ind-lac-2026-12-20": {
+   "t": "2026-12-20T23:20:08+00:00",
+   "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "price": 0.39,
    "qty": 3,
-   "id": "EESXK69016TR",
-   "ref": 0.605
+   "id": "EETCAQ4G16T9",
+   "ref": 0.635
   }
  },
  "strategy": {
