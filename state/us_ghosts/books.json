@@ -264,6 +264,10 @@
    {
     "t": "2026-12-20T14:29:27+00:00",
     "value": 26.79
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
+    "value": 26.79
    }
   ],
   "trades": 0,
@@ -2468,6 +2472,10 @@
    {
     "t": "2026-12-20T14:29:27+00:00",
     "value": 21.96
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
+    "value": 21.96
    }
   ],
   "trades": 8,
@@ -2561,7 +2569,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.61,
+    "price": 0.62,
     "stake": 2.52,
     "shares": 4
    }
@@ -3030,10 +3038,14 @@
    {
     "t": "2026-12-20T14:53:50+00:00",
     "value": 23.4
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
+    "value": 23.44
    }
   ],
   "trades": 14,
-  "value": 23.4,
+  "value": 23.44,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2175,
@@ -3045,7 +3057,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_book_value": {
@@ -3385,6 +3397,10 @@
    {
     "t": "2026-12-20T14:29:27+00:00",
     "value": 28.35
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
+    "value": 28.35
    }
   ],
   "trades": 2,
@@ -3474,7 +3490,7 @@
     "title": "Siena vs. Colgate: Siena vs Colgate",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.61,
+    "price": 0.62,
     "stake": 2.52,
     "shares": 4
    }
@@ -3973,10 +3989,14 @@
    {
     "t": "2026-12-20T14:53:50+00:00",
     "value": 23.13
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
+    "value": 23.17
    }
   ],
   "trades": 19,
-  "value": 23.13,
+  "value": 23.17,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2266,
@@ -3988,7 +4008,7 @@
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 42%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
-   "YES @ 61%: Siena vs. Colgate: Siena vs Colgate"
+   "YES @ 62%: Siena vs. Colgate: Siena vs Colgate"
   ]
  },
  "pm_us_line_chase": {
@@ -4239,6 +4259,10 @@
    },
    {
     "t": "2026-12-20T14:29:27+00:00",
+    "value": 26.99
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
     "value": 26.99
    }
   ],
@@ -4509,6 +4533,10 @@
    },
    {
     "t": "2026-12-20T14:29:27+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
     "value": 26.79
    }
   ],
@@ -4835,6 +4863,10 @@
    },
    {
     "t": "2026-12-20T14:29:27+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T15:01:18+00:00",
     "value": 26.79
    }
   ],
