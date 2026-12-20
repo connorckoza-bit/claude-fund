@@ -198,6 +198,10 @@
    "project": "Hourly reconciliation",
    "reports": [
     {
+     "t": "2026-12-20T05:37:40+00:00",
+     "text": "Books reconcile; runs healthy."
+    },
+    {
      "t": "2026-12-20T04:37:31+00:00",
      "text": "Account $129.61 (up $6 since deposit); settlement fixes working (Bulls recorded, Baylor sold +$1.53). No gap."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-19T19:37:42+00:00",
      "text": "$29.10 reconciles (realized -$5.18, unrealized -$0.86, fees ~$0.20). New 2:29 PM buys: Georgia 6 @ 50c, ORL Magic 7 @ 41c."
-    },
-    {
-     "t": "2026-12-19T18:37:48+00:00",
-     "text": "$30.72 reconciles; ~$0.13 of trading fees now visible (5c on a $4 sale, 8c on a $2.50 buy, ~2-3%)."
     }
    ],
-   "last_active": "2026-12-20T04:37:31+00:00"
+   "last_active": "2026-12-20T05:37:40+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
