@@ -456,15 +456,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T12:19:13+00:00",
+  "t": "2026-12-20T12:24:03+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 140,
-  "quoted_now": 5,
+  "quoted_now": 21,
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
-  "keys": "OK: account value $122.79, buying power $107.66",
+  "keys": "OK: account value $122.64, buying power $107.66",
   "switch": "on"
  },
  "equity_log": [
@@ -1071,6 +1071,10 @@
   [
    "2026-12-20T12:19:13+00:00",
    122.79
+  ],
+  [
+   "2026-12-20T12:24:03+00:00",
+   122.64
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1330,7 +1334,7 @@
  ],
  "breakdown": {
   "cash": 107.66,
-  "positions_value": 15.13,
+  "positions_value": 14.98,
   "buying_power": 107.66,
   "balance_fields": {
    "currentBalance": 107.66,
@@ -1437,7 +1441,7 @@
    "aec-wcbb-bcook-tows-2026-12-20": {
     "netPosition": "5",
     "cashValue": {
-     "value": "1.1500",
+     "value": "1.1000",
      "currency": "USD"
     },
     "cost": {
@@ -1453,7 +1457,7 @@
    "aec-wcbb-mrcy-robms-2026-12-20": {
     "netPosition": "5",
     "cashValue": {
-     "value": "1.0500",
+     "value": "0.9500",
      "currency": "USD"
     },
     "cost": {
