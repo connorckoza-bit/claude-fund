@@ -25,7 +25,7 @@ WARMUP = False
 BIG_EDGE = 0.06                       # sportsbook-vs-market gap that always justifies a real bet
 TAKE_PROFIT, STOP_LOSS = 0.10, 0.15
 COPY_SLIP = 0.03   # copy a mirrored ghost's open pick only within 3 points of its entry   # per-bet early exits (points of price)
-LOSS_STOP = 0.40   # stop for good after losing 40% of the starting value
+LOSS_STOP = None   # Dec 19 8:39 PM ET (Connor: "Take the stop out completely"): no loss stop. Was 0.40.
 # Dec 19 8:38 PM ET (Connor, decision card): measure the 40% stop from the strategy's start ($23.57 after the old
 # positions were sold), not the original $35.34. Stop level: $14.14.
 STOP_BASELINE = 23.57
@@ -234,9 +234,13 @@ BET_FRAC = 0.02   # Dec 19 6:40 PM ET: compounding sim of the backtest (Connor: 
                   # average bet made +16%. At 2% of account value per bet the same 60 days ran $100 -> $127 (worst dip 36%).
 
 
-def _stake(eq, price):
+STRONG_FRAC, STRONG_GAP = 0.05, 0.05   # Dec 19 8:39 PM ET (Connor): bet 5% instead of 2% when the edge is heavy,
+# meaning the sportsbooks' fair price is 5+ points above what we pay. Still never more than $3 a bet.
+
+
+def _stake(eq, price, frac=None):
     """Dollars to bet: 2% of account value, at least one share, never above the $3 cap."""
-    return min(STAKE, max(price, BET_FRAC * (eq or 0)))
+    return min(STAKE, max(price, (frac or BET_FRAC) * (eq or 0)))
 
 
 def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp, log, live, open_cost, buying_power, eq=None):
@@ -265,7 +269,13 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
                 ask = round(fask + 0.01, 2)
             except Exception:
                 continue
-        qty = int(_stake(eq, ask) // ask)
+        try:   # sportsbook view (NBA/NFL/NHL where ESPN has odds); also sizes up the heavy-edge bets
+            from .game_match import fair_yes, load as _lg, fresh as _fr
+            book_fair = fair_yes(slug, _lg() if _fr(now) else [])
+        except Exception:
+            book_fair = None
+        strong = book_fair is not None and book_fair - ask >= STRONG_GAP
+        qty = int(_stake(eq, ask, STRONG_FRAC if strong else None) // ask)
         cost = qty * ask
         if qty < 1 or open_cost + cost > CAP or cost > buying_power:
             continue
@@ -277,15 +287,10 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
                                              "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL"}) or {}).get("id")
             except Exception as e:
                 log(f"ORDER FAILED {title}: {e}"); continue
-        try:   # record the sportsbook view (NBA only for now) to test "only dogs the books also like" once 30+ bets settle
-            from .game_match import fair_yes, load as _lg, fresh as _fr
-            book_fair = fair_yes(slug, _lg() if _fr(now) else [])
-        except Exception:
-            book_fair = None
         book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid,
-                      "hold": not dog_exit, "rule": "underdog", "sport": sp, "book_fair": book_fair, **dog_exit}
+                      "hold": not dog_exit, "rule": "underdog", "sport": sp, "book_fair": book_fair, "strong": strong, **dog_exit}
         open_cost += cost; buying_power -= cost; dogs += 1; events.add(ev)
-        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value, {'stop at -15c' if dog_exit else 'hold to the end'})")
+        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value{', HEAVY EDGE 5%: books say ' + f'{book_fair:.2f}' if strong else ''}, {'stop at -15c' if dog_exit else 'hold to the end'})")
     # --- 2. crash bids (resting GTC bids) ---
     resting = st.setdefault("resting", {})
     open_ids = None
@@ -515,7 +520,7 @@ def run(client, now=None, live=False):
         st["baseline"] = eq
     if STOP_BASELINE and st["baseline"] != STOP_BASELINE and not st["halted"]:
         st["baseline"] = STOP_BASELINE
-    if live and st["baseline"] is not None and eq <= st["baseline"] * (1 - LOSS_STOP) and not st["halted"]:
+    if LOSS_STOP and live and st["baseline"] is not None and eq <= st["baseline"] * (1 - LOSS_STOP) and not st["halted"]:
         st["halted"] = {"t": stamp, "why": f"equity ${eq:.2f} is down {LOSS_STOP:.0%}+ from the start (${st['baseline']:.2f})"}
         log(f"HALTED: {st['halted']['why']}")
     if st["halted"]:

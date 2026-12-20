@@ -609,7 +609,7 @@ def autouse_nosleep(monkeypatch, request):
     import fund.pm_live as _L
     monkeypatch.setattr(_L.time, "sleep", lambda s: None)
     if "stop_baseline" not in request.node.name:
-        monkeypatch.setattr(_L, "STOP_BASELINE", None)
+        monkeypatch.setattr(_L, "STOP_BASELINE", None); monkeypatch.setattr(_L, "LOSS_STOP", 0.40)
     if "backtest_v1" not in request.node.name:     # older tests cover the momentum-mirroring mode
         monkeypatch.setattr(_L, "STRATEGY", "momentum")
         monkeypatch.setattr(_L, "LIQUIDATE_LEGACY", False)
@@ -1314,4 +1314,5 @@ def test_backtest_v1_liquidates_pre_strategy_bets(monkeypatch):
 
 def test_pm_live_stop_baseline_is_strategy_start():
     from fund import pm_live as L
-    assert L.STOP_BASELINE == 23.57 and round(L.STOP_BASELINE * (1 - L.LOSS_STOP), 2) == 14.14
+    assert L.LOSS_STOP is None    # Connor removed the stop (Dec 19 8:39 PM ET)
+    assert L._stake(20, 0.3) == 0.4 and L._stake(20, 0.3, L.STRONG_FRAC) == 1.0 and L._stake(200, 0.3, L.STRONG_FRAC) == 3.0
