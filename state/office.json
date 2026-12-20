@@ -244,6 +244,10 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-20T16:22:00+00:00",
+     "text": "Books and Polymarket agree tonight (gaps under 2 pts). Best in-range dog: Utah at Cleveland 27.5c vs book 28.8c, tip 6 PM ET."
+    },
+    {
      "t": "2026-12-20T12:22:23+00:00",
      "text": "Quiet morning: Utah at Cleveland 28.5c (NBA dog, in range), Sacred Heart-Dartmouth 39c (college, in range), Wizards-Nets 42.5c (out of NBA range). Moves under 2c."
     },
@@ -278,16 +282,18 @@
     {
      "t": "2026-12-19T18:22:11+00:00",
      "text": "USC Upstate 84c (+30 pts, already sold); Niagara-Mount St Mary's (W) 23.5c +5 pts (below 30c floor); ORL-ATL 38.5c vs book 37.8c. No book gaps of 3+."
-    },
-    {
-     "t": "2026-12-19T17:22:03+00:00",
-     "text": "Quiet: USC Upstate (W) 60c, +9.5 pts in 2-6h (held); ORL-ATL 38.5c vs book 37.8c (no gap); LAL-DEN 34.5c vs book 35.7c (+1.2). No game is 3+ pts off the book."
     }
    ],
-   "last_active": "2026-12-20T12:22:23+00:00"
+   "last_active": "2026-12-20T16:22:00+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T16:22:00+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "Utah 27.5c should be bought by the underdog rule from 11 AM ET now that the window uses the book start time; check it fills."
+  },
   {
    "t": "2026-12-20T14:57:36+00:00",
    "from": "research",
