@@ -443,14 +443,24 @@
    "t": "2026-12-20T06:39:29+00:00",
    "live": true,
    "why": "CRASH BID cancelled @ 0.54: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
+  },
+  {
+   "t": "2026-12-20T07:24:48+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 5 YES @ 0.46 (calm price 0.71): HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
+  },
+  {
+   "t": "2026-12-20T07:24:48+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 4 YES @ 0.55 (calm price 0.80): SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
   }
  ],
  "summary": {
-  "t": "2026-12-20T07:22:50+00:00",
+  "t": "2026-12-20T07:24:48+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 177,
-  "quoted_now": 32,
+  "quoted_now": 34,
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
@@ -4828,6 +4838,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
+        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -4878,6 +4889,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
+        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -4923,9 +4935,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -5403,6 +5415,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
+        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -5453,6 +5466,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
+        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -5498,9 +5512,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11359,6 +11373,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
+        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -11409,6 +11424,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
+        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -11454,9 +11470,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -25486,7 +25502,24 @@
    }
   ]
  },
- "resting": {},
+ "resting": {
+  "aec-nba-hou-tor-2026-12-20": {
+   "t": "2026-12-20T07:24:48+00:00",
+   "title": "HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors",
+   "price": 0.46,
+   "qty": 5,
+   "id": "EECQYY5016TR",
+   "ref": 0.715
+  },
+  "aec-nba-sa-no-2026-12-20": {
+   "t": "2026-12-20T07:24:48+00:00",
+   "title": "SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
+   "price": 0.55,
+   "qty": 4,
+   "id": "EECQYYTG16TR",
+   "ref": 0.795
+  }
+ },
  "strategy": {
   "daily": {
    "2026-12-19": {
