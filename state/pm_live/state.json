@@ -280,15 +280,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:54:08+00:00",
+  "t": "2026-12-20T01:59:46+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 210,
-  "quoted_now": 20,
+  "quoted_now": 40,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 36.0,
-  "keys": "OK: account value $23.27, buying power $15.80",
+  "keys": "OK: account value $23.65, buying power $15.80",
   "switch": "on"
  },
  "equity_log": [
@@ -667,6 +667,10 @@
   [
    "2026-12-20T01:54:08+00:00",
    23.27
+  ],
+  [
+   "2026-12-20T01:59:46+00:00",
+   23.65
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -826,7 +830,7 @@
  ],
  "breakdown": {
   "cash": 15.8,
-  "positions_value": 7.47,
+  "positions_value": 7.85,
   "buying_power": 15.8,
   "balance_fields": {
    "currentBalance": 15.8,
@@ -853,7 +857,7 @@
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.1200",
+     "value": "0.1400",
      "currency": "USD"
     },
     "cost": {
@@ -869,7 +873,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "1.2600",
+     "value": "1.6200",
      "currency": "USD"
     },
     "cost": {
@@ -9064,19 +9068,6 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -9652,19 +9643,6 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11349,7 +11327,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T00:56:08Z",
+      "updatedAt": "2026-12-20T01:11:00Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -13957,7 +13935,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T00:56:08Z",
+      "updatedAt": "2026-12-20T01:11:00Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -14302,7 +14280,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:27Z",
-      "updatedAt": "2026-12-20T00:56:08Z",
+      "updatedAt": "2026-12-20T01:11:00Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -18550,6 +18528,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -19115,6 +19106,19 @@
       "minimumTradeQty": 1,
       "comboEnabled": true,
       "politics": null,
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
