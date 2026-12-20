@@ -1,8 +1,12 @@
 {
  "teams": {
   "research": {
-   "project": "Live record of backtest_v1",
+   "project": "Live vs backtest, per rule",
    "reports": [
+    {
+     "t": "2026-12-20T02:57:34+00:00",
+     "text": "Live strategy so far: 1 settled underdog (-$0.44), 0 crash fills, 5 open. Far too few to compare with the backtest (+15%/bet); need 20+."
+    },
     {
      "t": "2026-12-19T22:57:39+00:00",
      "text": "3 underdog bets open (Jazz, Lakers, Bulls), none settled; 0 crash fills. Sample is zero, too early to judge."
@@ -38,13 +42,9 @@
     {
      "t": "2026-12-19T13:57:52+00:00",
      "text": "Checked why 0 ghost bets after 14h: only 16 markets have a 12-24h base, all season-long futures, max 12h move 3 points (needs 5+). Game markets never stay in the scan 12h. The 12-24h momentum rule is the wrong window for Polymarket US."
-    },
-    {
-     "t": "2026-12-19T13:57:38+00:00",
-     "text": "No change: 0 ghost bets, 0 shadow signals, no real trades or settlements; account $29.40 with 3 bets near cost."
     }
    ],
-   "last_active": "2026-12-19T22:57:39+00:00"
+   "last_active": "2026-12-20T02:57:34+00:00"
   },
   "executive": {
    "project": "Run Lab passes on real money",
@@ -284,6 +284,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T02:57:34+00:00",
+   "from": "research",
+   "to": "executive",
+   "text": "No change; keep rules as they are. Weekly backtest re-run not needed: data now refreshes daily."
+  },
   {
    "t": "2026-12-20T01:49:26+00:00",
    "from": "hiring",
