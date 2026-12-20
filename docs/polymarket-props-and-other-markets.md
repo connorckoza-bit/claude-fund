@@ -4,7 +4,7 @@ Asked by Connor: "also research if there is value in the player prop or any othe
 
 ## Bottom line
 - **Nothing passes the bar on prices we could actually buy at.** Every big "edge" in props, alt spreads/totals, quarters/halves, exact scores and soccer extras came from markets that never trade. Their history shows a mid-price between a lowball bid and a high ask, not a price anyone could fill.
-- **One lead worth a fake-money test: buying the Over on player props.** On props that traded at least $100, buying the Over at 30-70c one hour before tip returned +20% a bet (409 bets, 172 games, +20% in both halves, t 3.9). On props with $1k+ volume it shrinks to +7.5% (107 bets, t 1.2, not significant). The history can't tell us whether real Over asks are near those prices, so the next step is a ghost that records live asks.
+- **One lead worth a fake-money test: buying the Over ("Yes, reaches the number") on player props.** On props that traded at least $100, buying the Over at 30-70c one hour before tip returned +20% a bet (409 bets, 172 games, +20% in both halves, t 3.9). On props with $1k+ volume it shrinks to +7.5% (107 bets, t 1.2, not significant). The history can't tell us whether real Over asks are near those prices, so the next step is a ghost that records live asks.
 - **Polymarket US lists these markets.** In the sampled upcoming games: about 2,500 NBA props, 900 NHL props, 300+ college football props and 370-430 EPL/La Liga props, plus spreads and totals with alternate lines. Every US sports market sampled lists a fee coefficient of 0.11, above the 0.0695 API taker rate used in the backtests.
 
 ## What was tested
@@ -41,4 +41,9 @@ Reading: Over and Under add up to about the fee, so the history price is a consi
 UFC (method/round/distance) and tennis (set winner/handicap/totals) samples were too small for a verdict (under 600 markets each, mostly untraded).
 
 ## Suggested next step (separate thread, fake money only)
-A "prop Over" ghost in `fund/us_ghosts.py`: every 5-minute run, for Polymarket US NBA/NFL/NHL player props starting in 1-6 hours, log the best Over ask, best Under ask and depth. Paper-buy the Over when its ask is 30-70c and the two asks add up to no more than $1.04. Settle from the US settlement endpoint. After about 2 weeks (roughly 1,000 props) we'd know whether the lean survives real asks and the 0.11 US fee. A live US order book snapshot pull (`python -m fund.pm_props usprops`) was still running at write-up time. It will show current spreads on props.
+A "prop Over" ghost in `fund/us_ghosts.py`: every 5-minute run, for Polymarket US NBA/NFL/NHL player props starting in 1-6 hours, log the best Over ask, best Under ask and depth. Paper-buy the Over when its ask is 30-70c and the two asks add up to no more than $1.04. Settle from the US settlement endpoint. After about 2 weeks (roughly 1,000 props) we'd know whether the lean survives real asks and the 0.11 US fee.
+
+## Live Polymarket US books (snapshot Dec 20, 512 markets from 2 upcoming games each in NBA, NFL, NHL, EPL)
+- **US prop books are tight, unlike the international ones.** Median bid-ask spread is 1c for NBA, NFL and NHL props (87-97% at 2c or less), 2c for EPL props. Spreads and totals are 1c everywhere. Depth at the top is small (roughly 5-25 contracts), which is enough for $3-25 bets.
+- **US props use a different format.** They are milestones ("Will Trey McBride record 80+ receiving yards?" 31c/32c, "Will Miles Bridges record at least 25 points+rebounds+assists?" 53c/54c), not international "O/U 26.5" lines. Most have never traded: a market maker quotes both sides, and few people take them.
+- What this means: the "Over" lean can be tested on US with real 1c asks right away. Since US prices look like market-maker quotes rather than history mids, a ghost is the only way to know if the lean is there. Raw snapshot: `backtests/pm_props_us_books.json`.
