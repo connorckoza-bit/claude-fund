@@ -244,6 +244,10 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-20T12:22:23+00:00",
+     "text": "Quiet morning: Utah at Cleveland 28.5c (NBA dog, in range), Sacred Heart-Dartmouth 39c (college, in range), Wizards-Nets 42.5c (out of NBA range). Moves under 2c."
+    },
+    {
      "t": "2026-12-20T08:22:07+00:00",
      "text": "Overnight: Sunday slate quiet; no book gap over 2 pts (details in state/scout.json)."
     },
@@ -278,16 +282,18 @@
     {
      "t": "2026-12-19T17:22:03+00:00",
      "text": "Quiet: USC Upstate (W) 60c, +9.5 pts in 2-6h (held); ORL-ATL 38.5c vs book 37.8c (no gap); LAL-DEN 34.5c vs book 35.7c (+1.2). No game is 3+ pts off the book."
-    },
-    {
-     "t": "2026-12-19T16:21:19+00:00",
-     "text": "Quiet slate so far: NBA tonight (POR-CHA 6 PM, ORL-ATL 7 PM, CHI-DAL 8 PM, LAL-DEN 9 PM ET) all within 2 points of sportsbook odds; only USC Upstate (W) moved (+10 pts, already held). No held bet near +10 take-profit or -15 stop; Portland is 2 pts over book."
     }
    ],
-   "last_active": "2026-12-20T08:22:07+00:00"
+   "last_active": "2026-12-20T12:22:23+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T12:22:23+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "nothing worth it yet; the bot will pick up in-range dogs from 12h before tip"
+  },
   {
    "t": "2026-12-20T11:04:35+00:00",
    "from": "research",

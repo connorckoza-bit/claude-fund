@@ -1,68 +1,35 @@
 {
- "t": "2026-12-20T08:22:07+00:00",
+ "t": "2026-12-20T12:22Z",
+ "note": "underdog-range sides (20-45c) for today/tomorrow, biggest 2-6h moves; book fair values are fetched live by the bot, not stored",
  "candidates": [
   {
-   "slug": "aec-nba-okc-atl-2026-12-20",
-   "price": 0.505,
-   "fair": 0.523,
-   "gap": 0.018,
-   "move_4h": -0.04,
+   "slug": "aec-wcbb-bcook-tows-2026-12-20",
+   "price": 0.225,
+   "move_2_6h": 0.02,
    "held": false
   },
   {
-   "slug": "aec-nba-det-bos-2026-12-20",
-   "price": 0.275,
-   "fair": 0.292,
-   "gap": 0.017,
-   "move_4h": -0.04,
-   "held": true
-  },
-  {
-   "slug": "aec-nba-sac-mia-2026-12-20",
-   "price": 0.155,
-   "fair": 0.1656,
-   "gap": 0.011,
-   "move_4h": 0.0,
-   "held": false
-  },
-  {
-   "slug": "aec-nba-hou-tor-2026-12-20",
-   "price": 0.715,
-   "fair": 0.7061,
-   "gap": -0.009,
-   "move_4h": 0.0,
-   "held": false
-  },
-  {
-   "slug": "aec-nba-gs-mil-2026-12-20",
-   "price": 0.665,
-   "fair": 0.6557,
-   "gap": -0.009,
-   "move_4h": -0.01,
+   "slug": "aec-nba-was-bkn-2026-12-20",
+   "price": 0.425,
+   "move_2_6h": -0.02,
    "held": false
   },
   {
    "slug": "aec-cbb-sacred-dart-2026-12-20",
-   "price": 0.395,
-   "fair": 0.3855,
-   "gap": -0.01,
-   "move_4h": 0.005,
-   "held": true
-  },
-  {
-   "slug": "aec-nba-ind-lac-2026-12-20",
-   "price": 0.605,
-   "fair": 0.5928,
-   "gap": -0.012,
-   "move_4h": 0.04,
+   "price": 0.39,
+   "move_2_6h": -0.005,
    "held": false
   },
   {
-   "slug": "aec-cbb-del-bryant-2026-12-20",
-   "price": 0.565,
-   "fair": 0.5499,
-   "gap": -0.015,
-   "move_4h": 0.01,
+   "slug": "aec-wcbb-mrcy-robms-2026-12-20",
+   "price": 0.205,
+   "move_2_6h": 0.0,
+   "held": false
+  },
+  {
+   "slug": "aec-nba-uta-cle-2026-12-20",
+   "price": 0.285,
+   "move_2_6h": 0.0,
    "held": false
   }
  ]
