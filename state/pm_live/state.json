@@ -456,11 +456,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T08:57:45+00:00",
+  "t": "2026-12-20T08:58:25+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 168,
-  "quoted_now": 6,
+  "quoted_now": 35,
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
@@ -13963,19 +13963,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14440,7 +14427,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T08:39:08Z",
+      "updatedAt": "2026-12-20T08:53:14Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T00:00:00Z",
@@ -15685,19 +15672,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -18442,7 +18416,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T08:39:08Z",
+      "updatedAt": "2026-12-20T08:53:14Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T00:00:00Z",
