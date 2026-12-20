@@ -832,6 +832,10 @@
    {
     "t": "2026-12-20T17:37:38+00:00",
     "value": 23.43
+   },
+   {
+    "t": "2026-12-20T18:12:46+00:00",
+    "value": 23.43
    }
   ],
   "trades": 11,
@@ -1328,7 +1332,7 @@
  "pm_momentum_strict": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 4.582699999999998,
+  "cash": 6.102699999999999,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1377,15 +1381,6 @@
     "price": 0.64,
     "stake": 2.48,
     "shares": 4
-   },
-   "aec-cbb-manh-nhamp-2026-12-20": {
-    "t": "2026-12-20T09:41:08+00:00",
-    "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
-    "side": "YES",
-    "entry": 0.51,
-    "price": 0.44,
-    "stake": 2.55,
-    "shares": 5
    }
   },
   "log": [
@@ -1458,6 +1453,11 @@
     "t": "2026-12-20T09:41:08+00:00",
     "value": 22.86,
     "why": "BET $2.55 on YES at 51%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire (moved +5% vs ~3-8h ago)"
+   },
+   {
+    "t": "2026-12-20T18:12:46+00:00",
+    "value": 22.54,
+    "why": "SOLD (stop loss): Manhattan vs. New Hampshire: Manhattan vs New Hampshire (YES) $1.52 on $2.55"
    }
   ],
   "history": [
@@ -1780,20 +1780,23 @@
    {
     "t": "2026-12-20T18:05:08+00:00",
     "value": 22.54
+   },
+   {
+    "t": "2026-12-20T18:12:46+00:00",
+    "value": 21.86
    }
   ],
   "trades": 7,
-  "value": 22.54,
+  "value": 21.86,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.243,
+  "worst_drop": -0.2652,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 44%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
+   "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_near_resolution": {
