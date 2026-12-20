@@ -1,12 +1,12 @@
 {
- "t": "2026-12-20T01:37:42+00:00",
- "cash": 16.04,
- "positions_value": 7.53,
- "equity": 23.57,
- "start": 35.34,
- "total_pnl": -11.77,
- "open_cost": 9.32,
- "unrealized_vs_cost": -1.79,
+ "t": "2026-12-20T02:37:51+00:00",
+ "cash": 115.8,
+ "positions_value": 6.59,
+ "equity": 122.39,
+ "deposits": 135.34,
+ "total_pnl": -12.95,
+ "open_cost": 9.56,
+ "unrealized_vs_cost": -2.97,
  "strategy": {
   "daily": {
    "2026-12-19": {
@@ -18,17 +18,9 @@
   },
   "realized_total": -0.44,
   "closed_bets": 1,
-  "open_bets": 4,
-  "open_cost": 9.32
+  "open_bets": 5,
+  "open_cost": 9.56
  },
- "strategy_start": 23.57,
- "ghosts_idle_6h": [
-  "pm_momentum_max",
-  "pm_momentum_strict",
-  "pm_us_game_momentum_3h",
-  "pm_us_quick_tp",
-  "pm_us_line_chase",
-  "pm_us_tipoff_drift"
- ],
- "note": "old positions sold 01:30 UTC (-0.52 vs cost); no unexplained gap over $1"
+ "state_age_min": 4,
+ "note": "$100 deposit Dec 19 9 PM ET counted; no unexplained gap over $1"
 }

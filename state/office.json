@@ -198,6 +198,10 @@
    "project": "Hourly reconciliation",
    "reports": [
     {
+     "t": "2026-12-20T02:37:51+00:00",
+     "text": "Deposit reconciled: $135.34 total in, account $122.5ish. No gap; runs healthy."
+    },
+    {
      "t": "2026-12-20T01:37:42+00:00",
      "text": "Old positions sold cleanly; strategy ledger starts at $23.57. Books reconcile."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-19T16:37:48+00:00",
      "text": "Real account $29.50 reconciles to the cent (realized -$5.46, unrealized -$0.38, gap $0). 7 of 8 ghosts bet in the last 6h; book_value idle because no game is 3+ pts off the book yet."
-    },
-    {
-     "t": "2026-12-19T15:47:03+00:00",
-     "text": "Hired Dec 19 10:46 AM ET by Hiring after Connor flagged losses and idle ghosts. First audit at 11:37 AM ET."
     }
    ],
-   "last_active": "2026-12-20T01:37:42+00:00"
+   "last_active": "2026-12-20T02:37:51+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
