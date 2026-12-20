@@ -1,5 +1,40 @@
 {
- "fake": {},
+ "fake": {
+  "aec-nba-uta-cle-2026-12-20": {
+   "t": "2026-12-20T22:17:09+00:00",
+   "title": "UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers",
+   "sport": "nba",
+   "paid": 0.28,
+   "start": "2026-12-20T23:00:00+00:00",
+   "close": 0.275,
+   "close_t": "2026-12-20T22:17:09+00:00"
+  },
+  "aec-cbb-flatl-colst-2026-12-20": {
+   "t": "2026-12-20T22:17:09+00:00",
+   "title": "Florida Atlantic vs. Colorado State: Florida Atlantic vs Colorado State",
+   "sport": "ncaa-basketball",
+   "paid": 0.34,
+   "start": "2026-12-20T23:00:00+00:00",
+   "close": 0.335,
+   "close_t": "2026-12-20T22:17:09+00:00"
+  },
+  "aec-cbb-howrd-utep-2026-12-20": {
+   "t": "2026-12-20T22:17:09+00:00",
+   "title": "Howard vs. UTEP: Howard vs UTEP",
+   "sport": "ncaa-basketball",
+   "paid": 0.27,
+   "start": "2026-12-21T02:00:00+00:00",
+   "close": 0.265,
+   "close_t": "2026-12-20T22:17:09+00:00"
+  },
+  "aec-wcbb-sfl-aubrn-2026-12-20": {
+   "t": "2026-12-20T22:17:09+00:00",
+   "title": "USF (W) vs. Auburn (W): USF (W) vs Auburn (W)",
+   "sport": "ncaa-basketball",
+   "paid": 0.44,
+   "start": null
+  }
+ },
  "real": {
   "aec-nba-uta-cle-2026-12-20": {
    "t": "2026-12-19T22:33:12+00:00",
@@ -8,7 +43,7 @@
    "paid": 0.304,
    "start": "2026-12-20T23:00:00+00:00",
    "close": 0.275,
-   "close_t": "2026-12-20T22:12:31+00:00"
+   "close_t": "2026-12-20T22:17:09+00:00"
   },
   "aec-nba-det-bos-2026-12-20": {
    "t": "2026-12-19T23:21:29+00:00",
@@ -17,11 +52,36 @@
    "paid": 0.34,
    "start": "2026-12-21T01:00:00+00:00",
    "close": 0.235,
-   "close_t": "2026-12-20T22:12:31+00:00"
+   "close_t": "2026-12-20T22:17:09+00:00"
+  },
+  "aec-cbb-howrd-utep-2026-12-20": {
+   "t": "2026-12-20T22:17:09+00:00",
+   "title": "Howard vs. UTEP: Howard vs UTEP",
+   "rule": "underdog",
+   "paid": 0.28,
+   "start": "2026-12-21T02:00:00+00:00",
+   "close": 0.265,
+   "close_t": "2026-12-20T22:17:09+00:00"
+  },
+  "aec-cbb-flatl-colst-2026-12-20": {
+   "t": "2026-12-20T22:17:09+00:00",
+   "title": "Florida Atlantic vs. Colorado State: Florida Atlantic vs Colorado State",
+   "rule": "underdog",
+   "paid": 0.35,
+   "start": "2026-12-20T23:00:00+00:00",
+   "close": 0.335,
+   "close_t": "2026-12-20T22:17:09+00:00"
+  },
+  "aec-wcbb-sfl-aubrn-2026-12-20": {
+   "t": "2026-12-20T22:17:09+00:00",
+   "title": "USF (W) vs. Auburn (W): USF (W) vs Auburn (W)",
+   "rule": "underdog",
+   "paid": 0.45,
+   "start": null
   }
  },
  "summary": {
-  "t": "2026-12-20T22:12:31+00:00",
+  "t": "2026-12-20T22:17:09+00:00",
   "real": {
    "n": 12,
    "avg": -0.464,
@@ -36,7 +96,7 @@
    "win_rate": null,
    "needed": null
   },
-  "fake_open": 0,
+  "fake_open": 4,
   "clv": {
    "n": 0,
    "avg": null,
