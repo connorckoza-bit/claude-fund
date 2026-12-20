@@ -280,15 +280,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:41:58+00:00",
+  "t": "2026-12-20T01:49:17+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 210,
-  "quoted_now": 46,
+  "quoted_now": 5,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 36.0,
-  "keys": "OK: account value $23.56, buying power $15.80",
+  "keys": "OK: account value $24.00, buying power $15.80",
   "switch": "on"
  },
  "equity_log": [
@@ -659,6 +659,10 @@
   [
    "2026-12-20T01:36:52+00:00",
    23.57
+  ],
+  [
+   "2026-12-20T01:49:17+00:00",
+   24.0
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -818,7 +822,7 @@
  ],
  "breakdown": {
   "cash": 15.8,
-  "positions_value": 7.76,
+  "positions_value": 8.2,
   "buying_power": 15.8,
   "balance_fields": {
    "currentBalance": 15.8,
@@ -845,7 +849,7 @@
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.2300",
+     "value": "0.2200",
      "currency": "USD"
     },
     "cost": {
@@ -861,7 +865,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "1.5300",
+     "value": "1.9800",
      "currency": "USD"
     },
     "cost": {
@@ -924,6 +928,560 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EE7TZ37G772X",
+     "aggressorExecution": {
+      "id": "EE7TZ37G772Y",
+      "order": {
+       "id": "EE7TZ37016T7",
+       "marketSlug": "aec-cbb-vill-creigh-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.24",
+        "currency": "USD"
+       },
+       "quantity": 1,
+       "cumQuantity": 1,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-cbb-vill-creigh-2026-12-19",
+        "icon": "",
+        "title": "Villanova vs. Creighton",
+        "outcome": "Wildcats",
+        "eventSlug": "cbb-vill-creigh-2026-12-19",
+        "teamId": 1717,
+        "team": {
+         "id": 1717,
+         "name": "Villanova",
+         "abbreviation": "vill",
+         "league": "cbb",
+         "record": "24-8",
+         "logo": "",
+         "alias": "Wildcats",
+         "safeName": "Villanova",
+         "colorPrimary": "#00205B",
+         "providerId": 58,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_R%40320x320.png",
+         "displayAbbreviation": "NOVA",
+         "ranking": "8",
+         "conference": "Big East",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "58"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "4383eb6a-7fd8-4ff2-94c5-43c933121e88"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "C1BE4898DD4F"
+          }
+         ],
+         "color": {
+          "light": "#00205B",
+          "dark": "#00205B"
+         }
+        },
+        "eventId": "350475"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2300",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T01:44:45.726353749Z",
+       "createTime": "2026-12-20T01:44:45.724944599Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T01:44:45.726353749Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "1.0000",
+      "lastPx": {
+       "value": "0.2300",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:44:45.726353749Z",
+      "legPrices": [],
+      "tradeId": "EE7TZ37G772X",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2300",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EE7TZ37G972V",
+      "order": {
+       "id": "EE7TRHR0172S",
+       "marketSlug": "aec-cbb-vill-creigh-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.23",
+        "currency": "USD"
+       },
+       "quantity": 1482.28,
+       "cumQuantity": 1,
+       "leavesQuantity": 1481.28,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-cbb-vill-creigh-2026-12-19",
+        "icon": "",
+        "title": "Villanova vs. Creighton",
+        "outcome": "Bluejays",
+        "eventSlug": "cbb-vill-creigh-2026-12-19",
+        "teamId": 1720,
+        "team": {
+         "id": 1720,
+         "name": "Creighton",
+         "abbreviation": "creigh",
+         "league": "cbb",
+         "record": "15-17",
+         "logo": "",
+         "alias": "Bluejays",
+         "safeName": "Creighton",
+         "colorPrimary": "#0054A6",
+         "providerId": 61,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_R%40320x320.png",
+         "displayAbbreviation": "CREI",
+         "conference": "Big East",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "61"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "7d797407-623e-476d-b299-46de4275414d"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "0E94D44D0C77"
+          }
+         ],
+         "color": {
+          "light": "#0054A6",
+          "dark": "#0054A6"
+         }
+        },
+        "eventId": "350475"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2300",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T01:44:18.914676903Z",
+       "createTime": "2026-12-20T01:44:18.912371659Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T01:44:45.726353749Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "1.0000",
+      "lastPx": {
+       "value": "0.2300",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T01:44:45.726353749Z",
+      "legPrices": [],
+      "tradeId": "EE7TZ37G772X",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2300",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-cbb-vill-creigh-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T01:44:45.726353749Z",
+     "updateTime": "2026-12-20T01:44:45.726353749Z",
+     "price": {
+      "value": "0.2300",
+      "currency": "USD"
+     },
+     "qty": "1",
+     "cost": {
+      "value": "0.24",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EE7TZ37016T7",
+      "marketSlug": "aec-cbb-vill-creigh-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.24",
+       "currency": "USD"
+      },
+      "quantity": 1,
+      "cumQuantity": 1,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-cbb-vill-creigh-2026-12-19",
+       "icon": "",
+       "title": "Villanova vs. Creighton",
+       "outcome": "Wildcats",
+       "eventSlug": "cbb-vill-creigh-2026-12-19",
+       "teamId": 1717,
+       "team": {
+        "id": 1717,
+        "name": "Villanova",
+        "abbreviation": "vill",
+        "league": "cbb",
+        "record": "24-8",
+        "logo": "",
+        "alias": "Wildcats",
+        "safeName": "Villanova",
+        "colorPrimary": "#00205B",
+        "providerId": 58,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_R%40320x320.png",
+        "displayAbbreviation": "NOVA",
+        "ranking": "8",
+        "conference": "Big East",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "58"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "4383eb6a-7fd8-4ff2-94c5-43c933121e88"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "C1BE4898DD4F"
+         }
+        ],
+        "color": {
+         "light": "#00205B",
+         "dark": "#00205B"
+        }
+       },
+       "eventId": "350475"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2300",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T01:44:45.726353749Z",
+      "createTime": "2026-12-20T01:44:45.724944599Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T01:44:45.726353749Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EE7TRHR0172S",
+      "marketSlug": "aec-cbb-vill-creigh-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.23",
+       "currency": "USD"
+      },
+      "quantity": 1482.28,
+      "cumQuantity": 1,
+      "leavesQuantity": 1481.28,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-cbb-vill-creigh-2026-12-19",
+       "icon": "",
+       "title": "Villanova vs. Creighton",
+       "outcome": "Bluejays",
+       "eventSlug": "cbb-vill-creigh-2026-12-19",
+       "teamId": 1720,
+       "team": {
+        "id": 1720,
+        "name": "Creighton",
+        "abbreviation": "creigh",
+        "league": "cbb",
+        "record": "15-17",
+        "logo": "",
+        "alias": "Bluejays",
+        "safeName": "Creighton",
+        "colorPrimary": "#0054A6",
+        "providerId": 61,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_R%40320x320.png",
+        "displayAbbreviation": "CREI",
+        "conference": "Big East",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "61"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "7d797407-623e-476d-b299-46de4275414d"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "0E94D44D0C77"
+         }
+        ],
+        "color": {
+         "light": "#0054A6",
+         "dark": "#0054A6"
+        }
+       },
+       "eventId": "350475"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2300",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T01:44:18.914676903Z",
+      "createTime": "2026-12-20T01:44:18.912371659Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T01:44:45.726353749Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EE7TZ39G1705",
+     "isAggressor": true,
+     "market": {
+      "id": "3236502",
+      "question": "Who will win in the upcoming basketball event Villanova vs Creighton scheduled for December 19, 2026 at 8:00PM ET?",
+      "slug": "aec-cbb-vill-creigh-2026-12-19",
+      "endDate": "2027-01-03T01:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:02:46Z",
+      "description": "This market will settle to the winner of the Villanova vs Creighton men's college basketball game scheduled for December 19, 2026 at 8:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:02:47Z",
+      "updatedAt": "2026-12-19T22:09:37Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T01:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6472316",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-vill-creigh-2026-12-19",
+        "createdAt": "2026-12-05T05:02:47Z",
+        "updatedAt": "2026-12-05T05:02:47Z",
+        "description": "Wildcats",
+        "marketId": 3236502,
+        "long": true,
+        "teamId": 1717,
+        "team": {
+         "id": 1717,
+         "name": "Villanova",
+         "abbreviation": "vill",
+         "league": "cbb",
+         "record": "24-8",
+         "logo": "",
+         "alias": "Wildcats",
+         "safeName": "Villanova",
+         "colorPrimary": "#00205B",
+         "providerId": 58,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_R%40320x320.png",
+         "displayAbbreviation": "NOVA",
+         "ranking": "8",
+         "conference": "Big East",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "58"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "4383eb6a-7fd8-4ff2-94c5-43c933121e88"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "C1BE4898DD4F"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_VILL_R%40320x320.png",
+         "color": {
+          "light": "#00205B",
+          "dark": "#00205B"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6472317",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-vill-creigh-2026-12-19",
+        "createdAt": "2026-12-05T05:02:47Z",
+        "updatedAt": "2026-12-05T05:02:47Z",
+        "description": "Bluejays",
+        "marketId": 3236502,
+        "long": false,
+        "teamId": 1720,
+        "team": {
+         "id": 1720,
+         "name": "Creighton",
+         "abbreviation": "creigh",
+         "league": "cbb",
+         "record": "15-17",
+         "logo": "",
+         "alias": "Bluejays",
+         "safeName": "Creighton",
+         "colorPrimary": "#0054A6",
+         "providerId": 61,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_R%40320x320.png",
+         "displayAbbreviation": "CREI",
+         "conference": "Big East",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "61"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "7d797407-623e-476d-b299-46de4275414d"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "0E94D44D0C77"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_CREIGH_R%40320x320.png",
+         "color": {
+          "light": "#0054A6",
+          "dark": "#0054A6"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Wildcats\",\"Bluejays\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:02:47Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "1.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -3838,6 +4396,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -3889,6 +4448,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -3935,9 +4495,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -10664,6 +11224,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11288,6 +11861,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -11339,6 +11913,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -11385,9 +11960,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11866,6 +12441,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -11917,6 +12493,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -11963,9 +12540,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12974,6 +13551,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -13025,6 +13603,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -13071,9 +13650,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -14281,6 +14860,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
@@ -18863,57 +19455,6 @@
        "updateTime": "2026-04-16T01:10:18.996434337Z",
        "paymentMethod": null,
        "createTime": "2026-04-16T01:10:16.977105884Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {},
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {},
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_ACCOUNT_DEPOSIT",
-    "accountBalanceChange": {
-     "transactionId": "99WEV9C00KDQ",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-     "amount": {
-      "value": "15",
-      "currency": "USD"
-     },
-     "updateTime": "2026-04-16T01:09:23.434571944Z",
-     "paymentMethod": null,
-     "createTime": "2026-04-16T01:09:21.467158385Z",
-     "transactions": [
-      {
-       "transactionId": "99WEV9C00KDQ",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_REJECTED",
-       "amount": {
-        "value": "15",
-        "currency": "USD"
-       },
-       "updateTime": "2026-04-16T01:09:23.434571944Z",
-       "paymentMethod": null,
-       "createTime": "2026-04-16T01:09:21.467158385Z",
        "externalId": "",
        "description": "",
        "metadata": {},
