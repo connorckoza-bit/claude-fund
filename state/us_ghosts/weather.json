@@ -715,6 +715,141 @@
    "last": "2026-12-20T20:15:03+00:00",
    "bid": 0.07,
    "ask": 0.32
+  },
+  "tc-temp-auslow-2026-12-21-gte54lt55f": {
+   "event": "temp-auslow-2026-12-21",
+   "title": "Lowest temperature in Austin on December 21?: 54-55F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": null,
+   "ask": 0.19,
+   "wide": null
+  },
+  "tc-temp-auslow-2026-12-21-gte52lt53f": {
+   "event": "temp-auslow-2026-12-21",
+   "title": "Lowest temperature in Austin on December 21?: 52-53F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.02,
+   "ask": 0.12,
+   "wide": 0.1
+  },
+  "tc-temp-auslow-2026-12-21-gte50lt51f": {
+   "event": "temp-auslow-2026-12-21",
+   "title": "Lowest temperature in Austin on December 21?: 50-51F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.01,
+   "ask": 0.02
+  },
+  "tc-temp-auslow-2026-12-21-lt50f": {
+   "event": "temp-auslow-2026-12-21",
+   "title": "Lowest temperature in Austin on December 21?: under 50F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": null,
+   "ask": 0.02
+  },
+  "tc-temp-seahigh-2026-12-21-gte38lt39f": {
+   "event": "temp-seahigh-2026-12-21",
+   "title": "Highest temperature in Seattle on December 21?: 38-39F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.18,
+   "ask": 0.44
+  },
+  "tc-temp-seahigh-2026-12-21-gte42f": {
+   "event": "temp-seahigh-2026-12-21",
+   "title": "Highest temperature in Seattle on December 21?: 42F or more",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.16,
+   "ask": 0.23
+  },
+  "tc-temp-seahigh-2026-12-21-gte36lt37f": {
+   "event": "temp-seahigh-2026-12-21",
+   "title": "Highest temperature in Seattle on December 21?: 36-37F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": null,
+   "ask": 0.1,
+   "wide": null
+  },
+  "tc-temp-seahigh-2026-12-21-gte34lt35f": {
+   "event": "temp-seahigh-2026-12-21",
+   "title": "Highest temperature in Seattle on December 21?: 34-35F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": null,
+   "ask": 0.02
+  },
+  "tc-temp-seahigh-2026-12-21-lt34f": {
+   "event": "temp-seahigh-2026-12-21",
+   "title": "Highest temperature in Seattle on December 21?: under 34F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.01,
+   "ask": 0.02
+  },
+  "tc-temp-seahigh-2026-12-21-gte40lt41f": {
+   "event": "temp-seahigh-2026-12-21",
+   "title": "Highest temperature in Seattle on December 21?: 40-41F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.02,
+   "ask": 0.6
+  },
+  "tc-temp-atlhigh-2026-12-21-gte61lt62f": {
+   "event": "temp-atlhigh-2026-12-21",
+   "title": "Highest temperature in Atlanta on December 21?: 61-62F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.42,
+   "ask": 0.58
+  },
+  "tc-temp-atlhigh-2026-12-21-gte63lt64f": {
+   "event": "temp-atlhigh-2026-12-21",
+   "title": "Highest temperature in Atlanta on December 21?: 63-64F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:19:43+00:00",
+   "bid": 0.36,
+   "ask": 0.51
   }
  },
  "log": [
@@ -740,13 +875,13 @@
   }
  ],
  "quotes": {
-  "in_band": 17,
+  "in_band": 20,
   "in_band_tight": 4,
-  "calls": 57,
+  "calls": 69,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T20:15:03+00:00",
+  "t": "2026-12-20T20:19:43+00:00",
   "settled": 0,
   "won": 0,
   "open": 4,
@@ -757,7 +892,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.015,
-  "tight_share": 0.235,
+  "tight_share": 0.2,
   "going_well": false
  }
 }

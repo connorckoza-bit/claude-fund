@@ -459,7 +459,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T20:14:55+00:00",
+  "t": "2026-12-20T20:19:35+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
@@ -467,7 +467,7 @@
   "open_bets": 4,
   "open_cost": 9.5,
   "cap": 130.0,
-  "keys": "OK: account value $120.85, buying power $117.64",
+  "keys": "OK: account value $120.94, buying power $117.64",
   "switch": "on"
  },
  "equity_log": [
@@ -1294,6 +1294,10 @@
   [
    "2026-12-20T20:10:13+00:00",
    120.85
+  ],
+  [
+   "2026-12-20T20:19:35+00:00",
+   120.94
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1608,7 +1612,7 @@
  ],
  "breakdown": {
   "cash": 117.64,
-  "positions_value": 3.21,
+  "positions_value": 3.3,
   "buying_power": 117.64,
   "balance_fields": {
    "currentBalance": 117.64,
@@ -1635,7 +1639,7 @@
    "aec-cbb-idhst-ndkst-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "0.1800",
+     "value": "0.2700",
      "currency": "USD"
     },
     "cost": {
@@ -2158,6 +2162,7 @@
         "createdAt": "2026-12-06T05:01:12Z",
         "updatedAt": "2026-12-06T05:01:12Z",
         "description": "Jaspers",
+        "price": "1",
         "marketId": 3268033,
         "long": true,
         "teamId": 1830,
@@ -2208,6 +2213,7 @@
         "createdAt": "2026-12-06T05:01:12Z",
         "updatedAt": "2026-12-06T05:01:12Z",
         "description": "Wildcats",
+        "price": "0",
         "marketId": 3268033,
         "long": false,
         "teamId": 1674,
@@ -2253,9 +2259,9 @@
        }
       ],
       "outcomes": "[\"Jaspers\",\"Wildcats\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11111,6 +11117,7 @@
         "createdAt": "2026-12-06T05:01:12Z",
         "updatedAt": "2026-12-06T05:01:12Z",
         "description": "Jaspers",
+        "price": "1",
         "marketId": 3268033,
         "long": true,
         "teamId": 1830,
@@ -11161,6 +11168,7 @@
         "createdAt": "2026-12-06T05:01:12Z",
         "updatedAt": "2026-12-06T05:01:12Z",
         "description": "Wildcats",
+        "price": "0",
         "marketId": 3268033,
         "long": false,
         "teamId": 1674,
@@ -11206,9 +11214,9 @@
        }
       ],
       "outcomes": "[\"Jaspers\",\"Wildcats\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
