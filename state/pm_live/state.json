@@ -458,15 +458,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T19:04:58+00:00",
+  "t": "2026-12-20T19:12:34+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
-  "quoted_now": 21,
+  "quoted_now": 5,
   "open_bets": 5,
   "open_cost": 13.16,
   "cap": 130.0,
-  "keys": "OK: account value $123.66, buying power $109.81",
+  "keys": "OK: account value $124.16, buying power $109.81",
   "switch": "on"
  },
  "equity_log": [
@@ -1241,6 +1241,10 @@
   [
    "2026-12-20T19:04:58+00:00",
    123.84
+  ],
+  [
+   "2026-12-20T19:12:34+00:00",
+   124.16
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1536,7 +1540,7 @@
  ],
  "breakdown": {
   "cash": 109.81,
-  "positions_value": 13.85,
+  "positions_value": 14.35,
   "buying_power": 109.81,
   "balance_fields": {
    "currentBalance": 109.81,
@@ -1563,7 +1567,7 @@
    "aec-cbb-idhst-ndkst-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.4300",
+     "value": "2.2500",
      "currency": "USD"
     },
     "cost": {
@@ -1579,7 +1583,7 @@
    "aec-cbb-manh-nhamp-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
-     "value": "5.6000",
+     "value": "5.9200",
      "currency": "USD"
     },
     "cost": {
@@ -1595,7 +1599,7 @@
    "aec-cbb-sacred-dart-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.8800",
+     "value": "3.2400",
      "currency": "USD"
     },
     "cost": {
@@ -2603,7 +2607,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:54Z",
-      "updatedAt": "2026-12-20T17:24:20Z",
+      "updatedAt": "2026-12-20T18:39:41Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T03:00:00Z",
@@ -2993,6 +2997,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -8977,6 +8994,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -9494,6 +9524,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -10011,6 +10054,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -10993,7 +11049,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:54Z",
-      "updatedAt": "2026-12-20T17:24:20Z",
+      "updatedAt": "2026-12-20T18:39:41Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T03:00:00Z",
@@ -15752,7 +15808,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T17:39:35Z",
+      "updatedAt": "2026-12-20T18:54:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -20300,7 +20356,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-20T18:39:51Z",
+      "updatedAt": "2026-12-20T19:09:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -20875,7 +20931,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-20T18:39:51Z",
+      "updatedAt": "2026-12-20T19:09:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -21546,19 +21602,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -22074,19 +22117,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -23217,7 +23247,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T17:39:35Z",
+      "updatedAt": "2026-12-20T18:54:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -23782,7 +23812,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T17:39:35Z",
+      "updatedAt": "2026-12-20T18:54:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -24877,7 +24907,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T17:39:35Z",
+      "updatedAt": "2026-12-20T18:54:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
