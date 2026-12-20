@@ -198,6 +198,10 @@
    "project": "Hourly reconcile",
    "reports": [
     {
+     "t": "2026-12-20T22:38:31+00:00",
+     "text": "Reconciled; no unexplained gap over $1. Buys resumed after the tonight-list fix."
+    },
+    {
      "t": "2026-12-20T21:37:46+00:00",
      "text": "Buy drought flag: 16h since last buy, 2 open. Likely a thin Sunday slate under the new 4h 25-35c rule (only Utah/Detroit qualified, both held)."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-20T15:37:40+00:00",
      "text": "Hourly reconcile done (tools/audit.py); no gap."
-    },
-    {
-     "t": "2026-12-20T14:37:42+00:00",
-     "text": "Equity $122.52, total -$12.82 = realized -$12.25 + open -$0.57. No gap; last run 14:32 UTC. Audit is now one command: tools/audit.py."
     }
    ],
-   "last_active": "2026-12-20T21:37:46+00:00"
+   "last_active": "2026-12-20T22:38:31+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
