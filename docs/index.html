@@ -223,7 +223,7 @@ function forecast(F){
     const zx=L+(0-E[0])/(E[E.length-1]-E[0])*(W-L-R);s+=`<line x1="${zx}" x2="${zx}" y1="${Tp}" y2="${Hh-B}" stroke="#9aa3b2" stroke-dasharray="3 3"/><text x="${zx}" y="${Hh-6}" text-anchor="middle">0%</text>`;
     s+=`<text x="${L}" y="${Hh-6}">${pc(E[0])}</text><text x="${W-R}" y="${Hh-6}" text-anchor="end">${pc(E[E.length-1])}</text></svg>`;
     h+=`<div class="sub" style="margin-bottom:4px">Spread of ${F.paths.toLocaleString()} simulated months (cautious case)</div><div id="fchist">${s}</div>`}
-  h+=`<p class="note">Assumes about ${F.bets_per_day} bets a day (${F.expected_bets} in the month) with today's bet sizes. Profit per bet: backtest ${pc(pb.backtest)} over ${pb.backtest_n} past games, cautious ${pc(pb.cautious)}, our real bets so far ${pb.live_n?pc(pb.live)+" over "+pb.live_n:"none yet"} (they count for ${Math.round((pb.live_weight||0)*100)}% now and more as bets settle). ${esc(F.note)} Updated ${et(F.t)}.</p>`;
+  h+=`<p class="note">Assumes about ${F.bets_per_day} bets a day (${F.expected_bets} in the month) with today's bet sizes. Profit per bet: backtest ${pc(pb.backtest)} over ${pb.backtest_n} past games, cautious ${pc(pb.cautious)}, our real bets that fit today's rules ${pb.live_n?pc(pb.live)+" over "+pb.live_n+(pb.live_all_n>pb.live_n?` (${pb.live_all_n-pb.live_n} older bets under looser rules left out)`:""):"none yet"} (they count for ${Math.round((pb.live_weight||0)*100)}% now and more as bets settle). ${esc(F.note)} Updated ${et(F.t)}.</p>`;
   $("fc").innerHTML=h;
   ["week","month","year"].forEach(k=>Z[k]&&Z[k].cautious.path&&fan(k,Z[k],e));
   $("fc").querySelectorAll("rect").forEach(r=>{r.addEventListener("mousemove",e=>showTip(e,r.dataset.t));r.addEventListener("mouseleave",hideTip)});

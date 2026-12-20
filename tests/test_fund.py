@@ -1476,3 +1476,11 @@ def test_proof_tracker(tmp_path):
     s = pf["summary"]
     assert pf["fake"][slug]["won"] == 1.0 and s["fake"]["n"] == 1 and s["real"]["n"] == 2 and s["clv"]["n"] == 1
     assert s["clv"]["avg_cents"] == -1.0
+
+
+def test_forecast_counts_only_current_rule_bets():
+    from fund import forecast as F
+    st = {"closed": [{"rule": "underdog", "price": 0.22, "pnl": -1.0, "cost": 1.0, "slug": "aec-cbb-a-b-2026-12-19"},
+                     {"rule": "underdog", "price": 0.30, "pnl": 2.0, "cost": 1.0, "slug": "aec-nba-a-b-2026-12-19"},
+                     {"rule": "book gap", "price": 0.60, "pnl": 0.3, "cost": 1.0, "slug": "aec-cbb-c-d-2026-12-19"}]}
+    assert F.live_bets(st) == [(0.30, 2.0)] and len(F.live_bets(st, False)) == 3

@@ -54,10 +54,26 @@ def backtest_bets():
     return out
 
 
-def live_bets(st):
+def fits_current_rules(c):
+    """Dec 20: the forecast is for TODAY's rules, so only real bets those rules would also have made count (winners and
+    losers alike). Bets from looser earlier rules (20-25c dogs, 60c book-gap favorites) are left out."""
+    from . import pm_live as L
+    if c.get("rule") == "crash bid":
+        return True
+    p = float(c.get("price") or (c["cost"] / c["qty"] if c.get("qty") else 0.3))
+    slug = c.get("slug") or ""
+    sp = L.sport_of(slug) if slug else c.get("sport")
+    if sp in L.DOG_RULES and L.DOG_RULES[sp] is None:
+        return False
+    return L.DOG_MIN <= p <= L.DOG_MAX_BY_SPORT.get(sp, L.DOG_MAX)
+
+
+def live_bets(st, current_only=True):
     out = []
     for c in st.get("closed", []):
         if c.get("pnl") is None or not c.get("cost") or c.get("rule") not in ("underdog", "book gap", "crash bid"):
+            continue
+        if current_only and not fits_current_rules(c):
             continue
         out.append((float(c.get("price") or 0.3), c["pnl"] / c["cost"]))
     return out
@@ -139,7 +155,7 @@ def run(now=None, seed=7):
         "t": now.isoformat(timespec="seconds"), "days": DAYS, "paths": PATHS, "start_equity": round(equity, 2),
         "bets_per_day": round(per_day, 1), "expected_bets": round(per_day * DAYS),
         "per_bet": {"backtest": round(float(bt_r.mean()), 4), "backtest_n": len(bt),
-                    "live": round(float(lv_r.mean()), 4) if len(lv_r) else None, "live_n": len(live),
+                    "live": round(float(lv_r.mean()), 4) if len(lv_r) else None, "live_n": len(live), "live_all_n": len(live_bets(st, False)),
                     "live_weight": round(w, 3), "cautious": round(float(bt_r.mean() / 2), 4),
                     "blended": round(float((1 - w) * bt_r.mean() / 2 + (w * lv_r.mean() if len(lv_r) else 0)), 4)},
         "return": {"p10": pct(ret, 10), "p25": pct(ret, 25), "median": pct(ret, 50), "mean": round(float(ret.mean()), 4),
