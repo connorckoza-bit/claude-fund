@@ -1,25 +1,69 @@
 {
- "t": "2026-12-19T23:22:10+00:00",
- "underdog_candidates": [
-  [
-   "aec-nba-uta-cle-2026-12-20",
-   0.285,
-   "nba"
-  ],
-  [
-   "aec-nba-lal-den-2026-12-19",
-   0.305,
-   "nba"
-  ],
-  [
-   "aec-nba-det-bos-2026-12-20",
-   0.315,
-   "nba"
-  ],
-  [
-   "aec-nba-chi-dal-2026-12-19",
-   0.325,
-   "nba"
-  ]
+ "t": "2026-12-20T00:22:04+00:00",
+ "candidates": [
+  {
+   "slug": "aec-nba-orl-atl-2026-12-19",
+   "price": 0.395,
+   "fair": 0.417,
+   "gap": 0.022,
+   "move_4h": 0.0,
+   "held": false
+  },
+  {
+   "slug": "aec-nfl-chi-buf-2026-12-19",
+   "price": 0.3762,
+   "fair": 0.3874,
+   "gap": 0.011,
+   "move_4h": 0.005,
+   "held": false
+  },
+  {
+   "slug": "aec-nba-chi-dal-2026-12-19",
+   "price": 0.345,
+   "fair": 0.3544,
+   "gap": 0.009,
+   "move_4h": 0.01,
+   "held": false
+  },
+  {
+   "slug": "aec-wcbb-colg-lemyn-2026-12-19",
+   "price": 0.22,
+   "fair": null,
+   "gap": null,
+   "move_4h": -0.11,
+   "held": false
+  },
+  {
+   "slug": "aec-nba-uta-cle-2026-12-20",
+   "price": 0.285,
+   "fair": null,
+   "gap": null,
+   "move_4h": 0.0,
+   "held": false
+  },
+  {
+   "slug": "aec-nba-det-bos-2026-12-20",
+   "price": 0.315,
+   "fair": null,
+   "gap": null,
+   "move_4h": 0.0,
+   "held": false
+  },
+  {
+   "slug": "aec-wcbb-iowast-kanst-2026-12-19",
+   "price": 0.245,
+   "fair": null,
+   "gap": null,
+   "move_4h": -0.69,
+   "held": false
+  },
+  {
+   "slug": "aec-wcbb-ballst-oregst-2026-12-19",
+   "price": 0.32,
+   "fair": null,
+   "gap": null,
+   "move_4h": 0.0,
+   "held": false
+  }
  ]
 }
