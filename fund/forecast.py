@@ -71,9 +71,9 @@ def bets_per_day(st, now, fallback):
     return fallback
 
 
-def simulate(equity, bt, live, per_day, rng, days=DAYS, paths=PATHS, scale=1.0, cap=6.0):
+def simulate(equity, bt, live, per_day, rng, days=DAYS, paths=PATHS, scale=1.0, cap=25.0):
     """Vectorised over paths. Bets each day are sized from the morning's balance (fraction by price band x scale,
-    never over the $6 cap). Returns final balances, worst dips and the live weight."""
+    never over the $25 cap). Returns final balances, worst dips and the live weight."""
     bt_p = np.array([b[0] for b in bt]); bt_r = np.array([b[1] for b in bt])
     lv_p = np.array([b[0] for b in live]) if live else bt_p[:0]; lv_r = np.array([b[1] for b in live]) if live else bt_r[:0]
     w = len(live) / (len(live) + PRIOR_WEIGHT) if len(lv_r) else 0.0

@@ -1,8 +1,8 @@
 {
- "t": "2026-12-20T19:30:30+00:00",
+ "t": "2026-12-20T19:33:52+00:00",
  "days": 30,
  "paths": 4000,
- "start_equity": 123.96,
+ "start_equity": 123.82,
  "bets_per_day": 6.6,
  "expected_bets": 198,
  "per_bet": {
@@ -23,9 +23,9 @@
   "p90": 0.4376
  },
  "equity": {
-  "p10": 91.42,
-  "median": 126.79,
-  "p90": 178.2
+  "p10": 91.32,
+  "median": 126.64,
+  "p90": 178.0
  },
  "chance_up": 0.538,
  "worst_dip": {
@@ -110,9 +110,9 @@
     "p90": 0.1823,
     "chance_up": 0.512,
     "dip_median": 0.0864,
-    "equity_median": 124.43,
-    "equity_p10": 106.29,
-    "equity_p90": 146.55
+    "equity_median": 124.29,
+    "equity_p10": 106.17,
+    "equity_p90": 146.39
    },
    "backtest": {
     "median": 0.0449,
@@ -120,9 +120,9 @@
     "p90": 0.2316,
     "chance_up": 0.634,
     "dip_median": 0.0712,
-    "equity_median": 129.52,
-    "equity_p10": 110.79,
-    "equity_p90": 152.67
+    "equity_median": 129.38,
+    "equity_p10": 110.66,
+    "equity_p90": 152.5
    }
   },
   "month": {
@@ -133,9 +133,9 @@
     "p90": 0.4376,
     "chance_up": 0.538,
     "dip_median": 0.2073,
-    "equity_median": 126.79,
-    "equity_p10": 91.42,
-    "equity_p90": 178.2
+    "equity_median": 126.65,
+    "equity_p10": 91.32,
+    "equity_p90": 178.0
    },
    "backtest": {
     "median": 0.2202,
@@ -143,32 +143,32 @@
     "p90": 0.7113,
     "chance_up": 0.785,
     "dip_median": 0.1598,
-    "equity_median": 151.25,
-    "equity_p10": 109.2,
-    "equity_p90": 212.13
+    "equity_median": 151.08,
+    "equity_p10": 109.07,
+    "equity_p90": 211.89
    }
   },
   "year": {
    "days": 365,
    "cautious": {
-    "median": 0.3816,
+    "median": 0.3782,
     "p10": -0.5718,
-    "p90": 3.3137,
-    "chance_up": 0.638,
-    "dip_median": 0.5726,
-    "equity_median": 171.27,
-    "equity_p10": 53.08,
-    "equity_p90": 534.73
+    "p90": 3.1465,
+    "chance_up": 0.637,
+    "dip_median": 0.5766,
+    "equity_median": 170.65,
+    "equity_p10": 53.02,
+    "equity_p90": 513.42
    },
    "backtest": {
-    "median": 7.2284,
-    "p10": 2.7753,
-    "p90": 11.0999,
+    "median": 10.641,
+    "p10": 2.7,
+    "p90": 28.3635,
     "chance_up": 0.998,
-    "dip_median": 0.3319,
-    "equity_median": 1019.99,
-    "equity_p10": 467.99,
-    "equity_p90": 1499.9
+    "dip_median": 0.3728,
+    "equity_median": 1441.39,
+    "equity_p10": 458.14,
+    "equity_p90": 3635.79
    }
   }
  },

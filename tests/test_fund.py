@@ -1339,7 +1339,7 @@ def test_backtest_v1_cheap_dog_skip_sports():
 
 def test_backtest_v1_caps_after_deposit():
     from fund import pm_live as L
-    assert L.CAP == 130.0 and L.STAKE == 6.0
+    assert L.CAP == 130.0 and L.STAKE == 25.0
 
 
 class _WeatherClient:
