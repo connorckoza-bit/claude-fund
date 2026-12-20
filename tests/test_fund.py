@@ -1315,9 +1315,9 @@ def test_backtest_v1_liquidates_pre_strategy_bets(monkeypatch):
 def test_pm_live_stop_baseline_is_strategy_start():
     from fund import pm_live as L
     assert L.LOSS_STOP is None    # Connor removed the stop (Dec 19 8:39 PM ET)
-    assert L.edge_frac(None, 0.22) == 0.01 and L.edge_frac(None, 0.27) == 0.02 and L.edge_frac(None, 0.32) == 0.03
-    assert L.edge_frac(0.31, 0.27) == 0.04 and L.edge_frac(0.45, 0.30) == 0.05 and L.edge_frac(0.20, 0.27) == 0.02
-    assert L._stake(20, 0.3) == 0.4 and L._stake(20, 0.3, L.STRONG_FRAC) == 1.0 and L._stake(200, 0.3, L.STRONG_FRAC) == L.STAKE
+    assert L.edge_frac(None, 0.22) == 0.005 and L.edge_frac(None, 0.27) == 0.01 and L.edge_frac(None, 0.32) == 0.015
+    assert L.edge_frac(0.31, 0.27) == 0.03 and L.edge_frac(0.45, 0.30) == 0.04 and L.edge_frac(0.20, 0.27) == 0.01
+    assert L._stake(20, 0.3) == 0.3 and L._stake(40, 0.3) == 0.4 and L._stake(20, 0.3, L.STRONG_FRAC) == 0.8 and L._stake(200, 0.3, L.STRONG_FRAC) == L.STAKE
 
 
 def test_game_match_college_codes():

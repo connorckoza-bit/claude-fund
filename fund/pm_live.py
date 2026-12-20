@@ -238,12 +238,12 @@ def _calm_ref(hist, now):
     return sorted(pts)[len(pts) // 2]
 
 
-BET_FRAC = 0.02   # Dec 19 6:40 PM ET: compounding sim of the backtest (Connor: "what would I have made"): underdogs win ~1 in 3,
+BET_FRAC = 0.01   # Dec 20: halved with the rest (crash bids, book-gap buys). Dec 19 6:40 PM ET: compounding sim of the backtest (Connor: "what would I have made"): underdogs win ~1 in 3,
                   # so $3 bets (~10% of the account, up to 5 at once) hit the 40% stop within weeks even though the
                   # average bet made +16%. At 2% of account value per bet the same 60 days ran $100 -> $127 (worst dip 36%).
 
 
-STRONG_FRAC, STRONG_GAP = 0.05, 0.05   # max bet fraction; gap counted as "heavy edge" in the log
+STRONG_FRAC, STRONG_GAP = 0.04, 0.05   # cap with a strong book edge (was 5%; 4% since half-size, Dec 20)   # max bet fraction; gap counted as "heavy edge" in the log
 # Dec 19 8:40 PM ET (Connor: "the better the look the higher the percent"): bet size scales with how far the sportsbooks'
 # fair price is above what we pay: 2% with no gap, +0.5% per point of gap, up to 5% at a 6-point gap. Never over $3.
 
@@ -259,7 +259,8 @@ CHEAP_DOG_SKIP = {"nba", "cfb", "epl", "ufc"}
 
 
 def base_frac(price):
-    return 0.01 if price < 0.25 else (0.02 if price < 0.30 else 0.03)   # 35-45c college dogs also get 3%
+    # Dec 20 2:18 PM ET (Connor approved half-size bets after the sizing test, backtests/PM_SIZING.md): 0.5/1/1.5%.
+    return 0.005 if price < 0.25 else (0.01 if price < 0.30 else 0.015)   # 35-45c college dogs also get 1.5%
 
 
 def edge_frac(book_fair, price):

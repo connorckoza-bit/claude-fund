@@ -50,6 +50,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19: active fake Polymarket bots are pm_momentum, pm_momentum_max, pm_momentum_fast, pm_momentum_strict and pm_objective. Active stock bots are aggressive_5, regime_switcher and day_trader.
 
 ## Real-money decisions
+- Dec 20 2:20 PM ET (Connor approved on a card): half-size bets. Underdogs 0.5/1/1.5% of the account by price band, +0.5% per point of sportsbook gap up to 4%, other buys 1%, still max $6 a bet.
 - Dec 20 2:17 PM ET (Connor approved): the sportsbook-gap buy now only buys inside the tested underdog range (20-35c, college basketball to 45c). No more favorites like the 60c Baylor bet; favorites lost 7-31% a bet in the backtest.
 - Dec 20 2:20 PM ET (Connor: expected return next month + forecasting on the site): fund/forecast.py simulates 30 days 4,000 times from the Lab-PASSED underdog rule, blending in settled real bets (weight n/(n+50)), at ~11.6 bets/day and today's sizing. Now: edge holds = median +11% (57% chance up); cautious (half the edge, plus real results) = median -22% (34% up); typical worst dip 40-50%. Runs once per polymarket run; shown on the site.
 - Dec 20 2:15 PM ET (Connor: eliminate ghost funds, straightline usage to the real bot): old sports ghosts retired (OLD_GHOSTS = False); the live scan now quotes only tonight's game markets plus held bets, since every live rule trades games only and the rate limit allows ~20-30 quotes a run. Website rebuilt as one real-money page plus the weather ghost. Caps unchanged.

@@ -30,7 +30,7 @@ STRATEGY_START = "2026-12-19T22:30:00+00:00"
 
 
 def base_frac(p):
-    return 0.01 if p < 0.25 else 0.02 if p < 0.30 else 0.03
+    return 0.005 if p < 0.25 else 0.01 if p < 0.30 else 0.015   # live sizing since Dec 20 (half size)
 
 
 def backtest_bets():
