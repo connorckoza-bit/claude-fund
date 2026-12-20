@@ -198,6 +198,10 @@
    "project": "Hourly reconcile",
    "reports": [
     {
+     "t": "2026-12-20T20:37:26+00:00",
+     "text": "Reconciled; see audit.json. No unexplained gap over $1."
+    },
+    {
      "t": "2026-12-20T19:37:56+00:00",
      "text": "Equity $123.52, total -$11.82 (realized -$12.37, unrealized +$0.55); no unexplained gap. Bot ran 19:36 UTC; no buys for 14h because the 5 underdogs are still held. Fixed a bug in audit.py that dropped the equity fields."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-20T12:37:41+00:00",
      "text": "Hourly reconcile done; see state/audit.json."
-    },
-    {
-     "t": "2026-12-20T11:37:56+00:00",
-     "text": "Hourly reconcile done; see state/audit.json. No gap."
     }
    ],
-   "last_active": "2026-12-20T19:37:56+00:00"
+   "last_active": "2026-12-20T20:37:26+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
