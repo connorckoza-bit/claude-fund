@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T14:57:36+00:00"
   },
   "executive": {
-   "project": "Midday self-check",
+   "project": "Settlement: Mercyhurst (W)",
    "reports": [
+    {
+     "t": "2026-12-20T18:11:21+00:00",
+     "text": "Mercyhurst (W) underdog settled -$1.16. Strategy today -$7.24 (0/3), all-time -$3.60 over 8. First run with the quote-order fix is in progress."
+    },
     {
      "t": "2026-12-20T17:21:37+00:00",
      "text": "Midday: live bot running (last 17:14 UTC), no halt, 7 open bets. Fixed today's gap: rate-limited scans never quoted tonight's games; now quoted first. Next runs should start buying in-range dogs."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T10:11:23+00:00",
      "text": "10:11 UTC: no settlements since last run, runs updating, no rule changes."
-    },
-    {
-     "t": "2026-12-20T09:11:34+00:00",
-     "text": "09:11 UTC: runs OK, no new settlements, no untagged bets. Both Lab PASSes live. Strategy -2.44 over 7 settled."
     }
    ],
-   "last_active": "2026-12-20T17:21:37+00:00"
+   "last_active": "2026-12-20T18:11:21+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
