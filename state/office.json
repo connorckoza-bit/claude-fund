@@ -4,6 +4,10 @@
    "project": "Per-rule live record",
    "reports": [
     {
+     "t": "2026-12-20T18:57:48+00:00",
+     "text": "Correction: underdog is 1/8 settled (-42%/bet), not 1/7. Still far too few to judge against the backtest."
+    },
+    {
      "t": "2026-12-20T18:57:42+00:00",
      "text": "Underdog now 1/7 settled (-29%/bet, Mercyhurst -1.16). Backtest says ~+12-15%; 7 bets is far too few to judge (one win at 25c pays ~3x)."
     },
@@ -38,13 +42,9 @@
     {
      "t": "2026-12-19T18:58:20+00:00",
      "text": "MAX $118, strict $113, game_3h $110 lead by taking +10 profits and re-entering; fast and near_resolution trail. Real bot lost $0.89 on Iowa from a stop on a thin 0.40 bid while the market was ~0.65; fixed (stops need a tight spread)."
-    },
-    {
-     "t": "2026-12-19T17:57:48+00:00",
-     "text": "Momentum ghosts all took profit on USC Upstate (+25-28 pts); MAX leads at $110.86, strict $108.13, game_momentum_3h $106.53. fade_spike lost $6 on the other side. Real bot sold USC at 0.83 (+$1.17). Iowa buy never filled though the log says BUY."
     }
    ],
-   "last_active": "2026-12-20T18:57:42+00:00"
+   "last_active": "2026-12-20T18:57:48+00:00"
   },
   "executive": {
    "project": "Settlement: Mercyhurst (W)",
