@@ -198,6 +198,10 @@
    "project": "Hourly reconciliation",
    "reports": [
     {
+     "t": "2026-12-20T07:37:49+00:00",
+     "text": "Books reconcile; runs healthy."
+    },
+    {
      "t": "2026-12-20T06:37:38+00:00",
      "text": "Books reconcile; runs healthy."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-19T22:38:19+00:00",
      "text": "Equity matches cash + positions. The 3 underdog buys filled (cash down to $2.12). No gap."
-    },
-    {
-     "t": "2026-12-19T20:38:40+00:00",
-     "text": "$29.18 reconciles; no trades since 2:29 PM; 3:35 PM run healthy and seeded the 3 new ghosts."
     }
    ],
-   "last_active": "2026-12-20T06:37:38+00:00"
+   "last_active": "2026-12-20T07:37:49+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
