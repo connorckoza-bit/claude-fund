@@ -133,13 +133,13 @@ def us(sample_per_type=25):
     print(len(games), "games;", types.most_common(40))
 
 
-def usprops(series=("nba-2025", "nfl-2025", "nhl-2025", "epl-2025", "cbb-2025", "cfb-2026"), games_per=6):
+def usprops(series=("nba-2025", "nfl-2025", "nhl-2025", "epl-2025"), games_per=2, per_game=250, budget_s=1500):
     """Live Polymarket US books for EVERY prop/spread/total in the next few games of the main leagues: is the Over
     side's ask really near the mid that the history shows, and how wide are the books?"""
     from polymarket_us import PolymarketUS
     c = PolymarketUS()
     now = datetime.now(timezone.utc)
-    out, n = [], Counter()
+    out, n, t0 = [], Counter(), time.time()
     for s in series:
         evs, off = [], 0
         while off < 3000:
@@ -161,9 +161,12 @@ def usprops(series=("nba-2025", "nfl-2025", "nhl-2025", "epl-2025", "cbb-2025", 
                 full = r.get("event") or r
             except Exception:  # noqa: BLE001
                 continue
-            for m in full.get("markets") or []:
-                if m.get("closed") or not m.get("slug"):
-                    continue
+            ms = [m for m in full.get("markets") or [] if not m.get("closed") and m.get("slug")]
+            import random
+            random.Random(3).shuffle(ms)
+            for m in ms[:per_game]:
+                if time.time() - t0 > budget_s * (series.index(s) + 1) / len(series):
+                    break
                 try:
                     b = (c.markets.bbo(m["slug"]) or {}).get("marketData", {})
                 except Exception as ex:  # noqa: BLE001

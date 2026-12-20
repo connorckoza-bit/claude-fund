@@ -1,6 +1,6 @@
 name: pm-props-books
 # Research only: live Polymarket US books for props/spreads/totals in upcoming games. No orders, no keys.
-# run: 1
+# run: 2 (smaller: 2 games x 250 markets per league, 25 min budget)
 on:
   workflow_dispatch: {}
   push: { branches: [ "claude/project-thread-r9qbi7" ], paths: [ ".github/workflows/pm-props-books.yml" ] }
