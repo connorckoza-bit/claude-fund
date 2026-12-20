@@ -290,15 +290,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T02:33:47+00:00",
+  "t": "2026-12-20T02:41:07+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 212,
-  "quoted_now": 45,
+  "quoted_now": 14,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 130.0,
-  "keys": "OK: account value $122.39, buying power $115.80",
+  "keys": "OK: account value $122.16, buying power $115.80",
   "switch": "on"
  },
  "equity_log": [
@@ -701,6 +701,10 @@
   [
    "2026-12-20T02:33:47+00:00",
    122.42
+  ],
+  [
+   "2026-12-20T02:41:07+00:00",
+   122.16
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -860,7 +864,7 @@
  ],
  "breakdown": {
   "cash": 115.8,
-  "positions_value": 6.59,
+  "positions_value": 6.36,
   "buying_power": 115.8,
   "balance_fields": {
    "currentBalance": 115.8,
@@ -887,7 +891,7 @@
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.2300",
+     "value": "0.1800",
      "currency": "USD"
     },
     "cost": {
@@ -903,7 +907,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "1.1700",
+     "value": "0.8100",
      "currency": "USD"
     },
     "cost": {
@@ -935,7 +939,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.0700",
+     "value": "2.2500",
      "currency": "USD"
     },
     "cost": {
@@ -3905,6 +3909,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
+        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -3956,6 +3961,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
+        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -4002,9 +4008,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -7875,6 +7881,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
+        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -7926,6 +7933,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
+        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -7972,9 +7980,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
