@@ -13,10 +13,17 @@ pv = b["positions_value"]; eq = round(b["cash"] + pv, 2); unr = round(pv - s["op
 tot = round(eq - DEPOSITS, 2); rl = round(tot - unr, 2)
 same = prev.get("strategy", {}).get("closed_bets") == s["closed_bets"] and len(d.get("closed", [])) == prev.get("closed_n", len(d.get("closed", [])))
 gap = round(rl - prev["realized_implied"], 2) if same and "realized_implied" in prev else 0.0
+# Polymarket US pays back 70% of API taker fees (until Dec 31) as cash: that is income, not a gap.
+rebates = 0.0
+for act in b.get("activities") or []:
+    ch = act.get("accountBalanceChange") or {}
+    if "REBATE" in act.get("type", "") and "COMPLETED" in ch.get("status", "") and ch.get("updateTime", "") > prev.get("t", "9"):
+        rebates += float(ch["amount"]["value"])
+gap = round(gap - rebates, 2)
 now = D.datetime.now(D.timezone.utc)
 a = {"t": now.isoformat(timespec="seconds"), "cash": b["cash"], "positions_value": pv, "equity": eq, "deposits": DEPOSITS,
      "total_pnl": tot, "open_cost": s["open_cost"], "unrealized_vs_cost": unr, "realized_implied": rl,
-     "closed_n": len(d.get("closed", [])), "strategy": s, "gap": gap, "last_run": d["summary"]["t"]}
+     "closed_n": len(d.get("closed", [])), "strategy": s, "gap": gap, "fee_rebates_since_last": round(rebates, 2), "last_run": d["summary"]["t"]}
 json.dump(a, open(R / "state/audit.json", "w"), indent=1)
 et = (now - D.timedelta(hours=5)).strftime("%b %-d %-I:%M %p ET")
 p = R / "TEAM_NOTES.md"; t = p.read_text()

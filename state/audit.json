@@ -29,6 +29,8 @@
   "open_bets": 7,
   "open_cost": 15.43
  },
- "gap": 2.15,
- "last_run": "2026-12-20T15:30:43+00:00"
+ "gap": 0.0,
+ "last_run": "2026-12-20T15:30:43+00:00",
+ "fee_rebates_since_last": 2.15,
+ "note": "+$2.15 was Polymarket's taker-fee rebate (completed), not a trading gap"
 }
