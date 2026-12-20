@@ -280,15 +280,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:49:17+00:00",
+  "t": "2026-12-20T01:54:08+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 210,
-  "quoted_now": 5,
+  "quoted_now": 20,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 36.0,
-  "keys": "OK: account value $24.00, buying power $15.80",
+  "keys": "OK: account value $23.27, buying power $15.80",
   "switch": "on"
  },
  "equity_log": [
@@ -663,6 +663,10 @@
   [
    "2026-12-20T01:49:17+00:00",
    24.0
+  ],
+  [
+   "2026-12-20T01:54:08+00:00",
+   23.27
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -822,7 +826,7 @@
  ],
  "breakdown": {
   "cash": 15.8,
-  "positions_value": 8.2,
+  "positions_value": 7.47,
   "buying_power": 15.8,
   "balance_fields": {
    "currentBalance": 15.8,
@@ -849,7 +853,7 @@
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.2200",
+     "value": "0.1200",
      "currency": "USD"
     },
     "cost": {
@@ -865,7 +869,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "1.9800",
+     "value": "1.2600",
      "currency": "USD"
     },
     "cost": {
@@ -897,7 +901,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.8800",
+     "value": "2.9700",
      "currency": "USD"
     },
     "cost": {
@@ -1941,7 +1945,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-23T15:56:56Z",
-      "updatedAt": "2026-12-19T22:28:11Z",
+      "updatedAt": "2026-12-20T01:41:44Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-01-26T00:30:00Z",
@@ -2543,7 +2547,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-20T00:42:49Z",
+      "updatedAt": "2026-12-20T01:41:46Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
@@ -4396,7 +4400,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -4448,7 +4451,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -4495,9 +4497,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -8331,7 +8333,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-23T15:56:56Z",
-      "updatedAt": "2026-12-19T22:28:11Z",
+      "updatedAt": "2026-12-20T01:41:44Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-01-26T00:30:00Z",
@@ -11861,7 +11863,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -11913,7 +11914,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -11960,9 +11960,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12441,7 +12441,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -12493,7 +12492,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -12540,9 +12538,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -13551,7 +13549,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -13603,7 +13600,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -13650,9 +13646,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -15319,7 +15315,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-20T00:42:49Z",
+      "updatedAt": "2026-12-20T01:41:46Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
@@ -16261,7 +16257,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-20T00:42:49Z",
+      "updatedAt": "2026-12-20T01:41:46Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
@@ -16837,7 +16833,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-20T00:42:49Z",
+      "updatedAt": "2026-12-20T01:41:46Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
@@ -17413,7 +17409,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-20T00:42:49Z",
+      "updatedAt": "2026-12-20T01:41:46Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
