@@ -90,7 +90,8 @@ def us(sample_per_type=25):
         if len(page) < 100:
             break
         off += 100
-    games = [e for e in evs if e.get("category") == "sports" and re.search(r"\bvs\.?\b|@", e.get("title") or "")]
+    games = [e for e in evs if e.get("category") == "sports" and re.search(r"\bvs\.?\b|@", e.get("title") or "")
+             and (_ts(e.get("startTime") or e.get("endDate")) or datetime.max.replace(tzinfo=timezone.utc)) > datetime.now(timezone.utc)]
     # The list endpoint may trim markets; fetch full events for a sample of games per series.
     per_series, full = Counter(), []
     for e in games:
@@ -112,8 +113,9 @@ def us(sample_per_type=25):
             types[t] += 1
             by_series[e.get("seriesSlug") or "?"][t] += 1
             sample_market = sample_market or m
-            if taken[t] < sample_per_type and m.get("slug"):
-                taken[t] += 1
+            key = (e.get("seriesSlug"), t)
+            if taken[key] < 10 and m.get("slug") and not m.get("closed"):
+                taken[key] += 1
                 try:
                     b = (c.markets.bbo(m["slug"]) or {}).get("marketData", {})
                 except Exception as ex:  # noqa: BLE001
@@ -142,11 +144,16 @@ def _hist(token, a, b):
     return []
 
 
-def fetch(days, tag, max_markets=15000, minvol_prop=150, minvol=500):
+def fetch(days, tag, max_markets=15000, minvol_prop=150, minvol=500, cap=None):
     now = datetime.now(timezone.utc)
     lo = (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     hi = (now - timedelta(hours=8)).strftime("%Y-%m-%dT%H:%M:%SZ")
     todo, seen, off = [], set(), 0
+    # minvol=0 run: no volume filter at all (total volume includes in-game trading, so filtering on it favours lines that
+    # ended up close to the result = look-ahead). Candidates are listed first, then a random sample of `cap` is fetched.
+    unfiltered = minvol == 0
+    if unfiltered:
+        minvol_prop, max_markets = 0, 10 ** 9
     while off < 30000 and len(todo) < max_markets:
         q = urllib.parse.urlencode({"tag_slug": tag, "closed": "true", "limit": 50, "offset": off, "order": "endDate",
                                     "ascending": "false", "end_date_min": lo, "end_date_max": hi})
@@ -181,6 +188,10 @@ def fetch(days, tag, max_markets=15000, minvol_prop=150, minvol=500):
                              "start": int(start.timestamp()), "_tok": toks[0]})
                 if len(todo) >= max_markets:
                     break
+    if unfiltered and cap and len(todo) > cap:
+        import random
+        random.Random(7).shuffle(todo)
+        todo = todo[:cap]
     print(tag, len(todo), "markets to fetch", Counter(r["fam"] for r in todo).most_common(30), file=sys.stderr)
 
     def one(r):
@@ -188,18 +199,18 @@ def fetch(days, tag, max_markets=15000, minvol_prop=150, minvol=500):
         r["h"] = _hist(r.pop("_tok"), s - timedelta(hours=24), s + timedelta(minutes=10))
         return r
 
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(8) as ex:
         rows = [r for r in ex.map(one, todo) if len(r["h"]) >= 3]
     OUT.mkdir(exist_ok=True)
-    with gzip.open(OUT / f"pm_props_hist_{tag}.json.gz", "wt") as f:
+    with gzip.open(OUT / f"pm_props_{'hist0' if unfiltered else 'hist'}_{tag}.json.gz", "wt") as f:
         json.dump(rows, f)
     print(tag, len(rows), "markets with history")
 
 
 # ------------------------------------------------------------------ analysis
-def load():
+def load(prefix="hist"):
     rows, seen = [], set()
-    for f_ in sorted(OUT.glob("pm_props_hist_*.json.gz")):
+    for f_ in sorted(OUT.glob(f"pm_props_{prefix}_*.json.gz")):
         with gzip.open(f_, "rt") as f:
             for r in json.load(f):
                 k = (r["event"], r["q"])
@@ -329,8 +340,8 @@ def ladders(rows, mins=60):
     return pairs, found
 
 
-def analyze():
-    rows = load()
+def analyze(prefix="hist0"):
+    rows = load(prefix)
     t = datetime.now(timezone.utc).isoformat(timespec="seconds")
     L = [f"# Player props and other game markets on Polymarket ({t[:10]})", "",
          f"{len(rows)} settled non-moneyline game markets with history. Entry = last print N minutes before tip-off, "
@@ -383,7 +394,8 @@ def analyze():
                  f"Games with at least one: {len({f['game'] for f in found})}.")
         L += [f"- {f['game']}: {f['what']} cost {f['cost']} paid {f['paid']}" for f in found[:25]]
     res["ladder"] = {"pairs": pairs, "found": found[:500]}
-    (OUT / "PM_PROPS.md").write_text("\n".join(L) + "\n")
+    L.insert(2, f"Data set: pm_props_{prefix}_*. hist = $500+ volume filter (biased: see notes); hist0 = no volume filter, random sample.")
+    (OUT / f"PM_PROPS{'' if prefix == 'hist0' else '_' + prefix}.md").write_text("\n".join(L) + "\n")
     (OUT / "pm_props.json").write_text(json.dumps(res, indent=1))
     print("\n".join(L))
 
@@ -393,6 +405,9 @@ if __name__ == "__main__":
     if cmd == "us":
         us()
     elif cmd == "fetch":
-        fetch(int(sys.argv[2]), sys.argv[3])
+        if len(sys.argv) > 4:
+            fetch(int(sys.argv[2]), sys.argv[3], minvol=int(sys.argv[4]), cap=int(sys.argv[5]))
+        else:
+            fetch(int(sys.argv[2]), sys.argv[3])
     else:
-        analyze()
+        analyze(*(sys.argv[2:3] or ["hist0"]))
