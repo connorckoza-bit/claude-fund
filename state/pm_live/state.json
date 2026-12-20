@@ -456,7 +456,7 @@
   "keys": "OK: account value $124.66, buying power $107.66",
   "switch": "on",
   "last_error": {
-   "t": "2026-12-20T06:25:32+00:00",
+   "t": "2026-12-20T06:30:04+00:00",
    "why": "Polymarket's Cloudflare blocked this GitHub server"
   }
  },
