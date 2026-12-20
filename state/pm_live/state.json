@@ -68,11 +68,25 @@
    "title": "Portland State vs. Oregon: Portland State vs Oregon",
    "qty": 4,
    "price": 0.26,
-   "cost": 1.04,
+   "cost": 1.05,
    "order": "EESJVWNG16TG",
    "hold": true,
    "rule": "underdog",
    "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.01
+  },
+  "aec-nba-pho-mem-2026-12-20": {
+   "t": "2026-12-20T22:26:26+00:00",
+   "title": "PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies",
+   "qty": 3,
+   "price": 0.36,
+   "cost": 1.08,
+   "order": "EESMAW9016TG",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "nba",
    "book_fair": null,
    "strong": false,
    "frac": 0.01
@@ -519,18 +533,23 @@
    "t": "2026-12-20T22:24:01+00:00",
    "live": true,
    "why": "BUY 4 YES @ 0.26 ($1.04): Portland State vs. Oregon: Portland State vs Oregon (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T22:26:26+00:00",
+   "live": true,
+   "why": "BUY 3 YES @ 0.36 ($1.08): PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies (underdog value, hold to the end)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T22:24:01+00:00",
+  "t": "2026-12-20T22:26:26+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 169,
-  "quoted_now": 25,
-  "open_bets": 6,
-  "open_cost": 12.79,
+  "markets_tracked": 170,
+  "quoted_now": 35,
+  "open_bets": 7,
+  "open_cost": 13.88,
   "cap": 130.0,
-  "keys": "OK: account value $120.25, buying power $108.21",
+  "keys": "OK: account value $120.20, buying power $107.11",
   "switch": "on"
  },
  "equity_log": [
@@ -1397,6 +1416,10 @@
   [
    "2026-12-20T22:24:01+00:00",
    120.3
+  ],
+  [
+   "2026-12-20T22:26:26+00:00",
+   120.25
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1746,14 +1769,14 @@
   }
  ],
  "breakdown": {
-  "cash": 108.21,
-  "positions_value": 12.04,
-  "buying_power": 108.21,
+  "cash": 107.11,
+  "positions_value": 13.09,
+  "buying_power": 107.11,
   "balance_fields": {
-   "currentBalance": 108.2074,
+   "currentBalance": 107.1074,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 108.2074,
+   "buyingPower": 107.1074,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -1765,8 +1788,8 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 108.2074,
-   "availableToWithdraw": 108.2,
+   "displayedCash": 107.1074,
+   "availableToWithdraw": 107.1,
    "bonusHold": 0,
    "bonusPositions": null
   },
@@ -1810,11 +1833,11 @@
      "currency": "USD"
     },
     "cost": {
-     "value": "1.0000",
+     "value": "1.0500",
      "currency": "USD"
     },
     "avgPx": {
-     "value": "0.2500",
+     "value": "0.2630",
      "currency": "USD"
     },
     "expired": false
@@ -1831,6 +1854,22 @@
     },
     "avgPx": {
      "value": "0.3400",
+     "currency": "USD"
+    },
+    "expired": false
+   },
+   "aec-nba-pho-mem-2026-12-20": {
+    "netPosition": "3",
+    "cashValue": {
+     "value": "1.0500",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "1.1000",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.3670",
      "currency": "USD"
     },
     "expired": false
@@ -1869,6 +1908,570 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EESJVWP0572Y",
+     "aggressorExecution": {
+      "id": "EESJVWP0772V",
+      "order": {
+       "id": "EESJVWNG16TG",
+       "marketSlug": "aec-cbb-portst-ore-2026-12-20",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.26",
+        "currency": "USD"
+       },
+       "quantity": 4,
+       "cumQuantity": 4,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-cbb-portst-ore-2026-12-20",
+        "icon": "",
+        "title": "Portland State vs. Oregon",
+        "outcome": "Vikings",
+        "eventSlug": "cbb-portst-ore-2026-12-20",
+        "teamId": 1735,
+        "team": {
+         "id": 1735,
+         "name": "Portland State",
+         "abbreviation": "portst",
+         "league": "cbb",
+         "record": "20-11",
+         "logo": "",
+         "alias": "Vikings",
+         "safeName": "Portland State",
+         "colorPrimary": "#154734",
+         "providerId": 76,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_R%40320x320.png",
+         "displayAbbreviation": "PRST",
+         "conference": "Big Sky",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "76"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "79965018-7f6f-4273-9eef-65c99b592b01"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "F1973F53D7D1"
+          }
+         ],
+         "color": {
+          "light": "#154734",
+          "dark": "#154734"
+         }
+        },
+        "eventId": "354196"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0500",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2500",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:25:21.496247961Z",
+       "createTime": "2026-12-20T22:25:21.494812911Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:25:21.496247961Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "4.0000",
+      "lastPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:25:21.496247961Z",
+      "legPrices": [],
+      "tradeId": "EESJVWP0572Y",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EESJVWP0772W",
+      "order": {
+       "id": "EESJS4GG56ZN",
+       "marketSlug": "aec-cbb-portst-ore-2026-12-20",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.25",
+        "currency": "USD"
+       },
+       "quantity": 35,
+       "cumQuantity": 4,
+       "leavesQuantity": 31,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-cbb-portst-ore-2026-12-20",
+        "icon": "",
+        "title": "Portland State vs. Oregon",
+        "outcome": "Ducks",
+        "eventSlug": "cbb-portst-ore-2026-12-20",
+        "teamId": 1902,
+        "team": {
+         "id": 1902,
+         "name": "Oregon",
+         "abbreviation": "ore",
+         "league": "cbb",
+         "record": "12-20",
+         "logo": "",
+         "alias": "Ducks",
+         "safeName": "Oregon",
+         "colorPrimary": "#154733",
+         "providerId": 245,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_R%40320x320.png",
+         "displayAbbreviation": "ORE",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "245"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "1da70895-f77f-44ef-b216-d63c02e696eb"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "98CB6FE0CEA0"
+          }
+         ],
+         "color": {
+          "light": "#154733",
+          "dark": "#154733"
+         }
+        },
+        "eventId": "354196"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.0100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2500",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:25:12.431326008Z",
+       "createTime": "2026-12-20T22:25:10.211338734Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T22:25:21.496247961Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "4.0000",
+      "lastPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:25:21.496247961Z",
+      "legPrices": [],
+      "tradeId": "EESJVWP0572Y",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "marketSlug": "aec-cbb-portst-ore-2026-12-20",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T22:25:21.496247961Z",
+     "updateTime": "2026-12-20T22:25:21.496247961Z",
+     "price": {
+      "value": "0.2500",
+      "currency": "USD"
+     },
+     "qty": "4",
+     "cost": {
+      "value": "1.05",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EESJVWNG16TG",
+      "marketSlug": "aec-cbb-portst-ore-2026-12-20",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.26",
+       "currency": "USD"
+      },
+      "quantity": 4,
+      "cumQuantity": 4,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-cbb-portst-ore-2026-12-20",
+       "icon": "",
+       "title": "Portland State vs. Oregon",
+       "outcome": "Vikings",
+       "eventSlug": "cbb-portst-ore-2026-12-20",
+       "teamId": 1735,
+       "team": {
+        "id": 1735,
+        "name": "Portland State",
+        "abbreviation": "portst",
+        "league": "cbb",
+        "record": "20-11",
+        "logo": "",
+        "alias": "Vikings",
+        "safeName": "Portland State",
+        "colorPrimary": "#154734",
+        "providerId": 76,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_R%40320x320.png",
+        "displayAbbreviation": "PRST",
+        "conference": "Big Sky",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "76"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "79965018-7f6f-4273-9eef-65c99b592b01"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "F1973F53D7D1"
+         }
+        ],
+        "color": {
+         "light": "#154734",
+         "dark": "#154734"
+        }
+       },
+       "eventId": "354196"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:25:21.496247961Z",
+      "createTime": "2026-12-20T22:25:21.494812911Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:25:21.496247961Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EESJS4GG56ZN",
+      "marketSlug": "aec-cbb-portst-ore-2026-12-20",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.25",
+       "currency": "USD"
+      },
+      "quantity": 35,
+      "cumQuantity": 4,
+      "leavesQuantity": 31,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-cbb-portst-ore-2026-12-20",
+       "icon": "",
+       "title": "Portland State vs. Oregon",
+       "outcome": "Ducks",
+       "eventSlug": "cbb-portst-ore-2026-12-20",
+       "teamId": 1902,
+       "team": {
+        "id": 1902,
+        "name": "Oregon",
+        "abbreviation": "ore",
+        "league": "cbb",
+        "record": "12-20",
+        "logo": "",
+        "alias": "Ducks",
+        "safeName": "Oregon",
+        "colorPrimary": "#154733",
+        "providerId": 245,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_R%40320x320.png",
+        "displayAbbreviation": "ORE",
+        "conference": "Big Ten",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "245"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "1da70895-f77f-44ef-b216-d63c02e696eb"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "98CB6FE0CEA0"
+         }
+        ],
+        "color": {
+         "light": "#154733",
+         "dark": "#154733"
+        }
+       },
+       "eventId": "354196"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:25:12.431326008Z",
+      "createTime": "2026-12-20T22:25:10.211338734Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T22:25:21.496247961Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-21T00:00:00Z",
+     "updateTradeDate": "2026-12-21T00:00:00Z",
+     "tradeLinkId": "EESJVWQG1703",
+     "isAggressor": true,
+     "market": {
+      "id": "3268124",
+      "question": "Who will win in the upcoming basketball event Portland State vs Oregon scheduled for December 20, 2026 at 4:30PM ET?",
+      "slug": "aec-cbb-portst-ore-2026-12-20",
+      "endDate": "2027-01-03T21:30:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:01:32Z",
+      "description": "This market will settle to the winner of the Portland State vs Oregon men's college basketball game scheduled for December 20, 2026 at 4:30PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:01:32Z",
+      "updatedAt": "2026-12-20T18:09:27Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T21:30:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6535558",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-portst-ore-2026-12-20",
+        "createdAt": "2026-12-06T05:01:32Z",
+        "updatedAt": "2026-12-06T05:01:32Z",
+        "description": "Vikings",
+        "marketId": 3268124,
+        "long": true,
+        "teamId": 1735,
+        "team": {
+         "id": 1735,
+         "name": "Portland State",
+         "abbreviation": "portst",
+         "league": "cbb",
+         "record": "20-11",
+         "logo": "",
+         "alias": "Vikings",
+         "safeName": "Portland State",
+         "colorPrimary": "#154734",
+         "providerId": 76,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_R%40320x320.png",
+         "displayAbbreviation": "PRST",
+         "conference": "Big Sky",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "76"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "79965018-7f6f-4273-9eef-65c99b592b01"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "F1973F53D7D1"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_PORTST_R%40320x320.png",
+         "color": {
+          "light": "#154734",
+          "dark": "#154734"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6535559",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-portst-ore-2026-12-20",
+        "createdAt": "2026-12-06T05:01:32Z",
+        "updatedAt": "2026-12-06T05:01:32Z",
+        "description": "Ducks",
+        "marketId": 3268124,
+        "long": false,
+        "teamId": 1902,
+        "team": {
+         "id": 1902,
+         "name": "Oregon",
+         "abbreviation": "ore",
+         "league": "cbb",
+         "record": "12-20",
+         "logo": "",
+         "alias": "Ducks",
+         "safeName": "Oregon",
+         "colorPrimary": "#154733",
+         "providerId": 245,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_R%40320x320.png",
+         "displayAbbreviation": "ORE",
+         "conference": "Big Ten",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "245"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "1da70895-f77f-44ef-b216-d63c02e696eb"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "98CB6FE0CEA0"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ORE_R%40320x320.png",
+         "color": {
+          "light": "#154733",
+          "dark": "#154733"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Vikings\",\"Ducks\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:01:32Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "4.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -11928,6 +12531,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
+        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -11979,6 +12583,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
+        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -12025,9 +12630,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -22604,7 +23209,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -22656,7 +23260,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -22703,9 +23306,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -23208,7 +23811,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -23260,7 +23862,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -23307,9 +23908,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -24896,6 +25497,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
+        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -24947,6 +25549,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
+        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -24993,9 +25596,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -25010,584 +25613,6 @@
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "9.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EE54DCYG972V",
-     "aggressorExecution": {
-      "id": "EE54DCYG972W",
-      "order": {
-       "id": "EE54DCY016TC",
-       "marketSlug": "aec-nba-uta-cle-2026-12-20",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.3",
-        "currency": "USD"
-       },
-       "quantity": 10,
-       "cumQuantity": 10,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "aec-nba-uta-cle-2026-12-20",
-        "icon": "",
-        "title": "UTA Jazz vs. CLE Cavaliers",
-        "outcome": "Jazz",
-        "eventSlug": "nba-uta-cle-2026-12-20",
-        "teamId": 35,
-        "team": {
-         "id": 35,
-         "name": "Utah Jazz",
-         "abbreviation": "uta",
-         "league": "nba",
-         "record": "7-22",
-         "logo": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "alias": "Utah Jazz",
-         "safeName": "Jazz",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "colorPrimary": "#4f0190",
-         "providerId": 17,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "displayAbbreviation": "UTA",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "17"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ece50-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7C902BB2E272"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
-         "color": {
-          "light": "#4f0190",
-          "dark": "#410F83"
-         }
-        },
-        "eventId": "354148"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.1400",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.2900",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T22:35:41.050952646Z",
-       "createTime": "2026-12-19T22:35:41.049577887Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "10.0000",
-      "lastPx": {
-       "value": "0.2900",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T22:35:41.050952646Z",
-      "legPrices": [],
-      "tradeId": "EE54DCYG972V",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.1400",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.2900",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EE54DCYG972X",
-      "order": {
-       "id": "EDY9NEC016T7",
-       "marketSlug": "aec-nba-uta-cle-2026-12-20",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.29",
-        "currency": "USD"
-       },
-       "quantity": 84,
-       "cumQuantity": 10.96,
-       "leavesQuantity": 73.04,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-       "goodTillTime": "2026-12-20T23:10:00Z",
-       "intent": "ORDER_INTENT_BUY_SHORT",
-       "marketMetadata": {
-        "slug": "aec-nba-uta-cle-2026-12-20",
-        "icon": "",
-        "title": "UTA Jazz vs. CLE Cavaliers",
-        "outcome": "Cavaliers",
-        "eventSlug": "nba-uta-cle-2026-12-20",
-        "teamId": 38,
-        "team": {
-         "id": 38,
-         "name": "Cleveland Cavaliers",
-         "abbreviation": "cle",
-         "league": "nba",
-         "record": "11-17",
-         "logo": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "alias": "Cleveland Cavaliers",
-         "safeName": "Cavaliers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "colorPrimary": "#b31445",
-         "providerId": 12,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "displayAbbreviation": "CLE",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "12"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ec773-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "D5348BDFEBCC"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
-         "color": {
-          "light": "#b31445",
-          "dark": "#b31445"
-         }
-        },
-        "eventId": "354148"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.2900",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T14:37:49.234157736Z",
-       "createTime": "2026-12-19T14:37:49.233106834Z",
-       "outcomeSide": "OUTCOME_SIDE_NO",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "10.0000",
-      "lastPx": {
-       "value": "0.2900",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T22:35:41.050952646Z",
-      "legPrices": [],
-      "tradeId": "EE54DCYG972V",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.2900",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "marketSlug": "aec-nba-uta-cle-2026-12-20",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T22:35:41.050952646Z",
-     "updateTime": "2026-12-19T22:35:41.050952646Z",
-     "price": {
-      "value": "0.2900",
-      "currency": "USD"
-     },
-     "qty": "10",
-     "cost": {
-      "value": "3.04",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EE54DCY016TC",
-      "marketSlug": "aec-nba-uta-cle-2026-12-20",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.3",
-       "currency": "USD"
-      },
-      "quantity": 10,
-      "cumQuantity": 10,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "aec-nba-uta-cle-2026-12-20",
-       "icon": "",
-       "title": "UTA Jazz vs. CLE Cavaliers",
-       "outcome": "Jazz",
-       "eventSlug": "nba-uta-cle-2026-12-20",
-       "teamId": 35,
-       "team": {
-        "id": 35,
-        "name": "Utah Jazz",
-        "abbreviation": "uta",
-        "league": "nba",
-        "record": "7-22",
-        "logo": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-        "alias": "Utah Jazz",
-        "safeName": "Jazz",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-        "colorPrimary": "#4f0190",
-        "providerId": 17,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-        "displayAbbreviation": "UTA",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "17"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ece50-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "7C902BB2E272"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
-        "color": {
-         "light": "#4f0190",
-         "dark": "#410F83"
-        }
-       },
-       "eventId": "354148"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.1400",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.2900",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T22:35:41.050952646Z",
-      "createTime": "2026-12-19T22:35:41.049577887Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EDY9NEC016T7",
-      "marketSlug": "aec-nba-uta-cle-2026-12-20",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.29",
-       "currency": "USD"
-      },
-      "quantity": 84,
-      "cumQuantity": 10.96,
-      "leavesQuantity": 73.04,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-      "goodTillTime": "2026-12-20T23:10:00Z",
-      "intent": "ORDER_INTENT_BUY_SHORT",
-      "marketMetadata": {
-       "slug": "aec-nba-uta-cle-2026-12-20",
-       "icon": "",
-       "title": "UTA Jazz vs. CLE Cavaliers",
-       "outcome": "Cavaliers",
-       "eventSlug": "nba-uta-cle-2026-12-20",
-       "teamId": 38,
-       "team": {
-        "id": 38,
-        "name": "Cleveland Cavaliers",
-        "abbreviation": "cle",
-        "league": "nba",
-        "record": "11-17",
-        "logo": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-        "alias": "Cleveland Cavaliers",
-        "safeName": "Cavaliers",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-        "colorPrimary": "#b31445",
-        "providerId": 12,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-        "displayAbbreviation": "CLE",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "12"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ec773-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "D5348BDFEBCC"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
-        "color": {
-         "light": "#b31445",
-         "dark": "#b31445"
-        }
-       },
-       "eventId": "354148"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.2900",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T14:37:49.234157736Z",
-      "createTime": "2026-12-19T14:37:49.233106834Z",
-      "outcomeSide": "OUTCOME_SIDE_NO",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T22:35:41.050952646Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-20T00:00:00Z",
-     "updateTradeDate": "2026-12-20T00:00:00Z",
-     "tradeLinkId": "EE54DD1016ZX",
-     "isAggressor": true,
-     "market": {
-      "id": "3267906",
-      "question": "Who will win in the upcoming basketball event UTA Jazz vs CLE Cavaliers scheduled for December 20, 2026 at 11:00 PM UTC?",
-      "slug": "aec-nba-uta-cle-2026-12-20",
-      "endDate": "2027-01-03T23:00:00Z",
-      "category": "sports",
-      "startDate": "2026-12-06T05:00:27Z",
-      "description": "This market will settle to the winner of the UTA Jazz vs CLE Cavaliers professional basketball game scheduled for December 20, 2026 at 6:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "moneyline",
-      "closed": false,
-      "createdAt": "2026-12-06T05:00:28Z",
-      "updatedAt": "2026-12-20T18:09:30Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-20T23:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "basketball_team_full_game_winner",
-      "marketSides": [
-       {
-        "id": "6535122",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-uta-cle-2026-12-20",
-        "createdAt": "2026-12-06T05:00:28Z",
-        "updatedAt": "2026-12-06T05:00:28Z",
-        "description": "Jazz",
-        "marketId": 3267906,
-        "long": true,
-        "teamId": 35,
-        "team": {
-         "id": 35,
-         "name": "Utah Jazz",
-         "abbreviation": "uta",
-         "league": "nba",
-         "record": "7-22",
-         "logo": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "alias": "Utah Jazz",
-         "safeName": "Jazz",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "colorPrimary": "#4f0190",
-         "providerId": 17,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-uta/UTA_light_inset6.png",
-         "displayAbbreviation": "UTA",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "17"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ece50-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "7C902BB2E272"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-uta/UTA_dark_inset6.png",
-         "color": {
-          "light": "#4f0190",
-          "dark": "#4f0190"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6535123",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-uta-cle-2026-12-20",
-        "createdAt": "2026-12-06T05:00:28Z",
-        "updatedAt": "2026-12-06T05:00:28Z",
-        "description": "Cavaliers",
-        "marketId": 3267906,
-        "long": false,
-        "teamId": 38,
-        "team": {
-         "id": 38,
-         "name": "Cleveland Cavaliers",
-         "abbreviation": "cle",
-         "league": "nba",
-         "record": "11-17",
-         "logo": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "alias": "Cleveland Cavaliers",
-         "safeName": "Cavaliers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "colorPrimary": "#b31445",
-         "providerId": 12,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-cle/CLE_light_inset6.png",
-         "displayAbbreviation": "CLE",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "12"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ec773-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "D5348BDFEBCC"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-cle/CLE_dark_inset6.png",
-         "color": {
-          "light": "#b31445",
-          "dark": "#b31445"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Jazz\",\"Cavaliers\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-06T05:00:28Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "10.0000",
      "comboLegDetails": []
     }
    }
@@ -25611,7 +25636,7 @@
   },
   "realized_total": -6.49,
   "closed_bets": 12,
-  "open_bets": 6,
-  "open_cost": 12.79
+  "open_bets": 7,
+  "open_cost": 13.88
  }
 }
