@@ -74,7 +74,7 @@ def _ts(s):
 
 def family(t, q):
     t = t or ""
-    if t in PROP_TYPES or re.search(r":\s*(points|rebounds|assists|threes|steals|blocks|yards|receptions)\b", q or "", re.I):
+    if t in PROP_TYPES or re.search(r"player|touchdown|goalscorer|longest_reception|passing_|rushing_|receiving_", t) or re.search(r":\s*(points|rebounds|assists|threes|steals|blocks|yards|receptions)\b", q or "", re.I):
         return "prop:" + t
     return t or "other"
 
