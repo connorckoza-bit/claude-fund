@@ -103,9 +103,13 @@
    ]
   },
   "brainstorm": {
-   "project": "Dog steam + coin-flip sides",
-   "last_active": "2026-12-20T12:28:35+00:00",
+   "project": "Soccer 35-45c + college 15-20c dogs",
+   "last_active": "2026-12-20T16:27:39+00:00",
    "reports": [
+    {
+     "t": "2026-12-20T16:27:39+00:00",
+     "text": "Both fail: soccer 35-45c -1.7%/bet (133 bets); college 15-20c only 25 bets, train +204% test -24%. The edge stays in the 20-35c band."
+    },
     {
      "t": "2026-12-20T12:28:35+00:00",
      "text": "Both fail: dog_steamed_up only 26 bets (train +94%, test -5%); soft_fav_40_50 +1.1%/bet, t 0.3."
@@ -141,10 +145,6 @@
     {
      "t": "2026-12-19T16:29:04+00:00",
      "text": "Added 2 ideas: pm_us_line_chase (buy when the sportsbook line moves 3+ pts and Polymarket hasn't followed) and pm_us_quick_tp (clone of game momentum with +6/-10 exits to test early selling)."
-    },
-    {
-     "t": "2026-12-19T15:27:30+00:00",
-     "text": "No new ideas: the 2-6h game ghost just started betting; next step is its results, not more ideas."
     }
    ]
   },
