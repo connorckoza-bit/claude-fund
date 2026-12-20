@@ -43,3 +43,21 @@ def dog_drifted_down(s):
         return None
     b = A.at(s["T"], s["P"], 480)[i]
     return i if not np.isnan(b) and b - s["P"][i] >= 0.04 else None
+
+
+def dog_steamed_up(s):
+    """Underdog 20-35c at T-4h that rose 3+ pts over the prior 8h (money coming in on the dog)."""
+    if s["tag"] in ("nhl", "nfl", "tennis"):
+        return None
+    i = A.snapshot_entry(s, 240, 0.20, 0.35)
+    if i is None:
+        return None
+    b = A.at(s["T"], s["P"], 480)[i]
+    return i if not np.isnan(b) and s["P"][i] - b >= 0.03 else None
+
+
+def soft_fav_40_50(s):
+    """Near coin-flip side 40-50c at T-4h in sports where dogs held up (college bb, soccer, NBA, CFB)."""
+    if s["tag"] in ("nhl", "nfl", "tennis"):
+        return None
+    return A.snapshot_entry(s, 240, 0.40, 0.50)

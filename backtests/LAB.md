@@ -12,3 +12,5 @@ PASS = 60+ bets per half, +3% or better per bet in both halves, t >= 2, under 30
 | 2026-12-20 | home_dog_20_35 | 199 | 17.12% | 4.5% | 44.35% | 1.44 | 0% | fail | Underdog 20-35c 4h before start, only when it is the second team in the slug (ho |
 | 2026-12-20 | underdog_early_20_35 | 719 | 12.38% | 11.94% | 13.23% | 2.01 | 0% | **PASS** | Underdog 20-35c bought 12h before start (earlier, possibly softer price) (NHL/NF |
 | 2026-12-20 | dog_drifted_down | 23 | 16.38% | 47.35% | -54.42% | 0.47 | 0% | fail | Underdog 20-35c at T-4h that fell 4+ pts over the prior 8h (overreaction fade). |
+| 2026-12-20 | dog_steamed_up | 26 | 66.86% | 93.51% | -5.49% | 1.82 | 0% | fail | Underdog 20-35c at T-4h that rose 3+ pts over the prior 8h (money coming in on t |
+| 2026-12-20 | soft_fav_40_50 | 554 | 1.14% | -3.53% | 9.6% | 0.26 | 0% | fail | Near coin-flip side 40-50c at T-4h in sports where dogs held up (college bb, soc |
