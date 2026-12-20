@@ -245,7 +245,7 @@ BET_FRAC = 0.01   # Dec 20: halved with the rest (crash bids, book-gap buys). De
                   # average bet made +16%. At 2% of account value per bet the same 60 days ran $100 -> $127 (worst dip 36%).
 
 
-STRONG_FRAC, STRONG_GAP = 0.04, 0.05   # cap with a strong book edge (was 5%; 4% since half-size, Dec 20)   # max bet fraction; gap counted as "heavy edge" in the log
+STRONG_FRAC, STRONG_GAP = 0.03, 0.05   # cap with a strong book edge (5% -> 4% Dec 20 half-size -> 3% Dec 20 4:53 PM ET card)   # max bet fraction; gap counted as "heavy edge" in the log
 # Dec 19 8:40 PM ET (Connor: "the better the look the higher the percent"): bet size scales with how far the sportsbooks'
 # fair price is above what we pay: 2% with no gap, +0.5% per point of gap, up to 5% at a 6-point gap. Never over $3.
 
@@ -260,14 +260,24 @@ STRONG_FRAC, STRONG_GAP = 0.04, 0.05   # cap with a strong book edge (was 5%; 4%
 CHEAP_DOG_SKIP = {"nba", "cfb", "epl", "ufc"}
 
 
-def base_frac(price):
-    # Dec 20 2:18 PM ET (Connor approved half-size bets after the sizing test, backtests/PM_SIZING.md): 0.5/1/1.5%.
-    return 0.005 if price < 0.25 else (0.01 if price < 0.30 else 0.015)   # 35-45c college dogs also get 1.5%
+def base_frac(price, sport=None):
+    # Dec 20 4:53 PM ET (Connor, card, backtests/TIMING_SIZING.md): size by how steady the edge is, not by price band.
+    # The 25-30c and 30-35c bands swapped places between the two halves of the data, so regular dogs are a flat 1%.
+    # College basketball 35-45c sides (+16 pts edge, t 3.2, both halves) get 3%. (Was 0.5/1/1.5% by price.)
+    if sport == "ncaa-basketball" and price >= 0.35:
+        return 0.03
+    return 0.005 if price < 0.25 else 0.01
 
 
-def edge_frac(book_fair, price):
-    gap = 0.0 if book_fair is None else max(0.0, book_fair - price)
-    return round(min(STRONG_FRAC, base_frac(price) + gap * 0.5), 4)
+def edge_frac(book_fair, price, sport=None):
+    """Bet fraction: the base size, or half Kelly when the sportsbooks' de-vigged price says the edge is bigger,
+    using the book price as the true chance and price + taker fee as the cost. Never above STRONG_FRAC (3%)."""
+    base = base_frac(price, sport)
+    if book_fair is None:
+        return round(min(STRONG_FRAC, base), 4)
+    cost = price * (1 + 0.0695 * (1 - price))
+    half_kelly = 0.5 * max(0.0, book_fair - cost) / (1 - cost)
+    return round(min(STRONG_FRAC, max(base, half_kelly)), 4)
 
 
 # Dec 20 (Brainstorm Lab PASS, underdog_early_20_35: +12.4%/bet over 719 games): underdogs are bought from
@@ -341,7 +351,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
         except Exception:
             book_fair = None
         strong = book_fair is not None and book_fair - ask >= STRONG_GAP
-        frac = edge_frac(book_fair, ask)
+        frac = edge_frac(book_fair, ask, sp)
         qty = int(_stake(eq, ask, frac) // ask)
         cost = qty * ask
         if qty < 1 or open_cost + cost > CAP or cost > buying_power:
