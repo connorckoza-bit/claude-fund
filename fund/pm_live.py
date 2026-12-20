@@ -239,10 +239,17 @@ STRONG_FRAC, STRONG_GAP = 0.05, 0.05   # max bet fraction; gap counted as "heavy
 # fair price is above what we pay: 2% with no gap, +0.5% per point of gap, up to 5% at a 6-point gap. Never over $3.
 
 
+# Dec 19 8:50 PM ET (Connor: "calculate the optimal slider"): in the 714-bet backtest the edge grows with price:
+# 20-25c dogs +1.7 pts (Kelly 2.3%), 25-30c +2.4 pts (3.4%), 30-35c +6.9 pts (10.1%). Base size ~1/3 Kelly by band:
+# 1% / 2% / 3%. That beat a flat 2% in both halves of the data ($100 -> $167 vs $127 over 60 days).
+# The sportsbook gap adds 0.5% per point (about 1/3 Kelly of the gap at these prices), capped at 5%.
+def base_frac(price):
+    return 0.01 if price < 0.25 else (0.02 if price < 0.30 else 0.03)
+
+
 def edge_frac(book_fair, price):
-    if book_fair is None:
-        return BET_FRAC
-    return round(min(STRONG_FRAC, BET_FRAC + max(0.0, book_fair - price) * 0.5), 4)
+    gap = 0.0 if book_fair is None else max(0.0, book_fair - price)
+    return round(min(STRONG_FRAC, base_frac(price) + gap * 0.5), 4)
 
 
 def _stake(eq, price, frac=None):
