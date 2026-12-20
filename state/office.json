@@ -244,6 +244,10 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-20T08:22:07+00:00",
+     "text": "Overnight: Sunday slate quiet; no book gap over 2 pts (details in state/scout.json)."
+    },
+    {
      "t": "2026-12-20T04:22:04+00:00",
      "text": "Sunday: DET @ BOS 28.5c (book 30.1, held), SAC @ MIA 15.5c (below dog range), Siena-Colgate 59.5c (no gap). Book gaps all under 2 pts."
     },
@@ -278,16 +282,18 @@
     {
      "t": "2026-12-19T16:21:19+00:00",
      "text": "Quiet slate so far: NBA tonight (POR-CHA 6 PM, ORL-ATL 7 PM, CHI-DAL 8 PM, LAL-DEN 9 PM ET) all within 2 points of sportsbook odds; only USC Upstate (W) moved (+10 pts, already held). No held bet near +10 take-profit or -15 stop; Portland is 2 pts over book."
-    },
-    {
-     "t": "2026-12-19T16:16:09+00:00",
-     "text": "Hired Dec 19 11:40 AM ET. First scan at 12:17 PM ET."
     }
    ],
-   "last_active": "2026-12-20T04:22:04+00:00"
+   "last_active": "2026-12-20T08:22:07+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T08:22:07+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "Nothing worth it."
+  },
   {
    "t": "2026-12-20T06:57:47+00:00",
    "from": "research",

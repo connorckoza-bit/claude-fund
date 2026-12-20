@@ -1,12 +1,20 @@
 {
- "t": "2026-12-20T04:22:00+00:00",
+ "t": "2026-12-20T08:22:07+00:00",
  "candidates": [
   {
+   "slug": "aec-nba-okc-atl-2026-12-20",
+   "price": 0.505,
+   "fair": 0.523,
+   "gap": 0.018,
+   "move_4h": -0.04,
+   "held": false
+  },
+  {
    "slug": "aec-nba-det-bos-2026-12-20",
-   "price": 0.285,
-   "fair": 0.3013,
-   "gap": 0.016,
-   "move_4h": -0.03,
+   "price": 0.275,
+   "fair": 0.292,
+   "gap": 0.017,
+   "move_4h": -0.04,
    "held": true
   },
   {
@@ -14,15 +22,23 @@
    "price": 0.155,
    "fair": 0.1656,
    "gap": 0.011,
-   "move_4h": -0.02,
+   "move_4h": 0.0,
    "held": false
   },
   {
-   "slug": "aec-cbb-siena-colg-2026-12-20",
-   "price": 0.595,
-   "fair": 0.6012,
-   "gap": 0.006,
+   "slug": "aec-nba-hou-tor-2026-12-20",
+   "price": 0.715,
+   "fair": 0.7061,
+   "gap": -0.009,
    "move_4h": 0.0,
+   "held": false
+  },
+  {
+   "slug": "aec-nba-gs-mil-2026-12-20",
+   "price": 0.665,
+   "fair": 0.6557,
+   "gap": -0.009,
+   "move_4h": -0.01,
    "held": false
   },
   {
@@ -34,35 +50,19 @@
    "held": true
   },
   {
-   "slug": "aec-nba-hou-tor-2026-12-20",
-   "price": 0.715,
-   "fair": 0.6991,
-   "gap": -0.016,
-   "move_4h": 0.0,
-   "held": false
-  },
-  {
-   "slug": "aec-nba-sa-no-2026-12-20",
-   "price": 0.795,
-   "fair": 0.7766,
-   "gap": -0.018,
-   "move_4h": -0.03,
-   "held": false
-  },
-  {
-   "slug": "aec-nba-okc-atl-2026-12-20",
-   "price": 0.545,
-   "fair": 0.5273,
-   "gap": -0.018,
-   "move_4h": 0.0,
+   "slug": "aec-nba-ind-lac-2026-12-20",
+   "price": 0.605,
+   "fair": 0.5928,
+   "gap": -0.012,
+   "move_4h": 0.04,
    "held": false
   },
   {
    "slug": "aec-cbb-del-bryant-2026-12-20",
-   "price": 0.555,
-   "fair": 0.5363,
-   "gap": -0.019,
-   "move_4h": 0.0,
+   "price": 0.565,
+   "fair": 0.5499,
+   "gap": -0.015,
+   "move_4h": 0.01,
    "held": false
   }
  ]
