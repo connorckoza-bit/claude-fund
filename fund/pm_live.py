@@ -267,6 +267,23 @@ def edge_frac(book_fair, price):
     return round(min(STRONG_FRAC, base_frac(price) + gap * 0.5), 4)
 
 
+# Dec 20 (Brainstorm Lab PASS, underdog_early_20_35: +12.4%/bet over 719 games): underdogs are bought from
+# 12 hours before the game, not earlier. Games end ~3h after they start, so the window is "ends within 15h".
+GAME_END = {}
+DOG_EARLY_HOURS = 15
+
+
+def _too_early(slug, now):
+    end = GAME_END.get(slug)
+    if not end:
+        return False
+    try:
+        e = datetime.fromisoformat(str(end).replace("Z", "+00:00"))
+    except Exception:
+        return False
+    return e > now + timedelta(hours=DOG_EARLY_HOURS)
+
+
 def _stake(eq, price, frac=None):
     """Dollars to bet: 2% of account value, at least one share, never above the $3 cap."""
     return min(STAKE, max(price, (frac or BET_FRAC) * (eq or 0)))
@@ -284,6 +301,8 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
         ev = title.split(":")[0].strip()
         if (not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in closed
                 or not (DOG_MIN <= ask <= DOG_MAX_BY_SPORT.get(sport_of(slug), DOG_MAX)) or (":" in title and ev in events)):
+            continue
+        if _too_early(slug, now):                               # more than ~12h before the game: not tested
             continue
         sp = sport_of(slug)
         if sp in DOG_RULES and DOG_RULES[sp] is None:          # sport where underdogs lost in the backtest
@@ -422,7 +441,7 @@ def run(client, now=None, live=False):
         for ev in evs:
             for mk in ev.get("markets", []) or []:
                 if mk.get("slug") and mk.get("active", True) and not mk.get("closed") and mk["slug"] not in seen:
-                    seen.add(mk["slug"]); markets.append({"slug": mk["slug"], "title": f"{ev.get('title', '')}: {mk.get('title') or mk.get('outcome') or ''}".strip(": ")})
+                    seen.add(mk["slug"]); GAME_END[mk["slug"]] = mk.get("endDate") or ev.get("endDate"); markets.append({"slug": mk["slug"], "title": f"{ev.get('title', '')}: {mk.get('title') or mk.get('outcome') or ''}".strip(": ")})
     except Exception as e:
         print(f"events scan failed (ignored): {str(e)[:120]}")
     # Hiring, Dec 19 6:48 AM: women's college basketball filled 21 of the ~30 "tonight" slots, crowding out NBA/NFL/NHL,

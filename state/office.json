@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T06:57:47+00:00"
   },
   "executive": {
-   "project": "Run Lab passes on real money",
+   "project": "Underdog window: from 12h before the game",
    "reports": [
+    {
+     "t": "2026-12-20T08:39:52+00:00",
+     "text": "Put Lab PASS underdog_early_20_35 live: dogs bought only within ~12h of the game."
+    },
     {
      "t": "2026-12-20T08:11:40+00:00",
      "text": "Quiet hour: no settlements, 2 crash bids resting. Strategy -$2.44."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T22:37:23+00:00",
      "text": "Momentum copying is off. Live: underdog value (20-35c, hold to the end) plus up to 2 crash bids. First 3 underdog bets: Jazz 0.30, Lakers 0.32, Bulls 0.33."
-    },
-    {
-     "t": "2026-12-19T20:11:20+00:00",
-     "text": "No real trades since 2:29 PM. $29.10. Ghosts all within $0.22 of the reset; at 4 PM the real bot follows #1 only if it's above its start, else keeps its own rules."
     }
    ],
-   "last_active": "2026-12-20T08:11:40+00:00"
+   "last_active": "2026-12-20T08:39:52+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",

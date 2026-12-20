@@ -1346,3 +1346,11 @@ def test_backtest_v1_limits_and_college_range():
     from fund import pm_live as L
     assert L.MAX_BETS == 30 and L.DOG_MAX_BETS == 25
     assert L.DOG_MAX_BY_SPORT.get(L.sport_of("aec-cbb-a-b-2026-12-20")) == 0.45 and L.DOG_MAX_BY_SPORT.get("nba") is None
+
+
+def test_dog_early_window():
+    from datetime import datetime, timezone, timedelta
+    from fund import pm_live as L
+    now = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
+    L.GAME_END.update({"a": (now + timedelta(hours=10)).isoformat(), "b": (now + timedelta(hours=30)).isoformat()})
+    assert not L._too_early("a", now) and L._too_early("b", now) and not L._too_early("unknown", now)
