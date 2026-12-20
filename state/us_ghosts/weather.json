@@ -164,12 +164,12 @@
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: under 45F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 7,
+   "n": 8,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:42:08+00:00",
+   "last": "2026-12-20T23:05:45+00:00",
    "bid": null,
-   "ask": 0.03
+   "ask": 0.02
   },
   "tc-temp-nyclow-2026-12-21-gte41lt42f": {
    "event": "temp-nyclow-2026-12-21",
@@ -197,10 +197,10 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 37-38F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 7,
-   "in_band": 7,
+   "n": 8,
+   "in_band": 8,
    "tight": 0,
-   "last": "2026-12-20T22:42:08+00:00",
+   "last": "2026-12-20T23:05:45+00:00",
    "bid": 0.04,
    "ask": 0.19,
    "wide": 0.15
@@ -245,23 +245,23 @@
    "event": "temp-miahigh-2026-12-21",
    "title": "Highest temperature in Miami on December 21?: 76-77F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:03:23+00:00",
-   "bid": 0.56,
-   "ask": 0.59
+   "last": "2026-12-20T23:05:45+00:00",
+   "bid": 0.58,
+   "ask": 0.61
   },
   "tc-temp-miahigh-2026-12-21-gte78lt79f": {
    "event": "temp-miahigh-2026-12-21",
    "title": "Highest temperature in Miami on December 21?: 78-79F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:03:23+00:00",
-   "bid": 0.26,
-   "ask": 0.29
+   "last": "2026-12-20T23:05:45+00:00",
+   "bid": 0.23,
+   "ask": 0.26
   },
   "tc-temp-miahigh-2026-12-21-gte74lt75f": {
    "event": "temp-miahigh-2026-12-21",
@@ -289,10 +289,10 @@
    "event": "temp-miahigh-2026-12-21",
    "title": "Highest temperature in Miami on December 21?: 72-73F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 4,
+   "n": 5,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:42:08+00:00",
+   "last": "2026-12-20T23:05:45+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -887,10 +887,10 @@
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: 57-58F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 6,
-   "in_band": 6,
+   "n": 7,
+   "in_band": 7,
    "tight": 0,
-   "last": "2026-12-20T22:35:29+00:00",
+   "last": "2026-12-20T23:05:45+00:00",
    "bid": 0.01,
    "ask": 0.05,
    "wide": 0.04
@@ -899,10 +899,10 @@
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: 65F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 6,
-   "in_band": 5,
+   "n": 7,
+   "in_band": 6,
    "tight": 0,
-   "last": "2026-12-20T22:35:29+00:00",
+   "last": "2026-12-20T23:05:45+00:00",
    "bid": 0.01,
    "ask": 0.05,
    "wide": 0.04
@@ -911,10 +911,10 @@
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: under 57F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 6,
+   "n": 7,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:35:29+00:00",
+   "last": "2026-12-20T23:05:45+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -1028,13 +1028,13 @@
   }
  ],
  "quotes": {
-  "in_band": 121,
+  "in_band": 124,
   "in_band_tight": 5,
-  "calls": 349,
+  "calls": 357,
   "errors": 5
  },
  "summary": {
-  "t": "2026-12-20T22:59:16+00:00",
+  "t": "2026-12-20T23:05:45+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1045,7 +1045,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.041,
+  "tight_share": 0.04,
   "going_well": false
  }
 }
