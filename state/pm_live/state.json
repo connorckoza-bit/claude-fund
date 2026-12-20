@@ -271,15 +271,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:01:49+00:00",
+  "t": "2026-12-20T01:06:41+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 202,
-  "quoted_now": 5,
+  "quoted_now": 14,
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $25.82, buying power $4.41",
+  "keys": "OK: account value $26.06, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -630,6 +630,10 @@
   [
    "2026-12-20T01:01:49+00:00",
    25.96
+  ],
+  [
+   "2026-12-20T01:06:41+00:00",
+   26.06
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -716,7 +720,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 21.41,
+  "positions_value": 21.65,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -791,7 +795,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "1.9600",
+     "value": "2.1000",
      "currency": "USD"
     },
     "cost": {
@@ -823,7 +827,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.0600",
+     "value": "0.1600",
      "currency": "USD"
     },
     "cost": {
@@ -12245,7 +12249,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-19T22:28:14Z",
+      "updatedAt": "2026-12-20T00:42:49Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
@@ -13187,7 +13191,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-19T22:28:14Z",
+      "updatedAt": "2026-12-20T00:42:49Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
@@ -13763,7 +13767,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-19T22:28:14Z",
+      "updatedAt": "2026-12-20T00:42:49Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
@@ -14339,7 +14343,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-19T22:28:14Z",
+      "updatedAt": "2026-12-20T00:42:49Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-09-10T00:20:00Z",
