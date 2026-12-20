@@ -258,18 +258,23 @@
    "t": "2026-12-20T00:37:36+00:00",
    "live": true,
    "why": "CRASH BID cancelled @ 0.56: San Francisco (W) vs. Idaho State (W): San Francisco (W) vs Idaho State (W)"
+  },
+  {
+   "t": "2026-12-20T00:54:18+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 1 YES @ 0.64 (calm price 0.89): South Carolina (W) vs. UCLA (W): South Carolina (W) vs UCLA (W)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T00:47:38+00:00",
+  "t": "2026-12-20T00:54:18+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 200,
-  "quoted_now": 38,
+  "markets_tracked": 202,
+  "quoted_now": 45,
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $26.29, buying power $4.41",
+  "keys": "OK: account value $26.34, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -612,6 +617,10 @@
   [
    "2026-12-20T00:47:38+00:00",
    26.29
+  ],
+  [
+   "2026-12-20T00:54:18+00:00",
+   26.34
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -698,7 +707,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 21.88,
+  "positions_value": 21.93,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -725,7 +734,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "3.1500",
+     "value": "3.0600",
      "currency": "USD"
     },
     "cost": {
@@ -773,7 +782,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "2.3800",
+     "value": "2.5200",
      "currency": "USD"
     },
     "cost": {
@@ -17168,5 +17177,14 @@
    }
   ]
  },
- "resting": {}
+ "resting": {
+  "aec-wcbb-sc-ucla-2026-12-19": {
+   "t": "2026-12-20T00:54:18+00:00",
+   "title": "South Carolina (W) vs. UCLA (W): South Carolina (W) vs UCLA (W)",
+   "price": 0.64,
+   "qty": 1,
+   "id": "EE757N6G16TK",
+   "ref": 0.89
+  }
+ }
 }
