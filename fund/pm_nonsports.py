@@ -22,6 +22,7 @@ import math
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
@@ -49,6 +50,14 @@ def _get(url, tries=4):
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if 400 <= e.code < 500 and e.code != 429:
+                _get.last_error = f"{e.code} {e.read()[:200]!r}"
+                return None
+            if i == tries - 1:
+                print("GET failed", url[:140], e, file=sys.stderr)
+                return None
+            time.sleep(1 + i * 3)
         except Exception as e:  # noqa: BLE001
             if i == tries - 1:
                 print("GET failed", url[:140], e, file=sys.stderr)
@@ -99,7 +108,25 @@ def us():
 
 
 # ------------------------------------------------------------------ fetch (international, history)
-def history(token, a, b, bucket=3600):
+# (span, bucket) tried in order; the API rejects some long ranges with 400. The first one that works is reused.
+TRIES = [(30, 3600), (14, 3600), (7, 3600), (30, 21600), (14, 900), (3, 300)]
+_ok = []
+
+
+def history(token, a, b):
+    order = _ok[:1] + [t for t in TRIES if t not in _ok[:1]]
+    for days, bucket in order:
+        h = _history(token, max(a, b - timedelta(days=days)), b, bucket)
+        if h:
+            if not _ok or _ok[0] != (days, bucket):
+                print("history ok with", days, "days @", bucket, "s", file=sys.stderr)
+                _ok[:] = [(days, bucket)]
+            return h
+        print("history miss", days, bucket, getattr(_get, "last_error", ""), file=sys.stderr) if not _ok else None
+    return []
+
+
+def _history(token, a, b, bucket):
     d = _get(f"{DATA}/v2/prices-history?" + urllib.parse.urlencode({"token_id": token, "start": int(a.timestamp()),
                                                                      "end": int(b.timestamp()), "bucket_seconds": bucket}))
     pts = (d or {}).get("data") or []
