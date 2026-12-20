@@ -1321,7 +1321,7 @@
     "title": "Baylor vs. Washington: Baylor vs Washington",
     "side": "YES",
     "entry": 0.76,
-    "price": 0.76,
+    "price": 0.77,
     "stake": 2.28,
     "shares": 3
    }
@@ -1556,10 +1556,14 @@
    {
     "t": "2026-12-20T04:23:31+00:00",
     "value": 26.54
+   },
+   {
+    "t": "2026-12-20T04:29:55+00:00",
+    "value": 26.57
    }
   ],
   "trades": 6,
-  "value": 26.54,
+  "value": 26.57,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.114,
@@ -1569,7 +1573,7 @@
    "YES @ 47%: Georgia",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 76%: Baylor vs. Washington: Baylor vs Washington"
+   "YES @ 77%: Baylor vs. Washington: Baylor vs Washington"
   ]
  },
  "pm_fade_spike": {
@@ -1864,6 +1868,10 @@
    },
    {
     "t": "2026-12-20T03:54:57+00:00",
+    "value": 21.9
+   },
+   {
+    "t": "2026-12-20T04:29:55+00:00",
     "value": 21.9
    }
   ],

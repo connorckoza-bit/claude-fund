@@ -120,7 +120,7 @@
    "title": "Notre Dame (W) vs. USC (W): Notre Dame (W) vs USC (W)",
    "qty": 10,
    "price": 0.26,
-   "cost": 2.6,
+   "cost": 2.63,
    "order": "EEA4G57G16T5",
    "hold": true,
    "rule": "underdog",
@@ -449,15 +449,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T04:23:31+00:00",
+  "t": "2026-12-20T04:29:55+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 219,
-  "quoted_now": 36,
+  "quoted_now": 43,
   "open_bets": 10,
-  "open_cost": 24.54,
+  "open_cost": 24.57,
   "cap": 130.0,
-  "keys": "OK: account value $128.27, buying power $99.87",
+  "keys": "OK: account value $129.61, buying power $99.87",
   "switch": "on"
  },
  "equity_log": [
@@ -924,6 +924,10 @@
   [
    "2026-12-20T04:23:31+00:00",
    136.9
+  ],
+  [
+   "2026-12-20T04:29:55+00:00",
+   129.7
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1131,7 +1135,7 @@
  ],
  "breakdown": {
   "cash": 99.87,
-  "positions_value": 28.4,
+  "positions_value": 29.74,
   "buying_power": 99.87,
   "balance_fields": {
    "currentBalance": 99.87,
@@ -1158,7 +1162,7 @@
    "aec-cbb-byu-sdst-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "7.1000",
+     "value": "6.8000",
      "currency": "USD"
     },
     "cost": {
@@ -1238,7 +1242,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "4.5000",
+     "value": "5.9400",
      "currency": "USD"
     },
     "cost": {
@@ -1270,7 +1274,7 @@
    "aec-wcbb-ballst-oregst-2026-12-19": {
     "netPosition": "5",
     "cashValue": {
-     "value": "0.8000",
+     "value": "0.4000",
      "currency": "USD"
     },
     "cost": {
@@ -1302,7 +1306,7 @@
    "aec-wcbb-nd-usc-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "2.5000",
+     "value": "3.1000",
      "currency": "USD"
     },
     "cost": {
@@ -1317,6 +1321,534 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EEA4G580972V",
+     "aggressorExecution": {
+      "id": "EEA4G580972W",
+      "order": {
+       "id": "EEA4G57G16T5",
+       "marketSlug": "aec-wcbb-nd-usc-2026-12-19",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.26",
+        "currency": "USD"
+       },
+       "quantity": 10,
+       "cumQuantity": 10,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-nd-usc-2026-12-19",
+        "icon": "",
+        "title": "Notre Dame (W) vs. USC (W)",
+        "outcome": "Fighting Irish",
+        "eventSlug": "wcbb-nd-usc-2026-12-19",
+        "teamId": 4376,
+        "team": {
+         "id": 4376,
+         "name": "Notre Dame (W)",
+         "abbreviation": "nd",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "alias": "Fighting Irish",
+         "safeName": "Notre Dame (W)",
+         "colorPrimary": "#0B4B8E",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_R%40320x320.png",
+         "displayAbbreviation": "ND",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "3edf3884-1a3c-4b2d-aacf-aaa53cbe14fb"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "51D3128AAFC1"
+          }
+         ],
+         "color": {
+          "light": "#0B4B8E",
+          "dark": "#0B4B8E"
+         }
+        },
+        "eventId": "350450"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.1300",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2500",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T04:25:23.872623120Z",
+       "createTime": "2026-12-20T04:25:23.871704406Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T04:25:23.872623120Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "10.0000",
+      "lastPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T04:25:23.872623120Z",
+      "legPrices": [],
+      "tradeId": "EEA4G580972V",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EEA4G580972X",
+      "order": {
+       "id": "EEA4CQNG17BQ",
+       "marketSlug": "aec-wcbb-nd-usc-2026-12-19",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.25",
+        "currency": "USD"
+       },
+       "quantity": 19,
+       "cumQuantity": 10,
+       "leavesQuantity": 9,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-wcbb-nd-usc-2026-12-19",
+        "icon": "",
+        "title": "Notre Dame (W) vs. USC (W)",
+        "outcome": "Trojans",
+        "eventSlug": "wcbb-nd-usc-2026-12-19",
+        "teamId": 4506,
+        "team": {
+         "id": 4506,
+         "name": "USC (W)",
+         "abbreviation": "usc",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "alias": "Trojans",
+         "safeName": "USC (W)",
+         "colorPrimary": "#990000",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "displayAbbreviation": "USC",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "72d9b9f1-fba7-478b-b4e8-cc33c9687f24"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "621BB43C9834"
+          }
+         ],
+         "color": {
+          "light": "#990000",
+          "dark": "#990000"
+         }
+        },
+        "eventId": "350450"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.0100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.2500",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T04:25:09.849019166Z",
+       "createTime": "2026-12-20T04:25:09.847029579Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T04:25:23.872623120Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "10.0000",
+      "lastPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T04:25:23.872623120Z",
+      "legPrices": [],
+      "tradeId": "EEA4G580972V",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-20T00:00:00Z"
+     },
+     "marketSlug": "aec-wcbb-nd-usc-2026-12-19",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T04:25:23.872623120Z",
+     "updateTime": "2026-12-20T04:25:23.872623120Z",
+     "price": {
+      "value": "0.2500",
+      "currency": "USD"
+     },
+     "qty": "10",
+     "cost": {
+      "value": "2.63",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EEA4G57G16T5",
+      "marketSlug": "aec-wcbb-nd-usc-2026-12-19",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.26",
+       "currency": "USD"
+      },
+      "quantity": 10,
+      "cumQuantity": 10,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-nd-usc-2026-12-19",
+       "icon": "",
+       "title": "Notre Dame (W) vs. USC (W)",
+       "outcome": "Fighting Irish",
+       "eventSlug": "wcbb-nd-usc-2026-12-19",
+       "teamId": 4376,
+       "team": {
+        "id": 4376,
+        "name": "Notre Dame (W)",
+        "abbreviation": "nd",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+        "alias": "Fighting Irish",
+        "safeName": "Notre Dame (W)",
+        "colorPrimary": "#0B4B8E",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_R%40320x320.png",
+        "displayAbbreviation": "ND",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "3edf3884-1a3c-4b2d-aacf-aaa53cbe14fb"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "51D3128AAFC1"
+         }
+        ],
+        "color": {
+         "light": "#0B4B8E",
+         "dark": "#0B4B8E"
+        }
+       },
+       "eventId": "350450"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T04:25:23.872623120Z",
+      "createTime": "2026-12-20T04:25:23.871704406Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T04:25:23.872623120Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EEA4CQNG17BQ",
+      "marketSlug": "aec-wcbb-nd-usc-2026-12-19",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.25",
+       "currency": "USD"
+      },
+      "quantity": 19,
+      "cumQuantity": 10,
+      "leavesQuantity": 9,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-wcbb-nd-usc-2026-12-19",
+       "icon": "",
+       "title": "Notre Dame (W) vs. USC (W)",
+       "outcome": "Trojans",
+       "eventSlug": "wcbb-nd-usc-2026-12-19",
+       "teamId": 4506,
+       "team": {
+        "id": 4506,
+        "name": "USC (W)",
+        "abbreviation": "usc",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+        "alias": "Trojans",
+        "safeName": "USC (W)",
+        "colorPrimary": "#990000",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+        "displayAbbreviation": "USC",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "72d9b9f1-fba7-478b-b4e8-cc33c9687f24"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "621BB43C9834"
+         }
+        ],
+        "color": {
+         "light": "#990000",
+         "dark": "#990000"
+        }
+       },
+       "eventId": "350450"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T04:25:09.849019166Z",
+      "createTime": "2026-12-20T04:25:09.847029579Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T04:25:23.872623120Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-20T00:00:00Z",
+     "updateTradeDate": "2026-12-20T00:00:00Z",
+     "tradeLinkId": "EEA4G5C016ZX",
+     "isAggressor": true,
+     "market": {
+      "id": "3236452",
+      "question": "Who will win in the upcoming basketball event Notre Dame (W) vs USC (W) scheduled for December 19, 2026 at 11:00PM ET?",
+      "slug": "aec-wcbb-nd-usc-2026-12-19",
+      "endDate": "2027-01-03T04:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:02:22Z",
+      "description": "This market will settle to the winner of the Notre Dame (W) vs USC (W) women's college basketball game scheduled for December 19, 2026 at 11:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:02:22Z",
+      "updatedAt": "2026-12-19T22:24:30Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T04:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6472216",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-nd-usc-2026-12-19",
+        "createdAt": "2026-12-05T05:02:22Z",
+        "updatedAt": "2026-12-05T05:02:22Z",
+        "description": "Fighting Irish",
+        "marketId": 3236452,
+        "long": true,
+        "teamId": 4376,
+        "team": {
+         "id": 4376,
+         "name": "Notre Dame (W)",
+         "abbreviation": "nd",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "alias": "Fighting Irish",
+         "safeName": "Notre Dame (W)",
+         "colorPrimary": "#0B4B8E",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_R%40320x320.png",
+         "displayAbbreviation": "ND",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "3edf3884-1a3c-4b2d-aacf-aaa53cbe14fb"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "51D3128AAFC1"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_R%40320x320.png",
+         "color": {
+          "light": "#0B4B8E",
+          "dark": "#0B4B8E"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6472217",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-nd-usc-2026-12-19",
+        "createdAt": "2026-12-05T05:02:22Z",
+        "updatedAt": "2026-12-05T05:02:22Z",
+        "description": "Trojans",
+        "marketId": 3236452,
+        "long": false,
+        "teamId": 4506,
+        "team": {
+         "id": 4506,
+         "name": "USC (W)",
+         "abbreviation": "usc",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "alias": "Trojans",
+         "safeName": "USC (W)",
+         "colorPrimary": "#990000",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "displayAbbreviation": "USC",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "72d9b9f1-fba7-478b-b4e8-cc33c9687f24"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "621BB43C9834"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "color": {
+          "light": "#990000",
+          "dark": "#990000"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Fighting Irish\",\"Trojans\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:02:22Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "10.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -10505,7 +11037,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-20T02:12:40Z",
+      "updatedAt": "2026-12-20T04:25:29Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -10813,6 +11345,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11291,7 +11836,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -11343,7 +11887,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -11390,9 +11933,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12524,6 +13067,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12965,7 +13521,7 @@
       "marketType": "moneyline",
       "closed": false,
       "createdAt": "2026-12-06T05:00:29Z",
-      "updatedAt": "2026-12-19T20:24:23Z",
+      "updatedAt": "2026-12-20T04:23:14Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-21T01:00:00Z",
@@ -13089,6 +13645,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15254,7 +15823,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -15306,7 +15874,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -15353,9 +15920,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_OPEN",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -16539,19 +17106,6 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -17127,19 +17681,6 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -23237,7 +23778,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-20T02:12:40Z",
+      "updatedAt": "2026-12-20T04:25:29Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -25331,7 +25872,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-20T02:12:40Z",
+      "updatedAt": "2026-12-20T04:25:29Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -25392,61 +25933,6 @@
      "qtyDecimal": "4.0000",
      "comboLegDetails": []
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_REFERRAL_BONUS",
-    "accountBalanceChange": {
-     "transactionId": "EDG3SXFG001R",
-     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-     "amount": {
-      "value": "10",
-      "currency": "USD"
-     },
-     "updateTime": "2026-12-20T00:05:08.932370343Z",
-     "paymentMethod": null,
-     "createTime": "2026-12-18T22:06:20.866125994Z",
-     "transactions": [
-      {
-       "transactionId": "EDG3SXFG001R",
-       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
-       "amount": {
-        "value": "10",
-        "currency": "USD"
-       },
-       "updateTime": "2026-12-20T00:05:08.932370343Z",
-       "paymentMethod": null,
-       "createTime": "2026-12-18T22:06:20.866125994Z",
-       "externalId": "",
-       "description": "",
-       "metadata": {
-        "incentive_type": "PROMOTION_DEPOSIT_BONUS"
-       },
-       "failureReason": "",
-       "failureCode": "",
-       "failureAction": null,
-       "paypal": null,
-       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
-       "cancelable": false,
-       "advancedAmount": null,
-       "transferReason": "TRANSFER_REASON_DEPOSIT_BONUS",
-       "promoCode": "",
-       "checkMessage": null,
-       "instantWithdrawal": false
-      }
-     ],
-     "externalId": "",
-     "description": "",
-     "metadata": {
-      "incentive_type": "PROMOTION_DEPOSIT_BONUS"
-     },
-     "failureReason": "",
-     "failureCode": "",
-     "failureAction": null,
-     "transferReason": "TRANSFER_REASON_DEPOSIT_BONUS",
-     "promoCode": "",
-     "checkMessage": null,
-     "parentTransactionId": ""
-    }
    }
   ]
  },
@@ -25480,6 +25966,6 @@
   "realized_total": -2.17,
   "closed_bets": 4,
   "open_bets": 10,
-  "open_cost": 24.54
+  "open_cost": 24.57
  }
 }
