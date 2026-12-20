@@ -1354,3 +1354,11 @@ def test_dog_early_window():
     now = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
     L.GAME_END.update({"a": (now + timedelta(hours=10)).isoformat(), "b": (now + timedelta(hours=30)).isoformat()})
     assert not L._too_early("a", now) and L._too_early("b", now) and not L._too_early("unknown", now)
+
+
+def test_rule_stats():
+    import importlib.util, pathlib
+    sp = importlib.util.spec_from_file_location("rs", pathlib.Path(__file__).parents[1] / "tools/rule_stats.py")
+    rs = importlib.util.module_from_spec(sp); sp.loader.exec_module(rs)
+    s = rs.rule_stats({"closed": [{"rule": "underdog", "pnl": 2, "cost": 3}, {"rule": "underdog", "pnl": -3, "cost": 3}, {"pnl": None}]})
+    assert s["underdog"]["bets"] == 2 and s["underdog"]["per_bet_pct"] == -16.7 and not s["underdog"]["pull_check"]

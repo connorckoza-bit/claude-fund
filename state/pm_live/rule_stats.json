@@ -1,0 +1,26 @@
+{
+ "untagged": {
+  "bets": 9,
+  "wins": 2,
+  "pnl": -3.07,
+  "staked": 29.97,
+  "per_bet_pct": -10.2,
+  "pull_check": false
+ },
+ "underdog": {
+  "bets": 6,
+  "wins": 1,
+  "pnl": -3.97,
+  "staked": 12.7,
+  "per_bet_pct": -31.3,
+  "pull_check": false
+ },
+ "book gap": {
+  "bets": 1,
+  "wins": 1,
+  "pnl": 1.53,
+  "staked": 5.97,
+  "per_bet_pct": 25.6,
+  "pull_check": false
+ }
+}
