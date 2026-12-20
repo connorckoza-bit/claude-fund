@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T22:57:42+00:00"
   },
   "executive": {
-   "project": "Fix tonight's game list",
+   "project": "Tonight's slate",
    "reports": [
+    {
+     "t": "2026-12-20T23:11:23+00:00",
+     "text": "8 underdog buys since the tonight-list fix (10 open). No settlements this hour. Strategy -$6.49 all-time. Rules unchanged."
+    },
     {
      "t": "2026-12-20T22:12:45+00:00",
      "text": "Bug: tonight's 45-game list filled with later games, so tonight's dogs (Utah) fell out; no buys or fake bets. Now soonest games first. Strategy -$6.49 all-time, 2 open."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T16:11:48+00:00",
      "text": "Window now keyed to sportsbook start time; market end dates over 2 days out ignored, so dogs aren't blocked."
-    },
-    {
-     "t": "2026-12-20T15:11:19+00:00",
-     "text": "15:11 UTC: no settlements, runs updating, no rule changes."
     }
    ],
-   "last_active": "2026-12-20T22:12:45+00:00"
+   "last_active": "2026-12-20T23:11:23+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
