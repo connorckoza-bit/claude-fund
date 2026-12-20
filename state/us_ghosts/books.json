@@ -275,7 +275,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    },
@@ -293,7 +293,7 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.44,
+    "price": 0.43,
     "stake": 2.64,
     "shares": 6
    }
@@ -612,22 +612,26 @@
    {
     "t": "2026-12-20T05:20:09+00:00",
     "value": 23.47
+   },
+   {
+    "t": "2026-12-20T05:33:22+00:00",
+    "value": 23.37
    }
   ],
   "trades": 11,
-  "value": 23.47,
+  "value": 23.37,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2138,
+  "worst_drop": -0.2145,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 32%: 49ers",
-   "YES @ 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
+   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
  "pm_momentum_fast": {
@@ -706,7 +710,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    }
@@ -983,10 +987,14 @@
    {
     "t": "2026-12-20T05:25:49+00:00",
     "value": 26.08
+   },
+   {
+    "t": "2026-12-20T05:33:22+00:00",
+    "value": 26.04
    }
   ],
   "trades": 8,
-  "value": 26.08,
+  "value": 26.04,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1848,
@@ -998,7 +1006,7 @@
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_momentum_strict": {
@@ -1050,7 +1058,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.62,
-    "price": 0.62,
+    "price": 0.6,
     "stake": 2.48,
     "shares": 4
    }
@@ -1310,19 +1318,23 @@
    {
     "t": "2026-12-20T04:56:38+00:00",
     "value": 22.9
+   },
+   {
+    "t": "2026-12-20T05:33:22+00:00",
+    "value": 22.82
    }
   ],
   "trades": 6,
-  "value": 22.9,
+  "value": 22.82,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2303,
+  "worst_drop": -0.2329,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "YES @ 62%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_near_resolution": {
@@ -2048,7 +2060,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    },
@@ -2057,7 +2069,7 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.44,
+    "price": 0.43,
     "stake": 2.64,
     "shares": 6
    }
@@ -2405,21 +2417,25 @@
    {
     "t": "2026-12-20T04:56:38+00:00",
     "value": 23.55
+   },
+   {
+    "t": "2026-12-20T05:33:22+00:00",
+    "value": 23.45
    }
   ],
   "trades": 13,
-  "value": 23.55,
+  "value": 23.45,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2084,
+  "worst_drop": -0.2118,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
  "pm_us_book_value": {
@@ -2766,7 +2782,7 @@
     "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
     "side": "YES",
     "entry": 0.61,
-    "price": 0.61,
+    "price": 0.6,
     "stake": 2.44,
     "shares": 4
    },
@@ -2775,7 +2791,7 @@
     "title": "WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets",
     "side": "YES",
     "entry": 0.44,
-    "price": 0.44,
+    "price": 0.43,
     "stake": 2.64,
     "shares": 6
    }
@@ -3153,21 +3169,25 @@
    {
     "t": "2026-12-20T05:20:09+00:00",
     "value": 23.27
+   },
+   {
+    "t": "2026-12-20T05:33:22+00:00",
+    "value": 23.17
    }
   ],
   "trades": 18,
-  "value": 23.27,
+  "value": 23.17,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2178,
+  "worst_drop": -0.2212,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 44%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
+   "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 43%: WAS Wizards vs. BKN Nets: Washington Wizards vs Brooklyn Nets"
   ]
  },
  "pm_us_line_chase": {
