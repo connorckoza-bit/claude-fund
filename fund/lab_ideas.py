@@ -61,3 +61,17 @@ def soft_fav_40_50(s):
     if s["tag"] in ("nhl", "nfl", "tennis"):
         return None
     return A.snapshot_entry(s, 240, 0.40, 0.50)
+
+
+def soccer_side_35_45(s):
+    """Soccer side 35-45c at T-4h (soccer dogs were +29% at 20-35c; does the bias extend up the range?)."""
+    if s["tag"] not in ("soccer", "epl"):
+        return None
+    return A.snapshot_entry(s, 240, 0.35, 0.45)
+
+
+def ncaab_dog_15_20(s):
+    """College basketball longshot 15-20c at T-4h (college dogs were the strongest group at 20-45c)."""
+    if s["tag"] != "ncaa-basketball":
+        return None
+    return A.snapshot_entry(s, 240, 0.15, 0.20)

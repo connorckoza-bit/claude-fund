@@ -14,3 +14,5 @@ PASS = 60+ bets per half, +3% or better per bet in both halves, t >= 2, under 30
 | 2026-12-20 | dog_drifted_down | 23 | 16.38% | 47.35% | -54.42% | 0.47 | 0% | fail | Underdog 20-35c at T-4h that fell 4+ pts over the prior 8h (overreaction fade). |
 | 2026-12-20 | dog_steamed_up | 26 | 66.86% | 93.51% | -5.49% | 1.82 | 0% | fail | Underdog 20-35c at T-4h that rose 3+ pts over the prior 8h (money coming in on t |
 | 2026-12-20 | soft_fav_40_50 | 554 | 1.14% | -3.53% | 9.6% | 0.26 | 0% | fail | Near coin-flip side 40-50c at T-4h in sports where dogs held up (college bb, soc |
+| 2026-12-20 | soccer_side_35_45 | 133 | -1.71% | -6.25% | 23.92% | -0.17 | 0% | fail | Soccer side 35-45c at T-4h (soccer dogs were +29% at 20-35c; does the bias exten |
+| 2026-12-20 | ncaab_dog_15_20 | 25 | 76.64% | 204.15% | -23.54% | 1.44 | 0% | fail | College basketball longshot 15-20c at T-4h (college dogs were the strongest grou |
