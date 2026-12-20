@@ -30,7 +30,8 @@ STRATEGY_START = "2026-12-19T22:30:00+00:00"
 
 
 def base_frac(p):
-    return 0.005 if p < 0.25 else 0.01 if p < 0.30 else 0.015   # live sizing since Dec 20 (half size)
+    # live sizing since Dec 20 4:53 PM ET: regular dogs 1%, college 35-45c sides 3% (only college dogs reach 35c+)
+    return 0.005 if p < 0.25 else 0.01 if p < 0.35 else 0.03 if p <= 0.45 else 0.01
 
 
 def backtest_bets():
