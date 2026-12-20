@@ -50,6 +50,10 @@
    "project": "Watching 7 open strategy bets",
    "reports": [
     {
+     "t": "2026-12-20T10:11:23+00:00",
+     "text": "10:11 UTC: no settlements since last run, runs updating, no rule changes."
+    },
+    {
      "t": "2026-12-20T09:11:34+00:00",
      "text": "09:11 UTC: runs OK, no new settlements, no untagged bets. Both Lab PASSes live. Strategy -2.44 over 7 settled."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T01:11:15+00:00",
      "text": "No settlements this hour; $26.06, 9 open bets. No new Lab passes (longshot and late-underdog failed)."
-    },
-    {
-     "t": "2026-12-20T00:12:01+00:00",
-     "text": "Portland stop-out -$1.96; fixed adopted bets to hold. No new Lab passes to deploy."
     }
    ],
-   "last_active": "2026-12-20T09:11:34+00:00"
+   "last_active": "2026-12-20T10:11:23+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
