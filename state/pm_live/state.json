@@ -458,7 +458,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T18:46:20+00:00",
+  "t": "2026-12-20T18:52:45+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
@@ -466,7 +466,7 @@
   "open_bets": 5,
   "open_cost": 13.16,
   "cap": 130.0,
-  "keys": "OK: account value $123.76, buying power $109.81",
+  "keys": "OK: account value $124.24, buying power $109.81",
   "switch": "on"
  },
  "equity_log": [
@@ -1229,6 +1229,10 @@
   [
    "2026-12-20T18:46:20+00:00",
    123.76
+  ],
+  [
+   "2026-12-20T18:52:45+00:00",
+   124.24
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1524,7 +1528,7 @@
  ],
  "breakdown": {
   "cash": 109.81,
-  "positions_value": 13.95,
+  "positions_value": 14.43,
   "buying_power": 109.81,
   "balance_fields": {
    "currentBalance": 109.81,
@@ -1567,7 +1571,7 @@
    "aec-cbb-manh-nhamp-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
-     "value": "4.8000",
+     "value": "5.2800",
      "currency": "USD"
     },
     "cost": {
@@ -11682,19 +11686,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12861,19 +12852,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
