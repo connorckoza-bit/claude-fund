@@ -466,15 +466,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T14:03:33+00:00",
+  "t": "2026-12-20T14:11:03+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 139,
-  "quoted_now": 35,
+  "quoted_now": 28,
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
-  "keys": "OK: account value $122.44, buying power $107.66",
+  "keys": "OK: account value $122.52, buying power $107.66",
   "switch": "on"
  },
  "equity_log": [
@@ -1105,6 +1105,10 @@
   [
    "2026-12-20T13:58:10+00:00",
    122.44
+  ],
+  [
+   "2026-12-20T14:11:03+00:00",
+   122.52
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1364,7 +1368,7 @@
  ],
  "breakdown": {
   "cash": 107.66,
-  "positions_value": 14.78,
+  "positions_value": 14.86,
   "buying_power": 107.66,
   "balance_fields": {
    "currentBalance": 107.66,
@@ -1407,7 +1411,7 @@
    "aec-cbb-manh-nhamp-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
-     "value": "3.7600",
+     "value": "3.8400",
      "currency": "USD"
     },
     "cost": {
@@ -3793,6 +3797,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
+        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -3844,6 +3849,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
+        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -3890,9 +3896,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -4900,6 +4906,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
+        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -4950,6 +4957,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
+        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -4995,9 +5003,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -5488,6 +5496,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
+        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -5538,6 +5547,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
+        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -5583,9 +5593,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11431,6 +11441,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
+        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -11481,6 +11492,7 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
+        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -11526,9 +11538,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -15075,7 +15087,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T13:53:27Z",
+      "updatedAt": "2026-12-20T14:08:42Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -16762,6 +16774,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
+        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -16813,6 +16826,7 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
+        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -16859,9 +16873,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -19755,6 +19769,19 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -20330,6 +20357,19 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -22501,7 +22541,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T13:53:27Z",
+      "updatedAt": "2026-12-20T14:08:42Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -23079,7 +23119,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T13:53:27Z",
+      "updatedAt": "2026-12-20T14:08:42Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -24187,7 +24227,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T13:53:27Z",
+      "updatedAt": "2026-12-20T14:08:42Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
