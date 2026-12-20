@@ -500,8 +500,22 @@ def run(client, now=None, live=False):
     except Exception as e:
         print(f"positions check failed (ignored): {e}")
 
+    # Dec 20: a settlement lookup can fail (Bulls, Dec 19), leaving P&L blank and the bet out of the strategy ledger.
+    # Retry blank settlements from the last 3 days.
+    if live:
+        for c in st.get("closed", [])[-40:]:
+            if c.get("pnl") is None and c.get("slug") and c.get("closed_t", "") >= (now - timedelta(days=3)).isoformat():
+                try:
+                    v = float(client.markets.settlement(c["slug"]).get("settlement"))
+                    c["payout"] = round(v * c["qty"], 2); c["pnl"] = round(c["payout"] - c["cost"], 2)
+                    log(f"SETTLEMENT FOUND: {c.get('title', c['slug'])} P&L {c['pnl']:+.2f}")
+                except Exception:
+                    pass
     # Dec 19 11:20 AM ET (Connor: "you can bet and take out of things that are not settled"): sell open bets early.
     # Take profit when the bid is 15+ points above what we paid (or 95c+); cut the loss when it is 15+ points below.
+    fix = st["bets"].get("aec-cbb-bayl-wash-2026-12-19")   # Dec 20: re-adopted after a sell that didn't fill
+    if fix and fix.get("rule") == "adopted":
+        fix["rule"] = "book gap"; fix.pop("hold", None)
     for b in st["bets"].values():          # Dec 20: the first sportsbook-gap buy was recorded before rule tags existed
         if not b.get("rule") and (b.get("t") or "") >= STRATEGY_START:
             b["rule"] = "book gap"
@@ -609,9 +623,16 @@ def run(client, now=None, live=False):
                 real_cost = _amt(hp.get("cost")) or 0.0
                 if hs not in book:
                     cl = st.get("closed", [])
-                    if cl and any(x.get("slug") == hs and x.get("exit") for x in cl):   # an early sale that didn't fill
+                    failed = [x for x in cl if x.get("slug") == hs and x.get("exit")]
+                    if failed:   # an early sale that didn't fill: put the original bet back (keeps its rule and exits)
                         st["closed"] = [x for x in cl if not (x.get("slug") == hs and x.get("exit"))]
-                        log(f"SELL DID NOT FILL, still holding {hs}")
+                        orig = {k: v for k, v in failed[-1].items()
+                                if k not in ("slug", "closed_t", "payout", "pnl", "exit", "order_sell")}
+                        orig.update({"qty": int(float(hp["netPosition"])), "cost": round(real_cost, 2),
+                                     "sell_misses": orig.get("sell_misses", 0) + 1})
+                        book[hs] = orig
+                        log(f"SELL DID NOT FILL, still holding {hs} (kept as {orig.get('rule')}; will retry)")
+                        continue
                     book[hs] = {"t": stamp, "title": quotes.get(hs, (0, 0, hs))[2], "qty": int(float(hp["netPosition"])),
                                 "price": _amt(hp.get("avgPx")), "cost": round(real_cost, 2), "order": "adopted from account",
                                 "hold": True, "rule": "adopted"}  # backtest: holding beats stops; never stop out an adopted bet

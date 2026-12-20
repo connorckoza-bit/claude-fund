@@ -164,6 +164,7 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - Lab summary (2026-12-20): 4 ideas tested, 1 passed (underdog_20_35, live), 3 failed and removed (favorite_late_drift, longshot_10_20, underdog_late_20_35). No ghost has 20+ settled bets yet, so none retired.
 
 ## Real-money decisions
+- 2026-12-20 04:15 UTC (Executive): fixes: (1) a sell that doesn't fill now restores the original bet (rule, exits) instead of re-adopting it untagged; Baylor re-tagged 'book gap'. (2) settlements with a blank P&L (Bulls) are re-checked for 3 days so the strategy ledger is complete. Open-bet limits now 30 total / 25 underdogs.
 - 2026-12-20 04:10 UTC (Connor): open-bet limit 10 -> 30 (underdogs 5 -> 25). Favorites backtest (backtests/PM_FAVORITES.txt): 55-85c favorites lose 7-9%/bet, so no favorite rule; college basketball 35-45c sides +37%/bet (t 3.2, both halves) -> college dogs now bought up to 45c. Sportsbook-gap favorites (Baylor) stay on but are untested.
 - 2026-12-20 03:15 UTC (Executive): first sportsbook-gap buy (Baylor 10 @ 0.60, books 74%) had no rule tag, so the pre-strategy sell-off would have sold it. Fixed: gap buys tagged 'book gap' and counted in the strategy ledger; only bets opened before 22:30 UTC Dec 19 count as pre-strategy.
 - 2026-12-20 02:06 UTC (Connor deposited $100): CAP 36 -> 130, per-bet max $3 -> $6 so 1-5% sizing works on ~$123. Strategy ledger keeps counting realized P&L; account start for the strategy is now ~$123.57.
