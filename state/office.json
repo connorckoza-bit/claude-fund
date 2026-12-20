@@ -50,6 +50,10 @@
    "project": "Watching 7 open strategy bets",
    "reports": [
     {
+     "t": "2026-12-20T13:11:24+00:00",
+     "text": "13:11 UTC: no settlements, runs updating, no new Lab PASS, no rule changes."
+    },
+    {
      "t": "2026-12-20T12:11:22+00:00",
      "text": "12:11 UTC: no settlements, runs updating, no rule changes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T05:11:20+00:00",
      "text": "Lakers underdog won (+$5.81), Baylor gap bet sold +$1.53, Bulls -$3.02 recorded. Strategy +$3.64 all-time. No new Lab passes."
-    },
-    {
-     "t": "2026-12-20T03:11:59+00:00",
-     "text": "Fixed: sportsbook-gap buys now tagged and kept (Baylor $6). No settlements this hour; no new Lab passes."
     }
    ],
-   "last_active": "2026-12-20T12:11:22+00:00"
+   "last_active": "2026-12-20T13:11:24+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
