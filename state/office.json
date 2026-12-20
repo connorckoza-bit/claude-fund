@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T18:57:48+00:00"
   },
   "executive": {
-   "project": "Settlement: Mercyhurst (W)",
+   "project": "Watching 5 open strategy bets",
    "reports": [
+    {
+     "t": "2026-12-20T19:11:24+00:00",
+     "text": "19:11 UTC: no new settlements since Bethune-Cookman (already reported). Strategy -4.71 over 9. Old ghosts retired; scan now games-only."
+    },
     {
      "t": "2026-12-20T18:11:21+00:00",
      "text": "Mercyhurst (W) underdog settled -$1.16. Strategy today -$7.24 (0/3), all-time -$3.60 over 8. First run with the quote-order fix is in progress."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T11:11:18+00:00",
      "text": "11:11 UTC: no settlements, runs updating, no rule changes."
-    },
-    {
-     "t": "2026-12-20T10:11:23+00:00",
-     "text": "10:11 UTC: no settlements since last run, runs updating, no rule changes."
     }
    ],
-   "last_active": "2026-12-20T18:11:21+00:00"
+   "last_active": "2026-12-20T19:11:24+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
