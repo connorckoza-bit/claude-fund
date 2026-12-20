@@ -480,21 +480,21 @@
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: under 62F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
+   "last": "2026-12-20T20:34:53+00:00",
    "bid": 0.01,
-   "ask": 0.04
+   "ask": 0.03
   },
   "tc-temp-laxhigh-2026-12-21-gte68lt69f": {
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 68-69F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
+   "last": "2026-12-20T20:34:53+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -502,12 +502,12 @@
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 70F or more",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
+   "last": "2026-12-20T20:34:53+00:00",
    "bid": null,
-   "ask": 0.03
+   "ask": 0.02
   },
   "tc-temp-sfohigh-2026-12-21-gte52lt53f": {
    "event": "temp-sfohigh-2026-12-21",
@@ -535,10 +535,10 @@
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: 56F or more",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
-   "in_band": 1,
+   "n": 2,
+   "in_band": 2,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
+   "last": "2026-12-20T20:34:53+00:00",
    "bid": 0.01,
    "ask": 0.12,
    "wide": 0.11
@@ -547,35 +547,35 @@
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: 50-51F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
-   "in_band": 1,
+   "n": 2,
+   "in_band": 2,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
+   "last": "2026-12-20T20:34:53+00:00",
    "bid": 0.01,
-   "ask": 0.1,
-   "wide": 0.09
+   "ask": 0.05,
+   "wide": 0.04
   },
   "tc-temp-sfohigh-2026-12-21-gte48lt49f": {
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: 48-49F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
+   "last": "2026-12-20T20:34:53+00:00",
    "bid": null,
-   "ask": 0.04
+   "ask": 0.03
   },
   "tc-temp-sfohigh-2026-12-21-lt48f": {
    "event": "temp-sfohigh-2026-12-21",
    "title": "Highest temperature in San Francisco on December 21?: under 48F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:10:23+00:00",
+   "last": "2026-12-20T20:34:53+00:00",
    "bid": null,
-   "ask": 0.04
+   "ask": 0.03
   },
   "tc-temp-phlhigh-2026-12-21-gte56f": {
    "event": "temp-phlhigh-2026-12-21",
@@ -1009,13 +1009,13 @@
   }
  ],
  "quotes": {
-  "in_band": 32,
+  "in_band": 34,
   "in_band_tight": 5,
-  "calls": 93,
+  "calls": 100,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T20:30:14+00:00",
+  "t": "2026-12-20T20:34:53+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1026,7 +1026,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.156,
+  "tight_share": 0.147,
   "going_well": false
  }
 }
