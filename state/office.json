@@ -198,6 +198,10 @@
    "project": "Hourly reconciliation",
    "reports": [
     {
+     "t": "2026-12-20T06:37:38+00:00",
+     "text": "Books reconcile; runs healthy."
+    },
+    {
      "t": "2026-12-20T05:37:40+00:00",
      "text": "Books reconcile; runs healthy."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-19T20:38:40+00:00",
      "text": "$29.18 reconciles; no trades since 2:29 PM; 3:35 PM run healthy and seeded the 3 new ghosts."
-    },
-    {
-     "t": "2026-12-19T19:37:42+00:00",
-     "text": "$29.10 reconciles (realized -$5.18, unrealized -$0.86, fees ~$0.20). New 2:29 PM buys: Georgia 6 @ 50c, ORL Magic 7 @ 41c."
     }
    ],
-   "last_active": "2026-12-20T05:37:40+00:00"
+   "last_active": "2026-12-20T06:37:38+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
