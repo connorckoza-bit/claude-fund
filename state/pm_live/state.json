@@ -290,15 +290,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T02:46:31+00:00",
+  "t": "2026-12-20T02:53:50+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 212,
-  "quoted_now": 45,
+  "quoted_now": 44,
   "open_bets": 5,
   "open_cost": 9.56,
   "cap": 130.0,
-  "keys": "OK: account value $122.37, buying power $115.80",
+  "keys": "OK: account value $123.20, buying power $115.80",
   "switch": "on"
  },
  "equity_log": [
@@ -709,6 +709,10 @@
   [
    "2026-12-20T02:46:31+00:00",
    122.37
+  ],
+  [
+   "2026-12-20T02:53:50+00:00",
+   123.2
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -868,7 +872,7 @@
  ],
  "breakdown": {
   "cash": 115.8,
-  "positions_value": 6.57,
+  "positions_value": 7.4,
   "buying_power": 115.8,
   "balance_fields": {
    "currentBalance": 115.8,
@@ -895,7 +899,7 @@
    "aec-cbb-vill-creigh-2026-12-19": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.1200",
+     "value": "0.1400",
      "currency": "USD"
     },
     "cost": {
@@ -911,7 +915,7 @@
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "0.4500",
+     "value": "0.1800",
      "currency": "USD"
     },
     "cost": {
@@ -943,7 +947,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.8800",
+     "value": "3.9600",
      "currency": "USD"
     },
     "cost": {
