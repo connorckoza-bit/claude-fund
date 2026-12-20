@@ -476,7 +476,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T17:44:25+00:00",
+  "t": "2026-12-20T17:49:32+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 145,
@@ -484,7 +484,7 @@
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
-  "keys": "OK: account value $123.25, buying power $109.81",
+  "keys": "OK: account value $122.90, buying power $109.81",
   "switch": "on"
  },
  "equity_log": [
@@ -1215,6 +1215,10 @@
   [
    "2026-12-20T17:44:25+00:00",
    123.25
+  ],
+  [
+   "2026-12-20T17:49:32+00:00",
+   122.9
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1474,7 +1478,7 @@
  ],
  "breakdown": {
   "cash": 109.81,
-  "positions_value": 13.44,
+  "positions_value": 13.09,
   "buying_power": 109.81,
   "balance_fields": {
    "currentBalance": 109.81,
@@ -1581,7 +1585,7 @@
    "aec-wcbb-bcook-tows-2026-12-20": {
     "netPosition": "5",
     "cashValue": {
-     "value": "0.1000",
+     "value": "0.0500",
      "currency": "USD"
     },
     "cost": {
@@ -1597,7 +1601,7 @@
    "aec-wcbb-mrcy-robms-2026-12-20": {
     "netPosition": "5",
     "cashValue": {
-     "value": "0.3500",
+     "value": "0.0500",
      "currency": "USD"
     },
     "cost": {
@@ -3967,7 +3971,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
-        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -4019,7 +4022,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
-        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -4066,9 +4068,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -16925,7 +16927,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
-        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -16977,7 +16978,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
-        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -17024,9 +17024,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
