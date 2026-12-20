@@ -269,6 +269,7 @@ def edge_frac(book_fair, price):
 
 # Dec 20 (Brainstorm Lab PASS, underdog_early_20_35: +12.4%/bet over 719 games): underdogs are bought from
 # 12 hours before the game, not earlier. Games end ~3h after they start, so the window is "ends within 15h".
+OLD_GHOSTS = False
 GAME_END = {}
 DOG_EARLY_HOURS = 15
 
@@ -481,6 +482,11 @@ def run(client, now=None, live=False):
     held = [{"slug": k, "title": v.get("title", k)} for k, v in st.get("bets", {}).items()]
     hs = {h["slug"] for h in held}
     markets = held + [m for m in markets if m.get("slug") not in hs]
+    # Dec 20 2:10 PM ET (Connor: "straightline usage to the real bot"): Polymarket rate-limits the scan after ~20-30
+    # quotes, and half of them went to futures and award markets no live rule can buy. Every real-money rule
+    # (underdog, crash bid, book gap) trades tonight's games only, so quote just those plus what we hold.
+    if STRATEGY == "backtest_v1":
+        markets = [m for m in markets if m.get("slug") in hs or (m.get("slug") in soon and str(m.get("slug")).startswith(GAME_PREFIXES))]
     quotes, exit_quotes = {}, {}
     for m in markets:
         slug = m.get("slug")
@@ -620,6 +626,10 @@ def run(client, now=None, live=False):
 
     shadow_update(quotes, prices, now, stamp, R)
     try:
+        # Dec 20 2:07 PM ET (Connor: eliminate the ghost funds; focus on real money + the weather ghost). The old
+        # sports ghosts no longer run. The weather ghost runs as its own workflow step and is unaffected.
+        if not OLD_GHOSTS:
+            raise RuntimeError("old ghost funds retired")
         from . import us_ghosts
         gb = us_ghosts._load()
         # Dec 19 2:50 PM ET (Connor: "put them all at the same positions and wallet as the real"): if any ghost has not
