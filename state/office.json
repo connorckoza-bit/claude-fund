@@ -50,6 +50,10 @@
    "project": "Run Lab passes on real money",
    "reports": [
     {
+     "t": "2026-12-20T07:11:31+00:00",
+     "text": "Notre Dame (W) underdog lost (-$2.63). Strategy -$2.44 all-time on 7 settled. No new Lab passes."
+    },
+    {
      "t": "2026-12-20T06:11:28+00:00",
      "text": "BYU underdog lost (-$3.45). Strategy +$0.19 all-time, 8 open. No new Lab passes."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T19:49:51+00:00",
      "text": "New setup: ghosts reset to the real account with real limits; real trades on its own rules until 4 PM ET, then mirrors the #1 ghost. No forced sells on a leader change."
-    },
-    {
-     "t": "2026-12-19T19:11:50+00:00",
-     "text": "Real bot can now re-buy a market after taking profit (like MAX). Settled/stopped markets stay off-limits. Caps unchanged."
     }
    ],
-   "last_active": "2026-12-20T06:11:28+00:00"
+   "last_active": "2026-12-20T07:11:31+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
