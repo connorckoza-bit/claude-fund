@@ -21,20 +21,6 @@
    "rule": "underdog",
    "sport": "nba"
   },
-  "aec-cbb-idhst-ndkst-2026-12-20": {
-   "t": "2026-12-20T04:15:55+00:00",
-   "title": "Idaho State vs. North Dakota State: Idaho State vs North Dakota State",
-   "qty": 9,
-   "price": 0.26,
-   "cost": 2.37,
-   "order": "EEA1JCSG16TP",
-   "hold": true,
-   "rule": "underdog",
-   "sport": "ncaa-basketball",
-   "book_fair": null,
-   "strong": false,
-   "frac": 0.02
-  },
   "aec-cbb-sacred-dart-2026-12-20": {
    "t": "2026-12-20T04:15:55+00:00",
    "title": "Sacred Heart vs. Dartmouth: Sacred Heart vs Dartmouth",
@@ -456,18 +442,23 @@
    "t": "2026-12-20T20:10:13+00:00",
    "live": true,
    "why": "SETTLEMENT FOUND: Manhattan vs. New Hampshire: Manhattan vs New Hampshire P&L +4.34"
+  },
+  {
+   "t": "2026-12-20T21:02:47+00:00",
+   "live": true,
+   "why": "CLOSED/SETTLED: Idaho State vs. North Dakota State: Idaho State vs North Dakota State"
   }
  ],
  "summary": {
-  "t": "2026-12-20T20:58:07+00:00",
+  "t": "2026-12-20T21:02:47+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
   "quoted_now": 2,
-  "open_bets": 4,
-  "open_cost": 9.5,
+  "open_bets": 3,
+  "open_cost": 7.13,
   "cap": 130.0,
-  "keys": "OK: account value $120.76, buying power $117.64",
+  "keys": "OK: account value $120.67, buying power $117.64",
   "switch": "on"
  },
  "equity_log": [
@@ -1318,6 +1309,10 @@
   [
    "2026-12-20T20:39:25+00:00",
    120.76
+  ],
+  [
+   "2026-12-20T21:02:47+00:00",
+   120.67
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1628,11 +1623,29 @@
    "closed_t": "2026-12-20T19:50:42+00:00",
    "payout": 8.0,
    "pnl": 4.34
+  },
+  {
+   "t": "2026-12-20T04:15:55+00:00",
+   "title": "Idaho State vs. North Dakota State: Idaho State vs North Dakota State",
+   "qty": 9,
+   "price": 0.26,
+   "cost": 2.37,
+   "order": "EEA1JCSG16TP",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.02,
+   "slug": "aec-cbb-idhst-ndkst-2026-12-20",
+   "closed_t": "2026-12-20T21:02:47+00:00",
+   "payout": null,
+   "pnl": null
   }
  ],
  "breakdown": {
   "cash": 117.64,
-  "positions_value": 3.12,
+  "positions_value": 3.03,
   "buying_power": 117.64,
   "balance_fields": {
    "currentBalance": 117.64,
@@ -1656,22 +1669,6 @@
    "bonusPositions": null
   },
   "positions": {
-   "aec-cbb-idhst-ndkst-2026-12-20": {
-    "netPosition": "9",
-    "cashValue": {
-     "value": "0.0900",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "2.3700",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.2630",
-     "currency": "USD"
-    },
-    "expired": false
-   },
    "aec-cbb-sacred-dart-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
@@ -1722,6 +1719,290 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
+    "positionResolution": {
+     "marketSlug": "aec-cbb-idhst-ndkst-2026-12-20",
+     "beforePosition": {
+      "netPosition": "9",
+      "qtyBought": "9",
+      "qtySold": "0",
+      "cost": {
+       "value": "2.3700",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T04:18:59.816306392Z",
+      "marketMetadata": {
+       "slug": "aec-cbb-idhst-ndkst-2026-12-20",
+       "icon": "",
+       "title": "Idaho State vs. North Dakota State",
+       "outcome": "Bengals",
+       "eventSlug": "cbb-idhst-ndkst-2026-12-20",
+       "teamId": 1731,
+       "team": {
+        "id": 1731,
+        "name": "Idaho State",
+        "abbreviation": "idhst",
+        "league": "cbb",
+        "record": "13-20",
+        "logo": "",
+        "alias": "Bengals",
+        "safeName": "Idaho State",
+        "colorPrimary": "#FF671F",
+        "providerId": 72,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_IDHST_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_IDHST_R%40320x320.png",
+        "displayAbbreviation": "IDST",
+        "conference": "Big Sky",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "72"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "6a67ba19-56a8-4dd8-a5ae-9e9f2523c274"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "D10C4E2B2D3A"
+         }
+        ],
+        "color": {
+         "light": "#FF671F",
+         "dark": "#FF671F"
+        }
+       },
+       "eventId": "354166"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "fees": {
+       "value": "0.1200",
+       "currency": "USD"
+      },
+      "baseCost": {
+       "value": "2.2500",
+       "currency": "USD"
+      },
+      "costPerShare": null,
+      "netPositionDecimal": "9.0000",
+      "qtyBoughtDecimal": "9.0000",
+      "qtySoldDecimal": "0.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "afterPosition": {
+      "netPosition": "0",
+      "qtyBought": "9",
+      "qtySold": "9",
+      "cost": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "-2.2500",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T20:59:23.145076672Z",
+      "marketMetadata": {
+       "slug": "aec-cbb-idhst-ndkst-2026-12-20",
+       "icon": "",
+       "title": "Idaho State vs. North Dakota State",
+       "outcome": "None",
+       "eventSlug": "cbb-idhst-ndkst-2026-12-20",
+       "eventId": "354166"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": null,
+      "fees": null,
+      "baseCost": null,
+      "costPerShare": null,
+      "netPositionDecimal": "0.0000",
+      "qtyBoughtDecimal": "9.0000",
+      "qtySoldDecimal": "9.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "updateTime": "2026-12-20T20:59:23.145076672Z",
+     "tradeId": "",
+     "side": "POSITION_RESOLUTION_SIDE_SHORT",
+     "market": {
+      "id": "3268053",
+      "question": "Who will win in the upcoming basketball event Idaho State vs North Dakota State scheduled for December 20, 2026 at 2:00PM ET?",
+      "slug": "aec-cbb-idhst-ndkst-2026-12-20",
+      "endDate": "2027-01-03T19:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:01:17Z",
+      "description": "This market will settle to the winner of the Idaho State vs North Dakota State men's college basketball game scheduled for December 20, 2026 at 2:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:01:17Z",
+      "updatedAt": "2026-12-20T14:08:39Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T19:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6535416",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-idhst-ndkst-2026-12-20",
+        "createdAt": "2026-12-06T05:01:17Z",
+        "updatedAt": "2026-12-06T05:01:17Z",
+        "description": "Bengals",
+        "price": "0",
+        "marketId": 3268053,
+        "long": true,
+        "teamId": 1731,
+        "team": {
+         "id": 1731,
+         "name": "Idaho State",
+         "abbreviation": "idhst",
+         "league": "cbb",
+         "record": "13-20",
+         "logo": "",
+         "alias": "Bengals",
+         "safeName": "Idaho State",
+         "colorPrimary": "#FF671F",
+         "providerId": 72,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_IDHST_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_IDHST_R%40320x320.png",
+         "displayAbbreviation": "IDST",
+         "conference": "Big Sky",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "72"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "6a67ba19-56a8-4dd8-a5ae-9e9f2523c274"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "D10C4E2B2D3A"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_IDHST_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_IDHST_R%40320x320.png",
+         "color": {
+          "light": "#FF671F",
+          "dark": "#FF671F"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6535417",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-idhst-ndkst-2026-12-20",
+        "createdAt": "2026-12-06T05:01:17Z",
+        "updatedAt": "2026-12-06T05:01:17Z",
+        "description": "Bison",
+        "price": "1",
+        "marketId": 3268053,
+        "long": false,
+        "teamId": 1975,
+        "team": {
+         "id": 1975,
+         "name": "North Dakota State",
+         "abbreviation": "ndkst",
+         "league": "cbb",
+         "record": "27-7",
+         "logo": "",
+         "alias": "Bison",
+         "safeName": "North Dakota State",
+         "colorPrimary": "#0A5640",
+         "providerId": 318,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NDKST_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NDKST_R%40320x320.png",
+         "displayAbbreviation": "NDSU",
+         "ranking": "14",
+         "conference": "Summit",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "318"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "984e7518-e418-45d5-9797-979b8c2085c1"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "0AF734B54278"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NDKST_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NDKST_R%40320x320.png",
+         "color": {
+          "light": "#0A5640",
+          "dark": "#0A5640"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Bengals\",\"Bison\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:01:17Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -6377,19 +6658,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -6965,19 +7233,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -7407,7 +7662,7 @@
       "marketType": "moneyline",
       "closed": false,
       "createdAt": "2026-12-06T05:01:22Z",
-      "updatedAt": "2026-12-20T08:23:48Z",
+      "updatedAt": "2026-12-20T20:23:57Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T19:00:00Z",
@@ -7987,6 +8242,7 @@
         "createdAt": "2026-12-06T05:01:17Z",
         "updatedAt": "2026-12-06T05:01:17Z",
         "description": "Bengals",
+        "price": "0",
         "marketId": 3268053,
         "long": true,
         "teamId": 1731,
@@ -8037,6 +8293,7 @@
         "createdAt": "2026-12-06T05:01:17Z",
         "updatedAt": "2026-12-06T05:01:17Z",
         "description": "Bison",
+        "price": "1",
         "marketId": 3268053,
         "long": false,
         "teamId": 1975,
@@ -8083,9 +8340,9 @@
        }
       ],
       "outcomes": "[\"Bengals\",\"Bison\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12925,19 +13182,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15408,6 +15652,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15886,6 +16143,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
+        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -15937,6 +16195,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
+        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -15983,9 +16242,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -17128,6 +17387,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -19873,6 +20145,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
+        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -19924,6 +20197,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
+        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -19970,9 +20244,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -24662,536 +24936,6 @@
      "qtyDecimal": "0.0100",
      "comboLegDetails": []
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EDP93ZVG172W",
-     "aggressorExecution": {
-      "id": "EDP93ZVG172X",
-      "order": {
-       "id": "EDP93ZV016TP",
-       "marketSlug": "aec-wcbb-sf-ballst-2026-12-19",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.63",
-        "currency": "USD"
-       },
-       "quantity": 4,
-       "cumQuantity": 4,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "aec-wcbb-sf-ballst-2026-12-19",
-        "icon": "",
-        "title": "San Francisco (W) vs. Ball State (W)",
-        "outcome": "Dons",
-        "eventSlug": "wcbb-sf-ballst-2026-12-19",
-        "teamId": 4436,
-        "team": {
-         "id": 4436,
-         "name": "San Francisco (W)",
-         "abbreviation": "sf",
-         "league": "wcbb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_L%40320x320.png",
-         "alias": "Dons",
-         "safeName": "San Francisco (W)",
-         "colorPrimary": "#007050",
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_L%40320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_R%40320x320.png",
-         "displayAbbreviation": "SF",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "86cabe12-5037-4b08-b937-a13064ead1da"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "8E3C5F8C65D9"
-          }
-         ],
-         "color": {
-          "light": "#007050",
-          "dark": "#007050"
-         }
-        },
-        "eventId": "350327"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0600",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.6300",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T05:17:23.310297350Z",
-       "createTime": "2026-12-19T05:17:23.308791606Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T05:17:23.310297350Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "4.0000",
-      "lastPx": {
-       "value": "0.6300",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T05:17:23.310297350Z",
-      "legPrices": [],
-      "tradeId": "EDP93ZVG172W",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0600",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.6300",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EDP93ZVG172Y",
-      "order": {
-       "id": "EDNMMRA0171H",
-       "marketSlug": "aec-wcbb-sf-ballst-2026-12-19",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.63",
-        "currency": "USD"
-       },
-       "quantity": 1800,
-       "cumQuantity": 288.71,
-       "leavesQuantity": 1511.29,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-       "goodTillTime": "2026-12-19T05:30:00Z",
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "aec-wcbb-sf-ballst-2026-12-19",
-        "icon": "",
-        "title": "San Francisco (W) vs. Ball State (W)",
-        "outcome": "Cardinals",
-        "eventSlug": "wcbb-sf-ballst-2026-12-19",
-        "teamId": 4206,
-        "team": {
-         "id": 4206,
-         "name": "Ball State (W)",
-         "abbreviation": "ballst",
-         "league": "wcbb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_L%40320x320.png",
-         "alias": "Cardinals",
-         "safeName": "Ball State (W)",
-         "colorPrimary": "#CC0000",
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_L%40320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_R%40320x320.png",
-         "displayAbbreviation": "BALLST",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "81a02c4b-1e6b-4b8e-ac9a-200103daf8fb"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "70908044B495"
-          }
-         ],
-         "color": {
-          "light": "#CC0000",
-          "dark": "#CC0000"
-         }
-        },
-        "eventId": "350327"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.6900",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.6300",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T04:32:39.468141107Z",
-       "createTime": "2026-12-19T04:32:39.464632357Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-12-19T05:17:23.310297350Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "4.0000",
-      "lastPx": {
-       "value": "0.6300",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T05:17:23.310297350Z",
-      "legPrices": [],
-      "tradeId": "EDP93ZVG172W",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.6300",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "marketSlug": "aec-wcbb-sf-ballst-2026-12-19",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T05:17:23.310297350Z",
-     "updateTime": "2026-12-19T05:17:23.310297350Z",
-     "price": {
-      "value": "0.6300",
-      "currency": "USD"
-     },
-     "qty": "4",
-     "cost": {
-      "value": "2.58",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EDP93ZV016TP",
-      "marketSlug": "aec-wcbb-sf-ballst-2026-12-19",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.63",
-       "currency": "USD"
-      },
-      "quantity": 4,
-      "cumQuantity": 4,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "aec-wcbb-sf-ballst-2026-12-19",
-       "icon": "",
-       "title": "San Francisco (W) vs. Ball State (W)",
-       "outcome": "Dons",
-       "eventSlug": "wcbb-sf-ballst-2026-12-19",
-       "teamId": 4436,
-       "team": {
-        "id": 4436,
-        "name": "San Francisco (W)",
-        "abbreviation": "sf",
-        "league": "wcbb",
-        "record": "",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_L%40320x320.png",
-        "alias": "Dons",
-        "safeName": "San Francisco (W)",
-        "colorPrimary": "#007050",
-        "ordering": "away",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_L%40320x320.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_R%40320x320.png",
-        "displayAbbreviation": "SF",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "86cabe12-5037-4b08-b937-a13064ead1da"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "8E3C5F8C65D9"
-         }
-        ],
-        "color": {
-         "light": "#007050",
-         "dark": "#007050"
-        }
-       },
-       "eventId": "350327"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0600",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.6300",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T05:17:23.310297350Z",
-      "createTime": "2026-12-19T05:17:23.308791606Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T05:17:23.310297350Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EDNMMRA0171H",
-      "marketSlug": "aec-wcbb-sf-ballst-2026-12-19",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.63",
-       "currency": "USD"
-      },
-      "quantity": 1800,
-      "cumQuantity": 288.71,
-      "leavesQuantity": 1511.29,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-      "goodTillTime": "2026-12-19T05:30:00Z",
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "aec-wcbb-sf-ballst-2026-12-19",
-       "icon": "",
-       "title": "San Francisco (W) vs. Ball State (W)",
-       "outcome": "Cardinals",
-       "eventSlug": "wcbb-sf-ballst-2026-12-19",
-       "teamId": 4206,
-       "team": {
-        "id": 4206,
-        "name": "Ball State (W)",
-        "abbreviation": "ballst",
-        "league": "wcbb",
-        "record": "",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_L%40320x320.png",
-        "alias": "Cardinals",
-        "safeName": "Ball State (W)",
-        "colorPrimary": "#CC0000",
-        "ordering": "away",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_L%40320x320.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_R%40320x320.png",
-        "displayAbbreviation": "BALLST",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "81a02c4b-1e6b-4b8e-ac9a-200103daf8fb"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "70908044B495"
-         }
-        ],
-        "color": {
-         "light": "#CC0000",
-         "dark": "#CC0000"
-        }
-       },
-       "eventId": "350327"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.6900",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.6300",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T04:32:39.468141107Z",
-      "createTime": "2026-12-19T04:32:39.464632357Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-12-19T05:17:23.310297350Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-19T00:00:00Z",
-     "updateTradeDate": "2026-12-19T00:00:00Z",
-     "tradeLinkId": "EDP93ZXG1703",
-     "isAggressor": true,
-     "market": {
-      "id": "3236149",
-      "question": "Who will win in the upcoming basketball event San Francisco (W) vs Ball State (W) scheduled for December 19, 2026 at 12:30AM ET?",
-      "slug": "aec-wcbb-sf-ballst-2026-12-19",
-      "endDate": "2026-12-19T07:49:46Z",
-      "category": "sports",
-      "startDate": "2026-12-05T05:01:11Z",
-      "description": "This market will settle to the winner of the San Francisco (W) vs Ball State (W) women's college basketball game scheduled for December 19, 2026 at 12:30AM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-20T07:54:10Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-19T05:30:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "basketball_team_full_game_winner",
-      "marketSides": [
-       {
-        "id": "6471610",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-wcbb-sf-ballst-2026-12-19",
-        "createdAt": "2026-12-05T05:01:12Z",
-        "updatedAt": "2026-12-05T05:01:12Z",
-        "description": "Dons",
-        "price": "0",
-        "marketId": 3236149,
-        "long": true,
-        "teamId": 4436,
-        "team": {
-         "id": 4436,
-         "name": "San Francisco (W)",
-         "abbreviation": "sf",
-         "league": "wcbb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_L%40320x320.png",
-         "alias": "Dons",
-         "safeName": "San Francisco (W)",
-         "colorPrimary": "#007050",
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_L%40320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_R%40320x320.png",
-         "displayAbbreviation": "SF",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "86cabe12-5037-4b08-b937-a13064ead1da"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "8E3C5F8C65D9"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_L%40320x320.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_SF_R%40320x320.png",
-         "color": {
-          "light": "#007050",
-          "dark": "#007050"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6471611",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-wcbb-sf-ballst-2026-12-19",
-        "createdAt": "2026-12-05T05:01:12Z",
-        "updatedAt": "2026-12-05T05:01:12Z",
-        "description": "Cardinals",
-        "price": "1",
-        "marketId": 3236149,
-        "long": false,
-        "teamId": 4206,
-        "team": {
-         "id": 4206,
-         "name": "Ball State (W)",
-         "abbreviation": "ballst",
-         "league": "wcbb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_L%40320x320.png",
-         "alias": "Cardinals",
-         "safeName": "Ball State (W)",
-         "colorPrimary": "#CC0000",
-         "ordering": "home",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_L%40320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_R%40320x320.png",
-         "displayAbbreviation": "BALLST",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "81a02c4b-1e6b-4b8e-ac9a-200103daf8fb"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "70908044B495"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_L%40320x320.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BALLST_R%40320x320.png",
-         "color": {
-          "light": "#CC0000",
-          "dark": "#CC0000"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Dons\",\"Cardinals\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-19T07:49:47Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "4.0000",
-     "comboLegDetails": []
-    }
    }
   ]
  },
@@ -25213,7 +24957,7 @@
   },
   "realized_total": -0.37,
   "closed_bets": 10,
-  "open_bets": 4,
-  "open_cost": 9.5
+  "open_bets": 3,
+  "open_cost": 7.13
  }
 }
