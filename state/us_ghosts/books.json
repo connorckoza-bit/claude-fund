@@ -188,7 +188,7 @@
  "pm_momentum_max": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 12.010299999999997,
+  "cash": 4.3413999999999975,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -228,6 +228,33 @@
     "price": 0.71,
     "stake": 2.6,
     "shares": 4
+   },
+   "aec-cbb-smho-utah-2026-12-19": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "Sam Houston vs. Utah: Sam Houston vs Utah",
+    "side": "YES",
+    "entry": 0.76,
+    "price": 0.76,
+    "stake": 2.28,
+    "shares": 3
+   },
+   "aec-nba-ind-lac-2026-12-20": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+    "side": "YES",
+    "entry": 0.61,
+    "price": 0.61,
+    "stake": 2.44,
+    "shares": 4
+   },
+   "tec-nfl-champ-2027-02-14-w-saners": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "49ers",
+    "side": "YES",
+    "entry": 0.34,
+    "price": 0.34,
+    "stake": 2.72,
+    "shares": 8
    }
   },
   "log": [
@@ -260,6 +287,21 @@
     "t": "2026-12-20T01:26:04+00:00",
     "value": 26.3,
     "why": "SOLD (stop loss): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (YES) $1.13 on $2.80"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.11,
+    "why": "BET $2.28 on YES at 76%: Sam Houston vs. Utah: Sam Houston vs Utah (moved +42% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.11,
+    "why": "BET $2.44 on YES at 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers (moved +4% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.11,
+    "why": "BET $2.72 on YES at 34%: 49ers (moved +3% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -386,10 +428,14 @@
    {
     "t": "2026-12-20T01:30:58+00:00",
     "value": 25.11
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 24.88
    }
   ],
-  "trades": 2,
-  "value": 25.11,
+  "trades": 5,
+  "value": 24.88,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.164,
@@ -397,13 +443,16 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
+   "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 34%: 49ers"
   ]
  },
  "pm_momentum_fast": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 3.8795,
+  "cash": 1.5615,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -470,6 +519,15 @@
     "price": 0.71,
     "stake": 2.6,
     "shares": 4
+   },
+   "aec-cbb-smho-utah-2026-12-19": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "Sam Houston vs. Utah: Sam Houston vs Utah",
+    "side": "YES",
+    "entry": 0.76,
+    "price": 0.76,
+    "stake": 2.28,
+    "shares": 3
    }
   },
   "log": [
@@ -517,6 +575,11 @@
     "t": "2026-12-20T01:26:04+00:00",
     "value": 25.81,
     "why": "SOLD (stop loss): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (YES) $1.13 on $2.80"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 24.71,
+    "why": "BET $2.28 on YES at 76%: Sam Houston vs. Utah: Sam Houston vs Utah (moved +42% vs ~1-3h ago)"
    }
   ],
   "history": [
@@ -659,10 +722,14 @@
    {
     "t": "2026-12-20T01:30:58+00:00",
     "value": 24.71
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 24.67
    }
   ],
-  "trades": 5,
-  "value": 24.71,
+  "trades": 6,
+  "value": 24.67,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1671,
@@ -673,7 +740,8 @@
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "YES @ 31%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
-   "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
+   "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah"
   ]
  },
  "pm_momentum_strict": {
@@ -880,7 +948,7 @@
  "pm_near_resolution": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 14.123,
+  "cash": 9.487,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -920,6 +988,24 @@
     "price": 0.713,
     "stake": 2.31,
     "shares": 3
+   },
+   "aec-cbb-smho-utah-2026-12-19": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "Sam Houston vs. Utah: Sam Houston vs Utah",
+    "side": "YES",
+    "entry": 0.76,
+    "price": 0.76,
+    "stake": 2.28,
+    "shares": 3
+   },
+   "aec-cbb-bayl-wash-2026-12-19": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "Baylor vs. Washington: Baylor vs Washington",
+    "side": "YES",
+    "entry": 0.76,
+    "price": 0.76,
+    "stake": 2.28,
+    "shares": 3
    }
   },
   "log": [
@@ -942,6 +1028,16 @@
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.96,
     "why": "SOLD (stop loss): ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks (YES) $1.59 on $2.92"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 26.52,
+    "why": "BET $2.28 on YES at 76%: Sam Houston vs. Utah: Sam Houston vs Utah (moved +42% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 26.52,
+    "why": "BET $2.28 on YES at 76%: Baylor vs. Washington: Baylor vs Washington (moved +0% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -1072,24 +1168,30 @@
    {
     "t": "2026-12-20T01:12:03+00:00",
     "value": 26.52
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 26.45
    }
   ],
-  "trades": 1,
-  "value": 26.52,
+  "trades": 3,
+  "value": 26.45,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1059,
+  "worst_drop": -0.1082,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
+   "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
+   "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
+   "YES @ 76%: Baylor vs. Washington: Baylor vs Washington"
   ]
  },
  "pm_fade_spike": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 0.5132999999999983,
+  "cash": 3.2268999999999983,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1130,24 +1232,6 @@
     "stake": 2.76,
     "shares": 6
    },
-   "aec-cbb-smho-utah-2026-12-19": {
-    "t": "2026-12-20T00:47:38+00:00",
-    "title": "Sam Houston vs. Utah: Sam Houston vs Utah",
-    "side": "NO",
-    "entry": 0.52,
-    "price": 0.51,
-    "stake": 2.6,
-    "shares": 5
-   },
-   "aec-cbb-washst-sea-2026-12-19": {
-    "t": "2026-12-20T00:47:38+00:00",
-    "title": "Washington State vs. Seattle: Washington State vs Seattle",
-    "side": "NO",
-    "entry": 0.57,
-    "price": 0.45,
-    "stake": 2.85,
-    "shares": 5
-   },
    "aec-cbb-sf-geows-2026-12-19": {
     "t": "2026-12-20T00:54:18+00:00",
     "title": "San Francisco vs. George Washington: San Francisco vs George Washington",
@@ -1165,6 +1249,15 @@
     "price": 0.29,
     "stake": 2.9,
     "shares": 10
+   },
+   "aec-cbb-smho-utah-2026-12-19": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "Sam Houston vs. Utah: Sam Houston vs Utah",
+    "side": "NO",
+    "entry": 0.25,
+    "price": 0.25,
+    "stake": 3.0,
+    "shares": 12
    }
   },
   "log": [
@@ -1217,6 +1310,21 @@
     "t": "2026-12-20T01:30:58+00:00",
     "value": 24.26,
     "why": "BET $2.90 on NO at 29%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets (moved +11% vs ~1-4h ago)"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 24.11,
+    "why": "SOLD (stop loss): Sam Houston vs. Utah: Sam Houston vs Utah (NO) $1.14 on $2.60"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 24.11,
+    "why": "SOLD (take profit): Washington State vs. Seattle: Washington State vs Seattle (NO) $4.73 on $2.85"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.18,
+    "why": "BET $3.00 on NO at 25%: Sam Houston vs. Utah: Sam Houston vs Utah (moved +42% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -1339,10 +1447,14 @@
    {
     "t": "2026-12-20T01:30:58+00:00",
     "value": 24.11
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.03
    }
   ],
-  "trades": 6,
-  "value": 24.11,
+  "trades": 7,
+  "value": 25.03,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1879,
@@ -1351,16 +1463,15 @@
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
    "NO @ 46%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
-   "NO @ 51%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "NO @ 45%: Washington State vs. Seattle: Washington State vs Seattle",
    "NO @ 32%: San Francisco vs. George Washington: San Francisco vs George Washington",
-   "NO @ 29%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
+   "NO @ 29%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "NO @ 25%: Sam Houston vs. Utah: Sam Houston vs Utah"
   ]
  },
  "pm_us_game_momentum_3h": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 12.010299999999997,
+  "cash": 7.186199999999998,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1400,6 +1511,24 @@
     "price": 0.71,
     "stake": 2.6,
     "shares": 4
+   },
+   "aec-cbb-smho-utah-2026-12-19": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "Sam Houston vs. Utah: Sam Houston vs Utah",
+    "side": "YES",
+    "entry": 0.76,
+    "price": 0.76,
+    "stake": 2.28,
+    "shares": 3
+   },
+   "aec-nba-ind-lac-2026-12-20": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+    "side": "YES",
+    "entry": 0.61,
+    "price": 0.61,
+    "stake": 2.44,
+    "shares": 4
    }
   },
   "log": [
@@ -1432,6 +1561,16 @@
     "t": "2026-12-20T01:26:04+00:00",
     "value": 26.3,
     "why": "SOLD (stop loss): CHI Bulls vs. DAL Mavericks: Chicago Bulls vs Dallas Mavericks (YES) $1.13 on $2.80"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.11,
+    "why": "BET $2.28 on YES at 76%: Sam Houston vs. Utah: Sam Houston vs Utah (moved +42% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.11,
+    "why": "BET $2.44 on YES at 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers (moved +4% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -1558,10 +1697,14 @@
    {
     "t": "2026-12-20T01:30:58+00:00",
     "value": 25.11
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.01
    }
   ],
-  "trades": 2,
-  "value": 25.11,
+  "trades": 4,
+  "value": 25.01,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.164,
@@ -1569,7 +1712,9 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
+   "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_us_book_value": {
@@ -1780,7 +1925,7 @@
  "pm_us_quick_tp": {
   "started": "2026-12-19T20:35:50+00:00",
   "start_value": 29.02,
-  "cash": 12.054299999999996,
+  "cash": 7.230199999999996,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1819,6 +1964,24 @@
     "entry": 0.72,
     "price": 0.72,
     "stake": 2.88,
+    "shares": 4
+   },
+   "aec-cbb-smho-utah-2026-12-19": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "Sam Houston vs. Utah: Sam Houston vs Utah",
+    "side": "YES",
+    "entry": 0.76,
+    "price": 0.76,
+    "stake": 2.28,
+    "shares": 3
+   },
+   "aec-nba-ind-lac-2026-12-20": {
+    "t": "2026-12-20T01:41:58+00:00",
+    "title": "IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+    "side": "YES",
+    "entry": 0.61,
+    "price": 0.61,
+    "stake": 2.44,
     "shares": 4
    }
   },
@@ -1862,6 +2025,16 @@
     "t": "2026-12-20T01:30:58+00:00",
     "value": 25.25,
     "why": "BET $2.88 on YES at 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets (moved +12% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.19,
+    "why": "BET $2.28 on YES at 76%: Sam Houston vs. Utah: Sam Houston vs Utah (moved +42% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.19,
+    "why": "BET $2.44 on YES at 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers (moved +4% vs ~2-6h ago)"
    }
   ],
   "history": [
@@ -1976,10 +2149,14 @@
    {
     "t": "2026-12-20T01:30:58+00:00",
     "value": 25.19
+   },
+   {
+    "t": "2026-12-20T01:41:58+00:00",
+    "value": 25.09
    }
   ],
-  "trades": 3,
-  "value": 25.19,
+  "trades": 5,
+  "value": 25.09,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1573,
@@ -1987,7 +2164,9 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets"
+   "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
+   "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
+   "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
   ]
  },
  "pm_us_line_chase": {

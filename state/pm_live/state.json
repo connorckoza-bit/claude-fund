@@ -40,10 +40,24 @@
    "hold": true,
    "rule": "underdog",
    "sport": "nba"
+  },
+  "aec-cbb-vill-creigh-2026-12-19": {
+   "t": "2026-12-20T01:41:58+00:00",
+   "title": "Villanova vs. Creighton: Villanova vs Creighton",
+   "qty": 1,
+   "price": 0.24,
+   "cost": 0.24,
+   "order": "EE7TZ37016T7",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.02
   }
  },
  "halted": null,
- "baseline": 35.336,
+ "baseline": 23.57,
  "log": [
   {
    "t": "2026-12-19T00:14:24+00:00",
@@ -258,18 +272,23 @@
    "t": "2026-12-20T01:30:58+00:00",
    "live": true,
    "why": "SOLD (sold: taken before the strategy) 6 YES @ 0.47 ($2.82): Georgia P&L -0.22"
+  },
+  {
+   "t": "2026-12-20T01:41:58+00:00",
+   "live": true,
+   "why": "BUY 1 YES @ 0.24 ($0.24): Villanova vs. Creighton: Villanova vs Creighton (underdog value, hold to the end)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T01:36:52+00:00",
+  "t": "2026-12-20T01:41:58+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 202,
-  "quoted_now": 9,
-  "open_bets": 4,
-  "open_cost": 9.32,
+  "markets_tracked": 210,
+  "quoted_now": 46,
+  "open_bets": 5,
+  "open_cost": 9.56,
   "cap": 36.0,
-  "keys": "OK: account value $23.57, buying power $16.04",
+  "keys": "OK: account value $23.56, buying power $15.80",
   "switch": "on"
  },
  "equity_log": [
@@ -798,14 +817,14 @@
   }
  ],
  "breakdown": {
-  "cash": 16.04,
-  "positions_value": 7.53,
-  "buying_power": 16.04,
+  "cash": 15.8,
+  "positions_value": 7.76,
+  "buying_power": 15.8,
   "balance_fields": {
-   "currentBalance": 16.04,
+   "currentBalance": 15.8,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 16.04,
+   "buyingPower": 15.8,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -817,12 +836,28 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 16.04,
-   "availableToWithdraw": 16.04,
+   "displayedCash": 15.8,
+   "availableToWithdraw": 15.8,
    "bonusHold": 0,
    "bonusPositions": null
   },
   "positions": {
+   "aec-cbb-vill-creigh-2026-12-19": {
+    "netPosition": "1",
+    "cashValue": {
+     "value": "0.2300",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "0.2400",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.2400",
+     "currency": "USD"
+    },
+    "expired": false
+   },
    "aec-nba-chi-dal-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
@@ -8467,6 +8502,19 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -9042,6 +9090,19 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -18895,7 +18956,7 @@
   },
   "realized_total": -0.44,
   "closed_bets": 1,
-  "open_bets": 4,
-  "open_cost": 9.32
+  "open_bets": 5,
+  "open_cost": 9.56
  }
 }
