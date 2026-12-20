@@ -153,10 +153,10 @@
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: 47-48F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:48:55+00:00",
+   "last": "2026-12-20T21:10:09+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -367,10 +367,10 @@
    "event": "temp-mdwhigh-2026-12-21",
    "title": "Highest temperature in Chicago on December 21?: 50F or more",
    "end": "2026-12-22T06:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:05:42+00:00",
+   "last": "2026-12-20T21:10:09+00:00",
    "bid": null,
    "ask": 0.01
   },
@@ -378,23 +378,23 @@
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: 29-30F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:05:42+00:00",
-   "bid": 0.44,
-   "ask": 0.53
+   "last": "2026-12-20T21:10:09+00:00",
+   "bid": 0.38,
+   "ask": 0.56
   },
   "tc-temp-mdwlow-2026-12-21-gte31lt32f": {
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: 31-32F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:05:42+00:00",
-   "bid": 0.23,
-   "ask": 0.39
+   "last": "2026-12-20T21:10:09+00:00",
+   "bid": 0.25,
+   "ask": 0.4
   },
   "tc-temp-mdwlow-2026-12-21-gte27lt28f": {
    "event": "temp-mdwlow-2026-12-21",
@@ -436,10 +436,10 @@
    "event": "temp-mdwlow-2026-12-21",
    "title": "Lowest temperature in Chicago on December 21?: under 25F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:05:42+00:00",
+   "last": "2026-12-20T21:10:09+00:00",
    "bid": null,
    "ask": 0.02
   },
@@ -447,23 +447,23 @@
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 64-65F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:05:42+00:00",
-   "bid": 0.57,
+   "last": "2026-12-20T21:10:09+00:00",
+   "bid": 0.58,
    "ask": 0.6
   },
   "tc-temp-laxhigh-2026-12-21-gte62lt63f": {
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 62-63F",
    "end": "2026-12-22T08:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:05:42+00:00",
-   "bid": 0.2,
-   "ask": 0.35
+   "last": "2026-12-20T21:10:09+00:00",
+   "bid": 0.21,
+   "ask": 0.34
   },
   "tc-temp-laxhigh-2026-12-21-gte66lt67f": {
    "event": "temp-laxhigh-2026-12-21",
@@ -885,10 +885,10 @@
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: 57-58F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 2,
-   "in_band": 2,
+   "n": 3,
+   "in_band": 3,
    "tight": 0,
-   "last": "2026-12-20T20:48:55+00:00",
+   "last": "2026-12-20T21:10:09+00:00",
    "bid": 0.01,
    "ask": 0.05,
    "wide": 0.04
@@ -897,22 +897,22 @@
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: 65F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 2,
    "tight": 0,
-   "last": "2026-12-20T20:48:55+00:00",
+   "last": "2026-12-20T21:10:09+00:00",
    "bid": 0.01,
-   "ask": 0.05,
+   "ask": 0.04,
    "wide": 0.04
   },
   "tc-temp-atlhigh-2026-12-21-lt57f": {
    "event": "temp-atlhigh-2026-12-21",
    "title": "Highest temperature in Atlanta on December 21?: under 57F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:48:55+00:00",
+   "last": "2026-12-20T21:10:09+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -1010,13 +1010,13 @@
   }
  ],
  "quotes": {
-  "in_band": 57,
+  "in_band": 58,
   "in_band_tight": 5,
-  "calls": 147,
+  "calls": 157,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T21:05:31+00:00",
+  "t": "2026-12-20T21:10:09+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1027,7 +1027,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.088,
+  "tight_share": 0.086,
   "going_well": false
  }
 }
