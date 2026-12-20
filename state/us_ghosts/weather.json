@@ -108,21 +108,21 @@
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: 53F or more",
    "end": "2026-12-22T05:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:58:15+00:00",
-   "bid": 0.54,
+   "last": "2026-12-20T21:58:46+00:00",
+   "bid": 0.52,
    "ask": 0.56
   },
   "tc-temp-nychigh-2026-12-21-gte51lt52f": {
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: 51-52F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:58:15+00:00",
+   "last": "2026-12-20T21:58:46+00:00",
    "bid": 0.34,
    "ask": 0.37
   },
@@ -175,10 +175,10 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 41-42F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:58:15+00:00",
+   "last": "2026-12-20T21:58:46+00:00",
    "bid": null,
    "ask": 0.6
   },
@@ -186,10 +186,10 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 39-40F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 2,
+   "n": 3,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:58:15+00:00",
+   "last": "2026-12-20T21:58:46+00:00",
    "bid": null,
    "ask": 0.6
   },
@@ -1009,16 +1009,20 @@
   {
    "t": "2026-12-20T20:24:23+00:00",
    "why": "FAKE BUY 37 YES @ 0.08 (bid 0.07, 33h left): Highest temperature in NYC on December 21?: 49-50F"
+  },
+  {
+   "t": "2026-12-20T21:58:46+00:00",
+   "why": "rate limited; stopping quotes for this run"
   }
  ],
  "quotes": {
   "in_band": 92,
   "in_band_tight": 5,
-  "calls": 240,
-  "errors": 1
+  "calls": 245,
+  "errors": 2
  },
  "summary": {
-  "t": "2026-12-20T21:54:10+00:00",
+  "t": "2026-12-20T21:58:46+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
