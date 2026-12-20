@@ -253,10 +253,15 @@
    "t": "2026-12-20T00:16:46+00:00",
    "live": true,
    "why": "CRASH BID posted: 1 YES @ 0.56 (calm price 0.81): San Francisco (W) vs. Idaho State (W): San Francisco (W) vs Idaho State (W)"
+  },
+  {
+   "t": "2026-12-20T00:37:36+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled @ 0.56: San Francisco (W) vs. Idaho State (W): San Francisco (W) vs Idaho State (W)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T00:32:29+00:00",
+  "t": "2026-12-20T00:37:36+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 200,
@@ -264,7 +269,7 @@
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $26.78, buying power $4.41",
+  "keys": "OK: account value $27.34, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -595,6 +600,10 @@
   [
    "2026-12-20T00:32:29+00:00",
    26.78
+  ],
+  [
+   "2026-12-20T00:37:36+00:00",
+   27.34
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -681,7 +690,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 22.37,
+  "positions_value": 22.93,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -756,7 +765,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "2.8700",
+     "value": "3.4300",
      "currency": "USD"
     },
     "cost": {
@@ -5867,7 +5876,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -5921,7 +5929,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -5970,9 +5977,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -6444,7 +6451,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -6498,7 +6504,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -6547,9 +6552,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -7103,19 +7108,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -7631,19 +7623,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -17181,14 +17160,5 @@
    }
   ]
  },
- "resting": {
-  "aec-wcbb-sf-idhst-2026-12-19": {
-   "t": "2026-12-20T00:16:46+00:00",
-   "title": "San Francisco (W) vs. Idaho State (W): San Francisco (W) vs Idaho State (W)",
-   "price": 0.56,
-   "qty": 1,
-   "id": "EE6KNN1016TR",
-   "ref": 0.815
-  }
- }
+ "resting": {}
 }

@@ -39,7 +39,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -145,10 +145,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "eliminated": {
@@ -160,7 +164,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  },
  "pm_momentum_max": {
@@ -203,7 +207,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -309,10 +313,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0632,
@@ -320,7 +328,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  },
  "pm_momentum_fast": {
@@ -363,7 +371,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -541,10 +549,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 27.31
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 27.73
    }
   ],
   "trades": 4,
-  "value": 27.31,
+  "value": 27.73,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0752,
@@ -552,7 +564,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
@@ -599,7 +611,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -705,10 +717,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0632,
@@ -716,7 +732,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  },
  "pm_near_resolution": {
@@ -759,7 +775,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -891,10 +907,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 27.8
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.22
    }
   ],
   "trades": 1,
-  "value": 27.8,
+  "value": 28.22,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0674,
@@ -902,7 +922,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)"
   ]
  },
@@ -946,7 +966,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -1066,10 +1086,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 27.95
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.37
    }
   ],
   "trades": 1,
-  "value": 27.95,
+  "value": 28.37,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0633,
@@ -1077,7 +1101,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "NO @ 46%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)"
   ]
  },
@@ -1121,7 +1145,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -1227,10 +1251,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0632,
@@ -1238,7 +1266,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  },
  "pm_us_book_value": {
@@ -1281,7 +1309,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -1405,10 +1433,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 27.95
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.37
    }
   ],
   "trades": 1,
-  "value": 27.95,
+  "value": 28.37,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0633,
@@ -1416,7 +1448,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
    "YES @ 30%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets"
   ]
  },
@@ -1460,7 +1492,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -1558,10 +1590,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0632,
@@ -1569,7 +1605,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  },
  "pm_us_line_chase": {
@@ -1612,7 +1648,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -1710,10 +1746,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0632,
@@ -1721,7 +1761,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  },
  "pm_us_tipoff_drift": {
@@ -1764,7 +1804,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -1862,10 +1902,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0632,
@@ -1873,7 +1917,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  },
  "pm_us_edge_maker": {
@@ -1916,7 +1960,7 @@
     "title": "ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks",
     "side": "YES",
     "entry": 0.4171,
-    "price": 0.41,
+    "price": 0.47,
     "stake": 2.92,
     "shares": 7,
     "inherited": true
@@ -2050,10 +2094,14 @@
    {
     "t": "2026-12-20T00:32:29+00:00",
     "value": 28.01
+   },
+   {
+    "t": "2026-12-20T00:37:36+00:00",
+    "value": 28.43
    }
   ],
   "trades": 0,
-  "value": 28.01,
+  "value": 28.43,
   "ghost": true,
   "venue": "Polymarket US",
   "orders": {},
@@ -2062,7 +2110,7 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 41%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
+   "YES @ 47%: ORL Magic vs. ATL Hawks: Orlando Magic vs Atlanta Hawks"
   ]
  }
 }
