@@ -16,3 +16,5 @@ PASS = 60+ bets per half, +3% or better per bet in both halves, t >= 2, under 30
 | 2026-12-20 | soft_fav_40_50 | 554 | 1.14% | -3.53% | 9.6% | 0.26 | 0% | fail | Near coin-flip side 40-50c at T-4h in sports where dogs held up (college bb, soc |
 | 2026-12-20 | soccer_side_35_45 | 133 | -1.71% | -6.25% | 23.92% | -0.17 | 0% | fail | Soccer side 35-45c at T-4h (soccer dogs were +29% at 20-35c; does the bias exten |
 | 2026-12-20 | ncaab_dog_15_20 | 25 | 76.64% | 204.15% | -23.54% | 1.44 | 0% | fail | College basketball longshot 15-20c at T-4h (college dogs were the strongest grou |
+| 2026-12-20 | underdog_25_35_live | 416 | 17.34% | 16.52% | 19.2% | 2.25 | 0% | **PASS** | Current live rule (Dec 20 card): 25-35c side 4h before start, NHL/NFL/tennis/EPL |
+| 2026-12-20 | away_dog_25_35 | 274 | 11.3% | 14.28% | 4.66% | 1.2 | 0% | fail | Away-side (first team in the slug) underdog 25-35c 4h before start: is the dog e |

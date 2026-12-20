@@ -103,9 +103,13 @@
    ]
   },
   "brainstorm": {
-   "project": "Soccer 35-45c + college 15-20c dogs",
-   "last_active": "2026-12-20T16:27:39+00:00",
+   "project": "Confirm live rule; away-dog bias",
+   "last_active": "2026-12-20T20:27:50+00:00",
    "reports": [
+    {
+     "t": "2026-12-20T20:27:50+00:00",
+     "text": "Live rule (25-35c, 4h, skip EPL/NHL/NFL/tennis) re-confirmed PASS: +17.3%/bet over 416, train 16.5% test 19.2%. Away-only dogs FAIL (test +4.7%, t 1.2): the edge is not an away-team bias."
+    },
     {
      "t": "2026-12-20T16:27:39+00:00",
      "text": "Both fail: soccer 35-45c -1.7%/bet (133 bets); college 15-20c only 25 bets, train +204% test -24%. The edge stays in the 20-35c band."
@@ -141,10 +145,6 @@
     {
      "t": "2026-12-19T17:27:31+00:00",
      "text": "Added a ghost de-crowding rule: momentum ghosts skip markets 2+ other ghosts already hold and take their next-best signal, so each ghost builds its own sample."
-    },
-    {
-     "t": "2026-12-19T16:29:04+00:00",
-     "text": "Added 2 ideas: pm_us_line_chase (buy when the sportsbook line moves 3+ pts and Polymarket hasn't followed) and pm_us_quick_tp (clone of game momentum with +6/-10 exits to test early selling)."
     }
    ]
   },

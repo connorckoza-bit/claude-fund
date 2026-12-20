@@ -75,3 +75,17 @@ def ncaab_dog_15_20(s):
     if s["tag"] != "ncaa-basketball":
         return None
     return A.snapshot_entry(s, 240, 0.15, 0.20)
+
+
+def underdog_25_35_live(s):
+    """Current live rule (Dec 20 card): 25-35c side 4h before start, NHL/NFL/tennis/EPL skipped."""
+    if s["tag"] in ("nhl", "nfl", "tennis", "epl"):
+        return None
+    return A.snapshot_entry(s, 240, 0.25, 0.35)
+
+
+def away_dog_25_35(s):
+    """Away-side (first team in the slug) underdog 25-35c 4h before start: is the dog edge an away-team bias?"""
+    if s["tag"] in ("nhl", "nfl", "tennis", "epl") or s.get("side") not in (0, "away", "a"):
+        return None
+    return A.snapshot_entry(s, 240, 0.25, 0.35)
