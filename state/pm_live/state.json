@@ -261,15 +261,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T00:42:45+00:00",
+  "t": "2026-12-20T00:47:38+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 200,
-  "quoted_now": 6,
+  "quoted_now": 38,
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $26.92, buying power $4.41",
+  "keys": "OK: account value $26.29, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -608,6 +608,10 @@
   [
    "2026-12-20T00:42:45+00:00",
    26.92
+  ],
+  [
+   "2026-12-20T00:47:38+00:00",
+   26.29
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -694,7 +698,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 22.51,
+  "positions_value": 21.88,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -769,7 +773,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "3.0100",
+     "value": "2.3800",
      "currency": "USD"
     },
     "cost": {
@@ -12664,7 +12668,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-19T20:12:53Z",
+      "updatedAt": "2026-12-20T00:42:48Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -14758,7 +14762,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-19T20:12:53Z",
+      "updatedAt": "2026-12-20T00:42:48Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
