@@ -34,7 +34,7 @@ GAMMA = "https://gamma-api.polymarket.com"
 DATA = "https://data-api.polymarket.com"
 OUT = Path("backtests")
 HALF = 0.01
-GAME_SLUG = re.compile(r"^[a-z0-9]+-[a-z0-9]+-[a-z0-9]+-\d{4}-\d{2}-\d{2}$")
+GAME_SLUG = re.compile(r"^([a-z0-9]+-[a-z0-9]+-[a-z0-9]+-\d{4}-\d{2}-\d{2})(-[a-z0-9-]+)?$")
 PROP_TYPES = {"points", "rebounds", "assists", "threes", "steals", "blocks", "turnovers", "pra", "points_rebounds_assists",
               "passing_yards", "rushing_yards", "receiving_yards", "receptions", "anytime_touchdown", "shots_on_goal",
               "goals", "player_points", "strikeouts", "hits", "total_bases"}
@@ -155,7 +155,8 @@ def fetch(days, tag, max_markets=15000, minvol_prop=150, minvol=500):
             break
         off += 50
         for e in evs:
-            if not GAME_SLUG.match(e.get("slug") or ""):
+            gm = GAME_SLUG.match(e.get("slug") or "")
+            if not gm:
                 continue
             for m in e.get("markets") or []:
                 t = m.get("sportsMarketType")
@@ -175,7 +176,7 @@ def fetch(days, tag, max_markets=15000, minvol_prop=150, minvol=500):
                 if vol < (minvol_prop if fam.startswith("prop:") else minvol):
                     continue
                 seen.add(m["id"])
-                todo.append({"tag": tag, "event": e.get("slug"), "q": m.get("question"), "type": t, "fam": fam,
+                todo.append({"tag": tag, "event": gm.group(1), "sub": e.get("slug"), "q": m.get("question"), "type": t, "fam": fam,
                              "line": m.get("line"), "outcomes": outs, "won0": prices[0], "vol": round(vol),
                              "start": int(start.timestamp()), "_tok": toks[0]})
                 if len(todo) >= max_markets:

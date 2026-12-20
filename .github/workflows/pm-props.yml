@@ -2,7 +2,7 @@ name: pm-props
 # Research only (Dec 20, Connor: "research if there is value in the player prop or any other markets on polymarket").
 # Pulls settled game markets (props, spreads, totals, halves...) + price history and lists what Polymarket US offers.
 # No orders, no keys. Bump the run marker below to re-run on push.
-# run: 1
+# run: 2 (soccer only: games keep non-moneyline markets in "-more-markets" events)
 on:
   workflow_dispatch: { inputs: { days: { default: "45" } } }
   push: { branches: [ "claude/project-thread-r9qbi7" ], paths: [ ".github/workflows/pm-props.yml" ] }
@@ -11,7 +11,7 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 150
-    strategy: { fail-fast: false, matrix: { tag: [us-only, nba, nfl, nhl, ncaa-basketball, cfb, soccer, tennis, ufc] } }
+    strategy: { fail-fast: false, matrix: { tag: [soccer] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
