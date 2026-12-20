@@ -1,14 +1,17 @@
 {
- "t": "2026-12-20T17:37:50+00:00",
+ "last_buy": "2026-12-20T05:13:10+00:00",
+ "hours_since_buy": 13.4,
+ "buy_drought": true,
+ "t": "2026-12-20T18:37:31+00:00",
  "cash": 109.81,
- "positions_value": 15.3,
- "equity": 125.11,
+ "positions_value": 13.11,
+ "equity": 122.92,
  "deposits": 135.34,
- "total_pnl": -10.23,
- "open_cost": 15.43,
- "unrealized_vs_cost": -0.13,
- "realized_implied": -10.1,
- "closed_n": 16,
+ "total_pnl": -12.42,
+ "open_cost": 14.27,
+ "unrealized_vs_cost": -1.16,
+ "realized_implied": -11.26,
+ "closed_n": 17,
  "strategy": {
   "daily": {
    "2026-12-19": {
@@ -18,18 +21,18 @@
     "staked": 12.59
    },
    "2026-12-20": {
-    "pnl": -6.08,
-    "bets": 2,
+    "pnl": -7.24,
+    "bets": 3,
     "wins": 0,
-    "staked": 6.08
+    "staked": 7.24
    }
   },
-  "realized_total": -2.44,
-  "closed_bets": 7,
-  "open_bets": 7,
-  "open_cost": 15.43
+  "realized_total": -3.6,
+  "closed_bets": 8,
+  "open_bets": 6,
+  "open_cost": 14.27
  },
  "gap": 0.0,
  "fee_rebates_since_last": 0.0,
- "last_run": "2026-12-20T17:29:58+00:00"
+ "last_run": "2026-12-20T18:27:57+00:00"
 }

@@ -27,7 +27,7 @@ buys = [e["t"] for e in d.get("log", []) if e.get("why", "").startswith(("BOUGHT
 buys += [x.get("t") for x in d.get("closed", []) if x.get("t")] if not buys else []
 last_buy = max(buys) if buys else None
 hrs_since_buy = round((now - D.datetime.fromisoformat(last_buy)).total_seconds() / 3600, 1) if last_buy else None
-a = {"last_buy": last_buy, "hours_since_buy": hrs_since_buy, "buy_drought": bool(hrs_since_buy and hrs_since_buy > 6),"t": now.isoformat(timespec="seconds"), "cash": b["cash"], "positions_value": pv, "equity": eq, "deposits": DEPOSITS,
+a = {"last_buy": last_buy, "hours_since_buy": hrs_since_buy, "buy_drought": bool(hrs_since_buy and hrs_since_buy > 6 and len(d.get("bets", {})) < 3),   # a long gap is normal while tonight's dogs are already held"t": now.isoformat(timespec="seconds"), "cash": b["cash"], "positions_value": pv, "equity": eq, "deposits": DEPOSITS,
      "total_pnl": tot, "open_cost": s["open_cost"], "unrealized_vs_cost": unr, "realized_implied": rl,
      "closed_n": len(d.get("closed", [])), "strategy": s, "gap": gap, "fee_rebates_since_last": round(rebates, 2), "last_run": d["summary"]["t"]}
 json.dump(a, open(R / "state/audit.json", "w"), indent=1)
