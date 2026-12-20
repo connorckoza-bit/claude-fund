@@ -58,7 +58,8 @@ INDEPENDENT = {"move": 0.06, "pmin": PMIN, "pmax": PMAX, "max_bets": MAX_BETS, "
 #   2. Crash bids: a resting GTC bid 25c below a calm price (last hour's median, range <= 6c); filled only if the price
 #      crashes into it (maker, no fee); exits +10/-15 (+23% train, +25% test per bet).
 STRATEGY = "backtest_v1"
-STRATEGY_RULES = ("underdog", "crash bid")   # bets made by the backtested strategy (Dec 19 5:33 PM ET onward)
+STRATEGY_RULES = ("underdog", "crash bid", "book gap")
+STRATEGY_START = "2026-12-19T22:30:00+00:00"   # only bets opened before this count as pre-strategy (to be sold)   # bets made by the backtested strategy (Dec 19 5:33 PM ET onward)
 # Dec 19 8:24 PM ET (Connor: "Sell all positions that were taken before employing this strategy"): any open bet that the
 # strategy did not make is sold at the best bid, every run, until none are left.
 LIQUIDATE_LEGACY = True
@@ -511,7 +512,8 @@ def run(client, now=None, live=False):
             elif b.get("rule") in ("underdog", "crash bid"):     # per-category exits from the Dec 19 exit backtest
                 tp_, sl_ = b.get("tp", 9.0), b.get("sl", 9.0)
             why = "take profit" if (bid >= paid + tp_ or bid >= 0.95) else ("stop loss" if bid <= paid - sl_ else None)
-            legacy = LIQUIDATE_LEGACY and b.get("rule") not in STRATEGY_RULES
+            legacy = (LIQUIDATE_LEGACY and b.get("rule") not in STRATEGY_RULES
+                      and (b.get("t") or "") < STRATEGY_START)
             if legacy:
                 why = "sold: taken before the strategy"
             # Dec 19 2:00 PM ET: Iowa was stopped out at a thin 0.40 bid while the market traded ~0.65 (wide spread).
@@ -697,7 +699,8 @@ def run(client, now=None, live=False):
             oid = (res or {}).get("id")
         else:
             oid = "dry-run"
-        book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid}
+        book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid,
+                      "rule": "book gap" if str(why_sig).startswith("sportsbooks say") else "signal"}
         open_cost += cost
         buying_power -= cost
         log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} ({why_sig if why_sig != "history" else f"up {mid - _base(prices[slug], now):+.0%} since ~{12 if _price_at(prices[slug], now - timedelta(hours=24), timedelta(hours=3)) is None else 24}h ago"})")
