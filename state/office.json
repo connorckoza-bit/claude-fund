@@ -97,9 +97,13 @@
    "last_active": "2026-12-19T03:50:00+00:00"
   },
   "brainstorm": {
-   "project": "Late pre-game moves",
-   "last_active": "2026-12-19T20:27:30+00:00",
+   "project": "Longshots 10-20c; late underdog entry (T-45)",
+   "last_active": "2026-12-20T00:27:38+00:00",
    "reports": [
+    {
+     "t": "2026-12-20T00:27:38+00:00",
+     "text": "Both fail: longshot +9%/bet but train -3.6% (unstable); late underdog +10.7%/bet but t=1.74 and weaker than the live T-240 rule."
+    },
     {
      "t": "2026-12-19T20:27:30+00:00",
      "text": "Added pm_us_tipoff_drift: last-90-min moves toward the sportsbook line, under real limits."
@@ -135,10 +139,6 @@
     {
      "t": "2026-12-19T12:27:36+00:00",
      "text": "No new ideas: no settlements or ghost bets since the last run, and 7 US ideas are queued."
-    },
-    {
-     "t": "2026-12-19T11:27:35+00:00",
-     "text": "Matched 4 NBA games tonight: Polymarket US sits within 2 points of DraftKings no-vig odds, so a 6-point edge rule would rarely fire. Suggest logging all gaps and testing 3 points."
     }
    ]
   },
