@@ -71,7 +71,7 @@ def bets_per_day(st, now, fallback):
     return fallback
 
 
-def simulate(equity, bt, live, per_day, rng, days=DAYS, paths=PATHS, scale=1.0, cap=25.0):
+def simulate(equity, bt, live, per_day, rng, days=DAYS, paths=PATHS, scale=1.0, cap=25.0, path_out=None):
     """Vectorised over paths. Bets each day are sized from the morning's balance (fraction by price band x scale,
     never over the $25 cap). Returns final balances, worst dips and the live weight."""
     bt_p = np.array([b[0] for b in bt]); bt_r = np.array([b[1] for b in bt])
@@ -91,6 +91,8 @@ def simulate(equity, bt, live, per_day, rng, days=DAYS, paths=PATHS, scale=1.0, 
         stake = np.minimum(cap, f * eq[:, None]) * mask
         eq = np.maximum(eq + (stake * r).sum(1), 0.0)
         peak = np.maximum(peak, eq); dip = np.maximum(dip, np.where(peak > 0, (peak - eq) / peak, 0))
+        if path_out is not None:
+            path_out.append([round(float(x), 2) for x in np.percentile(eq, (10, 50, 90))])
     return eq, dip, w
 
 
@@ -116,8 +118,11 @@ def run(now=None, seed=7):
     # Dec 20 (Connor: week and year forecasts too, all updating with prices and bankroll every run)
     horizons = {}
     for label, days, paths in (("week", 7, 4000), ("month", 30, 4000), ("year", 365, 2000)):
-        horizons[label] = {"days": days, **{name: summ(*simulate(equity, pool, live, per_day, np.random.default_rng(seed), days, paths)[:2])
-                                            for name, pool in (("cautious", half), ("backtest", bt))}}
+        horizons[label] = {"days": days}
+        for name, pool in (("cautious", half), ("backtest", bt)):
+            daily = [[round(equity, 2)] * 3]
+            f, d, _ = simulate(equity, pool, live, per_day, np.random.default_rng(seed), days, paths, path_out=daily)
+            horizons[label][name] = {**summ(f, d), "path": daily}   # [p10, median, p90] balance at the end of each day
     cases = {}
     for name, pool in (("cautious", half), ("backtest", bt)):
         f, d, w = simulate(equity, pool, live, per_day, np.random.default_rng(seed))
