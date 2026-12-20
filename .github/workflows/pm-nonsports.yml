@@ -1,0 +1,24 @@
+name: pm-nonsports
+# Research only (Dec 20, Connor: "Research non sport trades on polymarket and see if there is edge there").
+# Pulls settled non-sports markets + price history and lists what Polymarket US offers. No orders, no keys.
+on:
+  workflow_dispatch: { inputs: { days: { default: "120" } } }
+  push: { branches: [ "claude/project-thread-b8bf2p" ], paths: [ ".github/workflows/pm-nonsports.yml", "fund/pm_nonsports.py" ] }
+permissions: { contents: write }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { tag: [politics, crypto, economy, finance, pop-culture, tech, geopolitics, weather, mentions, world, science, us-only] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q polymarket-us
+      - run: |
+          if [ "${{ matrix.tag }}" = "us-only" ]; then python -m fund.pm_nonsports us; else python -m fund.pm_nonsports fetch ${{ inputs.days || '120' }} ${{ matrix.tag }}; fi
+      - run: |
+          git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
+          git add backtests/pm_ns_*
+          git commit -qm "non-sports research data ${{ matrix.tag }}" || exit 0
+          for j in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && break; sleep $((RANDOM % 20 + 5)); done
