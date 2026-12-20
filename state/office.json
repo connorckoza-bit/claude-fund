@@ -103,9 +103,13 @@
    ]
   },
   "brainstorm": {
-   "project": "College 35-45c sides; home underdogs",
-   "last_active": "2026-12-20T04:27:53+00:00",
+   "project": "Earlier underdog entry (12h before); drifted-down dogs",
+   "last_active": "2026-12-20T08:27:39+00:00",
    "reports": [
+    {
+     "t": "2026-12-20T08:27:39+00:00",
+     "text": "underdog_early_20_35 PASSES: +12.4%/bet, 719 bets, early +11.9% late +13.2%, t 2.0. It is the live underdog rule bought 12h earlier, so the same games, not new edge. dog_drifted_down fails (23 bets)."
+    },
     {
      "t": "2026-12-20T04:27:53+00:00",
      "text": "ncaab_side_35_45: +35.9%/bet, t 3.2, both halves positive, but only 42 early bets (bar is 60), so formally not a PASS; it is already live from the favorites study, watch it. home_dog_20_35: fails (early half +4.5%, t 1.4)."
@@ -141,10 +145,6 @@
     {
      "t": "2026-12-19T14:27:34+00:00",
      "text": "Added pm_us_game_momentum_3h: 4+ point rise over 2-6h on pre-game markets within 36h. Built on data we already record; replaces pm_warmup_ghost."
-    },
-    {
-     "t": "2026-12-19T13:27:27+00:00",
-     "text": "No new ideas: still no settlements or ghost bets; 7 US ideas queued."
     }
    ]
   },
@@ -288,6 +288,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T08:27:39+00:00",
+   "from": "brainstorm",
+   "to": "executive",
+   "text": "PASS: underdog_early_20_35 +12.4%/bet, 719 bets, train 11.9% test 13.2%. Not a separate bet: it means the live underdog rule may buy up to 12h before start (one bet per game still)."
+  },
   {
    "t": "2026-12-20T08:22:07+00:00",
    "from": "scout",

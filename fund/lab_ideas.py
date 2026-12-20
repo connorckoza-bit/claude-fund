@@ -25,3 +25,21 @@ def home_dog_20_35(s):
     if s["tag"] in ("nhl", "nfl", "tennis") or s.get("side") not in (1, "home", "b"):
         return None
     return A.snapshot_entry(s, 240, 0.20, 0.35)
+
+
+def underdog_early_20_35(s):
+    """Underdog 20-35c bought 12h before start (earlier, possibly softer price) (NHL/NFL/tennis skipped)."""
+    if s["tag"] in ("nhl", "nfl", "tennis"):
+        return None
+    return A.snapshot_entry(s, 720, 0.20, 0.35)
+
+
+def dog_drifted_down(s):
+    """Underdog 20-35c at T-4h that fell 4+ pts over the prior 8h (overreaction fade)."""
+    if s["tag"] in ("nhl", "nfl", "tennis"):
+        return None
+    i = A.snapshot_entry(s, 240, 0.20, 0.35)
+    if i is None:
+        return None
+    b = A.at(s["T"], s["P"], 480)[i]
+    return i if not np.isnan(b) and b - s["P"][i] >= 0.04 else None

@@ -10,3 +10,5 @@ PASS = 60+ bets per half, +3% or better per bet in both halves, t >= 2, under 30
 | 2026-12-20 | underdog_late_20_35 | 716 | 10.73% | 12.92% | 6.75% | 1.74 | 0% | fail | Buy a 20-35c side 45 min before start (later entry, sharper price) (NHL/NFL/tenn |
 | 2026-12-20 | ncaab_side_35_45 | 104 | 35.89% | 46.26% | 28.87% | 3.18 | 0% | fail | College basketball side priced 35-45c, 4h before start (live since Dec 20 via th |
 | 2026-12-20 | home_dog_20_35 | 199 | 17.12% | 4.5% | 44.35% | 1.44 | 0% | fail | Underdog 20-35c 4h before start, only when it is the second team in the slug (ho |
+| 2026-12-20 | underdog_early_20_35 | 719 | 12.38% | 11.94% | 13.23% | 2.01 | 0% | **PASS** | Underdog 20-35c bought 12h before start (earlier, possibly softer price) (NHL/NF |
+| 2026-12-20 | dog_drifted_down | 23 | 16.38% | 47.35% | -54.42% | 0.47 | 0% | fail | Underdog 20-35c at T-4h that fell 4+ pts over the prior 8h (overreaction fade). |
