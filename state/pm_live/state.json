@@ -248,18 +248,23 @@
    "t": "2026-12-20T00:03:55+00:00",
    "live": true,
    "why": "SOLD (stop loss) 8 YES @ 0.40 ($3.20): POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets P&L -1.96"
+  },
+  {
+   "t": "2026-12-20T00:16:46+00:00",
+   "live": true,
+   "why": "CRASH BID posted: 1 YES @ 0.56 (calm price 0.81): San Francisco (W) vs. Idaho State (W): San Francisco (W) vs Idaho State (W)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T00:09:35+00:00",
+  "t": "2026-12-20T00:16:46+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 198,
-  "quoted_now": 48,
+  "quoted_now": 39,
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $26.92, buying power $4.41",
+  "keys": "OK: account value $27.56, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -574,6 +579,10 @@
   [
    "2026-12-20T00:09:35+00:00",
    26.92
+  ],
+  [
+   "2026-12-20T00:16:46+00:00",
+   27.56
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -660,7 +669,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 22.51,
+  "positions_value": 23.15,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -735,7 +744,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "2.5900",
+     "value": "3.4300",
      "currency": "USD"
     },
     "cost": {
@@ -767,7 +776,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.4400",
+     "value": "0.2400",
      "currency": "USD"
     },
     "cost": {
@@ -17130,5 +17139,14 @@
    }
   ]
  },
- "resting": {}
+ "resting": {
+  "aec-wcbb-sf-idhst-2026-12-19": {
+   "t": "2026-12-20T00:16:46+00:00",
+   "title": "San Francisco (W) vs. Idaho State (W): San Francisco (W) vs Idaho State (W)",
+   "price": 0.56,
+   "qty": 1,
+   "id": "EE6KNN1016TR",
+   "ref": 0.815
+  }
+ }
 }
