@@ -133,6 +133,52 @@ def us(sample_per_type=25):
     print(len(games), "games;", types.most_common(40))
 
 
+def usprops(series=("nba-2025", "nfl-2025", "nhl-2025", "epl-2025", "cbb-2025", "cfb-2026"), games_per=6):
+    """Live Polymarket US books for EVERY prop/spread/total in the next few games of the main leagues: is the Over
+    side's ask really near the mid that the history shows, and how wide are the books?"""
+    from polymarket_us import PolymarketUS
+    c = PolymarketUS()
+    now = datetime.now(timezone.utc)
+    out, n = [], Counter()
+    for s in series:
+        evs, off = [], 0
+        while off < 3000:
+            try:
+                page = (c.events.list({"active": True, "closed": False, "limit": 100, "offset": off, "seriesSlug": s}) or {}).get("events") or []
+            except Exception as ex:  # noqa: BLE001
+                print(s, "list failed", ex, file=sys.stderr)
+                break
+            evs += [e for e in page if (e.get("seriesSlug") or s) == s]
+            if len(page) < 100:
+                break
+            off += 100
+        games = sorted([e for e in evs if re.search(r"\bvs\.?\b|@", e.get("title") or "")
+                        and (_ts(e.get("startTime") or e.get("endDate")) or now) > now],
+                       key=lambda e: e.get("startTime") or e.get("endDate") or "")[:games_per]
+        for e in games:
+            try:
+                r = c.events.retrieve_by_slug(e["slug"]) or {}
+                full = r.get("event") or r
+            except Exception:  # noqa: BLE001
+                continue
+            for m in full.get("markets") or []:
+                if m.get("closed") or not m.get("slug"):
+                    continue
+                try:
+                    b = (c.markets.bbo(m["slug"]) or {}).get("marketData", {})
+                except Exception as ex:  # noqa: BLE001
+                    b = {"error": str(ex)[:100]}
+                n[s] += 1
+                out.append({"series": s, "event": e.get("title"), "start": e.get("startTime") or e.get("endDate"),
+                            "type": m.get("sportsMarketType"), "type2": m.get("sportsMarketTypeV2"), "q": m.get("question"),
+                            "slug": m.get("slug"), "outcomes": m.get("outcomes"), "sides": m.get("marketSides"),
+                            "fee": m.get("feeCoefficient"), "bbo": b})
+                time.sleep(0.05)
+    OUT.mkdir(exist_ok=True)
+    (OUT / "pm_props_us_books.json").write_text(json.dumps({"t": now.isoformat(), "n": n, "books": out}, indent=1, default=str))
+    print(len(out), "books", n)
+
+
 # ------------------------------------------------------------------ fetch (international, history)
 def _hist(token, a, b):
     for bucket in (600, 900, 3600):
@@ -340,11 +386,19 @@ def ladders(rows, mins=60):
     return pairs, found
 
 
+def active(r):
+    """At least 3 distinct prices in the 24h before start. Untraded markets print a flat placeholder (often 0.5) that
+    nobody could actually buy at; those made fake 'edges' and fake ladder arbs in the first pass."""
+    return len({p for ts, p in r["h"] if ts <= r["start"] - 600}) >= 3
+
+
 def analyze(prefix="hist0"):
     rows = load(prefix)
+    n_all = len(rows)
+    rows = [r for r in rows if active(r)]
     t = datetime.now(timezone.utc).isoformat(timespec="seconds")
     L = [f"# Player props and other game markets on Polymarket ({t[:10]})", "",
-         f"{len(rows)} settled non-moneyline game markets with history. Entry = last print N minutes before tip-off, "
+         f"{len(rows)} settled non-moneyline game markets with pre-game trading (of {n_all}; flat/untraded ones dropped). Entry = last print N minutes before tip-off, "
          "buy 1c above it, taker fee 0.0695*p*(1-p), hold to settlement. t-stat on per-game averages.", ""]
     fams = Counter(r["fam"] for r in rows)
     groups = {}
@@ -404,6 +458,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "us":
         us()
+    elif cmd == "usprops":
+        usprops()
     elif cmd == "fetch":
         if len(sys.argv) > 4:
             fetch(int(sys.argv[2]), sys.argv[3], minvol=int(sys.argv[4]), cap=int(sys.argv[5]))

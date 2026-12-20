@@ -1,0 +1,22 @@
+name: pm-props-books
+# Research only: live Polymarket US books for props/spreads/totals in upcoming games. No orders, no keys.
+# run: 1
+on:
+  workflow_dispatch: {}
+  push: { branches: [ "claude/project-thread-r9qbi7" ], paths: [ ".github/workflows/pm-props-books.yml" ] }
+permissions: { contents: write }
+jobs:
+  books:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q polymarket-us
+      - run: python -m fund.pm_props usprops
+      - run: |
+          git config user.name "claude-fund-bot"; git config user.email "actions@users.noreply.github.com"
+          git add backtests/pm_props_us_books.json
+          git commit -qm "props research: US books" || exit 0
+          for j in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && break; sleep $((RANDOM % 20 + 5)); done
