@@ -1,13 +1,14 @@
 {
- "t": "2026-12-19T23:37:47+00:00",
- "cash": 1.34,
- "positions_value": 27.88,
- "equity": 29.22,
+ "t": "2026-12-20T00:37:50+00:00",
+ "cash": 4.41,
+ "positions_value": 22.37,
+ "equity": 26.78,
  "start": 35.34,
- "total_pnl": -6.12,
- "realized_pnl": 0.65,
- "open_cost": 28.66,
- "unrealized_vs_cost": -0.78,
+ "total_pnl": -8.56,
+ "realized_pnl": -1.31,
+ "open_cost": 23.46,
+ "unrealized_vs_cost": -1.09,
+ "state_age_min": 5,
  "ghosts_idle_6h": [
   "pm_momentum_max",
   "pm_momentum_strict",
@@ -16,5 +17,5 @@
   "pm_us_line_chase",
   "pm_us_tipoff_drift"
  ],
- "note": "equity up $0.45 since last audit; no unexplained gap over $1; polymarket runs normal (overlap cancels expected)"
+ "note": "Portland stop-out -1.96 realized since last audit; no unexplained gap over $1"
 }
