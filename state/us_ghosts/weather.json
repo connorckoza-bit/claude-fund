@@ -164,10 +164,10 @@
    "event": "temp-nychigh-2026-12-21",
    "title": "Highest temperature in NYC on December 21?: under 45F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 6,
+   "n": 7,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
+   "last": "2026-12-20T22:42:08+00:00",
    "bid": null,
    "ask": 0.03
   },
@@ -197,10 +197,10 @@
    "event": "temp-nyclow-2026-12-21",
    "title": "Lowest temperature in NYC on December 21?: 37-38F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 6,
-   "in_band": 6,
+   "n": 7,
+   "in_band": 7,
    "tight": 0,
-   "last": "2026-12-20T22:12:37+00:00",
+   "last": "2026-12-20T22:42:08+00:00",
    "bid": 0.04,
    "ask": 0.19,
    "wide": 0.15
@@ -289,10 +289,10 @@
    "event": "temp-miahigh-2026-12-21",
    "title": "Highest temperature in Miami on December 21?: 72-73F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T22:08:00+00:00",
+   "last": "2026-12-20T22:42:08+00:00",
    "bid": 0.01,
    "ask": 0.03
   },
@@ -502,11 +502,11 @@
    "event": "temp-laxhigh-2026-12-21",
    "title": "Highest temperature in Los Angeles on December 21?: 70F or more",
    "end": "2026-12-22T08:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T21:37:45+00:00",
-   "bid": null,
+   "last": "2026-12-20T22:42:08+00:00",
+   "bid": 0.01,
    "ask": 0.02
   },
   "tc-temp-sfohigh-2026-12-21-gte52lt53f": {
@@ -1021,16 +1021,20 @@
   {
    "t": "2026-12-20T22:08:00+00:00",
    "why": "rate limited; stopping quotes for this run"
+  },
+  {
+   "t": "2026-12-20T22:42:08+00:00",
+   "why": "rate limited; stopping quotes for this run"
   }
  ],
  "quotes": {
-  "in_band": 107,
+  "in_band": 108,
   "in_band_tight": 5,
-  "calls": 315,
-  "errors": 4
+  "calls": 320,
+  "errors": 5
  },
  "summary": {
-  "t": "2026-12-20T22:35:29+00:00",
+  "t": "2026-12-20T22:42:08+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1041,7 +1045,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.047,
+  "tight_share": 0.046,
   "going_well": false
  }
 }
