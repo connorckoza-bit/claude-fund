@@ -82,7 +82,7 @@
    "title": "PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies",
    "qty": 3,
    "price": 0.36,
-   "cost": 1.08,
+   "cost": 1.1,
    "order": "EESMAW9016TG",
    "hold": true,
    "rule": "underdog",
@@ -90,6 +90,48 @@
    "book_fair": null,
    "strong": false,
    "frac": 0.01
+  },
+  "aec-wcbb-duke-usc-2026-12-20": {
+   "t": "2026-12-20T22:33:10+00:00",
+   "title": "Duke (W) vs. USC (W): Duke (W) vs USC (W)",
+   "qty": 3,
+   "price": 0.34,
+   "cost": 1.02,
+   "order": "EESQDS7016TP",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.01
+  },
+  "aec-cbb-bcook-ntx-2026-12-20": {
+   "t": "2026-12-20T22:33:10+00:00",
+   "title": "Bethune-Cookman vs. North Texas: Bethune-Cookman vs North Texas",
+   "qty": 8,
+   "price": 0.42,
+   "cost": 3.36,
+   "order": "EESQG8M016T5",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.03
+  },
+  "aec-wcbb-utsa-smu-2026-12-20": {
+   "t": "2026-12-20T22:33:10+00:00",
+   "title": "UTSA (W) vs. SMU (W): UTSA (W) vs SMU (W)",
+   "qty": 7,
+   "price": 0.46,
+   "cost": 3.22,
+   "order": "EESQG98016T5",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.03
   }
  },
  "halted": null,
@@ -538,18 +580,33 @@
    "t": "2026-12-20T22:26:26+00:00",
    "live": true,
    "why": "BUY 3 YES @ 0.36 ($1.08): PHO Suns vs. MEM Grizzlies: Phoenix Suns vs Memphis Grizzlies (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T22:33:10+00:00",
+   "live": true,
+   "why": "BUY 3 YES @ 0.34 ($1.02): Duke (W) vs. USC (W): Duke (W) vs USC (W) (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T22:33:10+00:00",
+   "live": true,
+   "why": "BUY 8 YES @ 0.42 ($3.36): Bethune-Cookman vs. North Texas: Bethune-Cookman vs North Texas (underdog value, hold to the end)"
+  },
+  {
+   "t": "2026-12-20T22:33:10+00:00",
+   "live": true,
+   "why": "BUY 7 YES @ 0.46 ($3.22): UTSA (W) vs. SMU (W): UTSA (W) vs SMU (W) (underdog value, hold to the end)"
   }
  ],
  "summary": {
-  "t": "2026-12-20T22:26:26+00:00",
+  "t": "2026-12-20T22:33:10+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 170,
-  "quoted_now": 35,
-  "open_bets": 7,
-  "open_cost": 13.88,
+  "markets_tracked": 173,
+  "quoted_now": 38,
+  "open_bets": 10,
+  "open_cost": 21.5,
   "cap": 130.0,
-  "keys": "OK: account value $120.20, buying power $107.11",
+  "keys": "OK: account value $119.35, buying power $99.39",
   "switch": "on"
  },
  "equity_log": [
@@ -1420,6 +1477,10 @@
   [
    "2026-12-20T22:26:26+00:00",
    120.25
+  ],
+  [
+   "2026-12-20T22:33:10+00:00",
+   119.8
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1769,14 +1830,14 @@
   }
  ],
  "breakdown": {
-  "cash": 107.11,
-  "positions_value": 13.09,
-  "buying_power": 107.11,
+  "cash": 99.39,
+  "positions_value": 19.96,
+  "buying_power": 99.39,
   "balance_fields": {
-   "currentBalance": 107.1074,
+   "currentBalance": 99.3874,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 107.1074,
+   "buyingPower": 99.3874,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -1788,12 +1849,28 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 107.1074,
-   "availableToWithdraw": 107.1,
+   "displayedCash": 99.3874,
+   "availableToWithdraw": 99.38,
    "bonusHold": 0,
    "bonusPositions": null
   },
   "positions": {
+   "aec-cbb-bcook-ntx-2026-12-20": {
+    "netPosition": "8",
+    "cashValue": {
+     "value": "3.2800",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "3.4100",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.4260",
+     "currency": "USD"
+    },
+    "expired": false
+   },
    "aec-cbb-flatl-colst-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
@@ -1829,7 +1906,7 @@
    "aec-cbb-portst-ore-2026-12-20": {
     "netPosition": "4",
     "cashValue": {
-     "value": "1.0000",
+     "value": "0.9600",
      "currency": "USD"
     },
     "cost": {
@@ -1861,7 +1938,7 @@
    "aec-nba-pho-mem-2026-12-20": {
     "netPosition": "3",
     "cashValue": {
-     "value": "1.0500",
+     "value": "0.5400",
      "currency": "USD"
     },
     "cost": {
@@ -1890,6 +1967,22 @@
     },
     "expired": false
    },
+   "aec-wcbb-duke-usc-2026-12-20": {
+    "netPosition": "3",
+    "cashValue": {
+     "value": "0.9900",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "1.0400",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.3470",
+     "currency": "USD"
+    },
+    "expired": false
+   },
    "aec-wcbb-sfl-aubrn-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
@@ -1905,9 +1998,1105 @@
      "currency": "USD"
     },
     "expired": false
+   },
+   "aec-wcbb-utsa-smu-2026-12-20": {
+    "netPosition": "7",
+    "cashValue": {
+     "value": "3.1500",
+     "currency": "USD"
+    },
+    "cost": {
+     "value": "3.1500",
+     "currency": "USD"
+    },
+    "avgPx": {
+     "value": "0.4500",
+     "currency": "USD"
+    },
+    "expired": false
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EESQDS7GF72X",
+     "aggressorExecution": {
+      "id": "EESQDS7GF72Y",
+      "order": {
+       "id": "EESQDS7016TP",
+       "marketSlug": "aec-wcbb-duke-usc-2026-12-20",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.34",
+        "currency": "USD"
+       },
+       "quantity": 3,
+       "cumQuantity": 3,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-wcbb-duke-usc-2026-12-20",
+        "icon": "",
+        "title": "Duke (W) vs. USC (W)",
+        "outcome": "Blue Devils",
+        "eventSlug": "wcbb-duke-usc-2026-12-20",
+        "teamId": 4261,
+        "team": {
+         "id": 4261,
+         "name": "Duke (W)",
+         "abbreviation": "duke",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "alias": "Blue Devils",
+         "safeName": "Duke (W)",
+         "colorPrimary": "#003087",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "displayAbbreviation": "DUKE",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "160DB264C829"
+          }
+         ],
+         "color": {
+          "light": "#003087",
+          "dark": "#003087"
+         }
+        },
+        "eventId": "354306"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0500",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3300",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:35:19.070390221Z",
+       "createTime": "2026-12-20T22:35:19.068976338Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:35:19.070390221Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.0000",
+      "lastPx": {
+       "value": "0.3300",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:35:19.070390221Z",
+      "legPrices": [],
+      "tradeId": "EESQDS7GF72X",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3300",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EESQDS7GH72V",
+      "order": {
+       "id": "EES8RSK0970A",
+       "marketSlug": "aec-wcbb-duke-usc-2026-12-20",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.33",
+        "currency": "USD"
+       },
+       "quantity": 25,
+       "cumQuantity": 3,
+       "leavesQuantity": 22,
+       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-wcbb-duke-usc-2026-12-20",
+        "icon": "",
+        "title": "Duke (W) vs. USC (W)",
+        "outcome": "Trojans",
+        "eventSlug": "wcbb-duke-usc-2026-12-20",
+        "teamId": 4506,
+        "team": {
+         "id": 4506,
+         "name": "USC (W)",
+         "abbreviation": "usc",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "alias": "Trojans",
+         "safeName": "USC (W)",
+         "colorPrimary": "#990000",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "displayAbbreviation": "USC",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "72d9b9f1-fba7-478b-b4e8-cc33c9687f24"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "621BB43C9834"
+          }
+         ],
+         "color": {
+          "light": "#990000",
+          "dark": "#990000"
+         }
+        },
+        "eventId": "354306"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.0100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3300",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:03:18.095064897Z",
+       "createTime": "2026-12-20T22:03:18.093475894Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T22:35:19.070390221Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.0000",
+      "lastPx": {
+       "value": "0.3300",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:35:19.070390221Z",
+      "legPrices": [],
+      "tradeId": "EESQDS7GF72X",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3300",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "marketSlug": "aec-wcbb-duke-usc-2026-12-20",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T22:35:19.070390221Z",
+     "updateTime": "2026-12-20T22:35:19.070390221Z",
+     "price": {
+      "value": "0.3300",
+      "currency": "USD"
+     },
+     "qty": "3",
+     "cost": {
+      "value": "1.04",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EESQDS7016TP",
+      "marketSlug": "aec-wcbb-duke-usc-2026-12-20",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.34",
+       "currency": "USD"
+      },
+      "quantity": 3,
+      "cumQuantity": 3,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-wcbb-duke-usc-2026-12-20",
+       "icon": "",
+       "title": "Duke (W) vs. USC (W)",
+       "outcome": "Blue Devils",
+       "eventSlug": "wcbb-duke-usc-2026-12-20",
+       "teamId": 4261,
+       "team": {
+        "id": 4261,
+        "name": "Duke (W)",
+        "abbreviation": "duke",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+        "alias": "Blue Devils",
+        "safeName": "Duke (W)",
+        "colorPrimary": "#003087",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+        "displayAbbreviation": "DUKE",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "160DB264C829"
+         }
+        ],
+        "color": {
+         "light": "#003087",
+         "dark": "#003087"
+        }
+       },
+       "eventId": "354306"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3300",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:35:19.070390221Z",
+      "createTime": "2026-12-20T22:35:19.068976338Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:35:19.070390221Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EES8RSK0970A",
+      "marketSlug": "aec-wcbb-duke-usc-2026-12-20",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.33",
+       "currency": "USD"
+      },
+      "quantity": 25,
+      "cumQuantity": 3,
+      "leavesQuantity": 22,
+      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-wcbb-duke-usc-2026-12-20",
+       "icon": "",
+       "title": "Duke (W) vs. USC (W)",
+       "outcome": "Trojans",
+       "eventSlug": "wcbb-duke-usc-2026-12-20",
+       "teamId": 4506,
+       "team": {
+        "id": 4506,
+        "name": "USC (W)",
+        "abbreviation": "usc",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+        "alias": "Trojans",
+        "safeName": "USC (W)",
+        "colorPrimary": "#990000",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+        "displayAbbreviation": "USC",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "72d9b9f1-fba7-478b-b4e8-cc33c9687f24"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "621BB43C9834"
+         }
+        ],
+        "color": {
+         "light": "#990000",
+         "dark": "#990000"
+        }
+       },
+       "eventId": "354306"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3300",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:03:18.095064897Z",
+      "createTime": "2026-12-20T22:03:18.093475894Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T22:35:19.070390221Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-21T00:00:00Z",
+     "updateTradeDate": "2026-12-21T00:00:00Z",
+     "tradeLinkId": "EESQDS9G1705",
+     "isAggressor": true,
+     "market": {
+      "id": "3268581",
+      "question": "Who will win in the upcoming basketball event Duke (W) vs USC (W) scheduled for December 20, 2026 at 10:00PM ET?",
+      "slug": "aec-wcbb-duke-usc-2026-12-20",
+      "endDate": "2027-01-04T03:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:02:23Z",
+      "description": "This market will settle to the winner of the Duke (W) vs USC (W) women's college basketball game scheduled for December 20, 2026 at 10:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:02:23Z",
+      "updatedAt": "2026-12-20T18:24:43Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-21T03:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6536472",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-duke-usc-2026-12-20",
+        "createdAt": "2026-12-06T05:02:23Z",
+        "updatedAt": "2026-12-06T05:02:23Z",
+        "description": "Blue Devils",
+        "marketId": 3268581,
+        "long": true,
+        "teamId": 4261,
+        "team": {
+         "id": 4261,
+         "name": "Duke (W)",
+         "abbreviation": "duke",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "alias": "Blue Devils",
+         "safeName": "Duke (W)",
+         "colorPrimary": "#003087",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "displayAbbreviation": "DUKE",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "160DB264C829"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
+         "color": {
+          "light": "#003087",
+          "dark": "#003087"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6536473",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-duke-usc-2026-12-20",
+        "createdAt": "2026-12-06T05:02:23Z",
+        "updatedAt": "2026-12-06T05:02:23Z",
+        "description": "Trojans",
+        "marketId": 3268581,
+        "long": false,
+        "teamId": 4506,
+        "team": {
+         "id": 4506,
+         "name": "USC (W)",
+         "abbreviation": "usc",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "alias": "Trojans",
+         "safeName": "USC (W)",
+         "colorPrimary": "#990000",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "displayAbbreviation": "USC",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "72d9b9f1-fba7-478b-b4e8-cc33c9687f24"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "621BB43C9834"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "color": {
+          "light": "#990000",
+          "dark": "#990000"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Blue Devils\",\"Trojans\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:02:23Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "3.0000",
+     "comboLegDetails": []
+    }
+   },
+   {
+    "type": "ACTIVITY_TYPE_TRADE",
+    "trade": {
+     "id": "EESMAW91772Y",
+     "aggressorExecution": {
+      "id": "EESMAW91972V",
+      "order": {
+       "id": "EESMAW9016TG",
+       "marketSlug": "aec-nba-pho-mem-2026-12-20",
+       "side": "ORDER_SIDE_BUY",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.36",
+        "currency": "USD"
+       },
+       "quantity": 3,
+       "cumQuantity": 3,
+       "leavesQuantity": 0,
+       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_BUY_LONG",
+       "marketMetadata": {
+        "slug": "aec-nba-pho-mem-2026-12-20",
+        "icon": "",
+        "title": "PHO Suns vs. MEM Grizzlies",
+        "outcome": "Suns",
+        "eventSlug": "nba-pho-mem-2026-12-20",
+        "teamId": 30,
+        "team": {
+         "id": 30,
+         "name": "Phoenix Suns",
+         "abbreviation": "pho",
+         "league": "nba",
+         "record": "13-14",
+         "logo": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "alias": "Phoenix Suns",
+         "safeName": "Suns",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "colorPrimary": "#4c2ff0",
+         "providerId": 29,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "displayAbbreviation": "PHO",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "29"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecfa8-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9BF9A5FD18B1"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-pho/PHX_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-pho/PHX_dark_inset6.png",
+         "color": {
+          "light": "#4c2ff0",
+          "dark": "#4c2ff0"
+         }
+        },
+        "eventId": "354145"
+       },
+       "state": "ORDER_STATE_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "0.0500",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3500",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:28:33.957412420Z",
+       "createTime": "2026-12-20T22:28:33.956132326Z",
+       "outcomeSide": "OUTCOME_SIDE_YES",
+       "action": "ORDER_ACTION_BUY",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+       "lastTransactTime": "2026-12-20T22:28:33.957412420Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.0000",
+      "lastPx": {
+       "value": "0.3500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:28:33.957412420Z",
+      "legPrices": [],
+      "tradeId": "EESMAW91772Y",
+      "aggressor": true,
+      "commissionNotionalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "passiveExecution": {
+      "id": "EESMAW91972W",
+      "order": {
+       "id": "EESKYY20172A",
+       "marketSlug": "aec-nba-pho-mem-2026-12-20",
+       "side": "ORDER_SIDE_SELL",
+       "type": "ORDER_TYPE_LIMIT",
+       "price": {
+        "value": "0.35",
+        "currency": "USD"
+       },
+       "quantity": 202.25,
+       "cumQuantity": 48.33,
+       "leavesQuantity": 153.92,
+       "tif": "TIME_IN_FORCE_DAY",
+       "goodTillTime": null,
+       "intent": "ORDER_INTENT_UNDEFINED",
+       "marketMetadata": {
+        "slug": "aec-nba-pho-mem-2026-12-20",
+        "icon": "",
+        "title": "PHO Suns vs. MEM Grizzlies",
+        "outcome": "Grizzlies",
+        "eventSlug": "nba-pho-mem-2026-12-20",
+        "teamId": 21,
+        "team": {
+         "id": 21,
+         "name": "Memphis Grizzlies",
+         "abbreviation": "mem",
+         "league": "nba",
+         "record": "19-10",
+         "logo": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "alias": "Memphis Grizzlies",
+         "safeName": "Grizzlies",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "colorPrimary": "#4b75af",
+         "providerId": 21,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "displayAbbreviation": "MEM",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "21"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583eca88-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "2C653B0A5BBF"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-mem/MEM_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-mem/MEM_dark_inset6.png",
+         "color": {
+          "light": "#4b75af",
+          "dark": "#4b75af"
+         }
+        },
+        "eventId": "354145"
+       },
+       "state": "ORDER_STATE_PARTIALLY_FILLED",
+       "commissionNotionalTotalCollected": {
+        "value": "-0.1100",
+        "currency": "USD"
+       },
+       "commissionsBasisPoints": "0",
+       "makerCommissionsBasisPoints": "0",
+       "avgPx": {
+        "value": "0.3500",
+        "currency": "USD"
+       },
+       "cashOrderQty": {
+        "value": "0.0000",
+        "currency": "USD"
+       },
+       "insertTime": "2026-12-20T22:27:45.034012985Z",
+       "createTime": "2026-12-20T22:27:45.032781717Z",
+       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+       "action": "ORDER_ACTION_UNSPECIFIED",
+       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+       "lastTransactTime": "2026-12-20T22:28:33.957412420Z",
+       "estimatedAmount": null,
+       "principal": null,
+       "estimatedCommission": null
+      },
+      "lastShares": "3.0000",
+      "lastPx": {
+       "value": "0.3500",
+       "currency": "USD"
+      },
+      "type": "EXECUTION_TYPE_PARTIAL_FILL",
+      "text": "",
+      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
+      "transactTime": "2026-12-20T22:28:33.957412420Z",
+      "legPrices": [],
+      "tradeId": "EESMAW91772Y",
+      "aggressor": false,
+      "commissionNotionalCollected": {
+       "value": "-0.0100",
+       "currency": "USD"
+      },
+      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
+      "traceId": "",
+      "commissionSpreadPx": {
+       "value": "0.3500",
+       "currency": "USD"
+      },
+      "transactTradeDate": "2026-12-21T00:00:00Z"
+     },
+     "marketSlug": "aec-nba-pho-mem-2026-12-20",
+     "state": "TRADE_STATE_NEW",
+     "createTime": "2026-12-20T22:28:33.957412420Z",
+     "updateTime": "2026-12-20T22:28:33.957412420Z",
+     "price": {
+      "value": "0.3500",
+      "currency": "USD"
+     },
+     "qty": "3",
+     "cost": {
+      "value": "1.1",
+      "currency": "USD"
+     },
+     "aggressor": {
+      "id": "EESMAW9016TG",
+      "marketSlug": "aec-nba-pho-mem-2026-12-20",
+      "side": "ORDER_SIDE_BUY",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.36",
+       "currency": "USD"
+      },
+      "quantity": 3,
+      "cumQuantity": 3,
+      "leavesQuantity": 0,
+      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_BUY_LONG",
+      "marketMetadata": {
+       "slug": "aec-nba-pho-mem-2026-12-20",
+       "icon": "",
+       "title": "PHO Suns vs. MEM Grizzlies",
+       "outcome": "Suns",
+       "eventSlug": "nba-pho-mem-2026-12-20",
+       "teamId": 30,
+       "team": {
+        "id": 30,
+        "name": "Phoenix Suns",
+        "abbreviation": "pho",
+        "league": "nba",
+        "record": "13-14",
+        "logo": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+        "alias": "Phoenix Suns",
+        "safeName": "Suns",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+        "colorPrimary": "#4c2ff0",
+        "providerId": 29,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+        "displayAbbreviation": "PHO",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "29"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583ecfa8-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "9BF9A5FD18B1"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-pho/PHX_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-pho/PHX_dark_inset6.png",
+        "color": {
+         "light": "#4c2ff0",
+         "dark": "#4c2ff0"
+        }
+       },
+       "eventId": "354145"
+      },
+      "state": "ORDER_STATE_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "0.0500",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3500",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:28:33.957412420Z",
+      "createTime": "2026-12-20T22:28:33.956132326Z",
+      "outcomeSide": "OUTCOME_SIDE_YES",
+      "action": "ORDER_ACTION_BUY",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
+      "lastTransactTime": "2026-12-20T22:28:33.957412420Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "passive": {
+      "id": "EESKYY20172A",
+      "marketSlug": "aec-nba-pho-mem-2026-12-20",
+      "side": "ORDER_SIDE_SELL",
+      "type": "ORDER_TYPE_LIMIT",
+      "price": {
+       "value": "0.35",
+       "currency": "USD"
+      },
+      "quantity": 202.25,
+      "cumQuantity": 48.33,
+      "leavesQuantity": 153.92,
+      "tif": "TIME_IN_FORCE_DAY",
+      "goodTillTime": null,
+      "intent": "ORDER_INTENT_UNDEFINED",
+      "marketMetadata": {
+       "slug": "aec-nba-pho-mem-2026-12-20",
+       "icon": "",
+       "title": "PHO Suns vs. MEM Grizzlies",
+       "outcome": "Grizzlies",
+       "eventSlug": "nba-pho-mem-2026-12-20",
+       "teamId": 21,
+       "team": {
+        "id": 21,
+        "name": "Memphis Grizzlies",
+        "abbreviation": "mem",
+        "league": "nba",
+        "record": "19-10",
+        "logo": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+        "alias": "Memphis Grizzlies",
+        "safeName": "Grizzlies",
+        "homeIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+        "awayIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+        "colorPrimary": "#4b75af",
+        "providerId": 21,
+        "ordering": "away",
+        "longIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+        "shortIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+        "displayAbbreviation": "MEM",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "21"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "583eca88-fb46-11e1-82cb-f4ce4684ea4c"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "2C653B0A5BBF"
+         }
+        ],
+        "longIconDark": "https://static.polymarket.us/images/teams/nba-mem/MEM_dark_inset6.png",
+        "shortIconDark": "https://static.polymarket.us/images/teams/nba-mem/MEM_dark_inset6.png",
+        "color": {
+         "light": "#4b75af",
+         "dark": "#4b75af"
+        }
+       },
+       "eventId": "354145"
+      },
+      "state": "ORDER_STATE_PARTIALLY_FILLED",
+      "commissionNotionalTotalCollected": {
+       "value": "-0.1100",
+       "currency": "USD"
+      },
+      "commissionsBasisPoints": "0",
+      "makerCommissionsBasisPoints": "0",
+      "avgPx": {
+       "value": "0.3500",
+       "currency": "USD"
+      },
+      "cashOrderQty": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "insertTime": "2026-12-20T22:27:45.034012985Z",
+      "createTime": "2026-12-20T22:27:45.032781717Z",
+      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
+      "action": "ORDER_ACTION_UNSPECIFIED",
+      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
+      "lastTransactTime": "2026-12-20T22:28:33.957412420Z",
+      "estimatedAmount": null,
+      "principal": null,
+      "estimatedCommission": null
+     },
+     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
+     "createTradeDate": "2026-12-21T00:00:00Z",
+     "updateTradeDate": "2026-12-21T00:00:00Z",
+     "tradeLinkId": "EESMAWC016ZX",
+     "isAggressor": true,
+     "market": {
+      "id": "3267901",
+      "question": "Who will win in the upcoming basketball event PHO Suns vs MEM Grizzlies scheduled for December 20, 2026 at 9:00 PM UTC?",
+      "slug": "aec-nba-pho-mem-2026-12-20",
+      "endDate": "2027-01-03T21:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:00:26Z",
+      "description": "This market will settle to the winner of the PHO Suns vs MEM Grizzlies professional basketball game scheduled for December 20, 2026 at 4:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:00:26Z",
+      "updatedAt": "2026-12-20T20:39:00Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T21:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6535112",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-pho-mem-2026-12-20",
+        "createdAt": "2026-12-06T05:00:26Z",
+        "updatedAt": "2026-12-06T05:00:26Z",
+        "description": "Suns",
+        "marketId": 3267901,
+        "long": true,
+        "teamId": 30,
+        "team": {
+         "id": 30,
+         "name": "Phoenix Suns",
+         "abbreviation": "pho",
+         "league": "nba",
+         "record": "13-14",
+         "logo": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "alias": "Phoenix Suns",
+         "safeName": "Suns",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "colorPrimary": "#4c2ff0",
+         "providerId": 29,
+         "ordering": "away",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-pho/PHX_light_inset6.png",
+         "displayAbbreviation": "PHO",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "29"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583ecfa8-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9BF9A5FD18B1"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-pho/PHX_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-pho/PHX_dark_inset6.png",
+         "color": {
+          "light": "#4c2ff0",
+          "dark": "#4c2ff0"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6535113",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-nba-pho-mem-2026-12-20",
+        "createdAt": "2026-12-06T05:00:26Z",
+        "updatedAt": "2026-12-06T05:00:26Z",
+        "description": "Grizzlies",
+        "marketId": 3267901,
+        "long": false,
+        "teamId": 21,
+        "team": {
+         "id": 21,
+         "name": "Memphis Grizzlies",
+         "abbreviation": "mem",
+         "league": "nba",
+         "record": "19-10",
+         "logo": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "alias": "Memphis Grizzlies",
+         "safeName": "Grizzlies",
+         "homeIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "awayIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "colorPrimary": "#4b75af",
+         "providerId": 21,
+         "ordering": "home",
+         "longIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "shortIcon": "https://static.polymarket.us/images/teams/nba-mem/MEM_light_inset6.png",
+         "displayAbbreviation": "MEM",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "21"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "583eca88-fb46-11e1-82cb-f4ce4684ea4c"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "2C653B0A5BBF"
+          }
+         ],
+         "longIconDark": "https://static.polymarket.us/images/teams/nba-mem/MEM_dark_inset6.png",
+         "shortIconDark": "https://static.polymarket.us/images/teams/nba-mem/MEM_dark_inset6.png",
+         "color": {
+          "light": "#4b75af",
+          "dark": "#4b75af"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Suns\",\"Grizzlies\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_OPEN",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:00:26Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "qtyDecimal": "3.0000",
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -10067,7 +11256,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-06T05:01:19Z",
-      "updatedAt": "2026-12-20T18:09:34Z",
+      "updatedAt": "2026-12-20T22:09:24Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T16:00:00Z",
@@ -10370,7 +11559,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:22Z",
-      "updatedAt": "2026-12-20T21:08:54Z",
+      "updatedAt": "2026-12-20T22:24:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T04:00:00Z",
@@ -10482,6 +11671,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -12531,7 +13733,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Lakers",
-        "price": "1",
         "marketId": 3236025,
         "long": true,
         "teamId": 24,
@@ -12583,7 +13784,6 @@
         "createdAt": "2026-12-05T05:00:22Z",
         "updatedAt": "2026-12-05T05:00:22Z",
         "description": "Nuggets",
-        "price": "0",
         "marketId": 3236025,
         "long": false,
         "teamId": 40,
@@ -12630,9 +13830,9 @@
        }
       ],
       "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -13048,7 +14248,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:22Z",
-      "updatedAt": "2026-12-20T21:08:54Z",
+      "updatedAt": "2026-12-20T22:24:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T04:00:00Z",
@@ -13160,6 +14360,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15837,7 +17050,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-06T05:01:19Z",
-      "updatedAt": "2026-12-20T18:09:34Z",
+      "updatedAt": "2026-12-20T22:09:24Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T16:00:00Z",
@@ -16354,7 +17567,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-06T05:01:19Z",
-      "updatedAt": "2026-12-20T18:09:34Z",
+      "updatedAt": "2026-12-20T22:09:24Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T16:00:00Z",
@@ -22606,7 +23819,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:16Z",
-      "updatedAt": "2026-12-20T22:09:23Z",
+      "updatedAt": "2026-12-20T22:24:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -22718,19 +23931,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -24339,7 +25539,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:02:16Z",
-      "updatedAt": "2026-12-20T22:09:23Z",
+      "updatedAt": "2026-12-20T22:24:16Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -24451,1168 +25651,10 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "2.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EE5T8PYGH72Y",
-     "aggressorExecution": {
-      "id": "EE5T8PYGK72V",
-      "order": {
-       "id": "EE5T8PY036T7",
-       "marketSlug": "aec-nba-det-bos-2026-12-20",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.33",
-        "currency": "USD"
-       },
-       "quantity": 1,
-       "cumQuantity": 1,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "aec-nba-det-bos-2026-12-20",
-        "icon": "",
-        "title": "DET Pistons vs. BOS Celtics",
-        "outcome": "Pistons",
-        "eventSlug": "nba-det-bos-2026-12-20",
-        "teamId": 23,
-        "team": {
-         "id": 23,
-         "name": "Detroit Pistons",
-         "abbreviation": "det",
-         "league": "nba",
-         "record": "16-11",
-         "logo": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "alias": "Detroit Pistons",
-         "safeName": "Pistons",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "colorPrimary": "#006bcc",
-         "providerId": 14,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "displayAbbreviation": "DET",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "14"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ec928-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "5988658C6B9B"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-det/DET_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-det/DET_dark_inset6.png",
-         "color": {
-          "light": "#006bcc",
-          "dark": "#006bcc"
-         }
-        },
-        "eventId": "354151"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0200",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3200",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T23:23:25.434533176Z",
-       "createTime": "2026-12-19T23:23:25.433499136Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T23:23:25.434533176Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "1.0000",
-      "lastPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T23:23:25.434533176Z",
-      "legPrices": [],
-      "tradeId": "EE5T8PYGH72Y",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0200",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EE5T8PYGK72W",
-      "order": {
-       "id": "EE525Z4G171Q",
-       "marketSlug": "aec-nba-det-bos-2026-12-20",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.32",
-        "currency": "USD"
-       },
-       "quantity": 1119,
-       "cumQuantity": 68.99,
-       "leavesQuantity": 1050.01,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-       "goodTillTime": "2026-12-21T01:00:00Z",
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "aec-nba-det-bos-2026-12-20",
-        "icon": "",
-        "title": "DET Pistons vs. BOS Celtics",
-        "outcome": "Celtics",
-        "eventSlug": "nba-det-bos-2026-12-20",
-        "teamId": 17,
-        "team": {
-         "id": 17,
-         "name": "Boston Celtics",
-         "abbreviation": "bos",
-         "league": "nba",
-         "record": "20-8",
-         "logo": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "alias": "Boston Celtics",
-         "safeName": "Celtics",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "colorPrimary": "#009941",
-         "providerId": 9,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "displayAbbreviation": "BOS",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "9"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583eccfa-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "BE2A4976ABA4"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-bos/BOS_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-bos/BOS_dark_inset6.png",
-         "color": {
-          "light": "#009941",
-          "dark": "#007A33"
-         }
-        },
-        "eventId": "354151"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.4200",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3200",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T22:30:48.467596871Z",
-       "createTime": "2026-12-19T22:30:48.466017134Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-12-19T23:23:25.434533176Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "1.0000",
-      "lastPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T23:23:25.434533176Z",
-      "legPrices": [],
-      "tradeId": "EE5T8PYGH72Y",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "marketSlug": "aec-nba-det-bos-2026-12-20",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T23:23:25.434533176Z",
-     "updateTime": "2026-12-19T23:23:25.434533176Z",
-     "price": {
-      "value": "0.3200",
-      "currency": "USD"
-     },
-     "qty": "1",
-     "cost": {
-      "value": "0.34",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EE5T8PY036T7",
-      "marketSlug": "aec-nba-det-bos-2026-12-20",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.33",
-       "currency": "USD"
-      },
-      "quantity": 1,
-      "cumQuantity": 1,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "aec-nba-det-bos-2026-12-20",
-       "icon": "",
-       "title": "DET Pistons vs. BOS Celtics",
-       "outcome": "Pistons",
-       "eventSlug": "nba-det-bos-2026-12-20",
-       "teamId": 23,
-       "team": {
-        "id": 23,
-        "name": "Detroit Pistons",
-        "abbreviation": "det",
-        "league": "nba",
-        "record": "16-11",
-        "logo": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-        "alias": "Detroit Pistons",
-        "safeName": "Pistons",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-        "colorPrimary": "#006bcc",
-        "providerId": 14,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-        "displayAbbreviation": "DET",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "14"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ec928-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "5988658C6B9B"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-det/DET_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-det/DET_dark_inset6.png",
-        "color": {
-         "light": "#006bcc",
-         "dark": "#006bcc"
-        }
-       },
-       "eventId": "354151"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0200",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T23:23:25.434533176Z",
-      "createTime": "2026-12-19T23:23:25.433499136Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T23:23:25.434533176Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EE525Z4G171Q",
-      "marketSlug": "aec-nba-det-bos-2026-12-20",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.32",
-       "currency": "USD"
-      },
-      "quantity": 1119,
-      "cumQuantity": 68.99,
-      "leavesQuantity": 1050.01,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_DATE",
-      "goodTillTime": "2026-12-21T01:00:00Z",
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "aec-nba-det-bos-2026-12-20",
-       "icon": "",
-       "title": "DET Pistons vs. BOS Celtics",
-       "outcome": "Celtics",
-       "eventSlug": "nba-det-bos-2026-12-20",
-       "teamId": 17,
-       "team": {
-        "id": 17,
-        "name": "Boston Celtics",
-        "abbreviation": "bos",
-        "league": "nba",
-        "record": "20-8",
-        "logo": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-        "alias": "Boston Celtics",
-        "safeName": "Celtics",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-        "colorPrimary": "#009941",
-        "providerId": 9,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-        "displayAbbreviation": "BOS",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "9"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583eccfa-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "BE2A4976ABA4"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-bos/BOS_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-bos/BOS_dark_inset6.png",
-        "color": {
-         "light": "#009941",
-         "dark": "#007A33"
-        }
-       },
-       "eventId": "354151"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.4200",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3200",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T22:30:48.467596871Z",
-      "createTime": "2026-12-19T22:30:48.466017134Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-12-19T23:23:25.434533176Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-20T00:00:00Z",
-     "updateTradeDate": "2026-12-20T00:00:00Z",
-     "tradeLinkId": "EE5T8Q0G16ZX",
-     "isAggressor": true,
-     "market": {
-      "id": "3267914",
-      "question": "Who will win in the upcoming basketball event DET Pistons vs BOS Celtics scheduled for December 21, 2026 at 1:00 AM UTC?",
-      "slug": "aec-nba-det-bos-2026-12-20",
-      "endDate": "2027-01-04T01:00:00Z",
-      "category": "sports",
-      "startDate": "2026-12-06T05:00:29Z",
-      "description": "This market will settle to the winner of the DET Pistons vs BOS Celtics professional basketball game scheduled for December 20, 2026 at 8:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "moneyline",
-      "closed": false,
-      "createdAt": "2026-12-06T05:00:29Z",
-      "updatedAt": "2026-12-20T12:08:08Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-21T01:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "basketball_team_full_game_winner",
-      "marketSides": [
-       {
-        "id": "6535138",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-det-bos-2026-12-20",
-        "createdAt": "2026-12-06T05:00:29Z",
-        "updatedAt": "2026-12-06T05:00:29Z",
-        "description": "Pistons",
-        "marketId": 3267914,
-        "long": true,
-        "teamId": 23,
-        "team": {
-         "id": 23,
-         "name": "Detroit Pistons",
-         "abbreviation": "det",
-         "league": "nba",
-         "record": "16-11",
-         "logo": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "alias": "Detroit Pistons",
-         "safeName": "Pistons",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "colorPrimary": "#006bcc",
-         "providerId": 14,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-det/DET_light_inset6.png",
-         "displayAbbreviation": "DET",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "14"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ec928-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "5988658C6B9B"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-det/DET_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-det/DET_dark_inset6.png",
-         "color": {
-          "light": "#006bcc",
-          "dark": "#006bcc"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6535139",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-det-bos-2026-12-20",
-        "createdAt": "2026-12-06T05:00:29Z",
-        "updatedAt": "2026-12-06T05:00:29Z",
-        "description": "Celtics",
-        "marketId": 3267914,
-        "long": false,
-        "teamId": 17,
-        "team": {
-         "id": 17,
-         "name": "Boston Celtics",
-         "abbreviation": "bos",
-         "league": "nba",
-         "record": "20-8",
-         "logo": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "alias": "Boston Celtics",
-         "safeName": "Celtics",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "colorPrimary": "#009941",
-         "providerId": 9,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-bos/BOS_light_inset6.png",
-         "displayAbbreviation": "BOS",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "9"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583eccfa-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "BE2A4976ABA4"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-bos/BOS_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-bos/BOS_dark_inset6.png",
-         "color": {
-          "light": "#009941",
-          "dark": "#009941"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Pistons\",\"Celtics\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-06T05:00:29Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "1.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EE54DE4G372X",
-     "aggressorExecution": {
-      "id": "EE54DE4G372Y",
-      "order": {
-       "id": "EE54DE4016T7",
-       "marketSlug": "aec-nba-lal-den-2026-12-19",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.32",
-        "currency": "USD"
-       },
-       "quantity": 9,
-       "cumQuantity": 9,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "aec-nba-lal-den-2026-12-19",
-        "icon": "",
-        "title": "LA Lakers vs. DEN Nuggets",
-        "outcome": "Lakers",
-        "eventSlug": "nba-lal-den-2026-12-19",
-        "teamId": 24,
-        "team": {
-         "id": 24,
-         "name": "Los Angeles Lakers",
-         "abbreviation": "lal",
-         "league": "nba",
-         "record": "22-6",
-         "logo": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "alias": "Los Angeles Lakers",
-         "safeName": "Lakers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "colorPrimary": "#862edc",
-         "providerId": 27,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "displayAbbreviation": "LAL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "27"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecae2-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "73AEB6743EC2"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
-         "color": {
-          "light": "#862edc",
-          "dark": "#862edc"
-         }
-        },
-        "eventId": "350324"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.1300",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3100",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T22:35:41.202375589Z",
-       "createTime": "2026-12-19T22:35:41.201216880Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "9.0000",
-      "lastPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T22:35:41.202375589Z",
-      "legPrices": [],
-      "tradeId": "EE54DE4G372X",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.1300",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EE54DE4G572V",
-      "order": {
-       "id": "EE2YZZ8GB70A",
-       "marketSlug": "aec-nba-lal-den-2026-12-19",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.31",
-        "currency": "USD"
-       },
-       "quantity": 30000,
-       "cumQuantity": 5795.36,
-       "leavesQuantity": 24204.64,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "aec-nba-lal-den-2026-12-19",
-        "icon": "",
-        "title": "LA Lakers vs. DEN Nuggets",
-        "outcome": "Nuggets",
-        "eventSlug": "nba-lal-den-2026-12-19",
-        "teamId": 40,
-        "team": {
-         "id": 40,
-         "name": "Denver Nuggets",
-         "abbreviation": "den",
-         "league": "nba",
-         "record": "14-12",
-         "logo": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "alias": "Denver Nuggets",
-         "safeName": "Nuggets",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "colorPrimary": "#255fb5",
-         "providerId": 20,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "displayAbbreviation": "DEN",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "20"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ed102-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "C0312DE08463"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
-         "color": {
-          "light": "#255fb5",
-          "dark": "#255fb5"
-         }
-        },
-        "eventId": "350324"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-12.8800",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.3100",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T20:04:02.085253261Z",
-       "createTime": "2026-12-19T20:04:02.083897168Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-       "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "9.0000",
-      "lastPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T22:35:41.202375589Z",
-      "legPrices": [],
-      "tradeId": "EE54DE4G372X",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0200",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-20T00:00:00Z"
-     },
-     "marketSlug": "aec-nba-lal-den-2026-12-19",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T22:35:41.202375589Z",
-     "updateTime": "2026-12-19T22:35:41.202375589Z",
-     "price": {
-      "value": "0.3100",
-      "currency": "USD"
-     },
-     "qty": "9",
-     "cost": {
-      "value": "2.92",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EE54DE4016T7",
-      "marketSlug": "aec-nba-lal-den-2026-12-19",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.32",
-       "currency": "USD"
-      },
-      "quantity": 9,
-      "cumQuantity": 9,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "aec-nba-lal-den-2026-12-19",
-       "icon": "",
-       "title": "LA Lakers vs. DEN Nuggets",
-       "outcome": "Lakers",
-       "eventSlug": "nba-lal-den-2026-12-19",
-       "teamId": 24,
-       "team": {
-        "id": 24,
-        "name": "Los Angeles Lakers",
-        "abbreviation": "lal",
-        "league": "nba",
-        "record": "22-6",
-        "logo": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-        "alias": "Los Angeles Lakers",
-        "safeName": "Lakers",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-        "colorPrimary": "#862edc",
-        "providerId": 27,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-        "displayAbbreviation": "LAL",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "27"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ecae2-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "73AEB6743EC2"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
-        "color": {
-         "light": "#862edc",
-         "dark": "#862edc"
-        }
-       },
-       "eventId": "350324"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.1300",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T22:35:41.202375589Z",
-      "createTime": "2026-12-19T22:35:41.201216880Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EE2YZZ8GB70A",
-      "marketSlug": "aec-nba-lal-den-2026-12-19",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.31",
-       "currency": "USD"
-      },
-      "quantity": 30000,
-      "cumQuantity": 5795.36,
-      "leavesQuantity": 24204.64,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "aec-nba-lal-den-2026-12-19",
-       "icon": "",
-       "title": "LA Lakers vs. DEN Nuggets",
-       "outcome": "Nuggets",
-       "eventSlug": "nba-lal-den-2026-12-19",
-       "teamId": 40,
-       "team": {
-        "id": 40,
-        "name": "Denver Nuggets",
-        "abbreviation": "den",
-        "league": "nba",
-        "record": "14-12",
-        "logo": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-        "alias": "Denver Nuggets",
-        "safeName": "Nuggets",
-        "homeIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-        "colorPrimary": "#255fb5",
-        "providerId": 20,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-        "displayAbbreviation": "DEN",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "20"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "583ed102-fb46-11e1-82cb-f4ce4684ea4c"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "C0312DE08463"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
-        "color": {
-         "light": "#255fb5",
-         "dark": "#255fb5"
-        }
-       },
-       "eventId": "350324"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-12.8800",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.3100",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T20:04:02.085253261Z",
-      "createTime": "2026-12-19T20:04:02.083897168Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_UNDEFINED",
-      "lastTransactTime": "2026-12-19T22:35:41.202375589Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-20T00:00:00Z",
-     "updateTradeDate": "2026-12-20T00:00:00Z",
-     "tradeLinkId": "EE54DE901705",
-     "isAggressor": true,
-     "market": {
-      "id": "3236025",
-      "question": "Who will win in the upcoming basketball event LA Lakers vs DEN Nuggets scheduled for December 20, 2026 at 2:00 AM UTC?",
-      "slug": "aec-nba-lal-den-2026-12-19",
-      "endDate": "2026-12-20T04:40:21Z",
-      "category": "sports",
-      "startDate": "2026-12-05T05:00:22Z",
-      "description": "This market will settle to the winner of the LA Lakers vs DEN Nuggets professional basketball game scheduled for December 19, 2026 at 9:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-12-05T05:00:22Z",
-      "updatedAt": "2026-12-20T18:54:16Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-20T02:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "basketball_team_full_game_winner",
-      "marketSides": [
-       {
-        "id": "6471362",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-lal-den-2026-12-19",
-        "createdAt": "2026-12-05T05:00:22Z",
-        "updatedAt": "2026-12-05T05:00:22Z",
-        "description": "Lakers",
-        "price": "1",
-        "marketId": 3236025,
-        "long": true,
-        "teamId": 24,
-        "team": {
-         "id": 24,
-         "name": "Los Angeles Lakers",
-         "abbreviation": "lal",
-         "league": "nba",
-         "record": "22-6",
-         "logo": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "alias": "Los Angeles Lakers",
-         "safeName": "Lakers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "colorPrimary": "#862edc",
-         "providerId": 27,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-lal/LAL_light_inset6.png",
-         "displayAbbreviation": "LAL",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "27"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ecae2-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "73AEB6743EC2"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-lal/LAL_dark_inset6.png",
-         "color": {
-          "light": "#862edc",
-          "dark": "#862edc"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6471363",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-nba-lal-den-2026-12-19",
-        "createdAt": "2026-12-05T05:00:22Z",
-        "updatedAt": "2026-12-05T05:00:22Z",
-        "description": "Nuggets",
-        "price": "0",
-        "marketId": 3236025,
-        "long": false,
-        "teamId": 40,
-        "team": {
-         "id": 40,
-         "name": "Denver Nuggets",
-         "abbreviation": "den",
-         "league": "nba",
-         "record": "14-12",
-         "logo": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "alias": "Denver Nuggets",
-         "safeName": "Nuggets",
-         "homeIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "colorPrimary": "#255fb5",
-         "providerId": 20,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nba-den/DEN_light_inset6.png",
-         "displayAbbreviation": "DEN",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "20"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "583ed102-fb46-11e1-82cb-f4ce4684ea4c"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "C0312DE08463"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nba-den/DEN_dark_inset6.png",
-         "color": {
-          "light": "#255fb5",
-          "dark": "#255fb5"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Lakers\",\"Nuggets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-20T04:40:22Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "9.0000",
      "comboLegDetails": []
     }
    }
@@ -25636,7 +25678,7 @@
   },
   "realized_total": -6.49,
   "closed_bets": 12,
-  "open_bets": 7,
-  "open_cost": 13.88
+  "open_bets": 10,
+  "open_cost": 21.5
  }
 }
