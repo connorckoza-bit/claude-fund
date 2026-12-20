@@ -1362,3 +1362,11 @@ def test_rule_stats():
     rs = importlib.util.module_from_spec(sp); sp.loader.exec_module(rs)
     s = rs.rule_stats({"closed": [{"rule": "underdog", "pnl": 2, "cost": 3}, {"rule": "underdog", "pnl": -3, "cost": 3}, {"pnl": None}]})
     assert s["underdog"]["bets"] == 2 and s["underdog"]["per_bet_pct"] == -16.7 and not s["underdog"]["pull_check"]
+
+
+def test_game_match_aliases_and_letter_order():
+    from fund import game_match as G
+    games = [{"league": "nba", "status": "pre", "home": "Cleveland Cavaliers", "home_abbr": "CLE", "away": "Utah Jazz", "away_abbr": "UTAH", "home_p": 0.7, "away_p": 0.3, "start": "x"},
+             {"league": "ncaab", "status": "pre", "home": "New Hampshire Wildcats", "home_abbr": "UNH", "away": "Manhattan Jaspers", "away_abbr": "MAN", "home_p": 0.52, "away_p": 0.48, "start": "x"}]
+    assert G._team_ok("uta", "UTAH", "Utah Jazz") and G._team_ok("nhamp", "UNH", "New Hampshire Wildcats")
+    assert not G._team_ok("nham", "UNH", "Northern Arizona Lumberjacks")

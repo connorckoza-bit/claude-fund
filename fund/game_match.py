@@ -13,13 +13,28 @@ LEAGUES = {"nba": "nba", "nfl": "nfl", "nhl": "nhl", "cbb": "ncaab", "cfb": "nca
 # matches both teams.
 
 
+# Hiring, Dec 20 8:50 AM ET: 3 of 10 NBA games and 11 of 14 college games tonight had sportsbook odds but no match.
+# NBA: Polymarket uses was/pho/uta where ESPN uses WSH/PHX/UTAH. College: codes like nhamp, flst, maslow are the
+# name's letters in order, not a prefix. Both teams must still match exactly one game.
+ALIAS = {"was": "wsh", "pho": "phx", "uta": "utah", "nop": "no", "sas": "sa", "gsw": "gs", "nyk": "ny"}
+
+
+def _subseq(code, n):
+    """Letters of code in order within the first 2*len+2 letters of the name (nhamp in newhampshire, not in
+    northernarizonalumberjacks)."""
+    it = iter(n[:2 * len(code) + 2])
+    return all(ch in it for ch in code)
+
+
 def _team_ok(code, abbr, name):
     code = code.lower()
-    if code == (abbr or "").lower():
+    if code == (abbr or "").lower() or ALIAS.get(code) == (abbr or "").lower():
         return True
     n = "".join(ch for ch in (name or "").lower() if ch.isalpha())
     n2 = n.replace("state", "st")
-    return len(code) >= 4 and (n.startswith(code) or n2.startswith(code))
+    if len(code) < 4:
+        return False
+    return n.startswith(code) or n2.startswith(code) or (code[0] == n[:1] and _subseq(code, n))
 
 
 def _match(lg, t1, t2, games):
