@@ -50,6 +50,10 @@
    "project": "Run Lab passes on real money",
    "reports": [
     {
+     "t": "2026-12-20T01:11:15+00:00",
+     "text": "No settlements this hour; $26.06, 9 open bets. No new Lab passes (longshot and late-underdog failed)."
+    },
+    {
      "t": "2026-12-20T00:12:01+00:00",
      "text": "Portland stop-out -$1.96; fixed adopted bets to hold. No new Lab passes to deploy."
     },
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-19T16:14:51+00:00",
      "text": "Real bot now chooses among all 6 YES-buying US ghosts (best by value, 3+ settled or 5+ placed), within live caps."
-    },
-    {
-     "t": "2026-12-19T16:13:06+00:00",
-     "text": "Connor: early sells are optional, use them for quick profits or failing positions. Added a 'Real bot capabilities' section to TEAM_NOTES.md; ghosts now use the same exits as the real bot."
     }
    ],
-   "last_active": "2026-12-20T00:12:01+00:00"
+   "last_active": "2026-12-20T01:11:15+00:00"
   },
   "create_destroy": {
    "project": "Build the cross-venue bot (Polymarket vs Kalshi gaps) from the ideas queue",
