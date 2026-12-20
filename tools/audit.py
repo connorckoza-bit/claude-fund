@@ -21,7 +21,13 @@ for act in b.get("activities") or []:
         rebates += float(ch["amount"]["value"])
 gap = round(gap - rebates, 2)
 now = D.datetime.now(D.timezone.utc)
-a = {"t": now.isoformat(timespec="seconds"), "cash": b["cash"], "positions_value": pv, "equity": eq, "deposits": DEPOSITS,
+# Hiring, Dec 20 12:50 PM ET: the bot bought nothing for ~9h today (rate-limited scans hid tonight's games) and no
+# team noticed. Track hours since the last real buy; Auditor flags it to Executive when over 6h.
+buys = [e["t"] for e in d.get("log", []) if e.get("why", "").startswith(("BOUGHT", "BUY", "UNDERDOG", "CRASH BID filled"))]
+buys += [x.get("t") for x in d.get("closed", []) if x.get("t")] if not buys else []
+last_buy = max(buys) if buys else None
+hrs_since_buy = round((now - D.datetime.fromisoformat(last_buy)).total_seconds() / 3600, 1) if last_buy else None
+a = {"last_buy": last_buy, "hours_since_buy": hrs_since_buy, "buy_drought": bool(hrs_since_buy and hrs_since_buy > 6),"t": now.isoformat(timespec="seconds"), "cash": b["cash"], "positions_value": pv, "equity": eq, "deposits": DEPOSITS,
      "total_pnl": tot, "open_cost": s["open_cost"], "unrealized_vs_cost": unr, "realized_implied": rl,
      "closed_n": len(d.get("closed", [])), "strategy": s, "gap": gap, "fee_rebates_since_last": round(rebates, 2), "last_run": d["summary"]["t"]}
 json.dump(a, open(R / "state/audit.json", "w"), indent=1)
@@ -29,4 +35,4 @@ et = (now - D.timedelta(hours=5)).strftime("%b %-d %-I:%M %p ET")
 p = R / "TEAM_NOTES.md"; t = p.read_text()
 t = t.replace("## Audit\n", f"## Audit\n- {et} (Auditor): equity ${eq}, total {tot}, unrealized {unr}, realized {rl}; unexplained gap {gap}. Strategy {s['realized_total']} over {s['closed_bets']}.\n", 1)
 p.write_text(t)
-print(json.dumps({k: a[k] for k in ("equity", "total_pnl", "unrealized_vs_cost", "realized_implied", "gap", "last_run")}))
+print(json.dumps({k: a[k] for k in ("hours_since_buy", "buy_drought", "equity", "total_pnl", "unrealized_vs_cost", "realized_implied", "gap", "last_run")}))
