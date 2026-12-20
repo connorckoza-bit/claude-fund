@@ -325,15 +325,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T03:37:10+00:00",
+  "t": "2026-12-20T03:47:41+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 214,
-  "quoted_now": 40,
+  "markets_tracked": 216,
+  "quoted_now": 42,
   "open_bets": 5,
   "open_cost": 15.72,
   "cap": 130.0,
-  "keys": "OK: account value $124.10, buying power $106.38",
+  "keys": "OK: account value $123.18, buying power $106.38",
   "switch": "on"
  },
  "equity_log": [
@@ -776,6 +776,10 @@
   [
    "2026-12-20T03:37:10+00:00",
    124.1
+  ],
+  [
+   "2026-12-20T03:47:41+00:00",
+   123.18
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -967,7 +971,7 @@
  ],
  "breakdown": {
   "cash": 106.38,
-  "positions_value": 17.72,
+  "positions_value": 16.8,
   "buying_power": 106.38,
   "balance_fields": {
    "currentBalance": 106.38,
@@ -994,7 +998,7 @@
    "aec-cbb-bayl-wash-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "6.3000",
+     "value": "6.0000",
      "currency": "USD"
     },
     "cost": {
@@ -1010,7 +1014,7 @@
    "aec-cbb-byu-sdst-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "4.9000",
+     "value": "5.2000",
      "currency": "USD"
     },
     "cost": {
@@ -1026,7 +1030,7 @@
    "aec-nba-det-bos-2026-12-20": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.3000",
+     "value": "0.2800",
      "currency": "USD"
     },
     "cost": {
@@ -1042,7 +1046,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "3.4200",
+     "value": "2.5200",
      "currency": "USD"
     },
     "cost": {
@@ -10934,6 +10938,19 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11509,6 +11526,19 @@
       "comboEnabled": false,
       "politics": null,
       "eventSubcategory": "FOOTBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AQC.pdf",
       "protectedMarketAvailable": false
      },
