@@ -234,8 +234,15 @@ BET_FRAC = 0.02   # Dec 19 6:40 PM ET: compounding sim of the backtest (Connor: 
                   # average bet made +16%. At 2% of account value per bet the same 60 days ran $100 -> $127 (worst dip 36%).
 
 
-STRONG_FRAC, STRONG_GAP = 0.05, 0.05   # Dec 19 8:39 PM ET (Connor): bet 5% instead of 2% when the edge is heavy,
-# meaning the sportsbooks' fair price is 5+ points above what we pay. Still never more than $3 a bet.
+STRONG_FRAC, STRONG_GAP = 0.05, 0.05   # max bet fraction; gap counted as "heavy edge" in the log
+# Dec 19 8:40 PM ET (Connor: "the better the look the higher the percent"): bet size scales with how far the sportsbooks'
+# fair price is above what we pay: 2% with no gap, +0.5% per point of gap, up to 5% at a 6-point gap. Never over $3.
+
+
+def edge_frac(book_fair, price):
+    if book_fair is None:
+        return BET_FRAC
+    return round(min(STRONG_FRAC, BET_FRAC + max(0.0, book_fair - price) * 0.5), 4)
 
 
 def _stake(eq, price, frac=None):
@@ -275,7 +282,8 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
         except Exception:
             book_fair = None
         strong = book_fair is not None and book_fair - ask >= STRONG_GAP
-        qty = int(_stake(eq, ask, STRONG_FRAC if strong else None) // ask)
+        frac = edge_frac(book_fair, ask)
+        qty = int(_stake(eq, ask, frac) // ask)
         cost = qty * ask
         if qty < 1 or open_cost + cost > CAP or cost > buying_power:
             continue
@@ -288,9 +296,9 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
             except Exception as e:
                 log(f"ORDER FAILED {title}: {e}"); continue
         book[slug] = {"t": stamp, "title": title, "qty": qty, "price": ask, "cost": round(cost, 2), "order": oid,
-                      "hold": not dog_exit, "rule": "underdog", "sport": sp, "book_fair": book_fair, "strong": strong, **dog_exit}
+                      "hold": not dog_exit, "rule": "underdog", "sport": sp, "book_fair": book_fair, "strong": strong, "frac": frac, **dog_exit}
         open_cost += cost; buying_power -= cost; dogs += 1; events.add(ev)
-        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value{', HEAVY EDGE 5%: books say ' + f'{book_fair:.2f}' if strong else ''}, {'stop at -15c' if dog_exit else 'hold to the end'})")
+        log(f"{'BUY' if live else 'DRY RUN, would buy'} {qty} YES @ {ask:.2f} (${cost:.2f}): {title} (underdog value{f', books say {book_fair:.2f}, betting {frac:.1%}' if book_fair is not None else ''}, {'stop at -15c' if dog_exit else 'hold to the end'})")
     # --- 2. crash bids (resting GTC bids) ---
     resting = st.setdefault("resting", {})
     open_ids = None

@@ -160,6 +160,7 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - 2026-12-19T22:38 UTC: equity $28.77 (cash $2.12 + positions $26.65); realized +0.65, unrealized vs cost -1.06; 3 underdog buys filled; ghosts not checked for activity (no longer drive real money).
 
 ## Real-money decisions
+- 2026-12-20 01:42 UTC (Connor): bet size scales with the sportsbook gap: 2% with no gap, +0.5% per point, max 5% (6+ pts). $3 max per bet.
 - 2026-12-20 01:40 UTC (Connor): loss stop REMOVED completely. Heavy-edge underdogs (sportsbook fair 5+ pts above our price) bet 5% of the account instead of 2%; $3 max per bet unchanged.
 - 2026-12-20 01:38 UTC (Connor, decision card): 40% loss stop now measured from the strategy start $23.57 (halts below $14.14), not $35.34.
 - 2026-12-20 01:35 UTC (Connor): sell every position taken before the backtest strategy (Wembanyama MVP, Panthers NFC South, Georgia CFB) at the best bid, retrying each run until gone (LIQUIDATE_LEGACY). Track the strategy alone: state.json 'strategy' = daily P&L of underdog + crash-bid bets only, shown on the Real Money Desk.
