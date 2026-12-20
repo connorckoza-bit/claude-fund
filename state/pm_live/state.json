@@ -451,10 +451,15 @@
    "t": "2026-12-20T19:50:42+00:00",
    "live": true,
    "why": "CLOSED/SETTLED: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
+  },
+  {
+   "t": "2026-12-20T20:10:13+00:00",
+   "live": true,
+   "why": "SETTLEMENT FOUND: Manhattan vs. New Hampshire: Manhattan vs New Hampshire P&L +4.34"
   }
  ],
  "summary": {
-  "t": "2026-12-20T20:05:35+00:00",
+  "t": "2026-12-20T20:10:13+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 146,
@@ -462,7 +467,7 @@
   "open_bets": 4,
   "open_cost": 9.5,
   "cap": 130.0,
-  "keys": "OK: account value $121.03, buying power $117.64",
+  "keys": "OK: account value $120.85, buying power $117.64",
   "switch": "on"
  },
  "equity_log": [
@@ -1285,6 +1290,10 @@
   [
    "2026-12-20T20:05:35+00:00",
    121.03
+  ],
+  [
+   "2026-12-20T20:10:13+00:00",
+   120.85
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1593,13 +1602,13 @@
    "sell_misses": 1,
    "slug": "aec-cbb-manh-nhamp-2026-12-20",
    "closed_t": "2026-12-20T19:50:42+00:00",
-   "payout": null,
-   "pnl": null
+   "payout": 8.0,
+   "pnl": 4.34
   }
  ],
  "breakdown": {
   "cash": 117.64,
-  "positions_value": 3.39,
+  "positions_value": 3.21,
   "buying_power": 117.64,
   "balance_fields": {
    "currentBalance": 117.64,
@@ -1626,7 +1635,7 @@
    "aec-cbb-idhst-ndkst-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "0.3600",
+     "value": "0.1800",
      "currency": "USD"
     },
     "cost": {
@@ -25090,14 +25099,14 @@
     "staked": 12.59
    },
    "2026-12-20": {
-    "pnl": -8.35,
-    "bets": 4,
-    "wins": 0,
-    "staked": 8.35
+    "pnl": -4.01,
+    "bets": 5,
+    "wins": 1,
+    "staked": 12.01
    }
   },
-  "realized_total": -4.71,
-  "closed_bets": 9,
+  "realized_total": -0.37,
+  "closed_bets": 10,
   "open_bets": 4,
   "open_cost": 9.5
  }

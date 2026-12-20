@@ -50,6 +50,23 @@
    "fee": 0.1981,
    "cost": 3.1981,
    "status": "open"
+  },
+  "tc-temp-laxhigh-2026-12-21-gte66lt67f": {
+   "t": "2026-12-20T20:10:23+00:00",
+   "title": "Highest temperature in Los Angeles on December 21?: 66-67F",
+   "event": "temp-laxhigh-2026-12-21",
+   "end": "2026-12-22T08:00:00Z",
+   "market_end": "2026-12-22T13:00:00Z",
+   "hours_left": 35.8,
+   "ask": 0.05,
+   "bid": 0.03,
+   "spread": 0.02,
+   "ask_depth": 21,
+   "bid_depth": 3,
+   "qty": 60,
+   "fee": 0.1981,
+   "cost": 3.1981,
+   "status": "open"
   }
  },
  "seen": {
@@ -413,6 +430,140 @@
    "last": "2026-12-20T20:05:42+00:00",
    "bid": 0.2,
    "ask": 0.35
+  },
+  "tc-temp-laxhigh-2026-12-21-gte66lt67f": {
+   "event": "temp-laxhigh-2026-12-21",
+   "title": "Highest temperature in Los Angeles on December 21?: 66-67F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 1,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.03,
+   "ask": 0.05
+  },
+  "tc-temp-laxhigh-2026-12-21-lt62f": {
+   "event": "temp-laxhigh-2026-12-21",
+   "title": "Highest temperature in Los Angeles on December 21?: under 62F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.01,
+   "ask": 0.04
+  },
+  "tc-temp-laxhigh-2026-12-21-gte68lt69f": {
+   "event": "temp-laxhigh-2026-12-21",
+   "title": "Highest temperature in Los Angeles on December 21?: 68-69F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.01,
+   "ask": 0.03
+  },
+  "tc-temp-laxhigh-2026-12-21-gte70f": {
+   "event": "temp-laxhigh-2026-12-21",
+   "title": "Highest temperature in Los Angeles on December 21?: 70F or more",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": null,
+   "ask": 0.03
+  },
+  "tc-temp-sfohigh-2026-12-21-gte52lt53f": {
+   "event": "temp-sfohigh-2026-12-21",
+   "title": "Highest temperature in San Francisco on December 21?: 52-53F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.44,
+   "ask": 0.53
+  },
+  "tc-temp-sfohigh-2026-12-21-gte54lt55f": {
+   "event": "temp-sfohigh-2026-12-21",
+   "title": "Highest temperature in San Francisco on December 21?: 54-55F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.34,
+   "ask": 0.35
+  },
+  "tc-temp-sfohigh-2026-12-21-gte56f": {
+   "event": "temp-sfohigh-2026-12-21",
+   "title": "Highest temperature in San Francisco on December 21?: 56F or more",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.01,
+   "ask": 0.12,
+   "wide": 0.11
+  },
+  "tc-temp-sfohigh-2026-12-21-gte50lt51f": {
+   "event": "temp-sfohigh-2026-12-21",
+   "title": "Highest temperature in San Francisco on December 21?: 50-51F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.01,
+   "ask": 0.1,
+   "wide": 0.09
+  },
+  "tc-temp-sfohigh-2026-12-21-gte48lt49f": {
+   "event": "temp-sfohigh-2026-12-21",
+   "title": "Highest temperature in San Francisco on December 21?: 48-49F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": null,
+   "ask": 0.04
+  },
+  "tc-temp-sfohigh-2026-12-21-lt48f": {
+   "event": "temp-sfohigh-2026-12-21",
+   "title": "Highest temperature in San Francisco on December 21?: under 48F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": null,
+   "ask": 0.04
+  },
+  "tc-temp-phlhigh-2026-12-21-gte56f": {
+   "event": "temp-phlhigh-2026-12-21",
+   "title": "Highest temperature in Philadelphia on December 21?: 56F or more",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.49,
+   "ask": 0.5
+  },
+  "tc-temp-phlhigh-2026-12-21-gte54lt55f": {
+   "event": "temp-phlhigh-2026-12-21",
+   "title": "Highest temperature in Philadelphia on December 21?: 54-55F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:10:23+00:00",
+   "bid": 0.42,
+   "ask": 0.44
   }
  },
  "log": [
@@ -427,27 +578,31 @@
   {
    "t": "2026-12-20T20:05:42+00:00",
    "why": "FAKE BUY 60 YES @ 0.05 (bid 0.04, 34h left): Highest temperature in Chicago on December 21?: 42-43F"
+  },
+  {
+   "t": "2026-12-20T20:10:23+00:00",
+   "why": "FAKE BUY 60 YES @ 0.05 (bid 0.03, 36h left): Highest temperature in Los Angeles on December 21?: 66-67F"
   }
  ],
  "quotes": {
-  "in_band": 11,
-  "in_band_tight": 2,
-  "calls": 33,
+  "in_band": 14,
+  "in_band_tight": 3,
+  "calls": 45,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T20:05:42+00:00",
+  "t": "2026-12-20T20:10:23+00:00",
   "settled": 0,
   "won": 0,
-  "open": 2,
+  "open": 3,
   "city_days": 0,
   "avg_ret_per_bet": 0.0,
   "staked": 0,
   "pnl": 0,
   "roi": 0.0,
   "t_stat": null,
-  "avg_spread": 0.015,
-  "tight_share": 0.182,
+  "avg_spread": 0.0167,
+  "tight_share": 0.214,
   "going_well": false
  }
 }
