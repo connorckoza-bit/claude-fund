@@ -466,15 +466,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T16:20:36+00:00",
+  "t": "2026-12-20T16:26:57+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 139,
-  "quoted_now": 34,
+  "quoted_now": 25,
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
-  "keys": "OK: account value $125.10, buying power $109.81",
+  "keys": "OK: account value $125.19, buying power $109.81",
   "switch": "on"
  },
  "equity_log": [
@@ -1157,6 +1157,10 @@
   [
    "2026-12-20T16:20:36+00:00",
    125.1
+  ],
+  [
+   "2026-12-20T16:26:57+00:00",
+   125.19
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1416,7 +1420,7 @@
  ],
  "breakdown": {
   "cash": 109.81,
-  "positions_value": 15.29,
+  "positions_value": 15.38,
   "buying_power": 109.81,
   "balance_fields": {
    "currentBalance": 109.81,
@@ -1491,7 +1495,7 @@
    "aec-nba-det-bos-2026-12-20": {
     "netPosition": "1",
     "cashValue": {
-     "value": "0.2700",
+     "value": "0.2600",
      "currency": "USD"
     },
     "cost": {
@@ -1539,7 +1543,7 @@
    "aec-wcbb-mrcy-robms-2026-12-20": {
     "netPosition": "5",
     "cashValue": {
-     "value": "1.4000",
+     "value": "1.5000",
      "currency": "USD"
     },
     "cost": {
@@ -2388,6 +2392,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -8366,6 +8383,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -8883,6 +8913,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -9400,6 +9443,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -19717,7 +19773,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-20T14:23:48Z",
+      "updatedAt": "2026-12-20T16:09:25Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -20292,7 +20348,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-20T14:23:48Z",
+      "updatedAt": "2026-12-20T16:09:25Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -20853,7 +20909,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:18Z",
-      "updatedAt": "2026-12-20T15:24:04Z",
+      "updatedAt": "2026-12-20T16:09:24Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T17:00:00Z",
@@ -21368,7 +21424,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:18Z",
-      "updatedAt": "2026-12-20T15:24:04Z",
+      "updatedAt": "2026-12-20T16:09:24Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T17:00:00Z",
@@ -21985,6 +22041,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
