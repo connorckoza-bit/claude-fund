@@ -29,7 +29,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -272,10 +272,14 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 26.73
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 26.79
    }
   ],
   "trades": 0,
-  "value": 26.73,
+  "value": 26.79,
   "ghost": true,
   "venue": "Polymarket US",
   "eliminated": {
@@ -286,7 +290,7 @@
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia"
+   "YES @ 48%: Georgia"
   ]
  },
  "pm_momentum_max": {
@@ -319,7 +323,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -792,17 +796,21 @@
    {
     "t": "2026-12-20T15:08:45+00:00",
     "value": 23.45
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 23.51
    }
   ],
   "trades": 11,
-  "value": 23.45,
+  "value": 23.51,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2178,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia",
+   "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
@@ -840,7 +848,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -1247,17 +1255,21 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 26.14
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 26.2
    }
   ],
   "trades": 8,
-  "value": 26.14,
+  "value": 26.2,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1848,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia",
+   "YES @ 48%: Georgia",
    "YES @ 56%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
@@ -1295,7 +1307,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -1696,17 +1708,21 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 22.63
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 22.69
    }
   ],
   "trades": 7,
-  "value": 22.63,
+  "value": 22.69,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.243,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia",
+   "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
    "YES @ 47%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
@@ -1742,7 +1758,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -2119,17 +2135,21 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 26.85
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 26.91
    }
   ],
   "trades": 7,
-  "value": 26.85,
+  "value": 26.91,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1163,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia",
+   "YES @ 48%: Georgia",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 79%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
@@ -2165,7 +2185,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -2512,17 +2532,21 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 21.9
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 21.96
    }
   ],
   "trades": 8,
-  "value": 21.9,
+  "value": 21.96,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2624,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia",
+   "YES @ 48%: Georgia",
    "NO @ 46%: St. Bonaventure (W) vs. UAlbany (W): St. Bonaventure (W) vs UAlbany (W)",
    "NO @ 32%: San Francisco vs. George Washington: San Francisco vs George Washington",
    "NO @ 29%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
@@ -2559,7 +2583,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -3082,17 +3106,21 @@
    {
     "t": "2026-12-20T15:08:45+00:00",
     "value": 23.5
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 23.56
    }
   ],
   "trades": 14,
-  "value": 23.5,
+  "value": 23.56,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2175,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia",
+   "YES @ 48%: Georgia",
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
@@ -3130,7 +3158,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -3445,17 +3473,21 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 28.29
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 28.35
    }
   ],
   "trades": 2,
-  "value": 28.29,
+  "value": 28.35,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1253,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia"
+   "YES @ 48%: Georgia"
   ]
  },
  "pm_us_quick_tp": {
@@ -3488,7 +3520,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -4041,17 +4073,21 @@
    {
     "t": "2026-12-20T15:08:45+00:00",
     "value": 23.23
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 23.29
    }
   ],
   "trades": 19,
-  "value": 23.23,
+  "value": 23.29,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2266,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia",
+   "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
@@ -4089,7 +4125,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -4316,17 +4352,21 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 26.93
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 26.99
    }
   ],
   "trades": 0,
-  "value": 26.93,
+  "value": 26.99,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.0948,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia"
+   "YES @ 48%: Georgia"
   ]
  },
  "pm_us_tipoff_drift": {
@@ -4359,7 +4399,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -4594,17 +4634,21 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 26.73
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 26.79
    }
   ],
   "trades": 0,
-  "value": 26.73,
+  "value": 26.79,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1015,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia"
+   "YES @ 48%: Georgia"
   ]
  },
  "pm_us_edge_maker": {
@@ -4637,7 +4681,7 @@
     "title": "Georgia",
     "side": "YES",
     "entry": 0.5067,
-    "price": 0.47,
+    "price": 0.48,
     "stake": 3.04,
     "shares": 6,
     "inherited": true
@@ -4928,10 +4972,14 @@
    {
     "t": "2026-12-20T15:23:17+00:00",
     "value": 26.73
+   },
+   {
+    "t": "2026-12-20T15:30:43+00:00",
+    "value": 26.79
    }
   ],
   "trades": 0,
-  "value": 26.73,
+  "value": 26.79,
   "ghost": true,
   "venue": "Polymarket US",
   "orders": {},
@@ -4939,7 +4987,7 @@
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
-   "YES @ 47%: Georgia"
+   "YES @ 48%: Georgia"
   ]
  }
 }
