@@ -615,10 +615,10 @@
    "event": "temp-phlhigh-2026-12-21",
    "title": "Highest temperature in Philadelphia on December 21?: 50-51F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 6,
+   "n": 7,
    "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T22:28:38+00:00",
+   "last": "2026-12-20T22:53:39+00:00",
    "bid": 0.01,
    "ask": 0.04,
    "wide": 0.04
@@ -627,10 +627,10 @@
    "event": "temp-phlhigh-2026-12-21",
    "title": "Highest temperature in Philadelphia on December 21?: 48-49F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 3,
+   "n": 4,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T21:49:32+00:00",
+   "last": "2026-12-20T22:53:39+00:00",
    "bid": 0.01,
    "ask": 0.02
   },
@@ -682,13 +682,13 @@
    "event": "temp-aushigh-2026-12-21",
    "title": "Highest temperature in Austin on December 21?: under 68F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 6,
-   "in_band": 6,
+   "n": 7,
+   "in_band": 7,
    "tight": 0,
-   "last": "2026-12-20T22:28:38+00:00",
-   "bid": 0.05,
-   "ask": 0.11,
-   "wide": 0.06
+   "last": "2026-12-20T22:53:39+00:00",
+   "bid": 0.07,
+   "ask": 0.12,
+   "wide": 0.05
   },
   "tc-temp-aushigh-2026-12-21-gte74lt75f": {
    "event": "temp-aushigh-2026-12-21",
@@ -739,13 +739,13 @@
    "event": "temp-auslow-2026-12-21",
    "title": "Lowest temperature in Austin on December 21?: 54-55F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 5,
-   "in_band": 4,
+   "n": 6,
+   "in_band": 5,
    "tight": 0,
-   "last": "2026-12-20T22:28:38+00:00",
-   "bid": null,
-   "ask": 0.16,
-   "wide": null
+   "last": "2026-12-20T22:53:39+00:00",
+   "bid": 0.03,
+   "ask": 0.13,
+   "wide": 0.1
   },
   "tc-temp-auslow-2026-12-21-gte52lt53f": {
    "event": "temp-auslow-2026-12-21",
@@ -774,10 +774,10 @@
    "event": "temp-auslow-2026-12-21",
    "title": "Lowest temperature in Austin on December 21?: under 50F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 4,
-   "in_band": 3,
+   "n": 5,
+   "in_band": 4,
    "tight": 0,
-   "last": "2026-12-20T22:28:38+00:00",
+   "last": "2026-12-20T22:53:39+00:00",
    "bid": null,
    "ask": 0.06,
    "wide": null
@@ -1028,13 +1028,13 @@
   }
  ],
  "quotes": {
-  "in_band": 114,
+  "in_band": 117,
   "in_band_tight": 5,
-  "calls": 332,
+  "calls": 337,
   "errors": 5
  },
  "summary": {
-  "t": "2026-12-20T22:48:48+00:00",
+  "t": "2026-12-20T22:53:39+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1045,7 +1045,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.044,
+  "tight_share": 0.043,
   "going_well": false
  }
 }
