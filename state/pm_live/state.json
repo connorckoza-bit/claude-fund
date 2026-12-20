@@ -454,7 +454,11 @@
   "open_cost": 18.06,
   "cap": 130.0,
   "keys": "OK: account value $124.66, buying power $107.66",
-  "switch": "on"
+  "switch": "on",
+  "last_error": {
+   "t": "2026-12-20T06:07:25+00:00",
+   "why": "Polymarket's Cloudflare blocked this GitHub server"
+  }
  },
  "equity_log": [
   [
