@@ -25,6 +25,8 @@ jobs:
             git rebase --abort 2>/dev/null || true
             git fetch -q origin main && git checkout -q -B main origin/main
             timeout 240 python -m fund.pm_live || echo "pm_live failed or timed out (continuing)"
+            # 30-day forecast for the site (Dec 20), once per run; offline, no Polymarket calls
+            [ "$i" -eq 1 ] && { timeout 60 python -m fund.forecast || echo "forecast failed (continuing)"; }
             # Weather longshot ghost (fake money, keyless client, own file). Its time comes out of the sleep below.
             t0=$(date +%s)
             timeout 90 python -m fund.us_ghosts weather || echo "weather ghost failed or timed out (continuing)"

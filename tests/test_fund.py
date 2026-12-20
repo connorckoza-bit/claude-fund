@@ -1432,3 +1432,17 @@ def test_game_match_aliases_and_letter_order():
              {"league": "ncaab", "status": "pre", "home": "New Hampshire Wildcats", "home_abbr": "UNH", "away": "Manhattan Jaspers", "away_abbr": "MAN", "home_p": 0.52, "away_p": 0.48, "start": "x"}]
     assert G._team_ok("uta", "UTAH", "Utah Jazz") and G._team_ok("nhamp", "UNH", "New Hampshire Wildcats")
     assert not G._team_ok("nham", "UNH", "Northern Arizona Lumberjacks")
+
+
+def test_forecast_simulate_moves_with_edge():
+    import numpy as np
+    from fund import forecast as F
+    good = [(0.3, 2.5), (0.3, -1.0), (0.3, -1.0)]          # +17% a bet on average at 30c
+    bad = [(0.3, 1.0), (0.3, -1.0), (0.3, -1.0)]
+    old = F.PATHS; F.PATHS = 300
+    try:
+        fg, dg, _ = F.simulate(100.0, good, [], 5, np.random.default_rng(1))
+        fb, db, _ = F.simulate(100.0, bad, [], 5, np.random.default_rng(1))
+    finally:
+        F.PATHS = old
+    assert np.median(fg) > 100 > np.median(fb) and (dg >= 0).all()

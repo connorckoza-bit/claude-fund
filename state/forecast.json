@@ -1,0 +1,106 @@
+{
+ "t": "2026-12-20T19:12:40+00:00",
+ "days": 30,
+ "paths": 4000,
+ "start_equity": 123.66,
+ "bets_per_day": 11.6,
+ "expected_bets": 348,
+ "per_bet": {
+  "backtest": 0.1176,
+  "backtest_n": 731,
+  "live": -0.5282,
+  "live_n": 9,
+  "live_weight": 0.153,
+  "cautious": 0.0588,
+  "blended": -0.0308
+ },
+ "return": {
+  "p10": -0.6426,
+  "p25": -0.4786,
+  "median": -0.22,
+  "mean": -0.0683,
+  "p75": 0.1705,
+  "p90": 0.7321
+ },
+ "equity": {
+  "p10": 44.2,
+  "median": 96.45,
+  "p90": 214.19
+ },
+ "chance_up": 0.337,
+ "worst_dip": {
+  "median": 0.4952,
+  "p90": 0.7081
+ },
+ "hist": [
+  301,
+  866,
+  879,
+  662,
+  440,
+  286,
+  165,
+  154,
+  73,
+  62,
+  41,
+  23,
+  13,
+  11,
+  8,
+  6,
+  6,
+  1,
+  0,
+  2,
+  0,
+  0,
+  0,
+  1
+ ],
+ "hist_edges": [
+  -0.9061,
+  -0.6728,
+  -0.4394,
+  -0.206,
+  0.0273,
+  0.2607,
+  0.494,
+  0.7274,
+  0.9608,
+  1.1941,
+  1.4275,
+  1.6609,
+  1.8942,
+  2.1276,
+  2.361,
+  2.5943,
+  2.8277,
+  3.061,
+  3.2944,
+  3.5278,
+  3.7611,
+  3.9945,
+  4.2279,
+  4.4612,
+  4.6946
+ ],
+ "cases": {
+  "cautious": {
+   "median": -0.22,
+   "p10": -0.6426,
+   "p90": 0.7321,
+   "chance_up": 0.337,
+   "dip_median": 0.4952
+  },
+  "backtest": {
+   "median": 0.1148,
+   "p10": -0.4844,
+   "p90": 1.4089,
+   "chance_up": 0.574,
+   "dip_median": 0.4042
+  }
+ },
+ "headline": "cautious",
+ "note": "Simulation, not a promise. Built from 60 days of past games plus our settled real bets; the real results count for more as they pile up. Past edges can shrink or vanish."
+}
