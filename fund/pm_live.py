@@ -63,7 +63,8 @@ STRATEGY_START = "2026-12-19T22:30:00+00:00"   # only bets opened before this co
 # Dec 19 8:24 PM ET (Connor: "Sell all positions that were taken before employing this strategy"): any open bet that the
 # strategy did not make is sold at the best bid, every run, until none are left.
 LIQUIDATE_LEGACY = True
-DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 25   # Dec 19 11 PM ET (Connor: "raise it to as many as you can"): 5 -> 25
+DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.25, 0.35, 25   # Dec 20 2:24 PM ET (Connor, card): 20-25c dogs lost in the later half of the data, dropped.
+#   # Dec 19 11 PM ET (Connor: "raise it to as many as you can"): 5 -> 25
 # Dec 19 11 PM ET favorites backtest: buying 55-85c favorites loses 7-9% a bet (t -2.5 to -3.6), so no favorite rule.
 # The one strong exception: college basketball sides at 35-45c won 58% vs 40% priced (+37%/bet, t=3.2, both halves),
 # so college basketball underdogs are bought up to 45c.
@@ -78,7 +79,7 @@ GAME_PREFIXES = ("aec-", "atc-")
 #   overall, small sample) and tennis (-9%, no test data).
 #   Crash bids: take profit +20c / stop -15c for all sports (+28.5% vs +22.5% holding, better on both halves).
 #   Skip soccer, EPL and UFC (lost on both halves, small samples).
-DOG_RULES = {"epl": {"sl": 0.15}, "nhl": None, "nfl": None, "tennis": None}
+DOG_RULES = {"epl": None, "nhl": None, "nfl": None, "tennis": None}   # Dec 20 (Connor, card): EPL had ~no edge in either half
 CRASH_EXIT = {"tp": 0.20, "sl": 0.15}
 CRASH_SKIP = {"soccer", "epl", "ufc"}
 
@@ -272,7 +273,7 @@ def edge_frac(book_fair, price):
 # 12 hours before the game, not earlier. Games end ~3h after they start, so the window is "ends within 15h".
 OLD_GHOSTS = False
 GAME_END = {}
-DOG_EARLY_HOURS = 15
+DOG_EARLY_HOURS = 7   # Dec 20 2:24 PM ET (Connor, card): buy ~4h before start (games end ~3h after), was 12h
 
 
 def _too_early(slug, now):
@@ -283,7 +284,7 @@ def _too_early(slug, now):
         st = start_of(slug, load())
         if st:
             s0 = datetime.fromisoformat(str(st).replace("Z", "+00:00"))
-            return s0 > now + timedelta(hours=12)
+            return s0 > now + timedelta(hours=4)
     except Exception:
         pass
     end = GAME_END.get(slug)

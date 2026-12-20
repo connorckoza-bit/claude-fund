@@ -1279,7 +1279,7 @@ def test_backtest_v1_sport_rules():
     from fund import pm_live as L
     assert L.sport_of("aec-nba-lal-den-2026-12-19") == "nba" and L.sport_of("aec-wcbb-scup-camp-2026-12-19") == "ncaa-basketball"
     assert L.sport_of("atc-j1-jef-cer-2026-12-18-jef") == "soccer" and L.sport_of("atc-epl-ars-che-2026-12-20-ars") == "epl"
-    assert L.DOG_RULES["nhl"] is None and L.DOG_RULES["epl"] == {"sl": 0.15} and "soccer" in L.CRASH_SKIP
+    assert L.DOG_RULES["nhl"] is None and L.DOG_RULES["epl"] is None and "soccer" in L.CRASH_SKIP
 
 
 def test_lab_pass_bar(monkeypatch):
@@ -1414,7 +1414,7 @@ def test_dog_early_window():
     from datetime import datetime, timezone, timedelta
     from fund import pm_live as L
     now = datetime(2026, 12, 20, 12, tzinfo=timezone.utc)
-    L.GAME_END.update({"a": (now + timedelta(hours=10)).isoformat(), "b": (now + timedelta(hours=30)).isoformat()})
+    L.GAME_END.update({"a": (now + timedelta(hours=5)).isoformat(), "b": (now + timedelta(hours=30)).isoformat()})
     assert not L._too_early("a", now) and L._too_early("b", now) and not L._too_early("unknown", now)
 
 

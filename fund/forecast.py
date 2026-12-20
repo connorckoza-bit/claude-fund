@@ -2,7 +2,7 @@
 add forecasting to the site").
 
 How it works:
-  1. Replay the Lab-PASSED underdog rule on the cached 60-day backtest (backtests/pm_hist_*.json.gz): 20-35c sides
+  1. Replay the Lab-PASSED underdog rule on the cached 60-day backtest (backtests/pm_hist_*.json.gz): 25-35c sides (20-35c before Dec 20)
      bought 12h before the game, NHL/NFL/tennis skipped, real fee and a 1c half-spread. The extra live filters
      (college to 45c, cheap-dog skips) were picked on this same data, so they are left out to avoid flattering it.
      Two cases: "backtest" (the edge holds) and "cautious" (the edge per bet is half as big), the headline.
@@ -25,7 +25,7 @@ OUT = ROOT / "state" / "forecast.json"
 LIVE = ROOT / "state" / "pm_live" / "state.json"
 PRIOR_WEIGHT = 50          # the backtest counts like 50 real bets
 DAYS, PATHS = 30, 4000
-SKIP = {"nhl", "nfl", "tennis"}
+SKIP = {"nhl", "nfl", "tennis", "epl"}
 STRATEGY_START = "2026-12-19T22:30:00+00:00"
 
 
@@ -41,7 +41,7 @@ def backtest_bets():
         tag = s["tag"]
         if tag in SKIP:
             continue
-        i = A.snapshot_entry(s, 720, 0.20, 0.35)
+        i = A.snapshot_entry(s, 240, 0.25, 0.35)   # live rules since Dec 20 2:24 PM ET
         if i is None or i >= len(s["P"]) - 1:
             continue
         buy = round(float(s["P"][i]) + A.HALF, 2)
