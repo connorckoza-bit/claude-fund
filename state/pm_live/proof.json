@@ -1,0 +1,51 @@
+{
+ "fake": {},
+ "real": {
+  "aec-nba-uta-cle-2026-12-20": {
+   "t": "2026-12-19T22:33:12+00:00",
+   "title": "UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers",
+   "rule": "underdog",
+   "paid": 0.304,
+   "start": "2026-12-20T23:00:00+00:00",
+   "close": 0.265,
+   "close_t": "2026-12-20T21:19:15+00:00"
+  },
+  "aec-nba-det-bos-2026-12-20": {
+   "t": "2026-12-19T23:21:29+00:00",
+   "title": "DET Pistons vs. BOS Celtics: Detroit Pistons vs Boston Celtics",
+   "rule": "underdog",
+   "paid": 0.34,
+   "start": "2026-12-21T01:00:00+00:00",
+   "close": 0.235,
+   "close_t": "2026-12-20T21:19:15+00:00"
+  }
+ },
+ "summary": {
+  "t": "2026-12-20T21:19:15+00:00",
+  "real": {
+   "n": 12,
+   "avg": -0.464,
+   "t": -1.55,
+   "win_rate": 0.25,
+   "needed": 150
+  },
+  "fake": {
+   "n": 0,
+   "avg": null,
+   "t": null,
+   "win_rate": null,
+   "needed": null
+  },
+  "fake_open": 0,
+  "clv": {
+   "n": 0,
+   "avg": null,
+   "t": null,
+   "win_rate": null,
+   "needed": 75,
+   "avg_cents": null,
+   "beat_share": null
+  },
+  "edge_assumed": 0.17
+ }
+}
