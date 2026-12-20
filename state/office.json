@@ -198,6 +198,10 @@
    "project": "Hourly money check",
    "reports": [
     {
+     "t": "2026-12-20T14:37:42+00:00",
+     "text": "Equity $122.52, total -$12.82 = realized -$12.25 + open -$0.57. No gap; last run 14:32 UTC. Audit is now one command: tools/audit.py."
+    },
+    {
      "t": "2026-12-20T13:37:42+00:00",
      "text": "Hourly reconcile done; see state/audit.json."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-20T05:37:40+00:00",
      "text": "Books reconcile; runs healthy."
-    },
-    {
-     "t": "2026-12-20T04:37:31+00:00",
-     "text": "Account $129.61 (up $6 since deposit); settlement fixes working (Bulls recorded, Baylor sold +$1.53). No gap."
     }
    ],
-   "last_active": "2026-12-20T13:37:42+00:00"
+   "last_active": "2026-12-20T14:37:42+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
