@@ -46,7 +46,7 @@
    "title": "BYU vs. San Diego State: BYU vs San Diego State",
    "qty": 10,
    "price": 0.34,
-   "cost": 3.4,
+   "cost": 3.45,
    "order": "EE99W0K036T9",
    "hold": true,
    "rule": "underdog",
@@ -325,15 +325,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T03:25:35+00:00",
+  "t": "2026-12-20T03:31:46+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 213,
-  "quoted_now": 26,
+  "quoted_now": 14,
   "open_bets": 5,
-  "open_cost": 15.67,
+  "open_cost": 15.72,
   "cap": 130.0,
-  "keys": "OK: account value $122.00, buying power $106.38",
+  "keys": "OK: account value $124.31, buying power $106.38",
   "switch": "on"
  },
  "equity_log": [
@@ -768,6 +768,10 @@
   [
    "2026-12-20T03:25:35+00:00",
    122.15
+  ],
+  [
+   "2026-12-20T03:31:46+00:00",
+   124.21
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -959,7 +963,7 @@
  ],
  "breakdown": {
   "cash": 106.38,
-  "positions_value": 15.62,
+  "positions_value": 17.93,
   "buying_power": 106.38,
   "balance_fields": {
    "currentBalance": 106.38,
@@ -1002,7 +1006,7 @@
    "aec-cbb-byu-sdst-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "3.3000",
+     "value": "5.7000",
      "currency": "USD"
     },
     "cost": {
@@ -1034,7 +1038,7 @@
    "aec-nba-lal-den-2026-12-19": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.5200",
+     "value": "2.4300",
      "currency": "USD"
     },
     "cost": {
@@ -12808,6 +12812,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14904,6 +14921,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -21092,6 +21122,6 @@
   "realized_total": -0.68,
   "closed_bets": 2,
   "open_bets": 4,
-  "open_cost": 9.7
+  "open_cost": 9.75
  }
 }

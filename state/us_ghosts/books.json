@@ -204,7 +204,7 @@
  "pm_momentum_max": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 0.1893999999999978,
+  "cash": 1.6693999999999978,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -268,18 +268,9 @@
     "title": "49ers",
     "side": "YES",
     "entry": 0.34,
-    "price": 0.3,
+    "price": 0.31,
     "stake": 2.72,
     "shares": 8
-   },
-   "aec-nba-lal-den-2026-12-19": {
-    "t": "2026-12-20T02:57:23+00:00",
-    "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
-    "side": "YES",
-    "entry": 0.43,
-    "price": 0.36,
-    "stake": 2.58,
-    "shares": 6
    },
    "aec-wcbb-ballst-oregst-2026-12-19": {
     "t": "2026-12-20T03:19:39+00:00",
@@ -376,6 +367,11 @@
     "t": "2026-12-20T03:19:39+00:00",
     "value": 25.6,
     "why": "BET $2.87 on YES at 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W) (moved +9% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 25.4,
+    "why": "SOLD (stop loss): LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (YES) $1.48 on $2.58"
    }
   ],
   "history": [
@@ -558,10 +554,14 @@
    {
     "t": "2026-12-20T03:25:35+00:00",
     "value": 25.4
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 24.8
    }
   ],
   "trades": 10,
-  "value": 25.4,
+  "value": 24.8,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.2054,
@@ -572,8 +572,7 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 30%: 49ers",
-   "YES @ 36%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
+   "YES @ 31%: 49ers",
    "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
   ]
  },
@@ -935,7 +934,7 @@
  "pm_momentum_strict": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 8.087199999999998,
+  "cash": 9.567199999999998,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -975,15 +974,6 @@
     "price": 0.72,
     "stake": 2.88,
     "shares": 4
-   },
-   "aec-nba-lal-den-2026-12-19": {
-    "t": "2026-12-20T02:53:50+00:00",
-    "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
-    "side": "YES",
-    "entry": 0.46,
-    "price": 0.36,
-    "stake": 2.76,
-    "shares": 6
    },
    "aec-wcbb-ballst-oregst-2026-12-19": {
     "t": "2026-12-20T03:19:39+00:00",
@@ -1035,6 +1025,11 @@
     "t": "2026-12-20T03:19:39+00:00",
     "value": 26.37,
     "why": "BET $2.87 on YES at 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W) (moved +9% vs ~3-8h ago)"
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 26.26,
+    "why": "SOLD (stop loss): LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (YES) $1.48 on $2.76"
    }
   ],
   "history": [
@@ -1189,19 +1184,22 @@
    {
     "t": "2026-12-20T03:19:39+00:00",
     "value": 26.26
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 25.58
    }
   ],
   "trades": 4,
-  "value": 26.26,
+  "value": 25.58,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.1173,
+  "worst_drop": -0.1402,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "YES @ 36%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
   ]
  },
@@ -1800,7 +1798,7 @@
  "pm_us_game_momentum_3h": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 4.0905999999999985,
+  "cash": 5.570599999999999,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1858,15 +1856,6 @@
     "price": 0.6,
     "stake": 2.44,
     "shares": 4
-   },
-   "aec-nba-lal-den-2026-12-19": {
-    "t": "2026-12-20T02:53:50+00:00",
-    "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
-    "side": "YES",
-    "entry": 0.46,
-    "price": 0.36,
-    "stake": 2.76,
-    "shares": 6
    },
    "aec-wcbb-ballst-oregst-2026-12-19": {
     "t": "2026-12-20T03:19:39+00:00",
@@ -1978,6 +1967,11 @@
     "t": "2026-12-20T03:19:39+00:00",
     "value": 27.02,
     "why": "BET $2.87 on YES at 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W) (moved +9% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 26.9,
+    "why": "SOLD (stop loss): LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (YES) $1.48 on $2.76"
    }
   ],
   "history": [
@@ -2160,10 +2154,14 @@
    {
     "t": "2026-12-20T03:19:39+00:00",
     "value": 26.9
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 26.22
    }
   ],
   "trades": 11,
-  "value": 26.9,
+  "value": 26.22,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1822,
@@ -2174,7 +2172,6 @@
    "YES @ 71%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 36%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
   ]
  },
@@ -2218,7 +2215,7 @@
     "title": "Baylor vs. Washington: Baylor vs Washington",
     "side": "YES",
     "entry": 0.63,
-    "price": 0.72,
+    "price": 0.66,
     "stake": 2.52,
     "shares": 4
    }
@@ -2423,10 +2420,14 @@
    {
     "t": "2026-12-20T03:25:35+00:00",
     "value": 28.3
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 28.06
    }
   ],
   "trades": 2,
-  "value": 28.3,
+  "value": 28.06,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1253,
@@ -2434,13 +2435,13 @@
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
-   "YES @ 72%: Baylor vs. Washington: Baylor vs Washington"
+   "YES @ 66%: Baylor vs. Washington: Baylor vs Washington"
   ]
  },
  "pm_us_quick_tp": {
   "started": "2026-12-19T20:35:50+00:00",
   "start_value": 29.02,
-  "cash": 3.870999999999998,
+  "cash": 5.840999999999998,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -2498,15 +2499,6 @@
     "price": 0.6,
     "stake": 2.44,
     "shares": 4
-   },
-   "aec-nba-lal-den-2026-12-19": {
-    "t": "2026-12-20T03:12:20+00:00",
-    "title": "LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
-    "side": "YES",
-    "entry": 0.37,
-    "price": 0.36,
-    "stake": 2.96,
-    "shares": 8
    },
    "aec-wcbb-ballst-oregst-2026-12-19": {
     "t": "2026-12-20T03:19:39+00:00",
@@ -2658,6 +2650,11 @@
     "t": "2026-12-20T03:19:39+00:00",
     "value": 27.56,
     "why": "BET $2.87 on YES at 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W) (moved +9% vs ~2-6h ago)"
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 27.44,
+    "why": "SOLD (stop loss): LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets (YES) $1.97 on $2.96"
    }
   ],
   "history": [
@@ -2824,10 +2821,14 @@
    {
     "t": "2026-12-20T03:19:39+00:00",
     "value": 27.44
+   },
+   {
+    "t": "2026-12-20T03:31:46+00:00",
+    "value": 26.53
    }
   ],
   "trades": 15,
-  "value": 27.44,
+  "value": 26.53,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1852,
@@ -2838,7 +2839,6 @@
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
    "YES @ 60%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 36%: LA Lakers vs. DEN Nuggets: Los Angeles Lakers vs Denver Nuggets",
    "YES @ 41%: Ball State (W) vs. Oregon State (W): Ball State (W) vs Oregon State (W)"
   ]
  },
