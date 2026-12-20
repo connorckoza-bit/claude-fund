@@ -1,12 +1,12 @@
 {
- "t": "2026-12-20T12:37:41+00:00",
+ "t": "2026-12-20T13:37:42+00:00",
  "cash": 107.66,
- "positions_value": 14.98,
- "equity": 122.64,
+ "positions_value": 14.77,
+ "equity": 122.43,
  "deposits": 135.34,
- "total_pnl": -12.7,
+ "total_pnl": -12.91,
  "open_cost": 15.43,
- "unrealized_vs_cost": -0.45,
+ "unrealized_vs_cost": -0.66,
  "realized_implied": -12.25,
  "strategy": {
   "daily": {
