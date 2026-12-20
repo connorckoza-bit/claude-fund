@@ -256,15 +256,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T00:23:27+00:00",
+  "t": "2026-12-20T00:29:05+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 198,
-  "quoted_now": 20,
+  "markets_tracked": 200,
+  "quoted_now": 46,
   "open_bets": 9,
   "open_cost": 23.46,
   "cap": 36.0,
-  "keys": "OK: account value $27.22, buying power $4.41",
+  "keys": "OK: account value $26.89, buying power $4.41",
   "switch": "on"
  },
  "equity_log": [
@@ -587,6 +587,10 @@
   [
    "2026-12-20T00:23:27+00:00",
    27.22
+  ],
+  [
+   "2026-12-20T00:29:05+00:00",
+   26.89
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -673,7 +677,7 @@
  ],
  "breakdown": {
   "cash": 4.41,
-  "positions_value": 22.81,
+  "positions_value": 22.48,
   "buying_power": 4.41,
   "balance_fields": {
    "currentBalance": 4.41,
@@ -748,7 +752,7 @@
    "aec-nba-orl-atl-2026-12-19": {
     "netPosition": "7",
     "cashValue": {
-     "value": "3.1500",
+     "value": "2.9400",
      "currency": "USD"
     },
     "cost": {
@@ -780,7 +784,7 @@
    "aec-wcbb-duke-tx-2026-12-19": {
     "netPosition": "2",
     "cashValue": {
-     "value": "0.1800",
+     "value": "0.0600",
      "currency": "USD"
     },
     "cost": {
@@ -5859,7 +5863,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -5913,7 +5916,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -5962,9 +5964,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -6436,7 +6438,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "Yes",
-        "price": "1",
         "marketId": 2886867,
         "long": true,
         "teamId": 1122,
@@ -6490,7 +6491,6 @@
         "createdAt": "2026-11-24T15:41:56Z",
         "updatedAt": "2026-11-24T15:41:56Z",
         "description": "No",
-        "price": "0",
         "marketId": 2886867,
         "long": false,
         "teamId": 1122,
@@ -6539,9 +6539,9 @@
        }
       ],
       "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
       "hidden": false,
@@ -8038,7 +8038,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T23:56:28Z",
+      "updatedAt": "2026-12-20T00:26:52Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -11668,7 +11668,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-19T23:56:28Z",
+      "updatedAt": "2026-12-20T00:26:52Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
