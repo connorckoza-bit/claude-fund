@@ -1,45 +1,35 @@
 {
- "t": "2026-12-20T16:21Z",
+ "t": "2026-12-20T20:22:02+00:00",
  "candidates": [
   {
-   "gap": 0.021,
-   "slug": "aec-cbb-army-rutger-2026-12-20",
-   "price": 0.025,
-   "book_fair": 0.0464,
-   "move_2_6h": 0.005,
-   "start": "2026-12-20T17:00Z"
-  },
-  {
-   "gap": 0.013,
    "slug": "aec-nba-uta-cle-2026-12-20",
-   "price": 0.275,
-   "book_fair": 0.2884,
-   "move_2_6h": -0.01,
-   "start": "2026-12-20T23:00Z"
-  },
-  {
-   "gap": 0.012,
-   "slug": "aec-nba-okc-atl-2026-12-20",
-   "price": 0.495,
-   "book_fair": 0.5066,
-   "move_2_6h": 0.0,
-   "start": "2026-12-21T00:00Z"
-  },
-  {
-   "gap": 0.011,
-   "slug": "aec-nba-sac-mia-2026-12-20",
-   "price": 0.155,
-   "book_fair": 0.1656,
+   "price": 0.265,
+   "fair": 0.2808,
+   "gap": 0.016,
    "move_2_6h": 0.0,
    "start": "2026-12-20T23:00Z"
-  },
-  {
-   "gap": 0.01,
-   "slug": "aec-cbb-nhvn-boscol-2026-12-20",
-   "price": 0.015,
-   "book_fair": 0.0252,
-   "move_2_6h": 0.0,
-   "start": "2026-12-20T17:00Z"
   }
- ]
+ ],
+ "held": {
+  "aec-nba-uta-cle-2026-12-20": {
+   "title": "UTA Jazz vs. CLE Cavaliers: Utah Jazz vs Cleveland Cavaliers",
+   "paid": 0.3,
+   "now": 0.265
+  },
+  "aec-nba-det-bos-2026-12-20": {
+   "title": "DET Pistons vs. BOS Celtics: Detroit Pistons vs Boston Celtics",
+   "paid": 0.34,
+   "now": 0.235
+  },
+  "aec-cbb-idhst-ndkst-2026-12-20": {
+   "title": "Idaho State vs. North Dakota State: Idaho State vs North Dakota State",
+   "paid": 0.26,
+   "now": 0.015
+  },
+  "aec-cbb-sacred-dart-2026-12-20": {
+   "title": "Sacred Heart vs. Dartmouth: Sacred Heart vs Dartmouth",
+   "paid": 0.42,
+   "now": 0.025
+  }
+ }
 }

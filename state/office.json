@@ -244,6 +244,10 @@
    "project": "Tonight's slate watch list",
    "reports": [
     {
+     "t": "2026-12-20T20:22:07+00:00",
+     "text": "Only tonight's dog in range is Utah 26.5c (books 28c, flat 2-6h), already held. Idaho St and Sacred Heart are near 0 (likely losses); Detroit 23.5c vs 34c paid."
+    },
+    {
      "t": "2026-12-20T16:22:00+00:00",
      "text": "Books and Polymarket agree tonight (gaps under 2 pts). Best in-range dog: Utah at Cleveland 27.5c vs book 28.8c, tip 6 PM ET."
     },
@@ -278,16 +282,18 @@
     {
      "t": "2026-12-19T19:22:01+00:00",
      "text": "Iowa CFP 71c (+35 pts in 2-6h; real bot was stopped out at 40c, now off-limits); USC Upstate 84c (sold); Vermont-Boston U (W) 90c, above the 80c cap. No book gaps."
-    },
-    {
-     "t": "2026-12-19T18:22:11+00:00",
-     "text": "USC Upstate 84c (+30 pts, already sold); Niagara-Mount St Mary's (W) 23.5c +5 pts (below 30c floor); ORL-ATL 38.5c vs book 37.8c. No book gaps of 3+."
     }
    ],
-   "last_active": "2026-12-20T16:22:00+00:00"
+   "last_active": "2026-12-20T20:22:07+00:00"
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T20:22:07+00:00",
+   "from": "scout",
+   "to": "executive",
+   "text": "nothing worth it"
+  },
   {
    "t": "2026-12-20T18:57:42+00:00",
    "from": "research",
@@ -881,12 +887,6 @@
    "from": "executive",
    "to": "create_destroy",
    "text": "Fast and spike fader are trailing. Retire either one if it's still last after 10 settled bets."
-  },
-  {
-   "t": "2026-12-19T03:50:00+00:00",
-   "from": "research",
-   "to": "executive",
-   "text": "Momentum MAX and strict are ahead on 5+ bets each. Suggest following the leader now rather than waiting for 3 settled bets. Keep caps."
   }
  ]
 }
