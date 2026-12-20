@@ -476,11 +476,11 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T17:49:32+00:00",
+  "t": "2026-12-20T17:50:52+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 145,
-  "quoted_now": 9,
+  "quoted_now": 10,
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
@@ -22265,19 +22265,7 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
      "comboLegDetails": []
@@ -24833,19 +24821,7 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "7.0000",
@@ -25177,19 +25153,7 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "7.0000",
