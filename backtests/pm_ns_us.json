@@ -1,6 +1,6 @@
 {
- "t": "2026-12-20T02:41:20.329033+00:00",
- "n": 3795,
+ "t": "2026-12-20T03:02:44.795436+00:00",
+ "n": 3787,
  "events": [
   {
    "slug": "ufc-lightw-2026-12-31-champ",
@@ -21,7 +21,7 @@
     "chatChannel": {
      "id": "ufc-lightw-2026-12-31-champ",
      "type": "CHAT_CHANNEL_TYPE_MESSAGING",
-     "chatMemberCount": 14760
+     "chatMemberCount": 14765
     },
     "ticker": "ufc-lightw-2026-12-31-champ",
     "slug": "ufc-lightw-2026-12-31-champ",
@@ -983,7 +983,7 @@
       "label": "Sports",
       "slug": "sports",
       "createdAt": "2025-09-25T16:13:27Z",
-      "updatedAt": "2026-12-20T02:28:35Z",
+      "updatedAt": "2026-12-20T02:56:44Z",
       "subtags": [],
       "hub": null,
       "featuredEventIds": [],
@@ -994,7 +994,7 @@
       "label": "UFC",
       "slug": "ufc",
       "createdAt": "2025-12-12T13:53:05Z",
-      "updatedAt": "2026-12-20T02:28:35Z",
+      "updatedAt": "2026-12-20T02:56:44Z",
       "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/UFC-0de60b108f.png",
       "tradable": false,
       "league": {
@@ -1218,7 +1218,7 @@
       "label": "MMA",
       "slug": "mma",
       "createdAt": "2026-03-05T18:30:42Z",
-      "updatedAt": "2026-12-20T02:28:35Z",
+      "updatedAt": "2026-12-20T02:56:44Z",
       "image": "https://static.polymarket.us/images/category-icons/noah/2026-10-26/color/mma-c1880161a40d.png",
       "sport": {
        "id": 6,
@@ -1237,7 +1237,7 @@
       "id": "874",
       "label": "Champion",
       "slug": "champion",
-      "updatedAt": "2026-12-20T02:28:35Z",
+      "updatedAt": "2026-12-20T02:56:44Z",
       "tradable": false,
       "subtags": [],
       "hub": null,
@@ -17927,25 +17927,6 @@
    "raw": null
   },
   {
-   "slug": "wcbb-sf-idhst-2026-12-19",
-   "title": "San Francisco (W) vs. Idaho State (W)",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "basketball",
-    "wcbb",
-    "wcbb-d1",
-    "wcbb-west-coast",
-    "wcbb-big-sky"
-   ],
-   "series": "wcbb-2026",
-   "end": "2026-12-20T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "wcbb-sc-ucla-2026-12-19",
    "title": "South Carolina (W) vs. UCLA (W)",
    "category": "sports",
@@ -17999,25 +17980,6 @@
     "wcbb-big-ten"
    ],
    "series": "wcbb-2026",
-   "end": "2026-12-20T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "cbb-washst-sea-2026-12-19",
-   "title": "Washington State vs. Seattle",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "cbb",
-    "basketball",
-    "cbb-d1",
-    "cbb-west-coast",
-    "cbb-pac-12"
-   ],
-   "series": "cbb-2025",
    "end": "2026-12-20T04:59:00Z",
    "volume": null,
    "n_markets": 1,
@@ -22495,7 +22457,7 @@
     "nfl-week-15"
    ],
    "series": "nfl-2025",
-   "end": "2026-12-22T04:59:00Z",
+   "end": "2026-12-23T04:59:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
@@ -32512,21 +32474,6 @@
    "raw": null
   },
   {
-   "slug": "bkb-terurs-juaada-2026-12-19",
-   "title": "Terrell Ursery vs. Juan Adams",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "bkb"
-   ],
-   "series": "bkb-2026",
-   "end": "2026-12-20T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "bkb-jormar-yamram-2026-12-19",
    "title": "Jorge Martinez vs. Yampier Ramirez",
    "category": "sports",
@@ -34376,22 +34323,6 @@
    ],
    "series": "cbb-2025",
    "end": "2026-12-30T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "nhl-stl-was-2026-12-19",
-   "title": "STL Blues vs. WSH Capitals",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "nhl",
-    "ice-hockey"
-   ],
-   "series": "nhl-2025",
-   "end": "2026-12-20T04:59:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
@@ -48949,22 +48880,6 @@
    "raw": null
   },
   {
-   "slug": "utr-olajac-hanbra-2026-12-19",
-   "title": "Jacob Olar vs. Braden Hannig",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "tennis",
-    "utr"
-   ],
-   "series": "utr-2026",
-   "end": "2026-12-22T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "usfed-fomc-2027-06-09",
    "title": "Fed Decision in June",
    "category": "macro",
@@ -49307,22 +49222,6 @@
    "raw": null
   },
   {
-   "slug": "utr-oloell-fiomau-2026-12-20",
-   "title": "Ella Olofson vs. Maud Fiorello",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "tennis",
-    "utr"
-   ],
-   "series": "utr-2026",
-   "end": "2026-12-22T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "btc-above-wk-2026-12-25",
    "title": "BTC Price at 5:00PM ET on Fri, Dec 25",
    "category": "crypto",
@@ -49633,161 +49532,6 @@
    "raw": null
   },
   {
-   "slug": "xrp-updown-1h-2026-12-20-0200z",
-   "title": "XRP Up or Down Hourly",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "1H",
-    "xrp",
-    "xrp-up-or-down",
-    "xrp-1h"
-   ],
-   "series": "xrp-updown-1h",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "sol-updown-1h-2026-12-20-0200z",
-   "title": "SOL Up or Down Hourly",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "1H",
-    "solana",
-    "solana-up-or-down",
-    "solana-1h"
-   ],
-   "series": "sol-updown-1h",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "eth-updown-1h-2026-12-20-0200z",
-   "title": "ETH Up or Down Hourly",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "1H",
-    "ethereum",
-    "ethereum-up-or-down",
-    "ethereum-1h"
-   ],
-   "series": "eth-updown-1h",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "btc-updown-1h-2026-12-20-0200z",
-   "title": "BTC Up or Down Hourly",
-   "category": "crypto",
-   "tags": [
-    "btc",
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "bitcoin",
-    "up-or-down",
-    "hide-from-new",
-    "1H",
-    "bitcoin-up-or-down",
-    "bitcoin-1h"
-   ],
-   "series": "btc-updown-1h",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "ebfwcb-net-ger-2026-12-20-dh1",
-   "title": "eBattles: Netherlands (Ganger_29) vs. Germany (Pavlinho19)",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "esports",
-    "ebattles",
-    "efootball",
-    "ebattles-efootball-world-cup-b"
-   ],
-   "series": "ebfwcb",
-   "end": "2026-12-20T04:59:00Z",
-   "volume": null,
-   "n_markets": 3,
-   "raw": null
-  },
-  {
-   "slug": "ebfwcb-bel-mor-2026-12-20-dh1",
-   "title": "eBattles: Belgium (w1nkos) vs. Morocco (Maxa)",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "esports",
-    "ebattles",
-    "efootball",
-    "ebattles-efootball-world-cup-b"
-   ],
-   "series": "ebfwcb",
-   "end": "2026-12-20T04:59:00Z",
-   "volume": null,
-   "n_markets": 3,
-   "raw": null
-  },
-  {
-   "slug": "ebb-okc-hou-2026-12-20",
-   "title": "eBattles: Oklahoma City Thunder (Jerowxme) vs. Houston Rockets (J4M)",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "esports",
-    "ebattles",
-    "ebasketball",
-    "ebattles-ebasketball"
-   ],
-   "series": "ebb",
-   "end": "2026-12-20T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "ebb-cle-det-2026-12-20",
-   "title": "eBattles: Cleveland Cavaliers (Sakaido) vs. Detroit Pistons (NSHT)",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "esports",
-    "ebattles",
-    "ebasketball",
-    "ebattles-ebasketball"
-   ],
-   "series": "ebb",
-   "end": "2026-12-20T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "ebbec-vir-asv-2026-12-20",
    "title": "eBattles: Virtus Bologna (Thanos) vs. ASVEL (CRAMON)",
    "category": "sports",
@@ -49824,105 +49568,6 @@
    "raw": null
   },
   {
-   "slug": "czechligapro-id2503634977966220",
-   "title": "Vojtech Stach vs. Jiri Grohsgott",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "table-tennis",
-    "czechligapro"
-   ],
-   "series": "czech-liga-pro-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "czechligapro-id2503634977966254",
-   "title": "Martin Skakal vs. Jiri Ruzicka",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "table-tennis",
-    "czechligapro"
-   ],
-   "series": "czech-liga-pro-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "czechligapro-id2503634977966590",
-   "title": "Marek Placek vs. Jiri Plachy",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "table-tennis",
-    "czechligapro"
-   ],
-   "series": "czech-liga-pro-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "setkameua-lobval-gomole-2026-12-20",
-   "title": "Lobas Valentyn vs. Gomilko Oleksandr",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "table-tennis",
-    "setkameua",
-    "setka"
-   ],
-   "series": "setka-cup-ukraine-men-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "setkameua-kryyev-gavole-2026-12-20",
-   "title": "Kryvorotko Yevhen vs. Gavryshko Oleg",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "table-tennis",
-    "setkameua",
-    "setka"
-   ],
-   "series": "setka-cup-ukraine-men-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "setkameua-nemden-kobvit-2026-12-20",
-   "title": "Nemchenko Denys vs. Kobets Vitalii",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "table-tennis",
-    "setkameua",
-    "setka"
-   ],
-   "series": "setka-cup-ukraine-men-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "utr-vujste-marpav-2026-12-20",
    "title": "Stefan Vujic vs. Pavle Marinkov",
    "category": "sports",
@@ -49939,37 +49584,88 @@
    "raw": null
   },
   {
-   "slug": "ebfwcb-por-net-2026-12-20-dh1",
-   "title": "eBattles: Portugal (Totti) vs. Netherlands (Ganger_29)",
-   "category": "sports",
+   "slug": "xrp-updown-1h-2026-12-20-0300z",
+   "title": "XRP Up or Down Hourly",
+   "category": "crypto",
    "tags": [
-    "sports",
-    "esports",
-    "ebattles",
-    "efootball",
-    "ebattles-efootball-world-cup-b"
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "1H",
+    "xrp",
+    "xrp-up-or-down",
+    "xrp-1h"
    ],
-   "series": "ebfwcb",
-   "end": "2026-12-20T04:59:00Z",
+   "series": "xrp-updown-1h",
+   "end": "2026-12-20T04:00:00Z",
    "volume": null,
-   "n_markets": 3,
+   "n_markets": 1,
    "raw": null
   },
   {
-   "slug": "ebfwcb-ger-bel-2026-12-20-dh1",
-   "title": "eBattles: Germany (Pavlinho19) vs. Belgium (w1nkos)",
-   "category": "sports",
+   "slug": "sol-updown-1h-2026-12-20-0300z",
+   "title": "SOL Up or Down Hourly",
+   "category": "crypto",
    "tags": [
-    "sports",
-    "esports",
-    "ebattles",
-    "efootball",
-    "ebattles-efootball-world-cup-b"
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "1H",
+    "solana",
+    "solana-up-or-down",
+    "solana-1h"
    ],
-   "series": "ebfwcb",
-   "end": "2026-12-20T04:59:00Z",
+   "series": "sol-updown-1h",
+   "end": "2026-12-20T04:00:00Z",
    "volume": null,
-   "n_markets": 3,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "eth-updown-1h-2026-12-20-0300z",
+   "title": "ETH Up or Down Hourly",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "1H",
+    "ethereum",
+    "ethereum-up-or-down",
+    "ethereum-1h"
+   ],
+   "series": "eth-updown-1h",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "btc-updown-1h-2026-12-20-0300z",
+   "title": "BTC Up or Down Hourly",
+   "category": "crypto",
+   "tags": [
+    "btc",
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "bitcoin",
+    "up-or-down",
+    "hide-from-new",
+    "1H",
+    "bitcoin-up-or-down",
+    "bitcoin-1h"
+   ],
+   "series": "btc-updown-1h",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 1,
    "raw": null
   },
   {
@@ -50254,6 +49950,180 @@
    ],
    "series": "cs2",
    "end": "2026-12-21T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "ebfcwc-mca-rpi-2026-12-20",
+   "title": "eBattles: Man City (Simaponika) vs. River Plate (tizzy)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "esports",
+    "ebattles",
+    "efootball",
+    "ebattles-efootball-club-world-cup"
+   ],
+   "series": "ebfcwc",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 3,
+   "raw": null
+  },
+  {
+   "slug": "ebfcwc-bjo-mca-2026-12-20",
+   "title": "eBattles: Boca Juniors (goldfer) vs. Man City (Simaponika)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "esports",
+    "ebattles",
+    "efootball",
+    "ebattles-efootball-club-world-cup"
+   ],
+   "series": "ebfcwc",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 3,
+   "raw": null
+  },
+  {
+   "slug": "ebfcwc-rme-bjo-2026-12-20",
+   "title": "eBattles: Real Madrid (kkikus) vs. Boca Juniors (goldfer)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "esports",
+    "ebattles",
+    "efootball",
+    "ebattles-efootball-club-world-cup"
+   ],
+   "series": "ebfcwc",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 3,
+   "raw": null
+  },
+  {
+   "slug": "ebfcwc-rpi-paris-2026-12-20",
+   "title": "eBattles: River Plate (tizzy) vs. Paris (Nightxx)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "esports",
+    "ebattles",
+    "efootball",
+    "ebattles-efootball-club-world-cup"
+   ],
+   "series": "ebfcwc",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 3,
+   "raw": null
+  },
+  {
+   "slug": "ebfsa-bol-sas-2026-12-20-dh1",
+   "title": "eBattles: Bologna (curuza) vs. Sassuolo (KravaRK)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "esports",
+    "ebattles",
+    "efootball",
+    "ebattles-efootball-serie-a"
+   ],
+   "series": "ebfsa",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 3,
+   "raw": null
+  },
+  {
+   "slug": "ebfsa-roma-juv-2026-12-20-dh1",
+   "title": "eBattles: Roma (hrk) vs. Juventus (Skif)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "esports",
+    "ebattles",
+    "efootball",
+    "ebattles-efootball-serie-a"
+   ],
+   "series": "ebfsa",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 3,
+   "raw": null
+  },
+  {
+   "slug": "ebb-nyk-cle-2026-12-20-dh1",
+   "title": "eBattles: New York Knicks (zer0) vs. Cleveland Cavaliers (Sakaido)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "esports",
+    "ebattles",
+    "ebasketball",
+    "ebattles-ebasketball"
+   ],
+   "series": "ebb",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "ebb-hou-det-2026-12-20-dh1",
+   "title": "eBattles: Houston Rockets (J4M) vs. Detroit Pistons (NSHT)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "esports",
+    "ebattles",
+    "ebasketball",
+    "ebattles-ebasketball"
+   ],
+   "series": "ebb",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "ebbec-bas-dub-2026-12-20-dh1",
+   "title": "eBattles: Baskonia (tapachan) vs. Dubai (AirMayo)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "esports",
+    "ebattles",
+    "ebasketball",
+    "ebattles-ebasketball-european-conference"
+   ],
+   "series": "ebbec",
+   "end": "2026-12-20T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "ebbec-asv-zal-2026-12-20-dh1",
+   "title": "eBattles: ASVEL (CRAMON) vs. Zalgiris Kaunas (Plinter)",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "esports",
+    "ebattles",
+    "ebasketball",
+    "ebattles-ebasketball-european-conference"
+   ],
+   "series": "ebbec",
+   "end": "2026-12-20T04:59:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
@@ -55330,38 +55200,6 @@
    "raw": null
   },
   {
-   "slug": "utr-khasha-marpol-2026-12-19",
-   "title": "Shakhnoza Khatamova vs. Polina Marakhtanova",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "tennis",
-    "utr"
-   ],
-   "series": "utr-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "utr-norkri-huaren-2026-12-19",
-   "title": "Kristina Nordikyan vs. Renee Huang",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "tennis",
-    "utr"
-   ],
-   "series": "utr-2026",
-   "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "utr-vasgab-velkla-2026-12-20",
    "title": "Arina Gabriela Vasilescu vs. Klara Veldman",
    "category": "sports",
@@ -58102,6 +57940,132 @@
    "raw": null
   },
   {
+   "slug": "bnb-updown-15m-2026-12-20-0300z",
+   "title": "BNB Up or Down 15m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "15M",
+    "hide-from-new",
+    "bnb",
+    "bnb-up-or-down",
+    "bnb-15m"
+   ],
+   "series": "bnb-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "bnb-updown-5m-2026-12-20-0300z",
+   "title": "BNB Up or Down 5m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "5M",
+    "bnb",
+    "bnb-up-or-down",
+    "bnb-5m"
+   ],
+   "series": "bnb-updown-5m",
+   "end": "2026-12-20T03:05:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "xrp-updown-15m-2026-12-20-0300z",
+   "title": "XRP Up or Down 15m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "15M",
+    "hide-from-new",
+    "xrp",
+    "xrp-up-or-down",
+    "xrp-15m"
+   ],
+   "series": "xrp-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "xrp-updown-5m-2026-12-20-0300z",
+   "title": "XRP Up or Down 5m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "5M",
+    "xrp",
+    "xrp-up-or-down",
+    "xrp-5m"
+   ],
+   "series": "xrp-updown-5m",
+   "end": "2026-12-20T03:05:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "sol-updown-15m-2026-12-20-0300z",
+   "title": "SOL Up or Down 15m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "15M",
+    "hide-from-new",
+    "solana",
+    "solana-up-or-down",
+    "solana-15m"
+   ],
+   "series": "sol-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "zec-updown-15m-2026-12-20-0300z",
+   "title": "ZEC Up or Down 15m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "15M",
+    "hide-from-new",
+    "zcash",
+    "zcash-up-or-down",
+    "zcash-15m"
+   ],
+   "series": "zec-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
    "slug": "engnl-sou-hor-2026-12-26",
    "title": "Southend United vs. Hornchurch FC",
    "category": "sports",
@@ -58114,6 +58078,174 @@
    "end": "2026-12-27T04:59:00Z",
    "volume": null,
    "n_markets": 3,
+   "raw": null
+  },
+  {
+   "slug": "zec-updown-5m-2026-12-20-0300z",
+   "title": "ZEC Up or Down 5m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "5M",
+    "zcash",
+    "zcash-up-or-down",
+    "zcash-5m"
+   ],
+   "series": "zec-updown-5m",
+   "end": "2026-12-20T03:05:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "sol-updown-5m-2026-12-20-0300z",
+   "title": "SOL Up or Down 5m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "5M",
+    "solana",
+    "solana-up-or-down",
+    "solana-5m"
+   ],
+   "series": "sol-updown-5m",
+   "end": "2026-12-20T03:05:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "eth-updown-15m-2026-12-20-0300z",
+   "title": "ETH Up or Down 15m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "15M",
+    "hide-from-new",
+    "ethereum",
+    "ethereum-up-or-down",
+    "ethereum-15m"
+   ],
+   "series": "eth-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "hype-updown-15m-2026-12-20-0300z",
+   "title": "HYPE Up or Down 15m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "15M",
+    "hide-from-new",
+    "hyperliquid",
+    "hyperliquid-up-or-down",
+    "hyperliquid-15m"
+   ],
+   "series": "hype-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "hype-updown-5m-2026-12-20-0300z",
+   "title": "HYPE Up or Down 5m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "5M",
+    "hyperliquid",
+    "hyperliquid-up-or-down",
+    "hyperliquid-5m"
+   ],
+   "series": "hype-updown-5m",
+   "end": "2026-12-20T03:05:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "eth-updown-5m-2026-12-20-0300z",
+   "title": "ETH Up or Down 5m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "5M",
+    "ethereum",
+    "ethereum-up-or-down",
+    "ethereum-5m"
+   ],
+   "series": "eth-updown-5m",
+   "end": "2026-12-20T03:05:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "doge-updown-15m-2026-12-20-0300z",
+   "title": "DOGE Up or Down 15m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "15M",
+    "hide-from-new",
+    "dogecoin",
+    "dogecoin-up-or-down",
+    "dogecoin-15m"
+   ],
+   "series": "doge-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "doge-updown-5m-2026-12-20-0300z",
+   "title": "DOGE Up or Down 5m",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "up-or-down",
+    "hide-from-new",
+    "5M",
+    "dogecoin",
+    "dogecoin-up-or-down",
+    "dogecoin-5m"
+   ],
+   "series": "doge-updown-5m",
+   "end": "2026-12-20T03:05:00Z",
+   "volume": null,
+   "n_markets": 1,
    "raw": null
   },
   {
@@ -58132,91 +58264,7 @@
    "raw": null
   },
   {
-   "slug": "zec-updown-5m-2026-12-20-0240z",
-   "title": "ZEC Up or Down 5m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "5M",
-    "zcash",
-    "zcash-up-or-down",
-    "zcash-5m"
-   ],
-   "series": "zec-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "eth-updown-5m-2026-12-20-0240z",
-   "title": "ETH Up or Down 5m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "5M",
-    "ethereum",
-    "ethereum-up-or-down",
-    "ethereum-5m"
-   ],
-   "series": "eth-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "hype-updown-5m-2026-12-20-0240z",
-   "title": "HYPE Up or Down 5m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "5M",
-    "hyperliquid",
-    "hyperliquid-up-or-down",
-    "hyperliquid-5m"
-   ],
-   "series": "hype-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "xrp-updown-15m-2026-12-20-0230z",
-   "title": "XRP Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "xrp",
-    "xrp-up-or-down",
-    "xrp-15m"
-   ],
-   "series": "xrp-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "btc-updown-5m-2026-12-20-0240z",
+   "slug": "btc-updown-5m-2026-12-20-0300z",
    "title": "BTC Up or Down 5m",
    "category": "crypto",
    "tags": [
@@ -58232,70 +58280,29 @@
     "bitcoin-5m"
    ],
    "series": "btc-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
+   "end": "2026-12-20T03:05:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
   },
   {
-   "slug": "bnb-updown-5m-2026-12-20-0240z",
-   "title": "BNB Up or Down 5m",
+   "slug": "btc-updown-15m-2026-12-20-0300z",
+   "title": "BTC Up or Down 15m",
    "category": "crypto",
    "tags": [
+    "btc",
     "crypto",
     "crypto-prices",
     "recurring",
+    "bitcoin",
     "up-or-down",
+    "15M",
     "hide-from-new",
-    "5M",
-    "bnb",
-    "bnb-up-or-down",
-    "bnb-5m"
+    "bitcoin-up-or-down",
+    "bitcoin-15m"
    ],
-   "series": "bnb-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "xrp-updown-5m-2026-12-20-0240z",
-   "title": "XRP Up or Down 5m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "5M",
-    "xrp",
-    "xrp-up-or-down",
-    "xrp-5m"
-   ],
-   "series": "xrp-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "doge-updown-5m-2026-12-20-0240z",
-   "title": "DOGE Up or Down 5m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "5M",
-    "dogecoin",
-    "dogecoin-up-or-down",
-    "dogecoin-5m"
-   ],
-   "series": "doge-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
+   "series": "btc-updown-15m",
+   "end": "2026-12-20T03:15:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
@@ -58313,175 +58320,6 @@
    "end": "2026-12-28T04:59:00Z",
    "volume": null,
    "n_markets": 3,
-   "raw": null
-  },
-  {
-   "slug": "bnb-updown-15m-2026-12-20-0230z",
-   "title": "BNB Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "bnb",
-    "bnb-up-or-down",
-    "bnb-15m"
-   ],
-   "series": "bnb-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "sol-updown-5m-2026-12-20-0240z",
-   "title": "SOL Up or Down 5m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "hide-from-new",
-    "5M",
-    "solana",
-    "solana-up-or-down",
-    "solana-5m"
-   ],
-   "series": "sol-updown-5m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "sol-updown-15m-2026-12-20-0230z",
-   "title": "SOL Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "solana",
-    "solana-up-or-down",
-    "solana-15m"
-   ],
-   "series": "sol-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "zec-updown-15m-2026-12-20-0230z",
-   "title": "ZEC Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "zcash",
-    "zcash-up-or-down",
-    "zcash-15m"
-   ],
-   "series": "zec-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "eth-updown-15m-2026-12-20-0230z",
-   "title": "ETH Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "ethereum",
-    "ethereum-up-or-down",
-    "ethereum-15m"
-   ],
-   "series": "eth-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "hype-updown-15m-2026-12-20-0230z",
-   "title": "HYPE Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "hyperliquid",
-    "hyperliquid-up-or-down",
-    "hyperliquid-15m"
-   ],
-   "series": "hype-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "doge-updown-15m-2026-12-20-0230z",
-   "title": "DOGE Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "dogecoin",
-    "dogecoin-up-or-down",
-    "dogecoin-15m"
-   ],
-   "series": "doge-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "btc-updown-15m-2026-12-20-0230z",
-   "title": "BTC Up or Down 15m",
-   "category": "crypto",
-   "tags": [
-    "btc",
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "bitcoin",
-    "up-or-down",
-    "15M",
-    "hide-from-new",
-    "bitcoin-up-or-down",
-    "bitcoin-15m"
-   ],
-   "series": "btc-updown-15m",
-   "end": "2026-12-20T02:45:00Z",
-   "volume": null,
-   "n_markets": 1,
    "raw": null
   },
   {
@@ -59797,22 +59635,6 @@
    ],
    "series": "utr-2026",
    "end": "2026-12-21T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
-   "slug": "utr-jacjen-sinjul-2026-12-20",
-   "title": "Jennifer Jackson vs. Juliana Singeorzan",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "tennis",
-    "utr"
-   ],
-   "series": "utr-2026",
-   "end": "2026-12-22T04:59:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
@@ -64447,22 +64269,6 @@
    "raw": null
   },
   {
-   "slug": "utr-woomor-shiraj-2026-12-20",
-   "title": "Morgan Woodson vs. Rajat Shirur",
-   "category": "sports",
-   "tags": [
-    "sports",
-    "games",
-    "tennis",
-    "utr"
-   ],
-   "series": "utr-2026",
-   "end": "2026-12-22T04:59:00Z",
-   "volume": null,
-   "n_markets": 1,
-   "raw": null
-  },
-  {
    "slug": "itfme-ivagak-alewei-2026-12-20",
    "title": "Ivan Gakhov vs. Alexander Weis",
    "category": "sports",
@@ -65577,176 +65383,6 @@
    "raw": null
   },
   {
-   "slug": "sol-range-hr-2026-12-20-0300z",
-   "title": "SOL Price Range at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "hide-from-new",
-    "neg-risk",
-    "1H",
-    "solana",
-    "solana-1h",
-    "solana-neg-risk"
-   ],
-   "series": "sol-range-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 16,
-   "raw": null
-  },
-  {
-   "slug": "sol-above-hr-2026-12-20-0300z",
-   "title": "SOL Price at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "hide-from-new",
-    "1H",
-    "multi-strikes",
-    "solana",
-    "solana-1h",
-    "solana-multi-strikes"
-   ],
-   "series": "sol-strike-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 15,
-   "raw": null
-  },
-  {
-   "slug": "xrp-above-hr-2026-12-20-0300z",
-   "title": "XRP Price at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "hide-from-new",
-    "1H",
-    "multi-strikes",
-    "xrp",
-    "xrp-1h",
-    "xrp-multi-strikes"
-   ],
-   "series": "xrp-strike-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 9,
-   "raw": null
-  },
-  {
-   "slug": "xrp-range-hr-2026-12-20-0300z",
-   "title": "XRP Price Range at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "hide-from-new",
-    "neg-risk",
-    "1H",
-    "xrp",
-    "xrp-1h",
-    "xrp-neg-risk"
-   ],
-   "series": "xrp-range-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 10,
-   "raw": null
-  },
-  {
-   "slug": "eth-range-hr-2026-12-20-0300z",
-   "title": "ETH Price Range at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "hide-from-new",
-    "neg-risk",
-    "1H",
-    "ethereum",
-    "ethereum-1h",
-    "ethereum-neg-risk"
-   ],
-   "series": "eth-range-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 66,
-   "raw": null
-  },
-  {
-   "slug": "eth-above-hr-2026-12-20-0300z",
-   "title": "ETH Price at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "hide-from-new",
-    "1H",
-    "multi-strikes",
-    "ethereum",
-    "ethereum-1h",
-    "ethereum-multi-strikes"
-   ],
-   "series": "eth-strike-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 65,
-   "raw": null
-  },
-  {
-   "slug": "btc-range-hr-2026-12-20-0300z",
-   "title": "BTC Price Range at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "btc",
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "bitcoin",
-    "hide-from-new",
-    "neg-risk",
-    "1H",
-    "bitcoin-1h",
-    "bitcoin-neg-risk"
-   ],
-   "series": "btc-range-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 98,
-   "raw": null
-  },
-  {
-   "slug": "btc-above-hr-2026-12-20-0300z",
-   "title": "BTC Price at 10:00PM ET on Sat, Dec 19",
-   "category": "crypto",
-   "tags": [
-    "btc",
-    "crypto",
-    "crypto-prices",
-    "recurring",
-    "bitcoin",
-    "hide-from-new",
-    "1H",
-    "multi-strikes",
-    "bitcoin-1h",
-    "bitcoin-multi-strikes"
-   ],
-   "series": "btc-strike-hourly",
-   "end": "2026-12-20T03:00:00Z",
-   "volume": null,
-   "n_markets": 97,
-   "raw": null
-  },
-  {
    "slug": "pdcdarts-dargur-mensul-2026-12-22",
    "title": "Daryl Gurney vs. Mensur Suljovic",
    "category": "sports",
@@ -66171,6 +65807,176 @@
    "raw": null
   },
   {
+   "slug": "xrp-range-hr-2026-12-20-0400z",
+   "title": "XRP Price Range at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "hide-from-new",
+    "neg-risk",
+    "1H",
+    "xrp",
+    "xrp-1h",
+    "xrp-neg-risk"
+   ],
+   "series": "xrp-range-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 10,
+   "raw": null
+  },
+  {
+   "slug": "xrp-above-hr-2026-12-20-0400z",
+   "title": "XRP Price at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "hide-from-new",
+    "1H",
+    "multi-strikes",
+    "xrp",
+    "xrp-1h",
+    "xrp-multi-strikes"
+   ],
+   "series": "xrp-strike-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 9,
+   "raw": null
+  },
+  {
+   "slug": "sol-range-hr-2026-12-20-0400z",
+   "title": "SOL Price Range at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "hide-from-new",
+    "neg-risk",
+    "1H",
+    "solana",
+    "solana-1h",
+    "solana-neg-risk"
+   ],
+   "series": "sol-range-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 16,
+   "raw": null
+  },
+  {
+   "slug": "sol-above-hr-2026-12-20-0400z",
+   "title": "SOL Price at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "hide-from-new",
+    "1H",
+    "multi-strikes",
+    "solana",
+    "solana-1h",
+    "solana-multi-strikes"
+   ],
+   "series": "sol-strike-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 15,
+   "raw": null
+  },
+  {
+   "slug": "eth-above-hr-2026-12-20-0400z",
+   "title": "ETH Price at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "hide-from-new",
+    "1H",
+    "multi-strikes",
+    "ethereum",
+    "ethereum-1h",
+    "ethereum-multi-strikes"
+   ],
+   "series": "eth-strike-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 65,
+   "raw": null
+  },
+  {
+   "slug": "eth-range-hr-2026-12-20-0400z",
+   "title": "ETH Price Range at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "hide-from-new",
+    "neg-risk",
+    "1H",
+    "ethereum",
+    "ethereum-1h",
+    "ethereum-neg-risk"
+   ],
+   "series": "eth-range-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 66,
+   "raw": null
+  },
+  {
+   "slug": "btc-range-hr-2026-12-20-0400z",
+   "title": "BTC Price Range at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "btc",
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "bitcoin",
+    "hide-from-new",
+    "neg-risk",
+    "1H",
+    "bitcoin-1h",
+    "bitcoin-neg-risk"
+   ],
+   "series": "btc-range-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 98,
+   "raw": null
+  },
+  {
+   "slug": "btc-above-hr-2026-12-20-0400z",
+   "title": "BTC Price at 11:00PM ET on Sat, Dec 19",
+   "category": "crypto",
+   "tags": [
+    "btc",
+    "crypto",
+    "crypto-prices",
+    "recurring",
+    "bitcoin",
+    "hide-from-new",
+    "1H",
+    "multi-strikes",
+    "bitcoin-1h",
+    "bitcoin-multi-strikes"
+   ],
+   "series": "btc-strike-hourly",
+   "end": "2026-12-20T04:00:00Z",
+   "volume": null,
+   "n_markets": 97,
+   "raw": null
+  },
+  {
    "slug": "utr-nguand-hofnie-2026-12-20",
    "title": "Andy Nguyen vs. Niels Hoffmann",
    "category": "sports",
@@ -66213,7 +66019,7 @@
     "utr"
    ],
    "series": "utr-2026",
-   "end": "2026-12-22T04:59:00Z",
+   "end": "2026-12-21T04:59:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
@@ -66229,7 +66035,7 @@
     "utr"
    ],
    "series": "utr-2026",
-   "end": "2026-12-22T04:59:00Z",
+   "end": "2026-12-21T04:59:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
@@ -66692,6 +66498,70 @@
    ],
    "series": "setka-cup-ukraine-men-2026",
    "end": "2026-12-22T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "utr-lutchr-dumsop-2026-12-20",
+   "title": "Anne Christine Lutkemeyer Obregon vs. Sophia Dumitrascu",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "tennis",
+    "utr"
+   ],
+   "series": "utr-2026",
+   "end": "2026-12-21T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "utr-linvan-huaren-2026-12-20",
+   "title": "Gabriella Vannessa Lindgren vs. Renee Huang",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "tennis",
+    "utr"
+   ],
+   "series": "utr-2026",
+   "end": "2026-12-21T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "utr-marpol-pantan-2026-12-20",
+   "title": "Polina Marakhtanova vs. Tanvi Pandey",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "tennis",
+    "utr"
+   ],
+   "series": "utr-2026",
+   "end": "2026-12-21T04:59:00Z",
+   "volume": null,
+   "n_markets": 1,
+   "raw": null
+  },
+  {
+   "slug": "utr-chujus-oben-2026-12-20",
+   "title": "Justin Chung vs. Benjamin O'Connell",
+   "category": "sports",
+   "tags": [
+    "sports",
+    "games",
+    "tennis",
+    "utr"
+   ],
+   "series": "utr-2026",
+   "end": "2026-12-21T04:59:00Z",
    "volume": null,
    "n_markets": 1,
    "raw": null
