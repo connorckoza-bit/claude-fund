@@ -31,7 +31,10 @@ LOSS_STOP = None   # Dec 19 8:39 PM ET (Connor: "Take the stop out completely"):
 STOP_BASELINE = 23.57
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 36.0, 3.0, 10, 0.06, 0.30, 0.80, 10_000, 60, 0.03
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 130.0, 6.0, 10, 0.06, 0.30, 0.80, 10_000, 60, 0.03
+# Dec 19 9:04 PM ET (Connor deposited $100: "now that this is getting real backing"): CAP 36 -> 130 (about the new
+# ~$123 balance; buying power is still checked on every order) and the per-bet max $3 -> $6 so the 1-5% sizing
+# isn't cut off (5% of $123 = $6.15).
 DIR = Path(__file__).resolve().parent.parent / "state" / "pm_live"
 
 

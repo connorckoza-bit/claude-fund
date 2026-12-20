@@ -160,6 +160,7 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - 2026-12-19T22:38 UTC: equity $28.77 (cash $2.12 + positions $26.65); realized +0.65, unrealized vs cost -1.06; 3 underdog buys filled; ghosts not checked for activity (no longer drive real money).
 
 ## Real-money decisions
+- 2026-12-20 02:06 UTC (Connor deposited $100): CAP 36 -> 130, per-bet max $3 -> $6 so 1-5% sizing works on ~$123. Strategy ledger keeps counting realized P&L; account start for the strategy is now ~$123.57.
 - 2026-12-20 02:05 UTC (Connor: pass on no-edge sports): 20-25c underdogs skipped in NBA, CFB, EPL, UFC (all negative in that band). NFL/NHL/tennis stay skipped. Table: backtests/PM_BYSPORT.txt.
 - 2026-12-20 01:50 UTC (Connor, optimal slider): base size by price band 1%/2%/3% (20-25/25-30/30-35c, ~1/3 Kelly of backtested edge) + 0.5% per point of sportsbook gap, max 5%, $3 max. Beat flat 2% in both data halves.
 - 2026-12-20 01:42 UTC (Connor): bet size scales with the sportsbook gap: 2% with no gap, +0.5% per point, max 5% (6+ pts). $3 max per bet.

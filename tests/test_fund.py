@@ -612,7 +612,7 @@ def autouse_nosleep(monkeypatch, request):
         monkeypatch.setattr(_L, "STOP_BASELINE", None); monkeypatch.setattr(_L, "LOSS_STOP", 0.40)
     if "backtest_v1" not in request.node.name:     # older tests cover the momentum-mirroring mode
         monkeypatch.setattr(_L, "STRATEGY", "momentum")
-        monkeypatch.setattr(_L, "LIQUIDATE_LEGACY", False)
+        monkeypatch.setattr(_L, "LIQUIDATE_LEGACY", False); monkeypatch.setattr(_L, "CAP", 36.0); monkeypatch.setattr(_L, "STAKE", 3.0)
 
 
 class _FakePMUS:
@@ -1317,7 +1317,7 @@ def test_pm_live_stop_baseline_is_strategy_start():
     assert L.LOSS_STOP is None    # Connor removed the stop (Dec 19 8:39 PM ET)
     assert L.edge_frac(None, 0.22) == 0.01 and L.edge_frac(None, 0.27) == 0.02 and L.edge_frac(None, 0.32) == 0.03
     assert L.edge_frac(0.31, 0.27) == 0.04 and L.edge_frac(0.45, 0.30) == 0.05 and L.edge_frac(0.20, 0.27) == 0.02
-    assert L._stake(20, 0.3) == 0.4 and L._stake(20, 0.3, L.STRONG_FRAC) == 1.0 and L._stake(200, 0.3, L.STRONG_FRAC) == 3.0
+    assert L._stake(20, 0.3) == 0.4 and L._stake(20, 0.3, L.STRONG_FRAC) == 1.0 and L._stake(200, 0.3, L.STRONG_FRAC) == L.STAKE
 
 
 def test_game_match_college_codes():
@@ -1335,3 +1335,8 @@ def test_game_match_college_codes():
 def test_backtest_v1_cheap_dog_skip_sports():
     from fund import pm_live as L
     assert L.CHEAP_DOG_SKIP == {"nba", "cfb", "epl", "ufc"} and L.sport_of("aec-cbb-a-b-2026-12-19") not in L.CHEAP_DOG_SKIP
+
+
+def test_backtest_v1_caps_after_deposit():
+    from fund import pm_live as L
+    assert L.CAP == 130.0 and L.STAKE == 6.0
