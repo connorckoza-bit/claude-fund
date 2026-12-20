@@ -840,6 +840,10 @@
    {
     "t": "2026-12-20T18:12:46+00:00",
     "value": 23.43
+   },
+   {
+    "t": "2026-12-20T18:46:20+00:00",
+    "value": 23.43
    }
   ],
   "trades": 11,
@@ -1340,7 +1344,7 @@
  "pm_momentum_strict": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 6.102699999999999,
+  "cash": 3.1179999999999986,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1389,6 +1393,15 @@
     "price": 0.64,
     "stake": 2.48,
     "shares": 4
+   },
+   "aec-cbb-manh-nhamp-2026-12-20": {
+    "t": "2026-12-20T18:46:20+00:00",
+    "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
+    "side": "YES",
+    "entry": 0.58,
+    "price": 0.58,
+    "stake": 2.9,
+    "shares": 5
    }
   },
   "log": [
@@ -1466,6 +1479,11 @@
     "t": "2026-12-20T18:12:46+00:00",
     "value": 22.54,
     "why": "SOLD (stop loss): Manhattan vs. New Hampshire: Manhattan vs New Hampshire (YES) $1.52 on $2.55"
+   },
+   {
+    "t": "2026-12-20T18:46:20+00:00",
+    "value": 21.86,
+    "why": "BET $2.90 on YES at 58%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire (moved +8% vs ~3-8h ago)"
    }
   ],
   "history": [
@@ -1792,19 +1810,24 @@
    {
     "t": "2026-12-20T18:12:46+00:00",
     "value": 21.86
+   },
+   {
+    "t": "2026-12-20T18:46:20+00:00",
+    "value": 21.78
    }
   ],
-  "trades": 7,
-  "value": 21.86,
+  "trades": 8,
+  "value": 21.78,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2652,
+  "worst_drop": -0.2679,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
-   "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+   "YES @ 64%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
+   "YES @ 58%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
   ]
  },
  "pm_near_resolution": {
