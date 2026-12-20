@@ -198,6 +198,10 @@
    "project": "Hourly money check",
    "reports": [
     {
+     "t": "2026-12-20T12:37:41+00:00",
+     "text": "Hourly reconcile done; see state/audit.json."
+    },
+    {
      "t": "2026-12-20T11:37:56+00:00",
      "text": "Hourly reconcile done; see state/audit.json. No gap."
     },
@@ -232,13 +236,9 @@
     {
      "t": "2026-12-20T03:37:40+00:00",
      "text": "Books reconcile; runs healthy."
-    },
-    {
-     "t": "2026-12-20T02:37:51+00:00",
-     "text": "Deposit reconciled: $135.34 total in, account $122.5ish. No gap; runs healthy."
     }
    ],
-   "last_active": "2026-12-20T11:37:56+00:00"
+   "last_active": "2026-12-20T12:37:41+00:00"
   },
   "scout": {
    "project": "Tonight's slate watch list",
