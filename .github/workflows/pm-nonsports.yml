@@ -1,15 +1,16 @@
 name: pm-nonsports
 # Research only (Dec 20, Connor: "Research non sport trades on polymarket and see if there is edge there").
 # Pulls settled non-sports markets + price history and lists what Polymarket US offers. No orders, no keys.
+# Matrix trimmed to the US catalogue + order books after the first full pull (re-add tags to refetch history).
 on:
   workflow_dispatch: { inputs: { days: { default: "120" } } }
-  push: { branches: [ "claude/project-thread-b8bf2p" ], paths: [ ".github/workflows/pm-nonsports.yml", "fund/pm_nonsports.py" ] }
+  push: { branches: [ "claude/project-thread-b8bf2p" ], paths: [ ".github/workflows/pm-nonsports.yml" ] }
 permissions: { contents: write }
 jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    strategy: { fail-fast: false, matrix: { tag: [politics, crypto, economy, finance, pop-culture, tech, geopolitics, weather, mentions, world, science, us-only] } }
+    strategy: { fail-fast: false, matrix: { tag: [us-only] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

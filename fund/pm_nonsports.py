@@ -107,6 +107,38 @@ def us():
     print(len(rows), Counter(r["category"] for r in rows).most_common())
 
 
+def us_books(max_per_cat=150):
+    """Best bid/ask for live non-sports Polymarket US markets (all temperature markets, a sample of the rest)."""
+    from polymarket_us import PolymarketUS
+    c = PolymarketUS()
+    evs, off = [], 0
+    while off < 5000:
+        page = (c.events.list({"active": True, "closed": False, "limit": 100, "offset": off}) or {}).get("events") or []
+        evs += page
+        if len(page) < 100:
+            break
+        off += 100
+    per, out = Counter(), []
+    for e in evs:
+        cat = e.get("category")
+        if cat == "sports":
+            continue
+        temp = bool(re.search(r"(highest|lowest) temperature", e.get("title") or "", re.I))
+        for m in e.get("markets") or []:
+            if not temp and per[cat] >= max_per_cat:
+                break
+            per[cat] += 1
+            try:
+                b = c.markets.bbo(m["slug"]).get("marketData", {})
+            except Exception as ex:  # noqa: BLE001
+                b = {"error": str(ex)[:100]}
+            out.append({"cat": cat, "temp": temp, "event": e.get("title"), "q": m.get("question"), "slug": m.get("slug"),
+                        "bbo": b})
+            time.sleep(0.1)
+    (OUT / "pm_ns_us_books.json").write_text(json.dumps(out, indent=1, default=str))
+    print(len(out), "books", per)
+
+
 # ------------------------------------------------------------------ fetch (international, history)
 # (span, bucket) tried in order; the API rejects some long ranges with 400. The first one that works is reused.
 TRIES = [(30, 3600), (14, 3600), (7, 3600), (30, 21600), (14, 900), (3, 300)]
@@ -192,13 +224,22 @@ def load():
                     continue
                 seen.add(r["slug"])
                 r["closed_ts"] = int(_ts(r["closed"]).timestamp())
+                end = _ts(r.get("end"))
+                # Anchor on the SCHEDULED end date, not the close time. Using close time is look-ahead: "will X happen
+                # by <date>" markets that hit YES close early and land in the sample, while their NO twins are still open.
+                r["end_ts"] = int(end.timestamp()) if end else None
                 rows.append(r)
     return rows
 
 
 def price_before(r, hours):
-    """Last YES price at least `hours` before close (None if no print in the 12h before that point)."""
-    t = r["closed_ts"] - hours * 3600
+    """Last YES price `hours` before the scheduled end (None if the market had already closed by then, or no print in
+    the 12h before that point)."""
+    if not r.get("end_ts"):
+        return None
+    t = r["end_ts"] - hours * 3600
+    if r["closed_ts"] <= t:
+        return None
     best = None
     for ts, p in r["h"]:
         if ts > t:
@@ -211,7 +252,7 @@ def price_before(r, hours):
 
 def resolved_early(r, hours):
     """True if the price was already pinned at <=1c or >=99c for the 12h before entry (outcome effectively known)."""
-    t = r["closed_ts"] - hours * 3600
+    t = r["end_ts"] - hours * 3600
     w = [p for ts, p in r["h"] if t - 12 * 3600 <= ts <= t]
     return bool(w) and (max(w) <= 0.01 or min(w) >= 0.99)
 
@@ -230,7 +271,7 @@ def _stats(rets_by_event):
     allr = [x for v in rets_by_event.values() for x in v]
     n, k = len(allr), len(ev)
     if not n:
-        return {"n": 0, "events": 0, "ret": 0.0, "t": 0.0, "win": 0.0}
+        return {"n": 0, "events": 0, "ret": 0.0, "ret_ev": 0.0, "t": 0.0, "win": 0.0}
     m = sum(ev) / k
     sd = math.sqrt(sum((x - m) ** 2 for x in ev) / (k - 1)) if k > 1 else 0
     return {"n": n, "events": k, "ret": round(100 * sum(allr) / n, 2), "ret_ev": round(100 * m, 2),
@@ -239,7 +280,7 @@ def _stats(rets_by_event):
 
 def evaluate(rows, rule, hours, name):
     """rule(p_yes, r) -> 'yes' | 'no' | None. One entry per market, `hours` before close."""
-    closes = sorted(r["closed_ts"] for r in rows)
+    closes = sorted(r["end_ts"] for r in rows)
     if not closes:
         return None
     cut = closes[int(len(closes) * 2 / 3)]
@@ -254,7 +295,7 @@ def evaluate(rows, rule, hours, name):
         x = bet(p, r["yes_won"]) if side == "yes" else bet(1 - p, 1 - r["yes_won"])
         if x is None:
             continue
-        (tr if r["closed_ts"] < cut else te)[r["event"]].append(x)
+        (tr if r["end_ts"] < cut else te)[r["event"]].append(x)
         al[r["event"]].append(x)
     a, b, c = _stats(al), _stats(tr), _stats(te)
     passed = b["n"] >= 60 and c["n"] >= 60 and b["ret"] >= 3 and c["ret"] >= 3 and a["t"] >= 2
@@ -285,19 +326,27 @@ IDEAS = {
     "yes_favorites_80_95": lambda p, r: "yes" if 0.80 <= p < 0.95 else None,
     "yes_favorites_65_80": lambda p, r: "yes" if 0.65 <= p < 0.80 else None,
     "no_nothing_happens_15_50": lambda p, r: "no" if 0.15 <= p < 0.50 else None,
+    "yes_underdogs_15_50": lambda p, r: "yes" if 0.15 <= p < 0.50 else None,
+    "yes_underdogs_20_35": lambda p, r: "yes" if 0.20 <= p < 0.35 else None,
+    "yes_underdogs_15_50_multi": lambda p, r: "yes" if 0.15 <= p < 0.50 and r["neg_risk"] else None,
+    "yes_underdogs_15_50_single": lambda p, r: "yes" if 0.15 <= p < 0.50 and not r["neg_risk"] else None,
     "no_coinflip_35_65": lambda p, r: "no" if 0.35 <= p < 0.65 else None,
 }
 
 
 def analyze():
+    now = datetime.now(timezone.utc).timestamp()
     rows = load()
+    first_fetch = min((r["closed_ts"] for r in rows), default=0)
+    # only markets whose scheduled end has passed and falls inside the fetch window (both YES and NO outcomes are in)
+    rows = [r for r in rows if r.get("end_ts") and first_fetch + 86400 <= r["end_ts"] <= now - 2 * 86400]
     groups = {"all non-sports (ex up/down)": [r for r in rows if not r["updown"]]}
     for tag in sorted({r["tag"] for r in rows}):
         groups[tag] = [r for r in rows if r["tag"] == tag and not r["updown"]]
     groups["crypto up/down"] = [r for r in rows if r["updown"]]
     res = {"t": datetime.now(timezone.utc).isoformat(timespec="seconds"), "markets": len(rows), "groups": {}}
     L = [f"# Non-sports Polymarket backtest ({res['t'][:10]})", "",
-         f"{len(rows)} settled binary non-sports markets with $5k+ volume, hourly prices for their last 30 days. "
+         f"{len(rows)} settled binary non-sports markets with $5k+ volume, scheduled to end in the window (entry times count back from the scheduled end, so early YES resolutions don't leak in). "
          "Buy at last price + 1c, taker fee 0.0695*p*(1-p), hold to settlement. t-stat on per-event averages. "
          "Markets already pinned at 1c/99c before entry are skipped.", ""]
     for g, rs in groups.items():
@@ -327,6 +376,7 @@ if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "us":
         us()
+        us_books()
     elif cmd == "fetch":
         fetch(int(sys.argv[2]), sys.argv[3])
     else:
