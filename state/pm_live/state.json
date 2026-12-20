@@ -91,20 +91,6 @@
    "strong": false,
    "frac": 0.01
   },
-  "aec-cbb-bcook-ntx-2026-12-20": {
-   "t": "2026-12-20T22:33:10+00:00",
-   "title": "Bethune-Cookman vs. North Texas: Bethune-Cookman vs North Texas",
-   "qty": 8,
-   "price": 0.42,
-   "cost": 3.41,
-   "order": "EESQG8M016T5",
-   "hold": true,
-   "rule": "underdog",
-   "sport": "ncaa-basketball",
-   "book_fair": null,
-   "strong": false,
-   "frac": 0.03
-  },
   "aec-wcbb-utsa-smu-2026-12-20": {
    "t": "2026-12-20T22:33:10+00:00",
    "title": "UTSA (W) vs. SMU (W): UTSA (W) vs SMU (W)",
@@ -611,18 +597,23 @@
    "t": "2026-12-20T23:20:08+00:00",
    "live": true,
    "why": "CRASH BID posted: 3 YES @ 0.39 (calm price 0.64): IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers"
+  },
+  {
+   "t": "2026-12-20T23:32:00+00:00",
+   "live": true,
+   "why": "BUY NOT FILLED (no position on the account): Bethune-Cookman vs. North Texas: Bethune-Cookman vs North Texas"
   }
  ],
  "summary": {
-  "t": "2026-12-20T23:25:31+00:00",
+  "t": "2026-12-20T23:32:00+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 174,
   "quoted_now": 29,
-  "open_bets": 9,
-  "open_cost": 20.52,
+  "open_bets": 8,
+  "open_cost": 17.11,
   "cap": 130.0,
-  "keys": "OK: account value $129.46, buying power $102.36",
+  "keys": "OK: account value $129.34, buying power $110.36",
   "switch": "on"
  },
  "equity_log": [
@@ -1533,6 +1524,10 @@
   [
    "2026-12-20T23:25:31+00:00",
    129.46
+  ],
+  [
+   "2026-12-20T23:32:00+00:00",
+   129.34
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1882,14 +1877,14 @@
   }
  ],
  "breakdown": {
-  "cash": 102.36,
-  "positions_value": 27.1,
-  "buying_power": 102.36,
+  "cash": 110.36,
+  "positions_value": 18.98,
+  "buying_power": 110.36,
   "balance_fields": {
-   "currentBalance": 102.3574,
+   "currentBalance": 110.3574,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 102.3574,
+   "buyingPower": 110.3574,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -1901,32 +1896,16 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 102.3574,
-   "availableToWithdraw": 102.35,
+   "displayedCash": 110.3574,
+   "availableToWithdraw": 110.35,
    "bonusHold": 0,
    "bonusPositions": null
   },
   "positions": {
-   "aec-cbb-bcook-ntx-2026-12-20": {
-    "netPosition": "8",
-    "cashValue": {
-     "value": "7.9200",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "3.4100",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.4260",
-     "currency": "USD"
-    },
-    "expired": false
-   },
    "aec-cbb-flatl-colst-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
-     "value": "2.2000",
+     "value": "1.6000",
      "currency": "USD"
     },
     "cost": {
@@ -1958,7 +1937,7 @@
    "aec-cbb-portst-ore-2026-12-20": {
     "netPosition": "4",
     "cashValue": {
-     "value": "0.4400",
+     "value": "0.1600",
      "currency": "USD"
     },
     "cost": {
@@ -1990,7 +1969,7 @@
    "aec-nba-uta-cle-2026-12-20": {
     "netPosition": "10",
     "cashValue": {
-     "value": "3.8000",
+     "value": "4.4000",
      "currency": "USD"
     },
     "cost": {
@@ -2022,7 +2001,7 @@
    "aec-wcbb-sfl-aubrn-2026-12-20": {
     "netPosition": "8",
     "cashValue": {
-     "value": "3.5200",
+     "value": "3.6000",
      "currency": "USD"
     },
     "cost": {
@@ -2053,6 +2032,289 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
+    "positionResolution": {
+     "marketSlug": "aec-cbb-bcook-ntx-2026-12-20",
+     "beforePosition": {
+      "netPosition": "8",
+      "qtyBought": "8",
+      "qtySold": "0",
+      "cost": {
+       "value": "3.4100",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T22:35:29.233694652Z",
+      "marketMetadata": {
+       "slug": "aec-cbb-bcook-ntx-2026-12-20",
+       "icon": "",
+       "title": "Bethune-Cookman vs. North Texas",
+       "outcome": "Wildcats",
+       "eventSlug": "cbb-bcook-ntx-2026-12-20",
+       "teamId": 1851,
+       "team": {
+        "id": 1851,
+        "name": "Bethune-Cookman",
+        "abbreviation": "bcook",
+        "league": "cbb",
+        "record": "17-15",
+        "logo": "",
+        "alias": "Wildcats",
+        "safeName": "Bethune-Cookman",
+        "colorPrimary": "#6F263D",
+        "providerId": 192,
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BCOOK_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BCOOK_R%40320x320.png",
+        "displayAbbreviation": "COOK",
+        "conference": "Southwestern Athletic",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTSDATAIO",
+          "providerId": "192"
+         },
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "0796c3b6-5308-4aa0-8fdc-c65d39b043c6"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "9A721AB1CD05"
+         }
+        ],
+        "color": {
+         "light": "#6F263D",
+         "dark": "#6F263D"
+        }
+       },
+       "eventId": "354194"
+      },
+      "cashValue": {
+       "value": "8",
+       "currency": "USD"
+      },
+      "avgPx": {
+       "value": "0.4100",
+       "currency": "USD"
+      },
+      "fees": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "baseCost": {
+       "value": "3.2800",
+       "currency": "USD"
+      },
+      "costPerShare": null,
+      "netPositionDecimal": "8.0000",
+      "qtyBoughtDecimal": "8.0000",
+      "qtySoldDecimal": "0.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "afterPosition": {
+      "netPosition": "0",
+      "qtyBought": "8",
+      "qtySold": "8",
+      "cost": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "4.7200",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T23:33:13.948534450Z",
+      "marketMetadata": {
+       "slug": "aec-cbb-bcook-ntx-2026-12-20",
+       "icon": "",
+       "title": "Bethune-Cookman vs. North Texas",
+       "outcome": "None",
+       "eventSlug": "cbb-bcook-ntx-2026-12-20",
+       "eventId": "354194"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": null,
+      "fees": null,
+      "baseCost": null,
+      "costPerShare": null,
+      "netPositionDecimal": "0.0000",
+      "qtyBoughtDecimal": "8.0000",
+      "qtySoldDecimal": "8.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "updateTime": "2026-12-20T23:33:13.948534450Z",
+     "tradeId": "",
+     "side": "POSITION_RESOLUTION_SIDE_LONG",
+     "market": {
+      "id": "3268119",
+      "question": "Who will win in the upcoming basketball event Bethune-Cookman vs North Texas scheduled for December 20, 2026 at 4:00PM ET?",
+      "slug": "aec-cbb-bcook-ntx-2026-12-20",
+      "endDate": "2027-01-03T21:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-06T05:01:31Z",
+      "description": "This market will settle to the winner of the Bethune-Cookman vs North Texas men's college basketball game scheduled for December 20, 2026 at 4:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-06T05:01:31Z",
+      "updatedAt": "2026-12-20T17:09:22Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T21:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6535548",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-bcook-ntx-2026-12-20",
+        "createdAt": "2026-12-06T05:01:31Z",
+        "updatedAt": "2026-12-06T05:01:31Z",
+        "description": "Wildcats",
+        "price": "1",
+        "marketId": 3268119,
+        "long": true,
+        "teamId": 1851,
+        "team": {
+         "id": 1851,
+         "name": "Bethune-Cookman",
+         "abbreviation": "bcook",
+         "league": "cbb",
+         "record": "17-15",
+         "logo": "",
+         "alias": "Wildcats",
+         "safeName": "Bethune-Cookman",
+         "colorPrimary": "#6F263D",
+         "providerId": 192,
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BCOOK_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BCOOK_R%40320x320.png",
+         "displayAbbreviation": "COOK",
+         "conference": "Southwestern Athletic",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "192"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "0796c3b6-5308-4aa0-8fdc-c65d39b043c6"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "9A721AB1CD05"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BCOOK_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_BCOOK_R%40320x320.png",
+         "color": {
+          "light": "#6F263D",
+          "dark": "#6F263D"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6535549",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-cbb-bcook-ntx-2026-12-20",
+        "createdAt": "2026-12-06T05:01:31Z",
+        "updatedAt": "2026-12-06T05:01:31Z",
+        "description": "Mean Green",
+        "price": "0",
+        "marketId": 3268119,
+        "long": false,
+        "teamId": 1800,
+        "team": {
+         "id": 1800,
+         "name": "North Texas",
+         "abbreviation": "ntx",
+         "league": "cbb",
+         "record": "19-14",
+         "logo": "",
+         "alias": "Mean Green",
+         "safeName": "North Texas",
+         "colorPrimary": "#006633",
+         "providerId": 141,
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NTX_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NTX_R%40320x320.png",
+         "displayAbbreviation": "UNT",
+         "conference": "American",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTSDATAIO",
+           "providerId": "141"
+          },
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "10f450ce-143b-4e46-8bfe-52c644b68b07"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "516AA2B88E1E"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NTX_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_NTX_R%40320x320.png",
+         "color": {
+          "light": "#006633",
+          "dark": "#006633"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Wildcats\",\"Mean Green\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-06T05:01:31Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_TRADE",
     "trade": {
@@ -3078,6 +3340,7 @@
         "createdAt": "2026-12-06T05:01:31Z",
         "updatedAt": "2026-12-06T05:01:31Z",
         "description": "Wildcats",
+        "price": "1",
         "marketId": 3268119,
         "long": true,
         "teamId": 1851,
@@ -3128,6 +3391,7 @@
         "createdAt": "2026-12-06T05:01:31Z",
         "updatedAt": "2026-12-06T05:01:31Z",
         "description": "Mean Green",
+        "price": "0",
         "marketId": 3268119,
         "long": false,
         "teamId": 1800,
@@ -3173,9 +3437,9 @@
        }
       ],
       "outcomes": "[\"Wildcats\",\"Mean Green\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -11735,19 +11999,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -15462,7 +15713,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:22Z",
-      "updatedAt": "2026-12-20T18:54:16Z",
+      "updatedAt": "2026-12-20T23:23:45Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T02:00:00Z",
@@ -15586,6 +15837,19 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -17845,19 +18109,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -25479,258 +25730,6 @@
      "qtyDecimal": "8.0000",
      "comboLegDetails": []
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
-    "positionResolution": {
-     "marketSlug": "aec-wcbb-duke-tx-2026-12-19",
-     "beforePosition": {
-      "netPosition": "2",
-      "qtyBought": "2",
-      "qtySold": "0",
-      "cost": {
-       "value": "0.4400",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-12-19T23:30:58.108966356Z",
-      "marketMetadata": {
-       "slug": "aec-wcbb-duke-tx-2026-12-19",
-       "icon": "",
-       "title": "Duke (W) vs. Texas (W)",
-       "outcome": "Blue Devils",
-       "eventSlug": "wcbb-duke-tx-2026-12-19",
-       "teamId": 4261,
-       "team": {
-        "id": 4261,
-        "name": "Duke (W)",
-        "abbreviation": "duke",
-        "league": "wcbb",
-        "record": "",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
-        "alias": "Blue Devils",
-        "safeName": "Duke (W)",
-        "colorPrimary": "#003087",
-        "ordering": "away",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
-        "displayAbbreviation": "DUKE",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "160DB264C829"
-         }
-        ],
-        "color": {
-         "light": "#003087",
-         "dark": "#003087"
-        }
-       },
-       "eventId": "350438"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": {
-       "value": "0.2100",
-       "currency": "USD"
-      },
-      "fees": {
-       "value": "0.0200",
-       "currency": "USD"
-      },
-      "baseCost": {
-       "value": "0.4200",
-       "currency": "USD"
-      },
-      "costPerShare": null,
-      "netPositionDecimal": "2.0000",
-      "qtyBoughtDecimal": "2.0000",
-      "qtySoldDecimal": "0.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "afterPosition": {
-      "netPosition": "0",
-      "qtyBought": "2",
-      "qtySold": "2",
-      "cost": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "realized": {
-       "value": "-0.4200",
-       "currency": "USD"
-      },
-      "bodPosition": "0",
-      "expired": false,
-      "updateTime": "2026-12-20T01:26:52.952427513Z",
-      "marketMetadata": {
-       "slug": "aec-wcbb-duke-tx-2026-12-19",
-       "icon": "",
-       "title": "Duke (W) vs. Texas (W)",
-       "outcome": "None",
-       "eventSlug": "wcbb-duke-tx-2026-12-19",
-       "eventId": "350438"
-      },
-      "cashValue": {
-       "value": "0",
-       "currency": "USD"
-      },
-      "avgPx": null,
-      "fees": null,
-      "baseCost": null,
-      "costPerShare": null,
-      "netPositionDecimal": "0.0000",
-      "qtyBoughtDecimal": "2.0000",
-      "qtySoldDecimal": "2.0000",
-      "bodPositionDecimal": "0.0000",
-      "comboLegDetails": [],
-      "positionId": ""
-     },
-     "updateTime": "2026-12-20T01:26:52.952427513Z",
-     "tradeId": "",
-     "side": "POSITION_RESOLUTION_SIDE_SHORT",
-     "market": {
-      "id": "3236434",
-      "question": "Who will win in the upcoming basketball event Duke (W) vs Texas (W) scheduled for December 19, 2026 at 6:00PM ET?",
-      "slug": "aec-wcbb-duke-tx-2026-12-19",
-      "endDate": "2026-12-20T01:21:17Z",
-      "category": "sports",
-      "startDate": "2026-12-05T05:02:16Z",
-      "description": "This market will settle to the winner of the Duke (W) vs Texas (W) women's college basketball game scheduled for December 19, 2026 at 6:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
-      "active": true,
-      "marketType": "moneyline",
-      "closed": true,
-      "createdAt": "2026-12-05T05:02:16Z",
-      "updatedAt": "2026-12-20T23:08:48Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-19T23:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "basketball_team_full_game_winner",
-      "marketSides": [
-       {
-        "id": "6472180",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-wcbb-duke-tx-2026-12-19",
-        "createdAt": "2026-12-05T05:02:16Z",
-        "updatedAt": "2026-12-05T05:02:16Z",
-        "description": "Blue Devils",
-        "price": "0",
-        "marketId": 3236434,
-        "long": true,
-        "teamId": 4261,
-        "team": {
-         "id": 4261,
-         "name": "Duke (W)",
-         "abbreviation": "duke",
-         "league": "wcbb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
-         "alias": "Blue Devils",
-         "safeName": "Duke (W)",
-         "colorPrimary": "#003087",
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
-         "displayAbbreviation": "DUKE",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "4c3ea33b-15f8-4685-a318-4fa6b2efee62"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "160DB264C829"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_L%40320x320.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_DUKE_R%40320x320.png",
-         "color": {
-          "light": "#003087",
-          "dark": "#003087"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6472181",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "aec-wcbb-duke-tx-2026-12-19",
-        "createdAt": "2026-12-05T05:02:16Z",
-        "updatedAt": "2026-12-05T05:02:16Z",
-        "description": "Longhorns",
-        "price": "1",
-        "marketId": 3236434,
-        "long": false,
-        "teamId": 4461,
-        "team": {
-         "id": 4461,
-         "name": "Texas (W)",
-         "abbreviation": "tx",
-         "league": "wcbb",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
-         "alias": "Longhorns",
-         "safeName": "Texas (W)",
-         "colorPrimary": "#BF5700",
-         "ordering": "home",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
-         "displayAbbreviation": "TX",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "b2ebc67e-bd54-4eb3-b0eb-eb2b769999dc"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "4C320F8239A2"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_L%40320x320.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_TX_R%40320x320.png",
-         "color": {
-          "light": "#BF5700",
-          "dark": "#BF5700"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Blue Devils\",\"Longhorns\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "ep3SyncedAt": "2026-12-20T01:21:17Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "BASKETBALL",
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "comboLegDetails": []
-    }
    }
   ]
  },
@@ -25769,7 +25768,7 @@
   },
   "realized_total": -6.49,
   "closed_bets": 12,
-  "open_bets": 9,
-  "open_cost": 20.52
+  "open_bets": 8,
+  "open_cost": 17.11
  }
 }
