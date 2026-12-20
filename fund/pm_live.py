@@ -31,7 +31,7 @@ LOSS_STOP = None   # Dec 19 8:39 PM ET (Connor: "Take the stop out completely"):
 STOP_BASELINE = 23.57
 # Dec 19 (Connor: "whatever you think is optimal"): watch 50 markets (100 hit Polymarket's rate limit) instead of 40 (the top 40 were mostly slow
 # season-long futures) and need a 6-point move instead of 8. Spread, stake, caps and the loss stop are unchanged.
-CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 130.0, 6.0, 10, 0.06, 0.30, 0.80, 10_000, 60, 0.03
+CAP, STAKE, MAX_BETS, MOVE, PMIN, PMAX, MIN_LIQ, SCAN, MAX_SPREAD = 130.0, 6.0, 30, 0.06, 0.30, 0.80, 10_000, 60, 0.03
 # Dec 19 9:04 PM ET (Connor deposited $100: "now that this is getting real backing"): CAP 36 -> 130 (about the new
 # ~$123 balance; buying power is still checked on every order) and the per-bet max $3 -> $6 so the 1-5% sizing
 # isn't cut off (5% of $123 = $6.15).
@@ -63,7 +63,12 @@ STRATEGY_START = "2026-12-19T22:30:00+00:00"   # only bets opened before this co
 # Dec 19 8:24 PM ET (Connor: "Sell all positions that were taken before employing this strategy"): any open bet that the
 # strategy did not make is sold at the best bid, every run, until none are left.
 LIQUIDATE_LEGACY = True
-DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 5
+DOG_MIN, DOG_MAX, DOG_MAX_BETS = 0.20, 0.35, 25   # Dec 19 11 PM ET (Connor: "raise it to as many as you can"): 5 -> 25
+# Dec 19 11 PM ET favorites backtest: buying 55-85c favorites loses 7-9% a bet (t -2.5 to -3.6), so no favorite rule.
+# The one strong exception: college basketball sides at 35-45c won 58% vs 40% priced (+37%/bet, t=3.2, both halves),
+# so college basketball underdogs are bought up to 45c.
+DOG_MAX_BY_SPORT = {"ncaa-basketball": 0.45}
+DOG_MAX_ANY = max([DOG_MAX, *DOG_MAX_BY_SPORT.values()])
 CRASH_GAP, CRASH_CALM, CRASH_MAX = 0.25, 0.06, 2
 GAME_PREFIXES = ("aec-", "atc-")
 # Dec 19 6:15 PM ET (Connor: "test it across everything we will be betting and create rules for each betting category"):
@@ -254,7 +259,7 @@ CHEAP_DOG_SKIP = {"nba", "cfb", "epl", "ufc"}
 
 
 def base_frac(price):
-    return 0.01 if price < 0.25 else (0.02 if price < 0.30 else 0.03)
+    return 0.01 if price < 0.25 else (0.02 if price < 0.30 else 0.03)   # 35-45c college dogs also get 3%
 
 
 def edge_frac(book_fair, price):
@@ -278,7 +283,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
             break
         ev = title.split(":")[0].strip()
         if (not slug.startswith(GAME_PREFIXES) or slug not in soon or slug in book or slug in closed
-                or not (DOG_MIN <= ask <= DOG_MAX) or (":" in title and ev in events)):
+                or not (DOG_MIN <= ask <= DOG_MAX_BY_SPORT.get(sport_of(slug), DOG_MAX)) or (":" in title and ev in events)):
             continue
         sp = sport_of(slug)
         if sp in DOG_RULES and DOG_RULES[sp] is None:          # sport where underdogs lost in the backtest
@@ -288,7 +293,7 @@ def _underdogs_and_crash_bids(client, st, book, quotes, prices, soon, now, stamp
             try:
                 fb = client.markets.bbo(slug).get("marketData", {})
                 fbid, fask = _amt(fb.get("bestBid")), _amt(fb.get("bestAsk"))
-                if fask is None or fbid is None or fask - fbid > MAX_SPREAD or not (DOG_MIN <= fask <= DOG_MAX):
+                if fask is None or fbid is None or fask - fbid > MAX_SPREAD or not (DOG_MIN <= fask <= DOG_MAX_BY_SPORT.get(sp, DOG_MAX)):
                     continue
                 ask = round(fask + 0.01, 2)
             except Exception:

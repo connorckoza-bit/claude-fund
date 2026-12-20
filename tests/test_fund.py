@@ -1340,3 +1340,9 @@ def test_backtest_v1_cheap_dog_skip_sports():
 def test_backtest_v1_caps_after_deposit():
     from fund import pm_live as L
     assert L.CAP == 130.0 and L.STAKE == 6.0
+
+
+def test_backtest_v1_limits_and_college_range():
+    from fund import pm_live as L
+    assert L.MAX_BETS == 30 and L.DOG_MAX_BETS == 25
+    assert L.DOG_MAX_BY_SPORT.get(L.sport_of("aec-cbb-a-b-2026-12-20")) == 0.45 and L.DOG_MAX_BY_SPORT.get("nba") is None
