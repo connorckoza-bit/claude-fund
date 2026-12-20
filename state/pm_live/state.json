@@ -77,20 +77,6 @@
    "strong": false,
    "frac": 0.03
   },
-  "aec-wcbb-nd-usc-2026-12-19": {
-   "t": "2026-12-20T04:23:31+00:00",
-   "title": "Notre Dame (W) vs. USC (W): Notre Dame (W) vs USC (W)",
-   "qty": 10,
-   "price": 0.26,
-   "cost": 2.63,
-   "order": "EEA4G57G16T5",
-   "hold": true,
-   "rule": "underdog",
-   "sport": "ncaa-basketball",
-   "book_fair": null,
-   "strong": false,
-   "frac": 0.02
-  },
   "aec-wcbb-bcook-tows-2026-12-20": {
    "t": "2026-12-20T04:49:18+00:00",
    "title": "Bethune-Cookman (W) vs. Towson (W): Bethune-Cookman (W) vs Towson (W)",
@@ -442,23 +428,34 @@
    "t": "2026-12-20T05:40:38+00:00",
    "live": true,
    "why": "CLOSED/SETTLED: BYU vs. San Diego State: BYU vs San Diego State P&L -3.45"
+  },
+  {
+   "t": "2026-12-20T06:39:29+00:00",
+   "live": true,
+   "why": "CLOSED/SETTLED: Notre Dame (W) vs. USC (W): Notre Dame (W) vs USC (W) P&L -2.63"
+  },
+  {
+   "t": "2026-12-20T06:39:29+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled @ 0.46: HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors"
+  },
+  {
+   "t": "2026-12-20T06:39:29+00:00",
+   "live": true,
+   "why": "CRASH BID cancelled @ 0.54: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
   }
  ],
  "summary": {
-  "t": "2026-12-20T06:06:36+00:00",
+  "t": "2026-12-20T06:39:29+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
-  "markets_tracked": 221,
-  "quoted_now": 6,
-  "open_bets": 8,
-  "open_cost": 18.06,
+  "markets_tracked": 186,
+  "quoted_now": 25,
+  "open_bets": 7,
+  "open_cost": 15.43,
   "cap": 130.0,
-  "keys": "OK: account value $124.66, buying power $107.66",
-  "switch": "on",
-  "last_error": {
-   "t": "2026-12-20T06:39:08+00:00",
-   "why": "Polymarket's Cloudflare blocked this GitHub server"
-  }
+  "keys": "OK: account value $122.16, buying power $107.66",
+  "switch": "on"
  },
  "equity_log": [
   [
@@ -992,6 +989,10 @@
   [
    "2026-12-20T06:06:36+00:00",
    124.66
+  ],
+  [
+   "2026-12-20T06:39:29+00:00",
+   122.16
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1229,11 +1230,29 @@
    "closed_t": "2026-12-20T05:40:38+00:00",
    "payout": 0.0,
    "pnl": -3.45
+  },
+  {
+   "t": "2026-12-20T04:23:31+00:00",
+   "title": "Notre Dame (W) vs. USC (W): Notre Dame (W) vs USC (W)",
+   "qty": 10,
+   "price": 0.26,
+   "cost": 2.63,
+   "order": "EEA4G57G16T5",
+   "hold": true,
+   "rule": "underdog",
+   "sport": "ncaa-basketball",
+   "book_fair": null,
+   "strong": false,
+   "frac": 0.02,
+   "slug": "aec-wcbb-nd-usc-2026-12-19",
+   "closed_t": "2026-12-20T06:39:29+00:00",
+   "payout": 0.0,
+   "pnl": -2.63
   }
  ],
  "breakdown": {
   "cash": 107.66,
-  "positions_value": 17.0,
+  "positions_value": 14.5,
   "buying_power": 107.66,
   "balance_fields": {
    "currentBalance": 107.66,
@@ -1368,25 +1387,274 @@
      "currency": "USD"
     },
     "expired": false
-   },
-   "aec-wcbb-nd-usc-2026-12-19": {
-    "netPosition": "10",
-    "cashValue": {
-     "value": "2.5000",
-     "currency": "USD"
-    },
-    "cost": {
-     "value": "2.6300",
-     "currency": "USD"
-    },
-    "avgPx": {
-     "value": "0.2630",
-     "currency": "USD"
-    },
-    "expired": false
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
+    "positionResolution": {
+     "marketSlug": "aec-wcbb-nd-usc-2026-12-19",
+     "beforePosition": {
+      "netPosition": "10",
+      "qtyBought": "10",
+      "qtySold": "0",
+      "cost": {
+       "value": "2.6300",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T04:25:23.872623120Z",
+      "marketMetadata": {
+       "slug": "aec-wcbb-nd-usc-2026-12-19",
+       "icon": "",
+       "title": "Notre Dame (W) vs. USC (W)",
+       "outcome": "Fighting Irish",
+       "eventSlug": "wcbb-nd-usc-2026-12-19",
+       "teamId": 4376,
+       "team": {
+        "id": 4376,
+        "name": "Notre Dame (W)",
+        "abbreviation": "nd",
+        "league": "wcbb",
+        "record": "",
+        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+        "alias": "Fighting Irish",
+        "safeName": "Notre Dame (W)",
+        "colorPrimary": "#0B4B8E",
+        "ordering": "away",
+        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_R%40320x320.png",
+        "displayAbbreviation": "ND",
+        "providerIds": [
+         {
+          "provider": "PROVIDER_SPORTRADAR",
+          "providerId": "3edf3884-1a3c-4b2d-aacf-aaa53cbe14fb"
+         },
+         {
+          "provider": "PROVIDER_OPTICODDS",
+          "providerId": "51D3128AAFC1"
+         }
+        ],
+        "color": {
+         "light": "#0B4B8E",
+         "dark": "#0B4B8E"
+        }
+       },
+       "eventId": "350450"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": {
+       "value": "0.2500",
+       "currency": "USD"
+      },
+      "fees": {
+       "value": "0.1300",
+       "currency": "USD"
+      },
+      "baseCost": {
+       "value": "2.5000",
+       "currency": "USD"
+      },
+      "costPerShare": null,
+      "netPositionDecimal": "10.0000",
+      "qtyBoughtDecimal": "10.0000",
+      "qtySoldDecimal": "0.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "afterPosition": {
+      "netPosition": "0",
+      "qtyBought": "10",
+      "qtySold": "10",
+      "cost": {
+       "value": "0.0000",
+       "currency": "USD"
+      },
+      "realized": {
+       "value": "-2.5000",
+       "currency": "USD"
+      },
+      "bodPosition": "0",
+      "expired": false,
+      "updateTime": "2026-12-20T06:28:13.910700929Z",
+      "marketMetadata": {
+       "slug": "aec-wcbb-nd-usc-2026-12-19",
+       "icon": "",
+       "title": "Notre Dame (W) vs. USC (W)",
+       "outcome": "None",
+       "eventSlug": "wcbb-nd-usc-2026-12-19",
+       "eventId": "350450"
+      },
+      "cashValue": {
+       "value": "0",
+       "currency": "USD"
+      },
+      "avgPx": null,
+      "fees": null,
+      "baseCost": null,
+      "costPerShare": null,
+      "netPositionDecimal": "0.0000",
+      "qtyBoughtDecimal": "10.0000",
+      "qtySoldDecimal": "10.0000",
+      "bodPositionDecimal": "0.0000",
+      "comboLegDetails": [],
+      "positionId": ""
+     },
+     "updateTime": "2026-12-20T06:28:13.910700929Z",
+     "tradeId": "",
+     "side": "POSITION_RESOLUTION_SIDE_SHORT",
+     "market": {
+      "id": "3236452",
+      "question": "Who will win in the upcoming basketball event Notre Dame (W) vs USC (W) scheduled for December 19, 2026 at 11:00PM ET?",
+      "slug": "aec-wcbb-nd-usc-2026-12-19",
+      "endDate": "2027-01-03T04:00:00Z",
+      "category": "sports",
+      "startDate": "2026-12-05T05:02:22Z",
+      "description": "This market will settle to the winner of the Notre Dame (W) vs USC (W) women's college basketball game scheduled for December 19, 2026 at 11:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+      "active": true,
+      "marketType": "moneyline",
+      "closed": false,
+      "createdAt": "2026-12-05T05:02:22Z",
+      "updatedAt": "2026-12-19T22:24:30Z",
+      "archived": false,
+      "orderPriceMinTickSize": 0.01,
+      "gameStartTime": "2026-12-20T04:00:00Z",
+      "manualActivation": false,
+      "sportsMarketType": "basketball_team_full_game_winner",
+      "marketSides": [
+       {
+        "id": "6472216",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-nd-usc-2026-12-19",
+        "createdAt": "2026-12-05T05:02:22Z",
+        "updatedAt": "2026-12-05T05:02:22Z",
+        "description": "Fighting Irish",
+        "price": "0",
+        "marketId": 3236452,
+        "long": true,
+        "teamId": 4376,
+        "team": {
+         "id": 4376,
+         "name": "Notre Dame (W)",
+         "abbreviation": "nd",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "alias": "Fighting Irish",
+         "safeName": "Notre Dame (W)",
+         "colorPrimary": "#0B4B8E",
+         "ordering": "away",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_R%40320x320.png",
+         "displayAbbreviation": "ND",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "3edf3884-1a3c-4b2d-aacf-aaa53cbe14fb"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "51D3128AAFC1"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_ND_R%40320x320.png",
+         "color": {
+          "light": "#0B4B8E",
+          "dark": "#0B4B8E"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       },
+       {
+        "id": "6472217",
+        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+        "identifier": "aec-wcbb-nd-usc-2026-12-19",
+        "createdAt": "2026-12-05T05:02:22Z",
+        "updatedAt": "2026-12-05T05:02:22Z",
+        "description": "Trojans",
+        "price": "1",
+        "marketId": 3236452,
+        "long": false,
+        "teamId": 4506,
+        "team": {
+         "id": 4506,
+         "name": "USC (W)",
+         "abbreviation": "usc",
+         "league": "wcbb",
+         "record": "",
+         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "alias": "Trojans",
+         "safeName": "USC (W)",
+         "colorPrimary": "#990000",
+         "ordering": "home",
+         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "displayAbbreviation": "USC",
+         "providerIds": [
+          {
+           "provider": "PROVIDER_SPORTRADAR",
+           "providerId": "72d9b9f1-fba7-478b-b4e8-cc33c9687f24"
+          },
+          {
+           "provider": "PROVIDER_OPTICODDS",
+           "providerId": "621BB43C9834"
+          }
+         ],
+         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_L%40320x320.png",
+         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/CBB/Polymarket_NCAAMB_USC_R%40320x320.png",
+         "color": {
+          "light": "#990000",
+          "dark": "#990000"
+         },
+         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+        },
+        "tradable": true
+       }
+      ],
+      "outcomes": "[\"Fighting Irish\",\"Trojans\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
+      "ep3Status": "OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
+      "assetPriceTerms": null,
+      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+      "hidden": false,
+      "tags": [],
+      "feeCoefficient": 0.11,
+      "ep3SyncedAt": "2026-12-05T05:02:22Z",
+      "minimumTradeQty": 0.01,
+      "comboEnabled": true,
+      "politics": null,
+      "eventSubcategory": "BASKETBALL",
+      "singlesRfqConfig": {
+       "enabled": true,
+       "midpointDeviation": 0.2,
+       "minOrderValueUsd": 500,
+       "maxQuoteAgeSeconds": 30,
+       "quoteWindows": [
+        {
+         "windowMs": "400"
+        }
+       ],
+       "ruleName": "singles-rfq-half-markets",
+       "version": "singles-half-markets-v3"
+      },
+      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+      "protectedMarketAvailable": false
+     },
+     "comboLegDetails": []
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
     "positionResolution": {
@@ -3970,6 +4238,7 @@
         "createdAt": "2026-12-05T05:02:22Z",
         "updatedAt": "2026-12-05T05:02:22Z",
         "description": "Fighting Irish",
+        "price": "0",
         "marketId": 3236452,
         "long": true,
         "teamId": 4376,
@@ -4014,6 +4283,7 @@
         "createdAt": "2026-12-05T05:02:22Z",
         "updatedAt": "2026-12-05T05:02:22Z",
         "description": "Trojans",
+        "price": "1",
         "marketId": 3236452,
         "long": false,
         "teamId": 4506,
@@ -4053,9 +4323,9 @@
        }
       ],
       "outcomes": "[\"Fighting Irish\",\"Trojans\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -13308,7 +13578,7 @@
       "marketType": "futures",
       "closed": false,
       "createdAt": "2026-06-22T22:49:59Z",
-      "updatedAt": "2026-12-20T04:25:29Z",
+      "updatedAt": "2026-12-20T06:10:51Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2027-04-19T00:00:00Z",
@@ -14093,7 +14363,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T05:37:56Z",
+      "updatedAt": "2026-12-20T06:08:02Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T00:00:00Z",
@@ -14107,6 +14377,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
+        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -14158,6 +14429,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
+        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -14204,9 +14476,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -14682,7 +14954,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T05:52:59Z",
+      "updatedAt": "2026-12-20T06:08:02Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -14696,6 +14968,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -14747,6 +15020,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -14793,9 +15067,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -14806,19 +15080,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -18093,7 +18354,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T05:37:56Z",
+      "updatedAt": "2026-12-20T06:08:02Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-20T00:00:00Z",
@@ -18107,6 +18368,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
+        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -18158,6 +18420,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
+        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -18204,9 +18467,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"0\",\"1\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -19258,7 +19521,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T23:54:11Z",
+      "updatedAt": "2026-12-20T06:23:30Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -19833,7 +20096,7 @@
       "marketType": "futures",
       "closed": true,
       "createdAt": "2026-11-24T15:41:56Z",
-      "updatedAt": "2026-12-19T23:54:11Z",
+      "updatedAt": "2026-12-20T06:23:30Z",
       "archived": false,
       "orderPriceMinTickSize": 0.001,
       "gameStartTime": "2026-11-21T00:00:00Z",
@@ -21160,7 +21423,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-20T05:53:02Z",
+      "updatedAt": "2026-12-20T06:08:06Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -21421,7 +21684,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T05:39:24Z",
+      "updatedAt": "2026-12-20T06:09:46Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -22136,7 +22399,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T05:52:59Z",
+      "updatedAt": "2026-12-20T06:08:02Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -22150,6 +22413,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -22201,6 +22465,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -22247,9 +22512,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -22260,19 +22525,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -22714,7 +22966,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T05:52:59Z",
+      "updatedAt": "2026-12-20T06:08:02Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -22728,6 +22980,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -22779,6 +23032,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -22825,9 +23079,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -22838,19 +23092,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -23256,7 +23497,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:01:12Z",
-      "updatedAt": "2026-12-20T05:53:02Z",
+      "updatedAt": "2026-12-20T06:08:06Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T05:30:00Z",
@@ -23822,7 +24063,7 @@
       "marketType": "moneyline",
       "closed": true,
       "createdAt": "2026-12-05T05:00:20Z",
-      "updatedAt": "2026-12-20T05:52:59Z",
+      "updatedAt": "2026-12-20T06:08:02Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T23:00:00Z",
@@ -23836,6 +24077,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
+        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -23887,6 +24129,7 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
+        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -23933,9 +24176,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
+      "outcomePrices": "[\"1\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVING",
+      "status": "MARKET_STATUS_RESOLVED",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -23946,19 +24189,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -25012,7 +25242,7 @@
       "marketType": "drawable_outcome",
       "closed": true,
       "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T05:39:24Z",
+      "updatedAt": "2026-12-20T06:09:46Z",
       "archived": false,
       "orderPriceMinTickSize": 0.01,
       "gameStartTime": "2026-12-19T04:00:00Z",
@@ -25136,603 +25366,10 @@
      "qtyDecimal": "6.0000",
      "comboLegDetails": []
     }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EDJ5TPT0372X",
-     "aggressorExecution": {
-      "id": "EDJ5TPT0372Y",
-      "order": {
-       "id": "EDJ5TPSG16TP",
-       "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.89",
-        "currency": "USD"
-       },
-       "quantity": 1,
-       "cumQuantity": 1,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-        "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
-        "title": "NFC South Division Winner",
-        "outcome": "Yes",
-        "eventSlug": "nfl-nfcsouth-2027-01-10-w",
-        "teamId": 52,
-        "team": {
-         "id": 52,
-         "name": "Carolina Panthers",
-         "abbreviation": "car",
-         "league": "nfl",
-         "record": "7-6",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
-         "alias": "Panthers",
-         "safeName": "CAR Panthers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "colorPrimary": "#0085CA",
-         "providerId": 5,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "displayAbbreviation": "CAR",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "5"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "EB5E972AB475"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "color": {
-          "light": "#0085CA",
-          "dark": "#0085CA"
-         }
-        },
-        "eventId": "17680"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0100",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.8900",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T00:30:34.856387255Z",
-       "createTime": "2026-12-19T00:30:34.854315691Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T00:30:34.856387255Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "1.0000",
-      "lastPx": {
-       "value": "0.8900",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T00:30:34.856387255Z",
-      "legPrices": [],
-      "tradeId": "EDJ5TPT0372X",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.8900",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EDJ5TPT0572V",
-      "order": {
-       "id": "EDG3ZC70F77E",
-       "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.89",
-        "currency": "USD"
-       },
-       "quantity": 88,
-       "cumQuantity": 1.97,
-       "leavesQuantity": 86.03,
-       "tif": "TIME_IN_FORCE_DAY",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-        "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
-        "title": "NFC South Division Winner",
-        "outcome": "No",
-        "eventSlug": "nfl-nfcsouth-2027-01-10-w",
-        "teamId": 52,
-        "team": {
-         "id": 52,
-         "name": "Carolina Panthers",
-         "abbreviation": "car",
-         "league": "nfl",
-         "record": "7-6",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
-         "alias": "Panthers",
-         "safeName": "CAR Panthers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "colorPrimary": "#0085CA",
-         "providerId": 5,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "displayAbbreviation": "CAR",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "5"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "EB5E972AB475"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "color": {
-          "light": "#0085CA",
-          "dark": "#0085CA"
-         }
-        },
-        "eventId": "17680"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.8900",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-18T22:06:43.230895324Z",
-       "createTime": "2026-12-18T22:06:43.229894750Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T00:30:34.856387255Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "1.0000",
-      "lastPx": {
-       "value": "0.8900",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T00:30:34.856387255Z",
-      "legPrices": [],
-      "tradeId": "EDJ5TPT0372X",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.8900",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T00:30:34.856387255Z",
-     "updateTime": "2026-12-19T00:30:34.856387255Z",
-     "price": {
-      "value": "0.8900",
-      "currency": "USD"
-     },
-     "qty": "1",
-     "cost": {
-      "value": "0.9",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EDJ5TPSG16TP",
-      "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.89",
-       "currency": "USD"
-      },
-      "quantity": 1,
-      "cumQuantity": 1,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-       "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
-       "title": "NFC South Division Winner",
-       "outcome": "Yes",
-       "eventSlug": "nfl-nfcsouth-2027-01-10-w",
-       "teamId": 52,
-       "team": {
-        "id": 52,
-        "name": "Carolina Panthers",
-        "abbreviation": "car",
-        "league": "nfl",
-        "record": "7-6",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
-        "alias": "Panthers",
-        "safeName": "CAR Panthers",
-        "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-        "colorPrimary": "#0085CA",
-        "providerId": 5,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-        "displayAbbreviation": "CAR",
-        "conference": "",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "5"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "EB5E972AB475"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-        "color": {
-         "light": "#0085CA",
-         "dark": "#0085CA"
-        }
-       },
-       "eventId": "17680"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0100",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.8900",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T00:30:34.856387255Z",
-      "createTime": "2026-12-19T00:30:34.854315691Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T00:30:34.856387255Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EDG3ZC70F77E",
-      "marketSlug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.89",
-       "currency": "USD"
-      },
-      "quantity": 88,
-      "cumQuantity": 1.97,
-      "leavesQuantity": 86.03,
-      "tif": "TIME_IN_FORCE_DAY",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-       "icon": "https://static.polymarket.us/images/markets/football/nfl/futures/nfc-south-winner.png",
-       "title": "NFC South Division Winner",
-       "outcome": "No",
-       "eventSlug": "nfl-nfcsouth-2027-01-10-w",
-       "teamId": 52,
-       "team": {
-        "id": 52,
-        "name": "Carolina Panthers",
-        "abbreviation": "car",
-        "league": "nfl",
-        "record": "7-6",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
-        "alias": "Panthers",
-        "safeName": "CAR Panthers",
-        "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-        "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-        "colorPrimary": "#0085CA",
-        "providerId": 5,
-        "ordering": "away",
-        "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-        "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-        "displayAbbreviation": "CAR",
-        "conference": "",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTSDATAIO",
-          "providerId": "5"
-         },
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
-         },
-         {
-          "provider": "PROVIDER_OPTICODDS",
-          "providerId": "EB5E972AB475"
-         }
-        ],
-        "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-        "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-        "color": {
-         "light": "#0085CA",
-         "dark": "#0085CA"
-        }
-       },
-       "eventId": "17680"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.8900",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-18T22:06:43.230895324Z",
-      "createTime": "2026-12-18T22:06:43.229894750Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T00:30:34.856387255Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-19T00:00:00Z",
-     "updateTradeDate": "2026-12-19T00:00:00Z",
-     "tradeLinkId": "EDJ5TQJG1705",
-     "isAggressor": true,
-     "market": {
-      "id": "54446",
-      "question": "NFC South Division Winner",
-      "slug": "tec-nfl-nfcsouth-2027-01-10-w-car",
-      "endDate": "2027-01-25T04:00:00Z",
-      "category": "sports",
-      "startDate": "2026-06-09T00:41:30Z",
-      "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/NFL/Polymarket_NFL_CarolinaPanthers_L@320x320.png",
-      "description": "If the Carolina Panthers are the 2026 NFC South Division Champions, this market will settle to Yes. Outcome sourced from the relevant governing body or event organizer. If the conclusion of the regular season is postponed or delayed within two weeks of the original date, the market will remain open and will settle once the champion is officially determined. Cancellation or rescheduling beyond the two-week window results in resolution at the last fair market price. If the Carolina Panthers are eliminated from contention, this market will settle to No.",
-      "active": true,
-      "marketType": "futures",
-      "closed": false,
-      "createdAt": "2026-06-09T00:50:02Z",
-      "updatedAt": "2026-12-20T05:26:21Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-09-10T00:20:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "futures",
-      "marketSides": [
-       {
-        "id": "108856",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-nfl-nfcsouth-2027-01-10-w-car",
-        "createdAt": "2026-06-09T00:50:02Z",
-        "updatedAt": "2026-06-09T00:50:02Z",
-        "description": "Yes",
-        "marketId": 54446,
-        "long": true,
-        "teamId": 52,
-        "team": {
-         "id": 52,
-         "name": "Carolina Panthers",
-         "abbreviation": "car",
-         "league": "nfl",
-         "record": "7-6",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
-         "alias": "Panthers",
-         "safeName": "CAR Panthers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "colorPrimary": "#0085CA",
-         "providerId": 5,
-         "ordering": "away",
-         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "displayAbbreviation": "CAR",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "5"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "EB5E972AB475"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "color": {
-          "light": "#0085CA",
-          "dark": "#0085CA"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "108857",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "tec-nfl-nfcsouth-2027-01-10-w-car",
-        "createdAt": "2026-06-09T00:50:02Z",
-        "updatedAt": "2026-06-09T00:50:02Z",
-        "description": "No",
-        "marketId": 54446,
-        "long": false,
-        "teamId": 52,
-        "team": {
-         "id": 52,
-         "name": "Carolina Panthers",
-         "abbreviation": "car",
-         "league": "nfl",
-         "record": "7-6",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/CAR.png",
-         "alias": "Panthers",
-         "safeName": "CAR Panthers",
-         "homeIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "awayIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "colorPrimary": "#0085CA",
-         "providerId": 5,
-         "ordering": "home",
-         "longIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIcon": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "displayAbbreviation": "CAR",
-         "conference": "",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTSDATAIO",
-           "providerId": "5"
-          },
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "f14bf5cc-9a82-4a38-bc15-d39f75ed5314"
-          },
-          {
-           "provider": "PROVIDER_OPTICODDS",
-           "providerId": "EB5E972AB475"
-          }
-         ],
-         "longIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_home.png",
-         "shortIconDark": "https://static.polymarket.us/images/teams/nfl-car/CAR_away.png",
-         "color": {
-          "light": "#0085CA",
-          "dark": "#0085CA"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"0\",\"0\"]",
-      "ep3Status": "OPEN",
-      "status": "MARKET_STATUS_OPEN",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_FUTURE",
-      "hidden": false,
-      "tags": [],
-      "title": "Panthers",
-      "subtitle": "8-9-0",
-      "color": "#0994d6",
-      "feeCoefficient": 0.11,
-      "titleShort": "Panthers",
-      "ep3SyncedAt": "2026-12-12T06:22:33Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": false,
-      "politics": null,
-      "eventSubcategory": "FOOTBALL",
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TEC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "1.0000",
-     "comboLegDetails": []
-    }
    }
   ]
  },
- "resting": {
-  "aec-nba-hou-tor-2026-12-20": {
-   "t": "2026-12-20T02:06:32+00:00",
-   "title": "HOU Rockets vs. TOR Raptors: Houston Rockets vs Toronto Raptors",
-   "price": 0.46,
-   "qty": 5,
-   "id": "EE864VQG16T7",
-   "ref": 0.715
-  },
-  "aec-nba-sa-no-2026-12-20": {
-   "t": "2026-12-20T02:14:53+00:00",
-   "title": "SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
-   "price": 0.54,
-   "qty": 4,
-   "id": "EE8A1HAG16T7",
-   "ref": 0.785
-  }
- },
+ "resting": {},
  "strategy": {
   "daily": {
    "2026-12-19": {
@@ -25742,15 +25379,15 @@
     "staked": 12.59
    },
    "2026-12-20": {
-    "pnl": -3.45,
-    "bets": 1,
+    "pnl": -6.08,
+    "bets": 2,
     "wins": 0,
-    "staked": 3.45
+    "staked": 6.08
    }
   },
-  "realized_total": 0.19,
-  "closed_bets": 6,
-  "open_bets": 8,
-  "open_cost": 18.06
+  "realized_total": -2.44,
+  "closed_bets": 7,
+  "open_bets": 7,
+  "open_cost": 15.43
  }
 }
