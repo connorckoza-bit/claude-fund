@@ -614,23 +614,24 @@
    "event": "temp-phlhigh-2026-12-21",
    "title": "Highest temperature in Philadelphia on December 21?: 50-51F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 1,
-   "in_band": 0,
+   "n": 2,
+   "in_band": 1,
    "tight": 0,
-   "last": "2026-12-20T20:15:03+00:00",
-   "bid": 0.01,
-   "ask": 0.03
+   "last": "2026-12-20T20:39:33+00:00",
+   "bid": 0.02,
+   "ask": 0.05,
+   "wide": 0.03
   },
   "tc-temp-phlhigh-2026-12-21-gte48lt49f": {
    "event": "temp-phlhigh-2026-12-21",
    "title": "Highest temperature in Philadelphia on December 21?: 48-49F",
    "end": "2026-12-22T05:00:00Z",
-   "n": 1,
+   "n": 2,
    "in_band": 0,
    "tight": 0,
-   "last": "2026-12-20T20:15:03+00:00",
+   "last": "2026-12-20T20:39:33+00:00",
    "bid": 0.01,
-   "ask": 0.03
+   "ask": 0.02
   },
   "tc-temp-phlhigh-2026-12-21-lt48f": {
    "event": "temp-phlhigh-2026-12-21",
@@ -680,25 +681,25 @@
    "event": "temp-aushigh-2026-12-21",
    "title": "Highest temperature in Austin on December 21?: under 68F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 1,
-   "in_band": 1,
+   "n": 2,
+   "in_band": 2,
    "tight": 0,
-   "last": "2026-12-20T20:15:03+00:00",
-   "bid": 0.04,
-   "ask": 0.13,
-   "wide": 0.09
+   "last": "2026-12-20T20:39:33+00:00",
+   "bid": 0.05,
+   "ask": 0.12,
+   "wide": 0.07
   },
   "tc-temp-aushigh-2026-12-21-gte74lt75f": {
    "event": "temp-aushigh-2026-12-21",
    "title": "Highest temperature in Austin on December 21?: 74-75F",
    "end": "2026-12-22T06:00:00Z",
-   "n": 1,
-   "in_band": 1,
+   "n": 2,
+   "in_band": 2,
    "tight": 0,
-   "last": "2026-12-20T20:15:03+00:00",
+   "last": "2026-12-20T20:39:33+00:00",
    "bid": 0.01,
-   "ask": 0.12,
-   "wide": 0.11
+   "ask": 0.11,
+   "wide": 0.1
   },
   "tc-temp-aushigh-2026-12-21-gte76f": {
    "event": "temp-aushigh-2026-12-21",
@@ -1009,13 +1010,13 @@
   }
  ],
  "quotes": {
-  "in_band": 34,
+  "in_band": 37,
   "in_band_tight": 5,
-  "calls": 100,
+  "calls": 104,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T20:34:53+00:00",
+  "t": "2026-12-20T20:39:33+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
@@ -1026,7 +1027,7 @@
   "roi": 0.0,
   "t_stat": null,
   "avg_spread": 0.014,
-  "tight_share": 0.147,
+  "tight_share": 0.135,
   "going_well": false
  }
 }
