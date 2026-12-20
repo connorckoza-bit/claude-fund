@@ -444,15 +444,15 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T04:38:02+00:00",
+  "t": "2026-12-20T04:42:53+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 219,
-  "quoted_now": 5,
+  "quoted_now": 36,
   "open_bets": 9,
   "open_cost": 21.65,
   "cap": 130.0,
-  "keys": "OK: account value $130.33, buying power $108.77",
+  "keys": "OK: account value $132.23, buying power $108.77",
   "switch": "on"
  },
  "equity_log": [
@@ -927,6 +927,10 @@
   [
    "2026-12-20T04:38:02+00:00",
    130.33
+  ],
+  [
+   "2026-12-20T04:42:53+00:00",
+   132.23
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1150,7 +1154,7 @@
  ],
  "breakdown": {
   "cash": 108.77,
-  "positions_value": 21.56,
+  "positions_value": 23.46,
   "buying_power": 108.77,
   "balance_fields": {
    "currentBalance": 108.77,
@@ -1177,7 +1181,7 @@
    "aec-cbb-byu-sdst-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "5.7000",
+     "value": "6.5000",
      "currency": "USD"
     },
     "cost": {
@@ -1273,7 +1277,7 @@
    "aec-wcbb-ballst-oregst-2026-12-19": {
     "netPosition": "5",
     "cashValue": {
-     "value": "0.1500",
+     "value": "0.0500",
      "currency": "USD"
     },
     "cost": {
@@ -1305,7 +1309,7 @@
    "aec-wcbb-nd-usc-2026-12-19": {
     "netPosition": "10",
     "cashValue": {
-     "value": "2.3000",
+     "value": "3.5000",
      "currency": "USD"
     },
     "cost": {
