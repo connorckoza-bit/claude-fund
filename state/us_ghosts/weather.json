@@ -1,0 +1,181 @@
+{
+ "started": "2026-12-20T19:56:24+00:00",
+ "rules": {
+  "ask_min": 0.05,
+  "ask_max": 0.2,
+  "max_spread": 0.02,
+  "hours": [
+   24,
+   48
+  ],
+  "stake": 3.0,
+  "requote_min": 20,
+  "requote_far_min": 60,
+  "max_quotes": 12,
+  "max_settles": 10,
+  "sleep": 1.2,
+  "note": "fake money; buy YES at the real ask, hold to settlement, taker fee on the buy"
+ },
+ "bets": {},
+ "seen": {
+  "tc-temp-nychigh-2026-12-21-gte53f": {
+   "event": "temp-nychigh-2026-12-21",
+   "title": "Highest temperature in NYC on December 21?: 53F or more",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.52,
+   "ask": 0.53
+  },
+  "tc-temp-nychigh-2026-12-21-gte51lt52f": {
+   "event": "temp-nychigh-2026-12-21",
+   "title": "Highest temperature in NYC on December 21?: 51-52F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.34,
+   "ask": 0.37
+  },
+  "tc-temp-nychigh-2026-12-21-gte49lt50f": {
+   "event": "temp-nychigh-2026-12-21",
+   "title": "Highest temperature in NYC on December 21?: 49-50F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.06,
+   "ask": 0.09,
+   "wide": 0.03
+  },
+  "tc-temp-nychigh-2026-12-21-gte45lt46f": {
+   "event": "temp-nychigh-2026-12-21",
+   "title": "Highest temperature in NYC on December 21?: 45-46F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": null,
+   "ask": 0.03
+  },
+  "tc-temp-nychigh-2026-12-21-gte47lt48f": {
+   "event": "temp-nychigh-2026-12-21",
+   "title": "Highest temperature in NYC on December 21?: 47-48F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.01,
+   "ask": 0.03
+  },
+  "tc-temp-nychigh-2026-12-21-lt45f": {
+   "event": "temp-nychigh-2026-12-21",
+   "title": "Highest temperature in NYC on December 21?: under 45F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": null,
+   "ask": 0.03
+  },
+  "tc-temp-nyclow-2026-12-21-gte41lt42f": {
+   "event": "temp-nyclow-2026-12-21",
+   "title": "Lowest temperature in NYC on December 21?: 41-42F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": null,
+   "ask": 0.6
+  },
+  "tc-temp-nyclow-2026-12-21-gte39lt40f": {
+   "event": "temp-nyclow-2026-12-21",
+   "title": "Lowest temperature in NYC on December 21?: 39-40F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.36,
+   "ask": 0.53
+  },
+  "tc-temp-nyclow-2026-12-21-gte37lt38f": {
+   "event": "temp-nyclow-2026-12-21",
+   "title": "Lowest temperature in NYC on December 21?: 37-38F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.08,
+   "ask": 0.19,
+   "wide": 0.11
+  },
+  "tc-temp-nyclow-2026-12-21-gte43f": {
+   "event": "temp-nyclow-2026-12-21",
+   "title": "Lowest temperature in NYC on December 21?: 43F or more",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.01,
+   "ask": 0.14,
+   "wide": 0.13
+  },
+  "tc-temp-nyclow-2026-12-21-gte35lt36f": {
+   "event": "temp-nyclow-2026-12-21",
+   "title": "Lowest temperature in NYC on December 21?: 35-36F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": 0.01,
+   "ask": 0.08,
+   "wide": 0.07
+  },
+  "tc-temp-nyclow-2026-12-21-lt35f": {
+   "event": "temp-nyclow-2026-12-21",
+   "title": "Lowest temperature in NYC on December 21?: under 35F",
+   "end": "2026-12-22T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T19:56:24+00:00",
+   "bid": null,
+   "ask": 0.07,
+   "wide": null
+  }
+ },
+ "log": [],
+ "quotes": {
+  "in_band": 5,
+  "in_band_tight": 0,
+  "calls": 12,
+  "errors": 0
+ },
+ "summary": {
+  "t": "2026-12-20T19:56:24+00:00",
+  "settled": 0,
+  "won": 0,
+  "open": 0,
+  "city_days": 0,
+  "avg_ret_per_bet": 0.0,
+  "staked": 0,
+  "pnl": 0,
+  "roi": 0.0,
+  "t_stat": null,
+  "avg_spread": null,
+  "tight_share": 0.0,
+  "going_well": false
+ }
+}
