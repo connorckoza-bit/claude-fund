@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T06:57:47+00:00"
   },
   "executive": {
-   "project": "Underdog window: from 12h before the game",
+   "project": "Watching 7 open strategy bets",
    "reports": [
+    {
+     "t": "2026-12-20T09:11:34+00:00",
+     "text": "09:11 UTC: runs OK, no new settlements, no untagged bets. Both Lab PASSes live. Strategy -2.44 over 7 settled."
+    },
     {
      "t": "2026-12-20T08:39:52+00:00",
      "text": "Put Lab PASS underdog_early_20_35 live: dogs bought only within ~12h of the game."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T00:12:01+00:00",
      "text": "Portland stop-out -$1.96; fixed adopted bets to hold. No new Lab passes to deploy."
-    },
-    {
-     "t": "2026-12-19T22:37:23+00:00",
-     "text": "Momentum copying is off. Live: underdog value (20-35c, hold to the end) plus up to 2 crash bids. First 3 underdog bets: Jazz 0.30, Lakers 0.32, Bulls 0.33."
     }
    ],
-   "last_active": "2026-12-20T08:39:52+00:00"
+   "last_active": "2026-12-20T09:11:34+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
