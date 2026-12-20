@@ -554,6 +554,13 @@ def run(client, now=None, live=False):
                 print("sell order response:", json.dumps(res)[:300])
             except Exception as e:
                 log(f"SELL FAILED {b['title']}: {str(e)[:120]}"); continue
+            # Hiring, Dec 20: IOC sells often don't fill ({"executions": [], ...}), but were logged as SOLD and only
+            # corrected a run later. If the exchange reports no executions, keep the bet and try again next run.
+            if isinstance(res, dict) and "executions" in res and not res.get("executions"):
+                b["sell_misses"] = b.get("sell_misses", 0) + 1
+                if b["sell_misses"] in (1, 5, 20):
+                    log(f"SELL NOT FILLED ({why}) at {max(0.01, bid - 0.01):.2f}: {b['title']} (will retry)")
+                continue
             proceeds = round(int(b["qty"]) * bid, 2)
             st["bets"].pop(slug)
             st.setdefault("closed", []).append({**b, "slug": slug, "closed_t": stamp, "payout": proceeds,

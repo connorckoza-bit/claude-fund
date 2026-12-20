@@ -179,4 +179,5 @@ Polymarket is the main project. Stocks are a small side project: the stock bots 
 - 2026-12-20 00:11 UTC (Executive): Portland (old momentum-era bet) was stopped out for -$1.96 real after a sell that didn't fill got re-adopted without its hold flag. Fix: adopted positions now always hold to settlement (backtest: holding beats stops in the NBA). Lab: only PASS is underdog_20_35, already live. Account $27.45.
 
 ## Gaps and hires
+- 2026-12-20 05:50 UTC: GAP: IOC sells that didn't fill (exchange: executions []) were logged as SOLD with P&L, then corrected a run later (Baylor twice, Lakers at 0.97). FIX: no executions = no sale; the bet stays and is retried next run.
 - 2026-12-20 01:55 UTC: GAP: sportsbook prices covered only NBA/NFL/NHL (ESPN listed 5 ranked college games a night, and college slugs never matched), so the new book-gap bet sizing did nothing for college bets. FIX: ESPN fetch now asks for all D-I basketball (groups=50) and FBS football (groups=80); game_match maps cbb/cfb and matches Polymarket team codes to ESPN team names (unique match only). Test added.

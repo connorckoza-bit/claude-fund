@@ -149,8 +149,12 @@
    ]
   },
   "hiring": {
-   "project": "Sportsbook prices for college games",
+   "project": "Honest sell records",
    "reports": [
+    {
+     "t": "2026-12-20T05:49:08+00:00",
+     "text": "Unfilled IOC sells are no longer logged as sales; bets stay and retry."
+    },
     {
      "t": "2026-12-20T01:49:26+00:00",
      "text": "ESPN odds now cover every D-I basketball and FBS football game, matched to Polymarket college slugs."
@@ -186,13 +190,9 @@
     {
      "t": "2026-12-19T16:07:33+00:00",
      "text": "10:48 AM run: hired the Auditor team (hourly :37) and gave the live bot a real account breakdown + activity log to audit from."
-    },
-    {
-     "t": "2026-12-19T14:49:39+00:00",
-     "text": "Hired pm_us_game_momentum_3h (fake money): 4+ point rise over 2-6h on tonight's markets. It catches tonight's games, which the 12-24h bots never see."
     }
    ],
-   "last_active": "2026-12-20T01:49:26+00:00"
+   "last_active": "2026-12-20T05:49:08+00:00"
   },
   "auditor": {
    "project": "Hourly reconciliation",
@@ -288,6 +288,12 @@
   }
  },
  "messages": [
+  {
+   "t": "2026-12-20T05:49:08+00:00",
+   "from": "hiring",
+   "to": "executive",
+   "text": "Sales in the log are now real fills only."
+  },
   {
    "t": "2026-12-20T04:27:53+00:00",
    "from": "brainstorm",
