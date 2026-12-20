@@ -50,6 +50,7 @@ Newest entries go at the top of each section. Fake money first, and real money o
 - Dec 19: active fake Polymarket bots are pm_momentum, pm_momentum_max, pm_momentum_fast, pm_momentum_strict and pm_objective. Active stock bots are aggressive_5, regime_switcher and day_trader.
 
 ## Real-money decisions
+- Dec 20 12:15 PM ET (Executive): real cause of no underdog buys today: Polymarket rate-limits the quote scan after ~30 markets, and long-history futures were quoted first, so tonight's games never got a price. Tonight's game markets are now quoted first. No cap or rule change.
 - Dec 20 11:15 AM ET (Executive): no underdog bought since the 12h window went live, though Utah (28.5c) was in range. The window used the market's end date, which may sit days after the game. Now it uses the sportsbook start time when matched, and ignores end dates over 2 days out.
 - Dec 20 (Executive): Lab PASS underdog_early_20_35 is live. Underdogs are bought only from ~12h before the game (game ends within 15h); before, the bot could buy up to 36h early, which was never tested. (Executive)
 - Dec 19 1:11 AM ET (Executive): new real trade at 12:28 AM: 4 YES Portland vs Charlotte at 63¢ ($2.52). Account $32.18, 5 open bets, none settled. Acting on Research: **paused warm-up buys** (session low/high signal), since no ghost tests it and it caused both earlier mistakes. Real bets resume on the 12-24h history signal that the ghosts and shadow test, once ~12h of history exists (around 5-6 PM ET). Caps unchanged.

@@ -472,7 +472,10 @@ def run(client, now=None, live=False):
             seen.add(mk.get("slug")); markets.append(mk)
     # Hiring, Dec 19: price histories were thin (median 3 readings per market) because the scan list kept changing.
     # Re-check markets we already have history for first, so their 12-24h histories fill in and signals can fire.
-    markets.sort(key=lambda m: -len(prices.get(m.get("slug"), [])))
+    # Executive, Dec 20 12:15 PM ET: the scan gets rate-limited after ~30 quotes, and futures with long histories
+    # sorted first, so tonight's games (Utah at 27.5c) were never quoted and no underdog was bought all day.
+    # Tonight's game markets now go first; the rest keep the history order.
+    markets.sort(key=lambda m: (m.get("slug") not in soon, -len(prices.get(m.get("slug"), []))))
     # Executive, Dec 19 6:11 AM (Research): long-dated holdings fell out of the scan, so the bot stopped quoting its
     # own bets. Always quote what we hold first. Monitoring only; entries and caps are unchanged.
     held = [{"slug": k, "title": v.get("title", k)} for k, v in st.get("bets", {}).items()]

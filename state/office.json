@@ -47,8 +47,12 @@
    "last_active": "2026-12-20T14:57:36+00:00"
   },
   "executive": {
-   "project": "Underdog 12h window fix",
+   "project": "Quote tonight's games first",
    "reports": [
+    {
+     "t": "2026-12-20T17:11:37+00:00",
+     "text": "Rate limit cut the scan before tonight's games; they're now quoted first, so the underdog rule can see them."
+    },
     {
      "t": "2026-12-20T16:11:48+00:00",
      "text": "Window now keyed to sportsbook start time; market end dates over 2 days out ignored, so dogs aren't blocked."
@@ -84,13 +88,9 @@
     {
      "t": "2026-12-20T08:39:52+00:00",
      "text": "Put Lab PASS underdog_early_20_35 live: dogs bought only within ~12h of the game."
-    },
-    {
-     "t": "2026-12-20T08:11:40+00:00",
-     "text": "Quiet hour: no settlements, 2 crash bids resting. Strategy -$2.44."
     }
    ],
-   "last_active": "2026-12-20T16:11:48+00:00"
+   "last_active": "2026-12-20T17:11:37+00:00"
   },
   "create_destroy": {
    "project": "Daily cleanup",
