@@ -1341,7 +1341,7 @@
     "title": "SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
     "side": "YES",
     "entry": 0.8,
-    "price": 0.8,
+    "price": 0.79,
     "stake": 2.4,
     "shares": 3
    }
@@ -1602,10 +1602,14 @@
    {
     "t": "2026-12-20T05:02:10+00:00",
     "value": 26.88
+   },
+   {
+    "t": "2026-12-20T05:18:17+00:00",
+    "value": 26.85
    }
   ],
   "trades": 7,
-  "value": 26.88,
+  "value": 26.85,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1163,
@@ -1615,7 +1619,7 @@
    "YES @ 47%: Georgia",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
    "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
-   "YES @ 80%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
+   "YES @ 79%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
   ]
  },
  "pm_fade_spike": {
