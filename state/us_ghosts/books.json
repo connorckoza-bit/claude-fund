@@ -1282,7 +1282,7 @@
  "pm_near_resolution": {
   "started": "2026-12-19T19:49:51+00:00",
   "start_value": 28.95,
-  "cash": 12.2352,
+  "cash": 9.8018,
   "bets": {
    "tec-nba-mvp-2027-05-17-w-vicwem": {
     "t": "2026-12-19T00:14:24+00:00",
@@ -1330,6 +1330,15 @@
     "entry": 0.76,
     "price": 0.76,
     "stake": 2.28,
+    "shares": 3
+   },
+   "aec-nba-sa-no-2026-12-20": {
+    "t": "2026-12-20T05:02:10+00:00",
+    "title": "SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans",
+    "side": "YES",
+    "entry": 0.8,
+    "price": 0.8,
+    "stake": 2.4,
     "shares": 3
    }
   },
@@ -1398,6 +1407,11 @@
     "t": "2026-12-20T04:49:18+00:00",
     "value": 26.21,
     "why": "SOLD (take profit): Baylor vs. Washington: Baylor vs Washington (YES) $2.65 on $2.28"
+   },
+   {
+    "t": "2026-12-20T05:02:10+00:00",
+    "value": 26.91,
+    "why": "BET $2.40 on YES at 80%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans (moved +0% vs ~1-4h ago)"
    }
   ],
   "history": [
@@ -1580,10 +1594,14 @@
    {
     "t": "2026-12-20T04:49:18+00:00",
     "value": 26.91
+   },
+   {
+    "t": "2026-12-20T05:02:10+00:00",
+    "value": 26.88
    }
   ],
-  "trades": 6,
-  "value": 26.91,
+  "trades": 7,
+  "value": 26.88,
   "ghost": true,
   "venue": "Polymarket US",
   "worst_drop": -0.1163,
@@ -1592,7 +1610,8 @@
    "YES @ 88%: Panthers",
    "YES @ 47%: Georgia",
    "YES @ 71%: College Football Playoff Quarterfinal Qualifiers: Miami (FL)",
-   "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah"
+   "YES @ 76%: Sam Houston vs. Utah: Sam Houston vs Utah",
+   "YES @ 80%: SA Spurs vs. NO Pelicans: San Antonio Spurs vs New Orleans Pelicans"
   ]
  },
  "pm_fade_spike": {
@@ -1891,6 +1910,10 @@
    },
    {
     "t": "2026-12-20T04:29:55+00:00",
+    "value": 21.9
+   },
+   {
+    "t": "2026-12-20T05:02:10+00:00",
     "value": 21.9
    }
   ],
