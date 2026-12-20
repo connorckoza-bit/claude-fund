@@ -466,7 +466,7 @@
   }
  ],
  "summary": {
-  "t": "2026-12-20T15:01:18+00:00",
+  "t": "2026-12-20T15:08:45+00:00",
   "live": true,
   "mirroring": "backtest rules (underdogs + crash bids)",
   "markets_tracked": 139,
@@ -474,7 +474,7 @@
   "open_bets": 7,
   "open_cost": 15.43,
   "cap": 130.0,
-  "keys": "OK: account value $122.47, buying power $107.66",
+  "keys": "OK: account value $124.71, buying power $109.81",
   "switch": "on"
  },
  "equity_log": [
@@ -1117,6 +1117,10 @@
   [
    "2026-12-20T15:01:18+00:00",
    122.47
+  ],
+  [
+   "2026-12-20T15:08:45+00:00",
+   124.71
   ]
  ],
  "test_bet_done": "2026-12-19T00:26:09+00:00",
@@ -1375,14 +1379,14 @@
   }
  ],
  "breakdown": {
-  "cash": 107.66,
-  "positions_value": 14.81,
-  "buying_power": 107.66,
+  "cash": 109.81,
+  "positions_value": 14.9,
+  "buying_power": 109.81,
   "balance_fields": {
-   "currentBalance": 107.66,
+   "currentBalance": 109.81,
    "currency": "USD",
    "lastUpdated": null,
-   "buyingPower": 107.66,
+   "buyingPower": 109.81,
    "assetNotional": 0,
    "assetAvailable": 0,
    "pendingCredit": 0,
@@ -1394,8 +1398,8 @@
    "bonusReservation": 0,
    "displayedBonus": 0,
    "displayedAvailableSoon": 0,
-   "displayedCash": 107.66,
-   "availableToWithdraw": 107.66,
+   "displayedCash": 109.81,
+   "availableToWithdraw": 109.81,
    "bonusHold": 0,
    "bonusPositions": null
   },
@@ -1403,7 +1407,7 @@
    "aec-cbb-idhst-ndkst-2026-12-20": {
     "netPosition": "9",
     "cashValue": {
-     "value": "2.3400",
+     "value": "2.4300",
      "currency": "USD"
     },
     "cost": {
@@ -1514,6 +1518,57 @@
    }
   },
   "activities": [
+   {
+    "type": "ACTIVITY_TYPE_TAKER_FEE_REBATE",
+    "accountBalanceChange": {
+     "transactionId": "EEKBNAGG001N",
+     "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
+     "amount": {
+      "value": "2.15",
+      "currency": "USD"
+     },
+     "updateTime": "2026-12-20T15:10:11.266140862Z",
+     "paymentMethod": null,
+     "createTime": "2026-12-20T15:10:11.266140862Z",
+     "transactions": [
+      {
+       "transactionId": "EEKBNAGG001N",
+       "status": "ACCOUNT_BALANCE_CHANGE_STATUS_COMPLETED",
+       "amount": {
+        "value": "2.15",
+        "currency": "USD"
+       },
+       "updateTime": "2026-12-20T15:10:11.266140862Z",
+       "paymentMethod": null,
+       "createTime": "2026-12-20T15:10:11.266140862Z",
+       "externalId": "",
+       "description": "",
+       "metadata": {},
+       "failureReason": "",
+       "failureCode": "",
+       "failureAction": null,
+       "paypal": null,
+       "reviewStatus": "TRANSACTION_REVIEW_STATUS_SKIPPED",
+       "cancelable": false,
+       "advancedAmount": null,
+       "transferReason": "TRANSFER_REASON_UNSPECIFIED",
+       "promoCode": "",
+       "checkMessage": null,
+       "instantWithdrawal": false
+      }
+     ],
+     "externalId": "",
+     "description": "",
+     "metadata": {},
+     "failureReason": "",
+     "failureCode": "",
+     "failureAction": null,
+     "transferReason": "TRANSFER_REASON_UNSPECIFIED",
+     "promoCode": "",
+     "checkMessage": null,
+     "parentTransactionId": ""
+    }
+   },
    {
     "type": "ACTIVITY_TYPE_POSITION_RESOLUTION",
     "positionResolution": {
@@ -2045,19 +2100,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -4940,7 +4982,6 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
-        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -4991,7 +5032,6 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
-        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -5037,9 +5077,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -5530,7 +5570,6 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
-        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -5581,7 +5620,6 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
-        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -5627,9 +5665,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -10472,19 +10510,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11046,19 +11071,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -11501,7 +11513,6 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Bears",
-        "price": "1",
         "marketId": 3236514,
         "long": true,
         "teamId": 1767,
@@ -11552,7 +11563,6 @@
         "createdAt": "2026-12-05T05:02:53Z",
         "updatedAt": "2026-12-05T05:02:53Z",
         "description": "Huskies",
-        "price": "0",
         "marketId": 3236514,
         "long": false,
         "teamId": 1906,
@@ -11598,9 +11608,9 @@
        }
       ],
       "outcomes": "[\"Bears\",\"Huskies\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -12240,19 +12250,6 @@
       "comboEnabled": true,
       "politics": null,
       "eventSubcategory": "BASKETBALL",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
       "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
       "protectedMarketAvailable": false
      },
@@ -14572,7 +14569,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -14624,7 +14620,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -14671,9 +14666,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -15176,7 +15171,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -15228,7 +15222,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -15275,9 +15268,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -18589,7 +18582,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Magic",
-        "price": "0",
         "marketId": 3236021,
         "long": true,
         "teamId": 28,
@@ -18641,7 +18633,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hawks",
-        "price": "1",
         "marketId": 3236021,
         "long": false,
         "teamId": 25,
@@ -18688,9 +18679,9 @@
        }
       ],
       "outcomes": "[\"Magic\",\"Hawks\"]",
-      "outcomePrices": "[\"0\",\"1\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -22647,7 +22638,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -22699,7 +22689,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -22746,9 +22735,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -23227,7 +23216,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -23279,7 +23267,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -23326,9 +23313,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -24337,7 +24324,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Trail Blazers",
-        "price": "1",
         "marketId": 3236020,
         "long": true,
         "teamId": 31,
@@ -24389,7 +24375,6 @@
         "createdAt": "2026-12-05T05:00:20Z",
         "updatedAt": "2026-12-05T05:00:20Z",
         "description": "Hornets",
-        "price": "0",
         "marketId": 3236020,
         "long": false,
         "teamId": 16,
@@ -24436,9 +24421,9 @@
        }
       ],
       "outcomes": "[\"Trail Blazers\",\"Hornets\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
+      "outcomePrices": "[\"0\",\"0\"]",
       "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
+      "status": "MARKET_STATUS_RESOLVING",
       "assetPriceTerms": null,
       "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
       "hidden": false,
@@ -25130,513 +25115,6 @@
       "protectedMarketAvailable": false
      },
      "qtyDecimal": "7.0000",
-     "comboLegDetails": []
-    }
-   },
-   {
-    "type": "ACTIVITY_TYPE_TRADE",
-    "trade": {
-     "id": "EDMR3SDG572W",
-     "aggressorExecution": {
-      "id": "EDMR3SDG572X",
-      "order": {
-       "id": "EDMR3SD016TG",
-       "marketSlug": "atc-j1-jef-cer-2026-12-18-jef",
-       "side": "ORDER_SIDE_BUY",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.46",
-        "currency": "USD"
-       },
-       "quantity": 6,
-       "cumQuantity": 6,
-       "leavesQuantity": 0,
-       "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_BUY_LONG",
-       "marketMetadata": {
-        "slug": "atc-j1-jef-cer-2026-12-18-jef",
-        "icon": "",
-        "title": "JEF United Chiba vs. Cerezo Osaka",
-        "outcome": "Yes",
-        "eventSlug": "j1-jef-cer-2026-12-18",
-        "teamId": 36089,
-        "team": {
-         "id": 36089,
-         "name": "JEF United Chiba",
-         "abbreviation": "jef",
-         "league": "j1",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "alias": "JEF United Chiba",
-         "safeName": "JEF United Chiba",
-         "colorPrimary": "#2E5CFF",
-         "ordering": "home",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "displayAbbreviation": "JEF",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "sr:competitor:3144"
-          }
-         ],
-         "color": {
-          "light": "#2E5CFF",
-          "dark": "#2E5CFF"
-         }
-        },
-        "eventId": "377740"
-       },
-       "state": "ORDER_STATE_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "0.1600",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.4600",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T03:30:19.958652498Z",
-       "createTime": "2026-12-19T03:30:19.957370129Z",
-       "outcomeSide": "OUTCOME_SIDE_YES",
-       "action": "ORDER_ACTION_BUY",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T03:30:19.958652498Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "6.0000",
-      "lastPx": {
-       "value": "0.4600",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T03:30:19.958652498Z",
-      "legPrices": [],
-      "tradeId": "EDMR3SDG572W",
-      "aggressor": true,
-      "commissionNotionalCollected": {
-       "value": "0.1600",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.4600",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "passiveExecution": {
-      "id": "EDMR3SDG572Y",
-      "order": {
-       "id": "EDM225S0970B",
-       "marketSlug": "atc-j1-jef-cer-2026-12-18-jef",
-       "side": "ORDER_SIDE_SELL",
-       "type": "ORDER_TYPE_LIMIT",
-       "price": {
-        "value": "0.46",
-        "currency": "USD"
-       },
-       "quantity": 390,
-       "cumQuantity": 47.56,
-       "leavesQuantity": 342.44,
-       "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-       "goodTillTime": null,
-       "intent": "ORDER_INTENT_UNDEFINED",
-       "marketMetadata": {
-        "slug": "atc-j1-jef-cer-2026-12-18-jef",
-        "icon": "",
-        "title": "JEF United Chiba vs. Cerezo Osaka",
-        "outcome": "No",
-        "eventSlug": "j1-jef-cer-2026-12-18",
-        "teamId": 36089,
-        "team": {
-         "id": 36089,
-         "name": "JEF United Chiba",
-         "abbreviation": "jef",
-         "league": "j1",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "alias": "JEF United Chiba",
-         "safeName": "JEF United Chiba",
-         "colorPrimary": "#2E5CFF",
-         "ordering": "home",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "displayAbbreviation": "JEF",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "sr:competitor:3144"
-          }
-         ],
-         "color": {
-          "light": "#2E5CFF",
-          "dark": "#2E5CFF"
-         }
-        },
-        "eventId": "377740"
-       },
-       "state": "ORDER_STATE_PARTIALLY_FILLED",
-       "commissionNotionalTotalCollected": {
-        "value": "-0.0500",
-        "currency": "USD"
-       },
-       "commissionsBasisPoints": "0",
-       "makerCommissionsBasisPoints": "0",
-       "avgPx": {
-        "value": "0.4600",
-        "currency": "USD"
-       },
-       "cashOrderQty": {
-        "value": "0.0000",
-        "currency": "USD"
-       },
-       "insertTime": "2026-12-19T02:42:09.768159539Z",
-       "createTime": "2026-12-19T02:42:09.765203654Z",
-       "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-       "action": "ORDER_ACTION_UNSPECIFIED",
-       "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-       "lastTransactTime": "2026-12-19T03:30:19.958652498Z",
-       "estimatedAmount": null,
-       "principal": null,
-       "estimatedCommission": null
-      },
-      "lastShares": "6.0000",
-      "lastPx": {
-       "value": "0.4600",
-       "currency": "USD"
-      },
-      "type": "EXECUTION_TYPE_PARTIAL_FILL",
-      "text": "",
-      "orderRejectReason": "ORD_REJECT_REASON_EXCHANGE_OPTION",
-      "transactTime": "2026-12-19T03:30:19.958652498Z",
-      "legPrices": [],
-      "tradeId": "EDMR3SDG572W",
-      "aggressor": false,
-      "commissionNotionalCollected": {
-       "value": "-0.0100",
-       "currency": "USD"
-      },
-      "unsolicitedCancelReason": "UNSOLICITED_CXL_REASON_UNDEFINED",
-      "traceId": "",
-      "commissionSpreadPx": {
-       "value": "0.4600",
-       "currency": "USD"
-      },
-      "transactTradeDate": "2026-12-19T00:00:00Z"
-     },
-     "marketSlug": "atc-j1-jef-cer-2026-12-18-jef",
-     "state": "TRADE_STATE_NEW",
-     "createTime": "2026-12-19T03:30:19.958652498Z",
-     "updateTime": "2026-12-19T03:30:19.958652498Z",
-     "price": {
-      "value": "0.4600",
-      "currency": "USD"
-     },
-     "qty": "6",
-     "cost": {
-      "value": "2.92",
-      "currency": "USD"
-     },
-     "aggressor": {
-      "id": "EDMR3SD016TG",
-      "marketSlug": "atc-j1-jef-cer-2026-12-18-jef",
-      "side": "ORDER_SIDE_BUY",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.46",
-       "currency": "USD"
-      },
-      "quantity": 6,
-      "cumQuantity": 6,
-      "leavesQuantity": 0,
-      "tif": "TIME_IN_FORCE_IMMEDIATE_OR_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_BUY_LONG",
-      "marketMetadata": {
-       "slug": "atc-j1-jef-cer-2026-12-18-jef",
-       "icon": "",
-       "title": "JEF United Chiba vs. Cerezo Osaka",
-       "outcome": "Yes",
-       "eventSlug": "j1-jef-cer-2026-12-18",
-       "teamId": 36089,
-       "team": {
-        "id": 36089,
-        "name": "JEF United Chiba",
-        "abbreviation": "jef",
-        "league": "j1",
-        "record": "",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-        "alias": "JEF United Chiba",
-        "safeName": "JEF United Chiba",
-        "colorPrimary": "#2E5CFF",
-        "ordering": "home",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-        "displayAbbreviation": "JEF",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "sr:competitor:3144"
-         }
-        ],
-        "color": {
-         "light": "#2E5CFF",
-         "dark": "#2E5CFF"
-        }
-       },
-       "eventId": "377740"
-      },
-      "state": "ORDER_STATE_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "0.1600",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.4600",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T03:30:19.958652498Z",
-      "createTime": "2026-12-19T03:30:19.957370129Z",
-      "outcomeSide": "OUTCOME_SIDE_YES",
-      "action": "ORDER_ACTION_BUY",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T03:30:19.958652498Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "passive": {
-      "id": "EDM225S0970B",
-      "marketSlug": "atc-j1-jef-cer-2026-12-18-jef",
-      "side": "ORDER_SIDE_SELL",
-      "type": "ORDER_TYPE_LIMIT",
-      "price": {
-       "value": "0.46",
-       "currency": "USD"
-      },
-      "quantity": 390,
-      "cumQuantity": 47.56,
-      "leavesQuantity": 342.44,
-      "tif": "TIME_IN_FORCE_GOOD_TILL_CANCEL",
-      "goodTillTime": null,
-      "intent": "ORDER_INTENT_UNDEFINED",
-      "marketMetadata": {
-       "slug": "atc-j1-jef-cer-2026-12-18-jef",
-       "icon": "",
-       "title": "JEF United Chiba vs. Cerezo Osaka",
-       "outcome": "No",
-       "eventSlug": "j1-jef-cer-2026-12-18",
-       "teamId": 36089,
-       "team": {
-        "id": 36089,
-        "name": "JEF United Chiba",
-        "abbreviation": "jef",
-        "league": "j1",
-        "record": "",
-        "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-        "alias": "JEF United Chiba",
-        "safeName": "JEF United Chiba",
-        "colorPrimary": "#2E5CFF",
-        "ordering": "home",
-        "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-        "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-        "displayAbbreviation": "JEF",
-        "providerIds": [
-         {
-          "provider": "PROVIDER_SPORTRADAR",
-          "providerId": "sr:competitor:3144"
-         }
-        ],
-        "color": {
-         "light": "#2E5CFF",
-         "dark": "#2E5CFF"
-        }
-       },
-       "eventId": "377740"
-      },
-      "state": "ORDER_STATE_PARTIALLY_FILLED",
-      "commissionNotionalTotalCollected": {
-       "value": "-0.0500",
-       "currency": "USD"
-      },
-      "commissionsBasisPoints": "0",
-      "makerCommissionsBasisPoints": "0",
-      "avgPx": {
-       "value": "0.4600",
-       "currency": "USD"
-      },
-      "cashOrderQty": {
-       "value": "0.0000",
-       "currency": "USD"
-      },
-      "insertTime": "2026-12-19T02:42:09.768159539Z",
-      "createTime": "2026-12-19T02:42:09.765203654Z",
-      "outcomeSide": "OUTCOME_SIDE_UNSPECIFIED",
-      "action": "ORDER_ACTION_UNSPECIFIED",
-      "manualOrderIndicator": "MANUAL_ORDER_INDICATOR_AUTOMATIC",
-      "lastTransactTime": "2026-12-19T03:30:19.958652498Z",
-      "estimatedAmount": null,
-      "principal": null,
-      "estimatedCommission": null
-     },
-     "reportingCounterparty": "ORDER_SIDE_UNDEFINED",
-     "createTradeDate": "2026-12-19T00:00:00Z",
-     "updateTradeDate": "2026-12-19T00:00:00Z",
-     "tradeLinkId": "EDMR3SJ01705",
-     "isAggressor": true,
-     "market": {
-      "id": "3448442",
-      "question": "Will JEF United Chiba win against Cerezo Osaka in the J1 League match scheduled for Dec 18, 2026?",
-      "slug": "atc-j1-jef-cer-2026-12-18-jef",
-      "endDate": "2026-12-19T06:04:06Z",
-      "category": "sports",
-      "startDate": "2026-12-12T07:30:26Z",
-      "description": "This market will settle to the winner at the end of 90 minutes plus stoppage time in the JEF United Chiba vs Cerezo Osaka J1 League match scheduled for December 18, 2026 at 11:00PM ET (as of the listing of the event's first instrument). If the match is tied following 90 minutes plus stoppage time, the market will settle to Tie. If the match is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from J.League.",
-      "active": true,
-      "marketType": "drawable_outcome",
-      "closed": true,
-      "createdAt": "2026-12-12T07:30:26Z",
-      "updatedAt": "2026-12-20T06:09:46Z",
-      "archived": false,
-      "orderPriceMinTickSize": 0.01,
-      "gameStartTime": "2026-12-19T04:00:00Z",
-      "manualActivation": false,
-      "sportsMarketType": "soccer_team_full_time_winner",
-      "marketSides": [
-       {
-        "id": "6896132",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "atc-j1-jef-cer-2026-12-18-jef",
-        "createdAt": "2026-12-12T07:30:26Z",
-        "updatedAt": "2026-12-12T07:30:26Z",
-        "description": "Yes",
-        "price": "1",
-        "marketId": 3448442,
-        "long": true,
-        "teamId": 36089,
-        "team": {
-         "id": 36089,
-         "name": "JEF United Chiba",
-         "abbreviation": "jef",
-         "league": "j1",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "alias": "JEF United Chiba",
-         "safeName": "JEF United Chiba",
-         "colorPrimary": "#2E5CFF",
-         "ordering": "home",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "displayAbbreviation": "JEF",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "sr:competitor:3144"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "color": {
-          "light": "#2E5CFF",
-          "dark": "#2E5CFF"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       },
-       {
-        "id": "6896133",
-        "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
-        "identifier": "atc-j1-jef-cer-2026-12-18-jef",
-        "createdAt": "2026-12-12T07:30:26Z",
-        "updatedAt": "2026-12-12T07:30:26Z",
-        "description": "No",
-        "price": "0",
-        "marketId": 3448442,
-        "long": false,
-        "teamId": 36089,
-        "team": {
-         "id": 36089,
-         "name": "JEF United Chiba",
-         "abbreviation": "jef",
-         "league": "j1",
-         "record": "",
-         "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "alias": "JEF United Chiba",
-         "safeName": "JEF United Chiba",
-         "colorPrimary": "#2E5CFF",
-         "ordering": "away",
-         "longIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "shortIcon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "displayAbbreviation": "JEF",
-         "providerIds": [
-          {
-           "provider": "PROVIDER_SPORTRADAR",
-           "providerId": "sr:competitor:3144"
-          }
-         ],
-         "longIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "shortIconDark": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-logos/soccer/j1-league/jef-united-chiba-7657c710.png",
-         "color": {
-          "light": "#2E5CFF",
-          "dark": "#2E5CFF"
-         },
-         "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
-        },
-        "tradable": true
-       }
-      ],
-      "outcomes": "[\"Yes\",\"No\"]",
-      "outcomePrices": "[\"1\",\"0\"]",
-      "ep3Status": "EXPIRED",
-      "status": "MARKET_STATUS_RESOLVED",
-      "assetPriceTerms": null,
-      "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME",
-      "hidden": false,
-      "tags": [],
-      "feeCoefficient": 0.11,
-      "sortOrder": 1,
-      "ep3SyncedAt": "2026-12-19T06:04:06Z",
-      "minimumTradeQty": 0.01,
-      "comboEnabled": true,
-      "politics": null,
-      "eventSubcategory": "SOCCER",
-      "singlesRfqConfig": {
-       "enabled": true,
-       "midpointDeviation": 0.2,
-       "minOrderValueUsd": 500,
-       "maxQuoteAgeSeconds": 30,
-       "quoteWindows": [
-        {
-         "windowMs": "400"
-        }
-       ],
-       "ruleName": "singles-rfq-half-markets",
-       "version": "singles-half-markets-v3"
-      },
-      "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ATC.pdf",
-      "protectedMarketAvailable": false
-     },
-     "qtyDecimal": "6.0000",
      "comboLegDetails": []
     }
    }
