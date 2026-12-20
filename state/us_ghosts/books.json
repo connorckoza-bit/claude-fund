@@ -228,6 +228,10 @@
    {
     "t": "2026-12-20T09:28:09+00:00",
     "value": 26.79
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
+    "value": 26.79
    }
   ],
   "trades": 0,
@@ -1179,7 +1183,7 @@
     "title": "Manhattan vs. New Hampshire: Manhattan vs New Hampshire",
     "side": "YES",
     "entry": 0.51,
-    "price": 0.52,
+    "price": 0.5,
     "stake": 2.55,
     "shares": 5
    }
@@ -1488,20 +1492,24 @@
    {
     "t": "2026-12-20T09:48:53+00:00",
     "value": 22.82
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
+    "value": 22.72
    }
   ],
   "trades": 7,
-  "value": 22.82,
+  "value": 22.72,
   "ghost": true,
   "venue": "Polymarket US",
-  "worst_drop": -0.2346,
+  "worst_drop": -0.2363,
   "holding_text": [
    "YES @ 71%: Victor Wembanyama",
    "YES @ 88%: Panthers",
    "YES @ 48%: Georgia",
    "YES @ 72%: POR Trail Blazers vs. CHA Hornets: Portland Trail Blazers vs Charlotte Hornets",
    "YES @ 61%: IND Pacers vs. LA Clippers: Indiana Pacers vs Los Angeles Clippers",
-   "YES @ 52%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
+   "YES @ 50%: Manhattan vs. New Hampshire: Manhattan vs New Hampshire"
   ]
  },
  "pm_near_resolution": {
@@ -1859,6 +1867,10 @@
    {
     "t": "2026-12-20T09:28:09+00:00",
     "value": 26.91
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
+    "value": 26.91
    }
   ],
   "trades": 7,
@@ -2207,6 +2219,10 @@
    },
    {
     "t": "2026-12-20T09:28:09+00:00",
+    "value": 21.96
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
     "value": 21.96
    }
   ],
@@ -3029,6 +3045,10 @@
    {
     "t": "2026-12-20T09:28:09+00:00",
     "value": 28.35
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
+    "value": 28.35
    }
   ],
   "trades": 2,
@@ -3788,6 +3808,10 @@
    {
     "t": "2026-12-20T09:28:09+00:00",
     "value": 26.99
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
+    "value": 26.99
    }
   ],
   "trades": 0,
@@ -4021,6 +4045,10 @@
    },
    {
     "t": "2026-12-20T09:28:09+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
     "value": 26.79
    }
   ],
@@ -4311,6 +4339,10 @@
    },
    {
     "t": "2026-12-20T09:28:09+00:00",
+    "value": 26.79
+   },
+   {
+    "t": "2026-12-20T10:02:23+00:00",
     "value": 26.79
    }
   ],
