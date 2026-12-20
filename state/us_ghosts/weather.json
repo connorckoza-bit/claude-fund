@@ -33,6 +33,23 @@
    "fee": 0.1981,
    "cost": 3.1981,
    "status": "open"
+  },
+  "tc-temp-mdwhigh-2026-12-21-gte42lt43f": {
+   "t": "2026-12-20T20:05:42+00:00",
+   "title": "Highest temperature in Chicago on December 21?: 42-43F",
+   "event": "temp-mdwhigh-2026-12-21",
+   "end": "2026-12-22T06:00:00Z",
+   "market_end": "2026-12-22T11:00:00Z",
+   "hours_left": 33.9,
+   "ask": 0.05,
+   "bid": 0.04,
+   "spread": 0.01,
+   "ask_depth": 16,
+   "bid_depth": 4,
+   "qty": 60,
+   "fee": 0.1981,
+   "cost": 3.1981,
+   "status": "open"
   }
  },
  "seen": {
@@ -260,6 +277,142 @@
    "last": "2026-12-20T20:01:03+00:00",
    "bid": 0.35,
    "ask": 0.39
+  },
+  "tc-temp-mdwhigh-2026-12-21-gte42lt43f": {
+   "event": "temp-mdwhigh-2026-12-21",
+   "title": "Highest temperature in Chicago on December 21?: 42-43F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 1,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.04,
+   "ask": 0.05
+  },
+  "tc-temp-mdwhigh-2026-12-21-gte48lt49f": {
+   "event": "temp-mdwhigh-2026-12-21",
+   "title": "Highest temperature in Chicago on December 21?: 48-49F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.02,
+   "ask": 0.05,
+   "wide": 0.03
+  },
+  "tc-temp-mdwhigh-2026-12-21-lt42f": {
+   "event": "temp-mdwhigh-2026-12-21",
+   "title": "Highest temperature in Chicago on December 21?: under 42F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": null,
+   "ask": 0.03
+  },
+  "tc-temp-mdwhigh-2026-12-21-gte50f": {
+   "event": "temp-mdwhigh-2026-12-21",
+   "title": "Highest temperature in Chicago on December 21?: 50F or more",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": null,
+   "ask": 0.01
+  },
+  "tc-temp-mdwlow-2026-12-21-gte29lt30f": {
+   "event": "temp-mdwlow-2026-12-21",
+   "title": "Lowest temperature in Chicago on December 21?: 29-30F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.44,
+   "ask": 0.53
+  },
+  "tc-temp-mdwlow-2026-12-21-gte31lt32f": {
+   "event": "temp-mdwlow-2026-12-21",
+   "title": "Lowest temperature in Chicago on December 21?: 31-32F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.23,
+   "ask": 0.39
+  },
+  "tc-temp-mdwlow-2026-12-21-gte27lt28f": {
+   "event": "temp-mdwlow-2026-12-21",
+   "title": "Lowest temperature in Chicago on December 21?: 27-28F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.1,
+   "ask": 0.17,
+   "wide": 0.07
+  },
+  "tc-temp-mdwlow-2026-12-21-gte33f": {
+   "event": "temp-mdwlow-2026-12-21",
+   "title": "Lowest temperature in Chicago on December 21?: 33F or more",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.04,
+   "ask": 0.13,
+   "wide": 0.09
+  },
+  "tc-temp-mdwlow-2026-12-21-gte25lt26f": {
+   "event": "temp-mdwlow-2026-12-21",
+   "title": "Lowest temperature in Chicago on December 21?: 25-26F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.01,
+   "ask": 0.06,
+   "wide": 0.05
+  },
+  "tc-temp-mdwlow-2026-12-21-lt25f": {
+   "event": "temp-mdwlow-2026-12-21",
+   "title": "Lowest temperature in Chicago on December 21?: under 25F",
+   "end": "2026-12-22T06:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": null,
+   "ask": 0.02
+  },
+  "tc-temp-laxhigh-2026-12-21-gte64lt65f": {
+   "event": "temp-laxhigh-2026-12-21",
+   "title": "Highest temperature in Los Angeles on December 21?: 64-65F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.57,
+   "ask": 0.6
+  },
+  "tc-temp-laxhigh-2026-12-21-gte62lt63f": {
+   "event": "temp-laxhigh-2026-12-21",
+   "title": "Highest temperature in Los Angeles on December 21?: 62-63F",
+   "end": "2026-12-22T08:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-20T20:05:42+00:00",
+   "bid": 0.2,
+   "ask": 0.35
   }
  },
  "log": [
@@ -270,27 +423,31 @@
   {
    "t": "2026-12-20T20:01:03+00:00",
    "why": "rate limited; stopping quotes for this run"
+  },
+  {
+   "t": "2026-12-20T20:05:42+00:00",
+   "why": "FAKE BUY 60 YES @ 0.05 (bid 0.04, 34h left): Highest temperature in Chicago on December 21?: 42-43F"
   }
  ],
  "quotes": {
-  "in_band": 6,
-  "in_band_tight": 1,
-  "calls": 21,
+  "in_band": 11,
+  "in_band_tight": 2,
+  "calls": 33,
   "errors": 1
  },
  "summary": {
-  "t": "2026-12-20T20:01:03+00:00",
+  "t": "2026-12-20T20:05:42+00:00",
   "settled": 0,
   "won": 0,
-  "open": 1,
+  "open": 2,
   "city_days": 0,
   "avg_ret_per_bet": 0.0,
   "staked": 0,
   "pnl": 0,
   "roi": 0.0,
   "t_stat": null,
-  "avg_spread": 0.02,
-  "tight_share": 0.167,
+  "avg_spread": 0.015,
+  "tight_share": 0.182,
   "going_well": false
  }
 }
