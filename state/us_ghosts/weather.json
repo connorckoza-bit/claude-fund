@@ -984,6 +984,141 @@
    "last": "2026-12-20T23:34:06+00:00",
    "bid": null,
    "ask": 0.6
+  },
+  "tc-temp-nychigh-2026-12-22-gte47lt48f": {
+   "event": "temp-nychigh-2026-12-22",
+   "title": "Highest temperature in NYC on December 22?: 47-48F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": 0.38,
+   "ask": 0.6
+  },
+  "tc-temp-nychigh-2026-12-22-gte45lt46f": {
+   "event": "temp-nychigh-2026-12-22",
+   "title": "Highest temperature in NYC on December 22?: 45-46F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": 0.22,
+   "ask": 0.42
+  },
+  "tc-temp-nychigh-2026-12-22-gte49lt50f": {
+   "event": "temp-nychigh-2026-12-22",
+   "title": "Highest temperature in NYC on December 22?: 49-50F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": 0.01,
+   "ask": 0.37
+  },
+  "tc-temp-nychigh-2026-12-22-gte43lt44f": {
+   "event": "temp-nychigh-2026-12-22",
+   "title": "Highest temperature in NYC on December 22?: 43-44F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.19,
+   "wide": null
+  },
+  "tc-temp-nychigh-2026-12-22-gte51f": {
+   "event": "temp-nychigh-2026-12-22",
+   "title": "Highest temperature in NYC on December 22?: 51F or more",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": 0.01,
+   "ask": 0.17,
+   "wide": 0.16
+  },
+  "tc-temp-nychigh-2026-12-22-lt43f": {
+   "event": "temp-nychigh-2026-12-22",
+   "title": "Highest temperature in NYC on December 22?: under 43F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 1,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.15,
+   "wide": null
+  },
+  "tc-temp-nyclow-2026-12-22-gte29lt30f": {
+   "event": "temp-nyclow-2026-12-22",
+   "title": "Lowest temperature in NYC on December 22?: 29-30F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.6
+  },
+  "tc-temp-nyclow-2026-12-22-gte31lt32f": {
+   "event": "temp-nyclow-2026-12-22",
+   "title": "Lowest temperature in NYC on December 22?: 31-32F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.6
+  },
+  "tc-temp-nyclow-2026-12-22-gte33lt34f": {
+   "event": "temp-nyclow-2026-12-22",
+   "title": "Lowest temperature in NYC on December 22?: 33-34F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.6
+  },
+  "tc-temp-nyclow-2026-12-22-gte35lt36f": {
+   "event": "temp-nyclow-2026-12-22",
+   "title": "Lowest temperature in NYC on December 22?: 35-36F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.6
+  },
+  "tc-temp-nyclow-2026-12-22-gte37f": {
+   "event": "temp-nyclow-2026-12-22",
+   "title": "Lowest temperature in NYC on December 22?: 37F or more",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.6
+  },
+  "tc-temp-nyclow-2026-12-22-lt29f": {
+   "event": "temp-nyclow-2026-12-22",
+   "title": "Lowest temperature in NYC on December 22?: under 29F",
+   "end": "2026-12-23T05:00:00Z",
+   "n": 1,
+   "in_band": 0,
+   "tight": 0,
+   "last": "2026-12-21T06:03:23+00:00",
+   "bid": null,
+   "ask": 0.6
   }
  },
  "log": [
@@ -1033,13 +1168,13 @@
   }
  ],
  "quotes": {
-  "in_band": 146,
+  "in_band": 149,
   "in_band_tight": 5,
-  "calls": 425,
+  "calls": 437,
   "errors": 6
  },
  "summary": {
-  "t": "2026-12-20T23:40:33+00:00",
+  "t": "2026-12-21T06:03:23+00:00",
   "settled": 0,
   "won": 0,
   "open": 5,
